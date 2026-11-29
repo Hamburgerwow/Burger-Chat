@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795927959990,
+  "updatedAt": 1795927969468,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,13 +11535,13 @@
       }
     ],
     "bm:stats": {
-      "plays": 1365,
+      "plays": 1367,
       "sources": {
         "netease": 1177,
         "tencent": 6,
         "local": 5,
         "kugou": 118,
-        "kuwo": 2
+        "kuwo": 4
       },
       "days": [
         "2026-11-25",
@@ -11576,7 +11576,7 @@
     "bm:history": [
       {
         "key": "kuwo:27588242",
-        "at": 1795927958531,
+        "at": 1795927960283,
         "track": {
           "id": "27588242",
           "source": "kuwo",
@@ -11586,6 +11586,21 @@
           "cover": "https://api.injahow.cn/meting/?server=netease&type=pic&id=109951169741121026",
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27588242",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27588242",
+          "duration": 0
+        }
+      },
+      {
+        "key": "kuwo:27588241",
+        "at": 1795927959599,
+        "track": {
+          "id": "27588241",
+          "source": "kuwo",
+          "name": "走火",
+          "artist": "左小祖咒",
+          "album": "",
+          "cover": "https://api.injahow.cn/meting/?server=netease&type=pic&id=109951169741121026",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27588241",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27588241",
           "duration": 0
         }
       },
@@ -11998,21 +12013,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=296E14D341DE24FA4DABAB292A89A299&album_id=94326428",
           "lrc": "",
           "duration": 175
-        }
-      },
-      {
-        "key": "kugou:A4E85174E01BFD13784371A48A160902",
-        "at": 1795843487535,
-        "track": {
-          "id": "A4E85174E01BFD13784371A48A160902",
-          "source": "kugou",
-          "name": "水中月",
-          "artist": "原来是萝卜丫",
-          "album": "水中月",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250418/20250418113655866862.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=A4E85174E01BFD13784371A48A160902&album_id=36814311",
-          "lrc": "",
-          "duration": 157
         }
       }
     ],
