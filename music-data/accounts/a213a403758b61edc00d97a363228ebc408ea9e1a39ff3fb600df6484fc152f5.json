@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795933770735,
+  "updatedAt": 1795933780093,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,7 +11535,7 @@
       }
     ],
     "bm:stats": {
-      "plays": 1438,
+      "plays": 1439,
       "sources": {
         "netease": 1184,
         "tencent": 6,
@@ -11575,6 +11575,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
+        "at": 1795933771910,
+        "track": {
+          "id": "19E768B898576294A0BC4001C6B4C38B",
+          "source": "kugou",
+          "name": "Demons",
+          "artist": "Felix Snow / ROZES",
+          "album": "Demons",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=19E768B898576294A0BC4001C6B4C38B&album_id=8573950",
+          "lrc": "",
+          "duration": 199
+        }
+      },
       {
         "key": "kugou:63D626669932E4C02C9C858EAFA6F660",
         "at": 1795933762378,
@@ -12003,21 +12018,6 @@
           "cover": "https://p2.music.126.net/XNqTec6E48ITyNJwf_Mv4w==/109951174324596777.jpg?param=240y240",
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2673175226",
           "duration": 186.121875
-        }
-      },
-      {
-        "key": "netease:28718313",
-        "at": 1795861086372,
-        "track": {
-          "id": "28718313",
-          "source": "netease",
-          "name": "The Way I Still Love You",
-          "artist": "Reynard Silva",
-          "album": "Reynard Silva",
-          "cover": "https://p2.music.126.net/JyPsd_g00M-4mqXLLtHncw==/5984641790343690.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=28718313",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=28718313",
-          "duration": 228.08
         }
       }
     ],
