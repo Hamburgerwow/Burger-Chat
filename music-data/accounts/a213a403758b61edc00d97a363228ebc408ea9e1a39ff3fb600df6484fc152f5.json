@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795944310610,
+  "updatedAt": 1795944329903,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1455,
+      "plays": 1457,
       "sources": {
         "netease": 1184,
         "tencent": 6,
         "local": 6,
-        "kugou": 185,
+        "kugou": 187,
         "kuwo": 6,
         "migu": 2
       },
@@ -11575,6 +11575,36 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "tencent:003Wir1t2wevOV",
+        "at": 1795944324635,
+        "track": {
+          "id": "003Wir1t2wevOV",
+          "source": "tencent",
+          "name": "放弃我是你的错",
+          "artist": "杨蔓",
+          "album": "听 好女人心",
+          "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000tUmjJ2gwH8t.jpg",
+          "url": "https://api.injahow.cn/meting/?server=tencent&type=url&id=003Wir1t2wevOV",
+          "lrc": "https://api.injahow.cn/meting/?server=tencent&type=lrc&id=003Wir1t2wevOV",
+          "duration": 276
+        }
+      },
+      {
+        "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
+        "at": 1795944319207,
+        "track": {
+          "id": "2886DB04C5D3684F108F04F22A5C0D16",
+          "source": "kugou",
+          "name": "Lunisolar",
+          "artist": "SHAUN",
+          "album": "WE LOVE VOCAL EDM, Season 4",
+          "cover": "https://imge.kugou.com/stdmusic/400/20170621/20170621081010458930.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=2886DB04C5D3684F108F04F22A5C0D16&album_id=8581598",
+          "lrc": "",
+          "duration": 223
+        }
+      },
       {
         "key": "kugou:7D2731B4BE3D79602E19DF76409099F6",
         "at": 1795944309111,
@@ -11992,36 +12022,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=1E74D5C0745E2865D3D2638B3F5B8A4D&album_id=216079216",
           "lrc": "",
           "duration": 212.13136
-        }
-      },
-      {
-        "key": "netease:1973665667",
-        "at": 1795866024721,
-        "track": {
-          "id": "1973665667",
-          "source": "netease",
-          "name": "海屿你",
-          "artist": "马也_Crabbit",
-          "album": "海屿你",
-          "cover": "https://p1.music.126.net/RfguLkQJ8aMVkiIaxdy70Q==/109951170483263672.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1973665667",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1973665667",
-          "duration": 295.940062
-        }
-      },
-      {
-        "key": "kugou:83B8717BC9184337CA8B2D8C60A9B15A",
-        "at": 1795862549489,
-        "track": {
-          "id": "83B8717BC9184337CA8B2D8C60A9B15A",
-          "source": "kugou",
-          "name": "皇家萌卫",
-          "artist": "灵空GTech",
-          "album": "皇家萌卫",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217144509347950.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=83B8717BC9184337CA8B2D8C60A9B15A&album_id=18694318",
-          "lrc": "",
-          "duration": 209
         }
       }
     ],
