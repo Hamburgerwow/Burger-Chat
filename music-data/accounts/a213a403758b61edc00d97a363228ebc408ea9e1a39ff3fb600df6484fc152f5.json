@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795965976171,
+  "updatedAt": 1795966133246,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1482,
+      "plays": 1483,
       "sources": {
-        "netease": 1185,
+        "netease": 1186,
         "tencent": 7,
         "local": 7,
-        "kugou": 198,
+        "kugou": 199,
         "kuwo": 6,
         "migu": 3
       },
@@ -11551,10 +11551,10 @@
         "2026-11-28",
         "2026-11-29"
       ],
-      "searches": 29,
+      "searches": 30,
       "imports": 1,
       "quality": 32,
-      "lyrics": 116,
+      "lyrics": 118,
       "nights": 18,
       "mornings": 11
     },
@@ -11575,6 +11575,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "netease:2108286241",
+        "at": 1795966124449,
+        "track": {
+          "id": "2108286241",
+          "source": "netease",
+          "name": "Eh!",
+          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
+          "album": "Eh!",
+          "cover": "https://p2.music.126.net/B0ksJd-GYNkwhByb2Mbaug==/109951169159595838.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2108286241",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2108286241",
+          "duration": 200
+        }
+      },
       {
         "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
         "at": 1795965970266,
@@ -12003,21 +12018,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=1CA8E8934C5404BC8639F488B365947F&album_id=157401094",
           "lrc": "",
           "duration": 171
-        }
-      },
-      {
-        "key": "kugou:A0A0E3F6CE92BA570993D4B7720DCD7B",
-        "at": 1795933351869,
-        "track": {
-          "id": "A0A0E3F6CE92BA570993D4B7720DCD7B",
-          "source": "kugou",
-          "name": "超来輪",
-          "artist": "Perfume",
-          "album": "Future Pop",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220910/20220910091310111478.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=A0A0E3F6CE92BA570993D4B7720DCD7B&album_id=9463256",
-          "lrc": "",
-          "duration": 194
         }
       }
     ],
