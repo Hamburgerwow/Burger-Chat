@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795928087018,
+  "updatedAt": 1795928639178,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1370,
+      "plays": 1372,
       "sources": {
         "netease": 1177,
         "tencent": 6,
         "local": 5,
-        "kugou": 119,
+        "kugou": 121,
         "kuwo": 5
       },
       "days": [
@@ -11553,7 +11553,7 @@
       "searches": 24,
       "imports": 1,
       "quality": 31,
-      "lyrics": 83,
+      "lyrics": 86,
       "nights": 18,
       "mornings": 11
     },
@@ -11575,23 +11575,8 @@
     ],
     "bm:history": [
       {
-        "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
-        "at": 1795928083355,
-        "track": {
-          "id": "F90BE042DC7EB01D61B0815D64328769",
-          "source": "kugou",
-          "name": "隐藏结局",
-          "artist": "南瓜造梦局",
-          "album": "您好，已封号",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=F90BE042DC7EB01D61B0815D64328769&album_id=214204169",
-          "lrc": "",
-          "duration": 307
-        }
-      },
-      {
         "key": "kugou:63D626669932E4C02C9C858EAFA6F660",
-        "at": 1795928080329,
+        "at": 1795928632153,
         "track": {
           "id": "63D626669932E4C02C9C858EAFA6F660",
           "source": "kugou",
@@ -11602,6 +11587,21 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=63D626669932E4C02C9C858EAFA6F660&album_id=214204169",
           "lrc": "",
           "duration": 227
+        }
+      },
+      {
+        "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
+        "at": 1795928564648,
+        "track": {
+          "id": "F90BE042DC7EB01D61B0815D64328769",
+          "source": "kugou",
+          "name": "隐藏结局",
+          "artist": "南瓜造梦局",
+          "album": "您好，已封号",
+          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=F90BE042DC7EB01D61B0815D64328769&album_id=214204169",
+          "lrc": "",
+          "duration": 307.014897
         }
       },
       {
