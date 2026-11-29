@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795943378679,
+  "updatedAt": 1795943406179,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1446,
+      "plays": 1449,
       "sources": {
         "netease": 1184,
         "tencent": 6,
         "local": 6,
-        "kugou": 178,
+        "kugou": 182,
         "kuwo": 6,
         "migu": 1
       },
@@ -11554,7 +11554,7 @@
       "searches": 25,
       "imports": 1,
       "quality": 32,
-      "lyrics": 109,
+      "lyrics": 111,
       "nights": 18,
       "mornings": 11
     },
@@ -11575,6 +11575,51 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:63D626669932E4C02C9C858EAFA6F660",
+        "at": 1795943399329,
+        "track": {
+          "id": "63D626669932E4C02C9C858EAFA6F660",
+          "source": "kugou",
+          "name": "您点的 Claude 已转接",
+          "artist": "南瓜造梦局",
+          "album": "您好，已封号",
+          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=63D626669932E4C02C9C858EAFA6F660&album_id=214204169",
+          "lrc": "",
+          "duration": 227.2
+        }
+      },
+      {
+        "key": "kugou:86AFF895456085F766C5EC427A3055CB",
+        "at": 1795943379389,
+        "track": {
+          "id": "86AFF895456085F766C5EC427A3055CB",
+          "source": "kugou",
+          "name": "Escape",
+          "artist": "Megan Nicole",
+          "album": "Escape",
+          "cover": "https://imge.kugou.com/stdmusic/400/20150720/20150720145510131750.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=86AFF895456085F766C5EC427A3055CB&album_id=980326",
+          "lrc": "",
+          "duration": 254
+        }
+      },
+      {
+        "key": "kugou:13007CFBA8590E9549DFDE8118E8AB3E",
+        "at": 1795943377211,
+        "track": {
+          "id": "13007CFBA8590E9549DFDE8118E8AB3E",
+          "source": "kugou",
+          "name": "一个人旅行",
+          "artist": "张惠雅",
+          "album": "一个人旅行",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250808/20250808145358934321.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=13007CFBA8590E9549DFDE8118E8AB3E&album_id=1551980",
+          "lrc": "",
+          "duration": 230
+        }
+      },
       {
         "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
         "at": 1795943374608,
@@ -11648,21 +11693,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=F90BE042DC7EB01D61B0815D64328769&album_id=214204169",
           "lrc": "",
           "duration": 307
-        }
-      },
-      {
-        "key": "kugou:63D626669932E4C02C9C858EAFA6F660",
-        "at": 1795943366445,
-        "track": {
-          "id": "63D626669932E4C02C9C858EAFA6F660",
-          "source": "kugou",
-          "name": "您点的 Claude 已转接",
-          "artist": "南瓜造梦局",
-          "album": "您好，已封号",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=63D626669932E4C02C9C858EAFA6F660&album_id=214204169",
-          "lrc": "",
-          "duration": 227
         }
       },
       {
@@ -11782,36 +11812,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=A0A0E3F6CE92BA570993D4B7720DCD7B&album_id=9463256",
           "lrc": "",
           "duration": 194
-        }
-      },
-      {
-        "key": "kugou:86AFF895456085F766C5EC427A3055CB",
-        "at": 1795933351191,
-        "track": {
-          "id": "86AFF895456085F766C5EC427A3055CB",
-          "source": "kugou",
-          "name": "Escape",
-          "artist": "Megan Nicole",
-          "album": "Escape",
-          "cover": "https://imge.kugou.com/stdmusic/400/20150720/20150720145510131750.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=86AFF895456085F766C5EC427A3055CB&album_id=980326",
-          "lrc": "",
-          "duration": 254
-        }
-      },
-      {
-        "key": "kugou:13007CFBA8590E9549DFDE8118E8AB3E",
-        "at": 1795933350171,
-        "track": {
-          "id": "13007CFBA8590E9549DFDE8118E8AB3E",
-          "source": "kugou",
-          "name": "一个人旅行",
-          "artist": "张惠雅",
-          "album": "一个人旅行",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250808/20250808145358934321.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=13007CFBA8590E9549DFDE8118E8AB3E&album_id=1551980",
-          "lrc": "",
-          "duration": 230
         }
       },
       {
