@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795964459964,
+  "updatedAt": 1795965976171,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,9 +11535,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 1480,
+      "plays": 1482,
       "sources": {
-        "netease": 1184,
+        "netease": 1185,
         "tencent": 7,
         "local": 7,
         "kugou": 198,
@@ -11576,8 +11576,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
+        "at": 1795965970266,
+        "track": {
+          "id": "D67AA91AB9CA87594FA824B44997C717",
+          "source": "kugou",
+          "name": "Eh!",
+          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
+          "album": "Eh!",
+          "cover": "https://imge.kugou.com/stdmusic/400/20231213/20231213190509476582.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=D67AA91AB9CA87594FA824B44997C717&album_id=81274712",
+          "lrc": "",
+          "duration": 200
+        }
+      },
+      {
         "key": "netease:2638631174",
-        "at": 1795964456745,
+        "at": 1795965947411,
         "track": {
           "id": "2638631174",
           "source": "netease",
@@ -11588,21 +11603,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2638631174",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2638631174",
           "duration": 239.355187
-        }
-      },
-      {
-        "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
-        "at": 1795950920973,
-        "track": {
-          "id": "D67AA91AB9CA87594FA824B44997C717",
-          "source": "kugou",
-          "name": "Eh!",
-          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
-          "album": "Eh!",
-          "cover": "https://imge.kugou.com/stdmusic/400/20231213/20231213190509476582.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=D67AA91AB9CA87594FA824B44997C717&album_id=81274712",
-          "lrc": "",
-          "duration": 200.443562
         }
       },
       {
