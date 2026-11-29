@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795950636379,
+  "updatedAt": 1795950945432,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1475,
+      "plays": 1477,
       "sources": {
         "netease": 1184,
         "tencent": 7,
         "local": 7,
-        "kugou": 197,
+        "kugou": 198,
         "kuwo": 6,
         "migu": 3
       },
@@ -11551,7 +11551,7 @@
         "2026-11-28",
         "2026-11-29"
       ],
-      "searches": 28,
+      "searches": 29,
       "imports": 1,
       "quality": 32,
       "lyrics": 116,
@@ -11575,6 +11575,36 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "netease:2638631174",
+        "at": 1795950939354,
+        "track": {
+          "id": "2638631174",
+          "source": "netease",
+          "name": "想你 (我和你的关系)",
+          "artist": "董唧唧 / 何村猪",
+          "album": "想你",
+          "cover": "https://p1.music.126.net/tbONLs8n2NgEoha7kmFWmA==/109951170144470387.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2638631174",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2638631174",
+          "duration": 239
+        }
+      },
+      {
+        "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
+        "at": 1795950920973,
+        "track": {
+          "id": "D67AA91AB9CA87594FA824B44997C717",
+          "source": "kugou",
+          "name": "Eh!",
+          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
+          "album": "Eh!",
+          "cover": "https://imge.kugou.com/stdmusic/400/20231213/20231213190509476582.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=D67AA91AB9CA87594FA824B44997C717&album_id=81274712",
+          "lrc": "",
+          "duration": 200.443562
+        }
+      },
       {
         "key": "netease:3453304463",
         "at": 1795950627703,
@@ -11602,21 +11632,6 @@
           "cover": "",
           "url": "/assets/music/firefly-cmj.mp3?v=0.40.52r3",
           "duration": 0
-        }
-      },
-      {
-        "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
-        "at": 1795950589338,
-        "track": {
-          "id": "D67AA91AB9CA87594FA824B44997C717",
-          "source": "kugou",
-          "name": "Eh!",
-          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
-          "album": "Eh!",
-          "cover": "https://imge.kugou.com/stdmusic/400/20231213/20231213190509476582.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=D67AA91AB9CA87594FA824B44997C717&album_id=81274712",
-          "lrc": "",
-          "duration": 200
         }
       },
       {
@@ -12003,21 +12018,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=A0A0E3F6CE92BA570993D4B7720DCD7B&album_id=9463256",
           "lrc": "",
           "duration": 194
-        }
-      },
-      {
-        "key": "netease:1968907338",
-        "at": 1795933122051,
-        "track": {
-          "id": "1968907338",
-          "source": "netease",
-          "name": "Gieo Quẻ",
-          "artist": "Hoàng Thùy Linh / Đen",
-          "album": "LINK",
-          "cover": "https://p1.music.126.net/t9SPgdZacnRwKPwTD1YONg==/109951167738633245.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1968907338",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1968907338",
-          "duration": 199.018231
         }
       }
     ],
