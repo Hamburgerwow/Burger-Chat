@@ -1,0 +1,9 @@
+{
+  "email": "bm-login-20261129225707@example.com",
+  "localId": "871bc7ea-4571-4faf-adcb-caf076360aeb",
+  "kind": "verify",
+  "provider": "supabase",
+  "exp": 1796050636609,
+  "used": false,
+  "createdAt": 1795964236609
+}
