@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795950543832,
+  "updatedAt": 1795950597926,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1472,
+      "plays": 1473,
       "sources": {
         "netease": 1184,
         "tencent": 7,
         "local": 6,
-        "kugou": 195,
+        "kugou": 196,
         "kuwo": 6,
         "migu": 3
       },
@@ -11575,6 +11575,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
+        "at": 1795950589338,
+        "track": {
+          "id": "D67AA91AB9CA87594FA824B44997C717",
+          "source": "kugou",
+          "name": "Eh!",
+          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
+          "album": "Eh!",
+          "cover": "https://imge.kugou.com/stdmusic/400/20231213/20231213190509476582.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=D67AA91AB9CA87594FA824B44997C717&album_id=81274712",
+          "lrc": "",
+          "duration": 200
+        }
+      },
       {
         "key": "kugou:48423D82984298C952BF3BA864D722FC",
         "at": 1795950535509,
@@ -12003,21 +12018,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=9DA445E35FBDA7D813B40A211DB05E4B&album_id=51352350",
           "lrc": "",
           "duration": 199
-        }
-      },
-      {
-        "key": "netease:3461001565",
-        "at": 1795932883105,
-        "track": {
-          "id": "3461001565",
-          "source": "netease",
-          "name": "慌啥子嘛",
-          "artist": "赵本山",
-          "album": "慌啥子嘛 (赵本山版)",
-          "cover": "https://p1.music.126.net/UVHiS8ZOW0aGFKjmJXFDeQ==/109951174276161468.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3461001565",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3461001565",
-          "duration": 189.767
         }
       }
     ],
