@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795932890739,
+  "updatedAt": 1795932917915,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1411,
+      "plays": 1413,
       "sources": {
-        "netease": 1179,
+        "netease": 1180,
         "tencent": 6,
         "local": 5,
-        "kugou": 151,
+        "kugou": 152,
         "kuwo": 6,
         "migu": 1
       },
@@ -11554,7 +11554,7 @@
       "searches": 24,
       "imports": 1,
       "quality": 32,
-      "lyrics": 98,
+      "lyrics": 99,
       "nights": 18,
       "mornings": 11
     },
@@ -11575,6 +11575,36 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
+        "at": 1795932907719,
+        "track": {
+          "id": "1CA8E8934C5404BC8639F488B365947F",
+          "source": "kugou",
+          "name": "空白",
+          "artist": "Pank / 罗凯元（SUPER KY）",
+          "album": "空白",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251219/20251219110351733733.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=1CA8E8934C5404BC8639F488B365947F&album_id=157401094",
+          "lrc": "",
+          "duration": 171
+        }
+      },
+      {
+        "key": "kugou:63D626669932E4C02C9C858EAFA6F660",
+        "at": 1795932888241,
+        "track": {
+          "id": "63D626669932E4C02C9C858EAFA6F660",
+          "source": "kugou",
+          "name": "您点的 Claude 已转接",
+          "artist": "南瓜造梦局",
+          "album": "您好，已封号",
+          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=63D626669932E4C02C9C858EAFA6F660&album_id=214204169",
+          "lrc": "",
+          "duration": 227
+        }
+      },
       {
         "key": "netease:3461001565",
         "at": 1795932883105,
@@ -11693,21 +11723,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=F90BE042DC7EB01D61B0815D64328769&album_id=214204169",
           "lrc": "",
           "duration": 307
-        }
-      },
-      {
-        "key": "kugou:63D626669932E4C02C9C858EAFA6F660",
-        "at": 1795932562244,
-        "track": {
-          "id": "63D626669932E4C02C9C858EAFA6F660",
-          "source": "kugou",
-          "name": "您点的 Claude 已转接",
-          "artist": "南瓜造梦局",
-          "album": "您好，已封号",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=63D626669932E4C02C9C858EAFA6F660&album_id=214204169",
-          "lrc": "",
-          "duration": 227
         }
       },
       {
@@ -12001,19 +12016,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=DA493C4BF2FA75F9A51820A8E378B861&album_id=205321199",
           "lrc": "",
           "duration": 171
-        }
-      },
-      {
-        "key": "kugou:8E21C8F3484FB56833F563754A05CB25",
-        "at": 1795851974718,
-        "track": {
-          "id": "8E21C8F3484FB56833F563754A05CB25",
-          "source": "kugou",
-          "name": "有我呢",
-          "artist": "郭一凡",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230803/20230803171602735758.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=8E21C8F3484FB56833F563754A05CB25&album_id=32452531",
-          "duration": 274.568344
         }
       }
     ],
