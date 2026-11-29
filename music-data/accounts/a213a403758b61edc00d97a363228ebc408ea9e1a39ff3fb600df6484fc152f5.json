@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795932447669,
+  "updatedAt": 1795932458005,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1395,
+      "plays": 1398,
       "sources": {
         "netease": 1178,
         "tencent": 6,
         "local": 5,
-        "kugou": 138,
+        "kugou": 140,
         "kuwo": 6,
         "migu": 1
       },
@@ -11554,7 +11554,7 @@
       "searches": 24,
       "imports": 1,
       "quality": 32,
-      "lyrics": 93,
+      "lyrics": 94,
       "nights": 18,
       "mornings": 11
     },
@@ -11576,8 +11576,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:464C607C5BAEF1831267DB77A06EFEAA",
+        "at": 1795932455822,
+        "track": {
+          "id": "464C607C5BAEF1831267DB77A06EFEAA",
+          "source": "kugou",
+          "name": "Secret",
+          "artist": "茶太",
+          "album": "eclipse 改",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101074627273338.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=464C607C5BAEF1831267DB77A06EFEAA&album_id=1595020",
+          "lrc": "",
+          "duration": 275
+        }
+      },
+      {
         "key": "kugou:63D626669932E4C02C9C858EAFA6F660",
-        "at": 1795932433943,
+        "at": 1795932451205,
         "track": {
           "id": "63D626669932E4C02C9C858EAFA6F660",
           "source": "kugou",
@@ -11588,6 +11603,21 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=63D626669932E4C02C9C858EAFA6F660&album_id=214204169",
           "lrc": "",
           "duration": 227.2
+        }
+      },
+      {
+        "key": "kugou:2D69FBFD021C563E6CF4143BCF55F0B7",
+        "at": 1795932448533,
+        "track": {
+          "id": "2D69FBFD021C563E6CF4143BCF55F0B7",
+          "source": "kugou",
+          "name": "Off-Ways",
+          "artist": "MIKS",
+          "album": "Off-Ways",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260810/20260810181903791722.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=2D69FBFD021C563E6CF4143BCF55F0B7&album_id=202993318",
+          "lrc": "",
+          "duration": 156
         }
       },
       {
@@ -11984,36 +12014,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=33B18A14BC77CDFDAA0483E0E63E01A1&album_id=140168343",
           "lrc": "",
           "duration": 187
-        }
-      },
-      {
-        "key": "kugou:BD63F5D864CE50BCCD79BD6DD2103B3E",
-        "at": 1795850310255,
-        "track": {
-          "id": "BD63F5D864CE50BCCD79BD6DD2103B3E",
-          "source": "kugou",
-          "name": "Do It Right",
-          "artist": "Austin Mahone",
-          "album": "Do It Right",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240119/20240119060103252791.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=BD63F5D864CE50BCCD79BD6DD2103B3E&album_id=18699958",
-          "lrc": "",
-          "duration": 225
-        }
-      },
-      {
-        "key": "kugou:9859AD4620F09D35D1F1C1A2E4DD1CBD",
-        "at": 1795850308324,
-        "track": {
-          "id": "9859AD4620F09D35D1F1C1A2E4DD1CBD",
-          "source": "kugou",
-          "name": "find my way",
-          "artist": "fcj / Moon Jelly / shirovw",
-          "album": "find my way",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260717/20260717005922328975.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=9859AD4620F09D35D1F1C1A2E4DD1CBD&album_id=201471147",
-          "lrc": "",
-          "duration": 270.344829
         }
       }
     ],
