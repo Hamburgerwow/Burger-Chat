@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795971775965,
+  "updatedAt": 1795979295843,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1486,
+      "plays": 1488,
       "sources": {
         "netease": 1187,
         "tencent": 7,
         "local": 7,
-        "kugou": 199,
+        "kugou": 201,
         "kuwo": 6,
         "migu": 3
       },
@@ -11555,8 +11555,8 @@
       "searches": 30,
       "imports": 1,
       "quality": 32,
-      "lyrics": 118,
-      "nights": 19,
+      "lyrics": 121,
+      "nights": 21,
       "mornings": 11
     },
     "bm:ach": {
@@ -11576,6 +11576,36 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:48423D82984298C952BF3BA864D722FC",
+        "at": 1795979292410,
+        "track": {
+          "id": "48423D82984298C952BF3BA864D722FC",
+          "source": "kugou",
+          "name": "all day",
+          "artist": "fcj / softshell / rosarrie",
+          "album": "all day",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220831/20220831005505770564.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=48423D82984298C952BF3BA864D722FC&album_id=60916372",
+          "lrc": "",
+          "duration": 121
+        }
+      },
+      {
+        "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
+        "at": 1795979096481,
+        "track": {
+          "id": "F90BE042DC7EB01D61B0815D64328769",
+          "source": "kugou",
+          "name": "隐藏结局",
+          "artist": "南瓜造梦局",
+          "album": "您好，已封号",
+          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=F90BE042DC7EB01D61B0815D64328769&album_id=214204169",
+          "lrc": "",
+          "duration": 307.014897
+        }
+      },
       {
         "key": "netease:2108286241",
         "at": 1795971774037,
@@ -11648,21 +11678,6 @@
           "cover": "",
           "url": "/assets/music/firefly-cmj.mp3?v=0.40.52r3",
           "duration": 0
-        }
-      },
-      {
-        "key": "kugou:48423D82984298C952BF3BA864D722FC",
-        "at": 1795950535509,
-        "track": {
-          "id": "48423D82984298C952BF3BA864D722FC",
-          "source": "kugou",
-          "name": "all day",
-          "artist": "fcj / softshell / rosarrie",
-          "album": "all day",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220831/20220831005505770564.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=48423D82984298C952BF3BA864D722FC&album_id=60916372",
-          "lrc": "",
-          "duration": 121
         }
       },
       {
@@ -11764,21 +11779,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=4EB9DCE3A13F56EFC1F612D020498AD2&album_id=12482018",
           "lrc": "",
           "duration": 168
-        }
-      },
-      {
-        "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
-        "at": 1795948050356,
-        "track": {
-          "id": "F90BE042DC7EB01D61B0815D64328769",
-          "source": "kugou",
-          "name": "隐藏结局",
-          "artist": "南瓜造梦局",
-          "album": "您好，已封号",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=F90BE042DC7EB01D61B0815D64328769&album_id=214204169",
-          "lrc": "",
-          "duration": 307
         }
       },
       {
