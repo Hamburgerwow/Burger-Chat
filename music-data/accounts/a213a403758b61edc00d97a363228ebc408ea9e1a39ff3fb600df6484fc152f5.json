@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795933440052,
+  "updatedAt": 1795933557807,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1433,
+      "plays": 1436,
       "sources": {
-        "netease": 1182,
+        "netease": 1183,
         "tencent": 6,
         "local": 6,
-        "kugou": 169,
+        "kugou": 170,
         "kuwo": 6,
         "migu": 1
       },
@@ -11554,7 +11554,7 @@
       "searches": 25,
       "imports": 1,
       "quality": 32,
-      "lyrics": 105,
+      "lyrics": 106,
       "nights": 18,
       "mornings": 11
     },
@@ -11576,8 +11576,38 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:390E8508DF4BCE4CE6EB91C00B520E11",
+        "at": 1795933555051,
+        "track": {
+          "id": "390E8508DF4BCE4CE6EB91C00B520E11",
+          "source": "kugou",
+          "name": "일어났어? (유일무이 로맨스 X 안녕하신가영, 원필(DAY6))",
+          "artist": "Hello Gayoung / 元弼",
+          "album": "일어났어? (유일무이 로맨스 X 안녕하신가영, 원필(DAY6))",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260902/20260902143604804719.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=390E8508DF4BCE4CE6EB91C00B520E11&album_id=38477893",
+          "lrc": "",
+          "duration": 199
+        }
+      },
+      {
+        "key": "kugou:63D626669932E4C02C9C858EAFA6F660",
+        "at": 1795933546249,
+        "track": {
+          "id": "63D626669932E4C02C9C858EAFA6F660",
+          "source": "kugou",
+          "name": "您点的 Claude 已转接",
+          "artist": "南瓜造梦局",
+          "album": "您好，已封号",
+          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=63D626669932E4C02C9C858EAFA6F660&album_id=214204169",
+          "lrc": "",
+          "duration": 227
+        }
+      },
+      {
         "key": "netease:3460493895",
-        "at": 1795933436832,
+        "at": 1795933491931,
         "track": {
           "id": "3460493895",
           "source": "netease",
@@ -11750,21 +11780,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=F90BE042DC7EB01D61B0815D64328769&album_id=214204169",
           "lrc": "",
           "duration": 307
-        }
-      },
-      {
-        "key": "kugou:63D626669932E4C02C9C858EAFA6F660",
-        "at": 1795933343113,
-        "track": {
-          "id": "63D626669932E4C02C9C858EAFA6F660",
-          "source": "kugou",
-          "name": "您点的 Claude 已转接",
-          "artist": "南瓜造梦局",
-          "album": "您好，已封号",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=63D626669932E4C02C9C858EAFA6F660&album_id=214204169",
-          "lrc": "",
-          "duration": 227
         }
       },
       {
@@ -12001,21 +12016,6 @@
           "cover": "https://imge.kugou.com/stdmusic/400/20261008/20261008030632893620.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=8CCCBAC04264BAD4D911BE5DF1CBFB94&album_id=52123998",
           "duration": 238
-        }
-      },
-      {
-        "key": "netease:3465201773",
-        "at": 1795856842023,
-        "track": {
-          "id": "3465201773",
-          "source": "netease",
-          "name": "心动一半",
-          "artist": "Gareth.T",
-          "album": "心动一半",
-          "cover": "https://p2.music.126.net/UlJ-JVVBZAgTICKFaQMnXw==/109951174340876814.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3465201773",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3465201773",
-          "duration": 233.374
         }
       }
     ],
