@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795932576483,
+  "updatedAt": 1795932586810,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1407,
+      "plays": 1409,
       "sources": {
         "netease": 1179,
         "tencent": 6,
         "local": 5,
-        "kugou": 148,
+        "kugou": 150,
         "kuwo": 6,
         "migu": 1
       },
@@ -11554,7 +11554,7 @@
       "searches": 24,
       "imports": 1,
       "quality": 32,
-      "lyrics": 97,
+      "lyrics": 98,
       "nights": 18,
       "mornings": 11
     },
@@ -11575,6 +11575,36 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:86AFF895456085F766C5EC427A3055CB",
+        "at": 1795932580508,
+        "track": {
+          "id": "86AFF895456085F766C5EC427A3055CB",
+          "source": "kugou",
+          "name": "Escape",
+          "artist": "Megan Nicole",
+          "album": "Escape",
+          "cover": "https://imge.kugou.com/stdmusic/400/20150720/20150720145510131750.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=86AFF895456085F766C5EC427A3055CB&album_id=980326",
+          "lrc": "",
+          "duration": 254
+        }
+      },
+      {
+        "key": "kugou:13007CFBA8590E9549DFDE8118E8AB3E",
+        "at": 1795932579312,
+        "track": {
+          "id": "13007CFBA8590E9549DFDE8118E8AB3E",
+          "source": "kugou",
+          "name": "一个人旅行",
+          "artist": "张惠雅",
+          "album": "一个人旅行",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250808/20250808145358934321.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=13007CFBA8590E9549DFDE8118E8AB3E&album_id=1551980",
+          "lrc": "",
+          "duration": 230
+        }
+      },
       {
         "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
         "at": 1795932568544,
@@ -11985,40 +12015,10 @@
           "lrc": "",
           "duration": 199
         }
-      },
-      {
-        "key": "kugou:B356C0CDAAE90ABEDFCD0152F5C26FA1",
-        "at": 1795850317516,
-        "track": {
-          "id": "B356C0CDAAE90ABEDFCD0152F5C26FA1",
-          "source": "kugou",
-          "name": "Crazy Enough",
-          "artist": "Julie Bergan",
-          "album": "Crazy Enough",
-          "cover": "https://imge.kugou.com/stdmusic/400/20190813/20190813201308989365.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=B356C0CDAAE90ABEDFCD0152F5C26FA1&album_id=26799157",
-          "lrc": "",
-          "duration": 192
-        }
-      },
-      {
-        "key": "kugou:BBF90DC707BF8A1F5FED6DF57C8D8FDB",
-        "at": 1795850315354,
-        "track": {
-          "id": "BBF90DC707BF8A1F5FED6DF57C8D8FDB",
-          "source": "kugou",
-          "name": "POSE",
-          "artist": "辻诗音",
-          "album": "OH! MY MISTAKES!",
-          "cover": "https://imge.kugou.com/stdmusic/400/20190418/20190418052519578805.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=BBF90DC707BF8A1F5FED6DF57C8D8FDB&album_id=24271192",
-          "lrc": "",
-          "duration": 220
-        }
       }
     ],
     "bm:quality": "lossless",
-    "bm:lyric-trans": 0,
+    "bm:lyric-trans": 1,
     "bm:volume": 1,
     "bm:account-meta": {
       "nickname": "Hamburger",
