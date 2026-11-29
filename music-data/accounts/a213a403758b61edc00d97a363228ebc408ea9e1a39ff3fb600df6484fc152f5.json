@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795948666725,
+  "updatedAt": 1795949626117,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1466,
+      "plays": 1468,
       "sources": {
         "netease": 1184,
         "tencent": 7,
         "local": 6,
-        "kugou": 192,
+        "kugou": 193,
         "kuwo": 6,
         "migu": 3
       },
@@ -11575,6 +11575,34 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:DA4D2CCE1D827276B8F628B19D286211",
+        "at": 1795949622393,
+        "track": {
+          "id": "DA4D2CCE1D827276B8F628B19D286211",
+          "source": "kugou",
+          "name": "condensed milk",
+          "artist": "cyber milk ちゃん",
+          "album": "condensed milk",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101024119790299.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=DA4D2CCE1D827276B8F628B19D286211&album_id=77511193",
+          "lrc": "",
+          "duration": 156
+        }
+      },
+      {
+        "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
+        "at": 1795949243590,
+        "track": {
+          "id": "19E768B898576294A0BC4001C6B4C38B",
+          "source": "kugou",
+          "name": "Demons",
+          "artist": "Felix Snow / ROZES",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=19E768B898576294A0BC4001C6B4C38B&album_id=8573950",
+          "duration": 198.888888
+        }
+      },
       {
         "key": "netease:3345415048",
         "at": 1795948656101,
@@ -11678,21 +11706,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=28914059",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=28914059",
           "duration": 0
-        }
-      },
-      {
-        "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
-        "at": 1795948043511,
-        "track": {
-          "id": "19E768B898576294A0BC4001C6B4C38B",
-          "source": "kugou",
-          "name": "Demons",
-          "artist": "Felix Snow / ROZES",
-          "album": "Demons",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=19E768B898576294A0BC4001C6B4C38B&album_id=8573950",
-          "lrc": "",
-          "duration": 199
         }
       },
       {
@@ -12007,21 +12020,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3453304463",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3453304463",
           "duration": 199.229416
-        }
-      },
-      {
-        "key": "kugou:2D69FBFD021C563E6CF4143BCF55F0B7",
-        "at": 1795932448533,
-        "track": {
-          "id": "2D69FBFD021C563E6CF4143BCF55F0B7",
-          "source": "kugou",
-          "name": "Off-Ways",
-          "artist": "MIKS",
-          "album": "Off-Ways",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260810/20260810181903791722.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=2D69FBFD021C563E6CF4143BCF55F0B7&album_id=202993318",
-          "lrc": "",
-          "duration": 156
         }
       }
     ],
