@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795927969468,
+  "updatedAt": 1795928087018,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,13 +11535,13 @@
       }
     ],
     "bm:stats": {
-      "plays": 1367,
+      "plays": 1370,
       "sources": {
         "netease": 1177,
         "tencent": 6,
         "local": 5,
-        "kugou": 118,
-        "kuwo": 4
+        "kugou": 119,
+        "kuwo": 5
       },
       "days": [
         "2026-11-25",
@@ -11575,8 +11575,38 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
+        "at": 1795928083355,
+        "track": {
+          "id": "F90BE042DC7EB01D61B0815D64328769",
+          "source": "kugou",
+          "name": "隐藏结局",
+          "artist": "南瓜造梦局",
+          "album": "您好，已封号",
+          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=F90BE042DC7EB01D61B0815D64328769&album_id=214204169",
+          "lrc": "",
+          "duration": 307
+        }
+      },
+      {
+        "key": "kugou:63D626669932E4C02C9C858EAFA6F660",
+        "at": 1795928080329,
+        "track": {
+          "id": "63D626669932E4C02C9C858EAFA6F660",
+          "source": "kugou",
+          "name": "您点的 Claude 已转接",
+          "artist": "南瓜造梦局",
+          "album": "您好，已封号",
+          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=63D626669932E4C02C9C858EAFA6F660&album_id=214204169",
+          "lrc": "",
+          "duration": 227
+        }
+      },
+      {
         "key": "kuwo:27588242",
-        "at": 1795927960283,
+        "at": 1795928075441,
         "track": {
           "id": "27588242",
           "source": "kuwo",
@@ -11586,7 +11616,7 @@
           "cover": "https://api.injahow.cn/meting/?server=netease&type=pic&id=109951169741121026",
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27588242",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27588242",
-          "duration": 0
+          "duration": 113.589523
         }
       },
       {
@@ -11617,21 +11647,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27588231",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27588231",
           "duration": 166.979666
-        }
-      },
-      {
-        "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
-        "at": 1795927818051,
-        "track": {
-          "id": "F90BE042DC7EB01D61B0815D64328769",
-          "source": "kugou",
-          "name": "隐藏结局",
-          "artist": "南瓜造梦局",
-          "album": "您好，已封号",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=F90BE042DC7EB01D61B0815D64328769&album_id=214204169",
-          "lrc": "",
-          "duration": 307
         }
       },
       {
@@ -11677,21 +11692,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=2FF5CF3808DF57AB04AE3223283799AE&album_id=36651820",
           "lrc": "",
           "duration": 210
-        }
-      },
-      {
-        "key": "kugou:63D626669932E4C02C9C858EAFA6F660",
-        "at": 1795927811462,
-        "track": {
-          "id": "63D626669932E4C02C9C858EAFA6F660",
-          "source": "kugou",
-          "name": "您点的 Claude 已转接",
-          "artist": "南瓜造梦局",
-          "album": "您好，已封号",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=63D626669932E4C02C9C858EAFA6F660&album_id=214204169",
-          "lrc": "",
-          "duration": 227
         }
       },
       {
