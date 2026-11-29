@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795932432613,
+  "updatedAt": 1795932447669,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1394,
+      "plays": 1395,
       "sources": {
         "netease": 1178,
         "tencent": 6,
         "local": 5,
-        "kugou": 137,
+        "kugou": 138,
         "kuwo": 6,
         "migu": 1
       },
@@ -11554,7 +11554,7 @@
       "searches": 24,
       "imports": 1,
       "quality": 32,
-      "lyrics": 92,
+      "lyrics": 93,
       "nights": 18,
       "mornings": 11
     },
@@ -11575,6 +11575,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:63D626669932E4C02C9C858EAFA6F660",
+        "at": 1795932433943,
+        "track": {
+          "id": "63D626669932E4C02C9C858EAFA6F660",
+          "source": "kugou",
+          "name": "您点的 Claude 已转接",
+          "artist": "南瓜造梦局",
+          "album": "您好，已封号",
+          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=63D626669932E4C02C9C858EAFA6F660&album_id=214204169",
+          "lrc": "",
+          "duration": 227.2
+        }
+      },
       {
         "key": "kuwo:27588231",
         "at": 1795932425194,
@@ -11633,21 +11648,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=974BA658991CF32B4EF415A6CE1A25FF&album_id=8780123",
           "lrc": "",
           "duration": 178
-        }
-      },
-      {
-        "key": "kugou:63D626669932E4C02C9C858EAFA6F660",
-        "at": 1795932389377,
-        "track": {
-          "id": "63D626669932E4C02C9C858EAFA6F660",
-          "source": "kugou",
-          "name": "您点的 Claude 已转接",
-          "artist": "南瓜造梦局",
-          "album": "您好，已封号",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=63D626669932E4C02C9C858EAFA6F660&album_id=214204169",
-          "lrc": "",
-          "duration": 227
         }
       },
       {
