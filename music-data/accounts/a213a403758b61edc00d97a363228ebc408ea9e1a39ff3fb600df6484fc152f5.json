@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795932413006,
+  "updatedAt": 1795932432613,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,13 +11535,13 @@
       }
     ],
     "bm:stats": {
-      "plays": 1393,
+      "plays": 1394,
       "sources": {
         "netease": 1178,
         "tencent": 6,
         "local": 5,
-        "kugou": 136,
-        "kuwo": 5,
+        "kugou": 137,
+        "kuwo": 6,
         "migu": 1
       },
       "days": [
@@ -11554,7 +11554,7 @@
       "searches": 24,
       "imports": 1,
       "quality": 32,
-      "lyrics": 91,
+      "lyrics": 92,
       "nights": 18,
       "mornings": 11
     },
@@ -11575,6 +11575,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kuwo:27588231",
+        "at": 1795932425194,
+        "track": {
+          "id": "27588231",
+          "source": "kuwo",
+          "name": "一座城池",
+          "artist": "左小祖咒",
+          "album": "",
+          "cover": "https://api.injahow.cn/meting/?server=netease&type=pic&id=109951169741121026",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27588231",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27588231",
+          "duration": 0
+        }
+      },
       {
         "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
         "at": 1795932409996,
@@ -11693,21 +11708,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27588241",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27588241",
           "duration": 0
-        }
-      },
-      {
-        "key": "kuwo:27588231",
-        "at": 1795927850708,
-        "track": {
-          "id": "27588231",
-          "source": "kuwo",
-          "name": "一座城池",
-          "artist": "左小祖咒",
-          "album": "",
-          "cover": "https://api.injahow.cn/meting/?server=netease&type=pic&id=109951169741121026",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27588231",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27588231",
-          "duration": 166.979666
         }
       },
       {
