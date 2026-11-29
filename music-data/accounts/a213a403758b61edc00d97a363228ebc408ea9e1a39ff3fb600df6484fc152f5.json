@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795933362241,
+  "updatedAt": 1795933440052,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1430,
+      "plays": 1433,
       "sources": {
         "netease": 1182,
         "tencent": 6,
-        "local": 5,
-        "kugou": 168,
+        "local": 6,
+        "kugou": 169,
         "kuwo": 6,
         "migu": 1
       },
@@ -11575,6 +11575,48 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "netease:3460493895",
+        "at": 1795933436832,
+        "track": {
+          "id": "3460493895",
+          "source": "netease",
+          "name": "冬天又来临",
+          "artist": "罗言",
+          "album": "冬天又来临",
+          "cover": "https://p2.music.126.net/TnaPKtQVBg_kT3OOpxtH0Q==/109951174269909108.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3460493895",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3460493895",
+          "duration": 169.384
+        }
+      },
+      {
+        "key": "local:firefly-cmj",
+        "at": 1795933436590,
+        "track": {
+          "id": "firefly-cmj",
+          "source": "local",
+          "name": "萤火之森",
+          "artist": "CMJ",
+          "album": "BURGER CHAT · LOCAL",
+          "cover": "",
+          "url": "/assets/music/firefly-cmj.mp3?v=0.40.52r3",
+          "duration": 0
+        }
+      },
+      {
+        "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
+        "at": 1795933432800,
+        "track": {
+          "id": "B4E07B87001AB6130040B8A1440B19FE",
+          "source": "kugou",
+          "name": "Lần Hẹn Hò Đầu Tiên (越南甜妹舞)",
+          "artist": "Erceso",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101193012843584.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=B4E07B87001AB6130040B8A1440B19FE&album_id=90054464",
+          "duration": 207.75
+        }
+      },
       {
         "key": "kugou:464C607C5BAEF1831267DB77A06EFEAA",
         "at": 1795933353986,
@@ -11648,21 +11690,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=13007CFBA8590E9549DFDE8118E8AB3E&album_id=1551980",
           "lrc": "",
           "duration": 230
-        }
-      },
-      {
-        "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
-        "at": 1795933348851,
-        "track": {
-          "id": "B4E07B87001AB6130040B8A1440B19FE",
-          "source": "kugou",
-          "name": "Lần Hẹn Hò Đầu Tiên (越南甜妹舞)",
-          "artist": "Erceso",
-          "album": "Lần Hẹn Hò Đầu Tiên(越南甜妹舞)",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101193012843584.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=B4E07B87001AB6130040B8A1440B19FE&album_id=90054464",
-          "lrc": "",
-          "duration": 208
         }
       },
       {
@@ -11906,20 +11933,6 @@
         }
       },
       {
-        "key": "local:firefly-cmj",
-        "at": 1795862592289,
-        "track": {
-          "id": "firefly-cmj",
-          "source": "local",
-          "name": "萤火之森",
-          "artist": "CMJ",
-          "album": "BURGER CHAT · LOCAL",
-          "cover": "",
-          "url": "/assets/music/firefly-cmj.mp3?v=0.40.52r3",
-          "duration": 0
-        }
-      },
-      {
         "key": "kugou:83B8717BC9184337CA8B2D8C60A9B15A",
         "at": 1795862549489,
         "track": {
@@ -12003,21 +12016,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3465201773",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3465201773",
           "duration": 233.374
-        }
-      },
-      {
-        "key": "netease:2755710644",
-        "at": 1795856796765,
-        "track": {
-          "id": "2755710644",
-          "source": "netease",
-          "name": "左转灯 (1000 Times +1)",
-          "artist": "派伟俊 / mac ova seas",
-          "album": "左转灯 (1000 Times +1)",
-          "cover": "https://p2.music.126.net/ODlrxB8b_86bDZTuCXGK1w==/109951172153456358.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2755710644",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2755710644",
-          "duration": 197.384708
         }
       }
     ],
