@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795948064895,
+  "updatedAt": 1795948428901,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1462,
+      "plays": 1464,
       "sources": {
         "netease": 1184,
         "tencent": 7,
         "local": 6,
-        "kugou": 189,
+        "kugou": 190,
         "kuwo": 6,
         "migu": 3
       },
@@ -11575,6 +11575,36 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:EDE0686FBA82BD90943F7EF67E62ADE8",
+        "at": 1795948417245,
+        "track": {
+          "id": "EDE0686FBA82BD90943F7EF67E62ADE8",
+          "source": "kugou",
+          "name": "城里的月光",
+          "artist": "许美静",
+          "album": "遗憾",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241206/20241206175539633971.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=EDE0686FBA82BD90943F7EF67E62ADE8&album_id=978310",
+          "lrc": "",
+          "duration": 321
+        }
+      },
+      {
+        "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
+        "at": 1795948407670,
+        "track": {
+          "id": "2886DB04C5D3684F108F04F22A5C0D16",
+          "source": "kugou",
+          "name": "Lunisolar",
+          "artist": "SHAUN",
+          "album": "WE LOVE VOCAL EDM, Season 4",
+          "cover": "https://imge.kugou.com/stdmusic/400/20170621/20170621081010458930.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=2886DB04C5D3684F108F04F22A5C0D16&album_id=8581598",
+          "lrc": "",
+          "duration": 222.571428
+        }
+      },
       {
         "key": "kugou:4EB9DCE3A13F56EFC1F612D020498AD2",
         "at": 1795948054807,
@@ -11663,21 +11693,6 @@
           "url": "https://api.injahow.cn/meting/?server=tencent&type=url&id=003Wir1t2wevOV",
           "lrc": "https://api.injahow.cn/meting/?server=tencent&type=lrc&id=003Wir1t2wevOV",
           "duration": 276
-        }
-      },
-      {
-        "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
-        "at": 1795944319207,
-        "track": {
-          "id": "2886DB04C5D3684F108F04F22A5C0D16",
-          "source": "kugou",
-          "name": "Lunisolar",
-          "artist": "SHAUN",
-          "album": "WE LOVE VOCAL EDM, Season 4",
-          "cover": "https://imge.kugou.com/stdmusic/400/20170621/20170621081010458930.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=2886DB04C5D3684F108F04F22A5C0D16&album_id=8581598",
-          "lrc": "",
-          "duration": 223
         }
       },
       {
@@ -12007,21 +12022,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27588242",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27588242",
           "duration": 113.589523
-        }
-      },
-      {
-        "key": "kuwo:27588241",
-        "at": 1795927959599,
-        "track": {
-          "id": "27588241",
-          "source": "kuwo",
-          "name": "走火",
-          "artist": "左小祖咒",
-          "album": "",
-          "cover": "https://api.injahow.cn/meting/?server=netease&type=pic&id=109951169741121026",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27588241",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27588241",
-          "duration": 0
         }
       }
     ],
