@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795929126397,
+  "updatedAt": 1795929618476,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1382,
+      "plays": 1384,
       "sources": {
         "netease": 1178,
         "tencent": 6,
         "local": 5,
-        "kugou": 127,
+        "kugou": 128,
         "kuwo": 5,
         "migu": 1
       },
@@ -11576,8 +11576,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
+        "at": 1795929607313,
+        "track": {
+          "id": "F90BE042DC7EB01D61B0815D64328769",
+          "source": "kugou",
+          "name": "隐藏结局",
+          "artist": "南瓜造梦局",
+          "album": "您好，已封号",
+          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=F90BE042DC7EB01D61B0815D64328769&album_id=214204169",
+          "lrc": "",
+          "duration": 307
+        }
+      },
+      {
         "key": "kugou:63D626669932E4C02C9C858EAFA6F660",
-        "at": 1795929121459,
+        "at": 1795929363782,
         "track": {
           "id": "63D626669932E4C02C9C858EAFA6F660",
           "source": "kugou",
@@ -11587,7 +11602,7 @@
           "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=63D626669932E4C02C9C858EAFA6F660&album_id=214204169",
           "lrc": "",
-          "duration": 227
+          "duration": 227.2
         }
       },
       {
@@ -11618,21 +11633,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=28914059",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=28914059",
           "duration": 0
-        }
-      },
-      {
-        "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
-        "at": 1795928826906,
-        "track": {
-          "id": "F90BE042DC7EB01D61B0815D64328769",
-          "source": "kugou",
-          "name": "隐藏结局",
-          "artist": "南瓜造梦局",
-          "album": "您好，已封号",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=F90BE042DC7EB01D61B0815D64328769&album_id=214204169",
-          "lrc": "",
-          "duration": 307.014897
         }
       },
       {
