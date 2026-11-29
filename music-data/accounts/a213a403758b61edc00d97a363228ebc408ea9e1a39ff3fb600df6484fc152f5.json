@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795950597926,
+  "updatedAt": 1795950636379,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1473,
+      "plays": 1475,
       "sources": {
         "netease": 1184,
         "tencent": 7,
-        "local": 6,
-        "kugou": 196,
+        "local": 7,
+        "kugou": 197,
         "kuwo": 6,
         "migu": 3
       },
@@ -11575,6 +11575,35 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "netease:3453304463",
+        "at": 1795950627703,
+        "track": {
+          "id": "3453304463",
+          "source": "netease",
+          "name": "降温",
+          "artist": "Zzh",
+          "album": "降温",
+          "cover": "https://p1.music.126.net/pbHcu5WSuWqOYOMdpkKaPg==/109951174163337450.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3453304463",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3453304463",
+          "duration": 199.229
+        }
+      },
+      {
+        "key": "local:firefly-cmj",
+        "at": 1795950626360,
+        "track": {
+          "id": "firefly-cmj",
+          "source": "local",
+          "name": "萤火之森",
+          "artist": "CMJ",
+          "album": "BURGER CHAT · LOCAL",
+          "cover": "",
+          "url": "/assets/music/firefly-cmj.mp3?v=0.40.52r3",
+          "duration": 0
+        }
+      },
       {
         "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
         "at": 1795950589338,
@@ -11932,20 +11961,6 @@
         }
       },
       {
-        "key": "local:firefly-cmj",
-        "at": 1795933436590,
-        "track": {
-          "id": "firefly-cmj",
-          "source": "local",
-          "name": "萤火之森",
-          "artist": "CMJ",
-          "album": "BURGER CHAT · LOCAL",
-          "cover": "",
-          "url": "/assets/music/firefly-cmj.mp3?v=0.40.52r3",
-          "duration": 0
-        }
-      },
-      {
         "key": "kugou:464C607C5BAEF1831267DB77A06EFEAA",
         "at": 1795933353986,
         "track": {
@@ -12003,21 +12018,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1968907338",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1968907338",
           "duration": 199.018231
-        }
-      },
-      {
-        "key": "kugou:9DA445E35FBDA7D813B40A211DB05E4B",
-        "at": 1795932917754,
-        "track": {
-          "id": "9DA445E35FBDA7D813B40A211DB05E4B",
-          "source": "kugou",
-          "name": "Gieo Quẻ (卜卦)",
-          "artist": "Hoàng Thùy Linh / Đen",
-          "album": "Gieo Quẻ",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101174347227651.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=9DA445E35FBDA7D813B40A211DB05E4B&album_id=51352350",
-          "lrc": "",
-          "duration": 199
         }
       }
     ],
