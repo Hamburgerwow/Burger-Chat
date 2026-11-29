@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795927820893,
+  "updatedAt": 1795927959990,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,13 +11535,13 @@
       }
     ],
     "bm:stats": {
-      "plays": 1363,
+      "plays": 1365,
       "sources": {
         "netease": 1177,
         "tencent": 6,
         "local": 5,
         "kugou": 118,
-        "kuwo": 1
+        "kuwo": 2
       },
       "days": [
         "2026-11-25",
@@ -11574,6 +11574,36 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kuwo:27588242",
+        "at": 1795927958531,
+        "track": {
+          "id": "27588242",
+          "source": "kuwo",
+          "name": "叔叔爱运动",
+          "artist": "左小祖咒",
+          "album": "",
+          "cover": "https://api.injahow.cn/meting/?server=netease&type=pic&id=109951169741121026",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27588242",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27588242",
+          "duration": 0
+        }
+      },
+      {
+        "key": "kuwo:27588231",
+        "at": 1795927850708,
+        "track": {
+          "id": "27588231",
+          "source": "kuwo",
+          "name": "一座城池",
+          "artist": "左小祖咒",
+          "album": "",
+          "cover": "https://api.injahow.cn/meting/?server=netease&type=pic&id=109951169741121026",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27588231",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27588231",
+          "duration": 166.979666
+        }
+      },
       {
         "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
         "at": 1795927818051,
@@ -11662,21 +11692,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=1E74D5C0745E2865D3D2638B3F5B8A4D&album_id=216079216",
           "lrc": "",
           "duration": 212.13136
-        }
-      },
-      {
-        "key": "kuwo:27588231",
-        "at": 1795866029590,
-        "track": {
-          "id": "27588231",
-          "source": "kuwo",
-          "name": "一座城池",
-          "artist": "左小祖咒",
-          "album": "",
-          "cover": "https://api.injahow.cn/meting/?server=netease&type=pic&id=109951169741121026",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27588231",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27588231",
-          "duration": 0
         }
       },
       {
@@ -11998,21 +12013,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=A4E85174E01BFD13784371A48A160902&album_id=36814311",
           "lrc": "",
           "duration": 157
-        }
-      },
-      {
-        "key": "tencent:003Wir1t2wevOV",
-        "at": 1795843410154,
-        "track": {
-          "id": "003Wir1t2wevOV",
-          "source": "tencent",
-          "name": "放弃我是你的错",
-          "artist": "杨蔓",
-          "album": "听 好女人心",
-          "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000tUmjJ2gwH8t.jpg",
-          "url": "https://api.injahow.cn/meting/?server=tencent&type=url&id=003Wir1t2wevOV",
-          "lrc": "https://api.injahow.cn/meting/?server=tencent&type=lrc&id=003Wir1t2wevOV",
-          "duration": 276
         }
       }
     ],
