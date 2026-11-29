@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1795932924381,
+  "updatedAt": 1795932935950,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1414,
+      "plays": 1415,
       "sources": {
         "netease": 1180,
         "tencent": 6,
         "local": 5,
-        "kugou": 153,
+        "kugou": 154,
         "kuwo": 6,
         "migu": 1
       },
@@ -11551,7 +11551,7 @@
         "2026-11-28",
         "2026-11-29"
       ],
-      "searches": 24,
+      "searches": 25,
       "imports": 1,
       "quality": 32,
       "lyrics": 99,
@@ -11575,6 +11575,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "netease:1968907338",
+        "at": 1795932930274,
+        "track": {
+          "id": "1968907338",
+          "source": "netease",
+          "name": "Gieo Quẻ",
+          "artist": "Hoàng Thùy Linh / Đen",
+          "album": "LINK",
+          "cover": "https://p1.music.126.net/t9SPgdZacnRwKPwTD1YONg==/109951167738633245.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1968907338",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1968907338",
+          "duration": 199
+        }
+      },
       {
         "key": "kugou:9DA445E35FBDA7D813B40A211DB05E4B",
         "at": 1795932917754,
@@ -11988,19 +12003,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2755710644",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2755710644",
           "duration": 197.384708
-        }
-      },
-      {
-        "key": "netease:1968907338",
-        "at": 1795854640107,
-        "track": {
-          "id": "1968907338",
-          "source": "netease",
-          "name": "Gieo Quẻ",
-          "artist": "Hoàng Thùy Linh / Đen",
-          "cover": "https://p2.music.126.net/t9SPgdZacnRwKPwTD1YONg==/109951167738633245.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1968907338",
-          "duration": 199.018231
         }
       },
       {
