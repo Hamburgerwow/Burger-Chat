@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796042024674,
+  "updatedAt": 1796042044050,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,13 +11535,13 @@
       }
     ],
     "bm:stats": {
-      "plays": 1541,
+      "plays": 1542,
       "sources": {
         "netease": 1191,
         "tencent": 7,
         "local": 8,
         "kugou": 237,
-        "kuwo": 7,
+        "kuwo": 8,
         "migu": 5
       },
       "days": [
@@ -11576,6 +11576,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:A114DA60FB1D420B098665E4D419B403",
+        "at": 1796042030366,
+        "track": {
+          "id": "A114DA60FB1D420B098665E4D419B403",
+          "source": "kugou",
+          "name": "Lắm Mối Tối Ngồi Không",
+          "artist": "Hoàng Thùy Linh",
+          "album": "Hoàng",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425112103823508.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=A114DA60FB1D420B098665E4D419B403&album_id=31340103",
+          "lrc": "",
+          "duration": 195
+        }
+      },
       {
         "key": "kuwo:57297481",
         "at": 1796042017866,
@@ -12006,21 +12021,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2108286241",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2108286241",
           "duration": 200.443562
-        }
-      },
-      {
-        "key": "netease:2755710644",
-        "at": 1796031755631,
-        "track": {
-          "id": "2755710644",
-          "source": "netease",
-          "name": "左转灯 (1000 Times +1)",
-          "artist": "派伟俊 / mac ova seas",
-          "album": "左转灯 (1000 Times +1)",
-          "cover": "https://p2.music.126.net/ODlrxB8b_86bDZTuCXGK1w==/109951172153456358.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2755710644",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2755710644",
-          "duration": 197.384708
         }
       }
     ],
