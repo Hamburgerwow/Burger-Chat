@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796031760877,
+  "updatedAt": 1796032102932,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1506,
+      "plays": 1509,
       "sources": {
-        "netease": 1190,
+        "netease": 1191,
         "tencent": 7,
         "local": 8,
-        "kugou": 207,
+        "kugou": 209,
         "kuwo": 7,
         "migu": 5
       },
@@ -11555,7 +11555,7 @@
       "searches": 30,
       "imports": 1,
       "quality": 32,
-      "lyrics": 123,
+      "lyrics": 124,
       "nights": 21,
       "mornings": 11
     },
@@ -11576,6 +11576,36 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:25F0DBBF16A423910EA1D1D6C8F1A3E6",
+        "at": 1796032100625,
+        "track": {
+          "id": "25F0DBBF16A423910EA1D1D6C8F1A3E6",
+          "source": "kugou",
+          "name": "Leavin'",
+          "artist": "KLYMVX / Roxanne Emery",
+          "album": "Leavin'",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101124653921385.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=25F0DBBF16A423910EA1D1D6C8F1A3E6&album_id=8117794",
+          "lrc": "",
+          "duration": 220
+        }
+      },
+      {
+        "key": "kugou:48423D82984298C952BF3BA864D722FC",
+        "at": 1796032096038,
+        "track": {
+          "id": "48423D82984298C952BF3BA864D722FC",
+          "source": "kugou",
+          "name": "all day",
+          "artist": "fcj / softshell / rosarrie",
+          "album": "all day",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220831/20220831005505770564.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=48423D82984298C952BF3BA864D722FC&album_id=60916372",
+          "lrc": "",
+          "duration": 121.375011
+        }
+      },
       {
         "key": "netease:2108286241",
         "at": 1796031758814,
@@ -11678,21 +11708,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=F90BE042DC7EB01D61B0815D64328769&album_id=214204169",
           "lrc": "",
           "duration": 307.014897
-        }
-      },
-      {
-        "key": "kugou:48423D82984298C952BF3BA864D722FC",
-        "at": 1795979292410,
-        "track": {
-          "id": "48423D82984298C952BF3BA864D722FC",
-          "source": "kugou",
-          "name": "all day",
-          "artist": "fcj / softshell / rosarrie",
-          "album": "all day",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220831/20220831005505770564.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=48423D82984298C952BF3BA864D722FC&album_id=60916372",
-          "lrc": "",
-          "duration": 121
         }
       },
       {
@@ -12003,21 +12018,6 @@
           "cover": "https://p1.music.126.net/WzZYcwQGVig66nfaufC2TA==/109951173853221779.jpg?param=240y240",
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1462300350",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1462300350",
-          "duration": 199
-        }
-      },
-      {
-        "key": "kugou:390E8508DF4BCE4CE6EB91C00B520E11",
-        "at": 1795933555051,
-        "track": {
-          "id": "390E8508DF4BCE4CE6EB91C00B520E11",
-          "source": "kugou",
-          "name": "일어났어? (유일무이 로맨스 X 안녕하신가영, 원필(DAY6))",
-          "artist": "Hello Gayoung / 元弼",
-          "album": "일어났어? (유일무이 로맨스 X 안녕하신가영, 원필(DAY6))",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260902/20260902143604804719.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=390E8508DF4BCE4CE6EB91C00B520E11&album_id=38477893",
-          "lrc": "",
           "duration": 199
         }
       }
