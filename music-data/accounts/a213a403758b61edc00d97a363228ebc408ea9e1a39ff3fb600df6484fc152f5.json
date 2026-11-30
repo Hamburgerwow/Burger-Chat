@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796032102932,
+  "updatedAt": 1796032274739,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1509,
+      "plays": 1510,
       "sources": {
         "netease": 1191,
         "tencent": 7,
         "local": 8,
-        "kugou": 209,
+        "kugou": 210,
         "kuwo": 7,
         "migu": 5
       },
@@ -11555,7 +11555,7 @@
       "searches": 30,
       "imports": 1,
       "quality": 32,
-      "lyrics": 124,
+      "lyrics": 125,
       "nights": 21,
       "mornings": 11
     },
@@ -11576,6 +11576,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:1E74D5C0745E2865D3D2638B3F5B8A4D",
+        "at": 1796032269941,
+        "track": {
+          "id": "1E74D5C0745E2865D3D2638B3F5B8A4D",
+          "source": "kugou",
+          "name": "爱情不是身份",
+          "artist": "杨友友",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20261123/20261123163248900275.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=1E74D5C0745E2865D3D2638B3F5B8A4D&album_id=216079216",
+          "lrc": "",
+          "duration": 212
+        }
+      },
       {
         "key": "kugou:25F0DBBF16A423910EA1D1D6C8F1A3E6",
         "at": 1796032100625,
@@ -11678,21 +11693,6 @@
           "cover": "",
           "url": "/assets/music/firefly-cmj.mp3?v=0.40.52r3",
           "duration": 0
-        }
-      },
-      {
-        "key": "kugou:1E74D5C0745E2865D3D2638B3F5B8A4D",
-        "at": 1796009401368,
-        "track": {
-          "id": "1E74D5C0745E2865D3D2638B3F5B8A4D",
-          "source": "kugou",
-          "name": "爱情不是身份",
-          "artist": "杨友友",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261123/20261123163248900275.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=1E74D5C0745E2865D3D2638B3F5B8A4D&album_id=216079216",
-          "lrc": "",
-          "duration": 212.13136
         }
       },
       {
