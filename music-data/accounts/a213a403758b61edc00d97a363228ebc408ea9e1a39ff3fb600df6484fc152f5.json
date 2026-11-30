@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796064779708,
+  "updatedAt": 1796064942246,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1547,
+      "plays": 1548,
       "sources": {
         "netease": 1191,
         "tencent": 7,
         "local": 8,
-        "kugou": 241,
+        "kugou": 242,
         "kuwo": 8,
         "migu": 5
       },
@@ -11557,7 +11557,7 @@
       "imports": 1,
       "quality": 32,
       "lyrics": 134,
-      "nights": 23,
+      "nights": 24,
       "mornings": 11
     },
     "bm:ach": {
@@ -11577,6 +11577,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
+        "at": 1796064937583,
+        "track": {
+          "id": "2886DB04C5D3684F108F04F22A5C0D16",
+          "source": "kugou",
+          "name": "Lunisolar",
+          "artist": "SHAUN",
+          "album": "WE LOVE VOCAL EDM, Season 4",
+          "cover": "https://imge.kugou.com/stdmusic/400/20170621/20170621081010458930.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=2886DB04C5D3684F108F04F22A5C0D16&album_id=8581598",
+          "lrc": "",
+          "duration": 223
+        }
+      },
       {
         "key": "kugou:92B0077D60E7BDBC7C0D174E6B840568",
         "at": 1796064768351,
@@ -12007,21 +12022,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=B4E07B87001AB6130040B8A1440B19FE&album_id=90054464",
           "lrc": "",
           "duration": 208
-        }
-      },
-      {
-        "key": "kugou:1E74D5C0745E2865D3D2638B3F5B8A4D",
-        "at": 1796032269941,
-        "track": {
-          "id": "1E74D5C0745E2865D3D2638B3F5B8A4D",
-          "source": "kugou",
-          "name": "爱情不是身份",
-          "artist": "杨友友",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261123/20261123163248900275.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=1E74D5C0745E2865D3D2638B3F5B8A4D&album_id=216079216",
-          "lrc": "",
-          "duration": 212
         }
       }
     ],
