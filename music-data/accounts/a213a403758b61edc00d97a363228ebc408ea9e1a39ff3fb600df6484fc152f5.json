@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796009544395,
+  "updatedAt": 1796013015369,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,14 +11535,14 @@
       }
     ],
     "bm:stats": {
-      "plays": 1498,
+      "plays": 1501,
       "sources": {
         "netease": 1187,
         "tencent": 7,
         "local": 8,
         "kugou": 207,
-        "kuwo": 6,
-        "migu": 4
+        "kuwo": 7,
+        "migu": 5
       },
       "days": [
         "2026-11-25",
@@ -11577,8 +11577,38 @@
     ],
     "bm:history": [
       {
+        "key": "netease:2108286241",
+        "at": 1796013010640,
+        "track": {
+          "id": "2108286241",
+          "source": "netease",
+          "name": "Eh!",
+          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
+          "album": "Eh!",
+          "cover": "https://p2.music.126.net/B0ksJd-GYNkwhByb2Mbaug==/109951169159595838.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2108286241",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2108286241",
+          "duration": 200.443562
+        }
+      },
+      {
+        "key": "kuwo:27588231",
+        "at": 1796013005114,
+        "track": {
+          "id": "27588231",
+          "source": "kuwo",
+          "name": "一座城池",
+          "artist": "左小祖咒",
+          "album": "",
+          "cover": "https://api.injahow.cn/meting/?server=netease&type=pic&id=109951169741121026",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27588231",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27588231",
+          "duration": 0
+        }
+      },
+      {
         "key": "migu:28914059",
-        "at": 1796009540650,
+        "at": 1796012993384,
         "track": {
           "id": "28914059",
           "source": "migu",
@@ -11648,21 +11678,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=48423D82984298C952BF3BA864D722FC&album_id=60916372",
           "lrc": "",
           "duration": 121
-        }
-      },
-      {
-        "key": "netease:2108286241",
-        "at": 1795971774037,
-        "track": {
-          "id": "2108286241",
-          "source": "netease",
-          "name": "Eh!",
-          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
-          "album": "Eh!",
-          "cover": "https://p2.music.126.net/B0ksJd-GYNkwhByb2Mbaug==/109951169159595838.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2108286241",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2108286241",
-          "duration": 200.443562
         }
       },
       {
@@ -12004,21 +12019,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3460493895",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3460493895",
           "duration": 169.384
-        }
-      },
-      {
-        "key": "kugou:464C607C5BAEF1831267DB77A06EFEAA",
-        "at": 1795933353986,
-        "track": {
-          "id": "464C607C5BAEF1831267DB77A06EFEAA",
-          "source": "kugou",
-          "name": "Secret",
-          "artist": "茶太",
-          "album": "eclipse 改",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101074627273338.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=464C607C5BAEF1831267DB77A06EFEAA&album_id=1595020",
-          "lrc": "",
-          "duration": 275
         }
       }
     ],
