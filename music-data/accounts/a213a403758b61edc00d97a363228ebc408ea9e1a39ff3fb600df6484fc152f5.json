@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796034569770,
+  "updatedAt": 1796034952043,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1523,
+      "plays": 1524,
       "sources": {
         "netease": 1191,
         "tencent": 7,
         "local": 8,
-        "kugou": 219,
+        "kugou": 220,
         "kuwo": 7,
         "migu": 5
       },
@@ -11555,7 +11555,7 @@
       "searches": 30,
       "imports": 1,
       "quality": 32,
-      "lyrics": 131,
+      "lyrics": 132,
       "nights": 21,
       "mornings": 11
     },
@@ -11576,6 +11576,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
+        "at": 1796034942889,
+        "track": {
+          "id": "172003E0B335817E59EA3A56072EC7AF",
+          "source": "kugou",
+          "name": "Living Death",
+          "artist": "Pun",
+          "album": "Living Death",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425084803883033.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=172003E0B335817E59EA3A56072EC7AF&album_id=144589055",
+          "lrc": "",
+          "duration": 259
+        }
+      },
       {
         "key": "kugou:49DA62D5A0C893894E24CA1595BFC9D4",
         "at": 1796034555573,
@@ -12002,21 +12017,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=86AFF895456085F766C5EC427A3055CB&album_id=980326",
           "lrc": "",
           "duration": 254
-        }
-      },
-      {
-        "key": "kugou:13007CFBA8590E9549DFDE8118E8AB3E",
-        "at": 1795943377211,
-        "track": {
-          "id": "13007CFBA8590E9549DFDE8118E8AB3E",
-          "source": "kugou",
-          "name": "一个人旅行",
-          "artist": "张惠雅",
-          "album": "一个人旅行",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250808/20250808145358934321.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=13007CFBA8590E9549DFDE8118E8AB3E&album_id=1551980",
-          "lrc": "",
-          "duration": 230
         }
       }
     ],
