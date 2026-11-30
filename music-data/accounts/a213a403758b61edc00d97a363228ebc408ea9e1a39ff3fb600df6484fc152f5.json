@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796041997663,
+  "updatedAt": 1796042024674,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1540,
+      "plays": 1541,
       "sources": {
         "netease": 1191,
         "tencent": 7,
         "local": 8,
-        "kugou": 236,
+        "kugou": 237,
         "kuwo": 7,
         "migu": 5
       },
@@ -11576,6 +11576,20 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kuwo:57297481",
+        "at": 1796042017866,
+        "track": {
+          "id": "57297481",
+          "source": "kuwo",
+          "name": "水中月",
+          "artist": "周羽凡",
+          "album": "一切都是最好的安排",
+          "cover": "",
+          "url": "",
+          "duration": 208
+        }
+      },
       {
         "key": "kugou:A4E85174E01BFD13784371A48A160902",
         "at": 1796041981071,
@@ -12007,21 +12021,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2755710644",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2755710644",
           "duration": 197.384708
-        }
-      },
-      {
-        "key": "kuwo:27588231",
-        "at": 1796013005114,
-        "track": {
-          "id": "27588231",
-          "source": "kuwo",
-          "name": "一座城池",
-          "artist": "左小祖咒",
-          "album": "",
-          "cover": "https://api.injahow.cn/meting/?server=netease&type=pic&id=109951169741121026",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27588231",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27588231",
-          "duration": 0
         }
       }
     ],
