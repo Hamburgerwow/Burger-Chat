@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796041985316,
+  "updatedAt": 1796041997663,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1526,
+      "plays": 1540,
       "sources": {
         "netease": 1191,
         "tencent": 7,
         "local": 8,
-        "kugou": 222,
+        "kugou": 236,
         "kuwo": 7,
         "migu": 5
       },
@@ -11576,6 +11576,216 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:A4E85174E01BFD13784371A48A160902",
+        "at": 1796041981071,
+        "track": {
+          "id": "A4E85174E01BFD13784371A48A160902",
+          "source": "kugou",
+          "name": "水中月",
+          "artist": "原来是萝卜丫",
+          "album": "水中月",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250418/20250418113655866862.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=A4E85174E01BFD13784371A48A160902&album_id=36814311",
+          "lrc": "",
+          "duration": 157
+        }
+      },
+      {
+        "key": "kugou:C95E5EE23193904E6A9C912EB182C420",
+        "at": 1796041980321,
+        "track": {
+          "id": "C95E5EE23193904E6A9C912EB182C420",
+          "source": "kugou",
+          "name": "still missing you",
+          "artist": "MiChi",
+          "album": "アイズワイドオープン (Explicit)",
+          "cover": "https://imge.kugou.com/stdmusic/400/20200609/20200609064611574173.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=C95E5EE23193904E6A9C912EB182C420&album_id=37993457",
+          "lrc": "",
+          "duration": 318
+        }
+      },
+      {
+        "key": "kugou:99B4B643E4E0E39D49A1B64FE10B7D22",
+        "at": 1796041979255,
+        "track": {
+          "id": "99B4B643E4E0E39D49A1B64FE10B7D22",
+          "source": "kugou",
+          "name": "เมื่อได้พบเธอ (泰版晚风告白)",
+          "artist": "Serious Bacon",
+          "album": "เมื่อได้พบเธอ（泰版晚风告白）",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250427/20250427155231603540.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=99B4B643E4E0E39D49A1B64FE10B7D22&album_id=145760979",
+          "lrc": "",
+          "duration": 212
+        }
+      },
+      {
+        "key": "kugou:30BA21DA500F79C0ED9E96BB4215921A",
+        "at": 1796041978205,
+        "track": {
+          "id": "30BA21DA500F79C0ED9E96BB4215921A",
+          "source": "kugou",
+          "name": "Therapist",
+          "artist": "Pun",
+          "album": "Therapist",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101184807545221.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=30BA21DA500F79C0ED9E96BB4215921A&album_id=73084115",
+          "lrc": "",
+          "duration": 193
+        }
+      },
+      {
+        "key": "kugou:525BAEBA7194769A2A119209E82DE750",
+        "at": 1796041976478,
+        "track": {
+          "id": "525BAEBA7194769A2A119209E82DE750",
+          "source": "kugou",
+          "name": "Dream My Dreams",
+          "artist": "黄淑蔓",
+          "album": "Dream My Dreams",
+          "cover": "https://imge.kugou.com/stdmusic/400/20190515/20190515162111144802.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=525BAEBA7194769A2A119209E82DE750&album_id=20727476",
+          "lrc": "",
+          "duration": 206
+        }
+      },
+      {
+        "key": "kugou:957C5CE38399CB03824C0ADFA46F15D0",
+        "at": 1796041975790,
+        "track": {
+          "id": "957C5CE38399CB03824C0ADFA46F15D0",
+          "source": "kugou",
+          "name": "เธอคือเมฆฝน (云和雨)",
+          "artist": "PURE KANIN",
+          "album": "เธอคือเมฆฝน",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250911/20250911141634983395.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=957C5CE38399CB03824C0ADFA46F15D0&album_id=161147858",
+          "lrc": "",
+          "duration": 226
+        }
+      },
+      {
+        "key": "kugou:E0BC063819937ADCC195158777FD9A85",
+        "at": 1796041975183,
+        "track": {
+          "id": "E0BC063819937ADCC195158777FD9A85",
+          "source": "kugou",
+          "name": "แฟนใครปะคะ (Final Call)",
+          "artist": "PP KRIT / Girly Berry",
+          "album": "แฟนใครปะคะ (Final Call)",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260930/20260930101032942102.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=E0BC063819937ADCC195158777FD9A85&album_id=209548023",
+          "lrc": "",
+          "duration": 171
+        }
+      },
+      {
+        "key": "kugou:EDE0686FBA82BD90943F7EF67E62ADE8",
+        "at": 1796041974568,
+        "track": {
+          "id": "EDE0686FBA82BD90943F7EF67E62ADE8",
+          "source": "kugou",
+          "name": "城里的月光",
+          "artist": "许美静",
+          "album": "遗憾",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241206/20241206175539633971.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=EDE0686FBA82BD90943F7EF67E62ADE8&album_id=978310",
+          "lrc": "",
+          "duration": 321
+        }
+      },
+      {
+        "key": "kugou:638B914131519516E3D43A5A15294440",
+        "at": 1796041973906,
+        "track": {
+          "id": "638B914131519516E3D43A5A15294440",
+          "source": "kugou",
+          "name": "街角的祝福",
+          "artist": "戴佩妮",
+          "album": "Just Sing It",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250623/20250623043150635705.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=638B914131519516E3D43A5A15294440&album_id=978171",
+          "lrc": "",
+          "duration": 249
+        }
+      },
+      {
+        "key": "kugou:47C7E48819E79726FCEC40D5D6677EA9",
+        "at": 1796041972879,
+        "track": {
+          "id": "47C7E48819E79726FCEC40D5D6677EA9",
+          "source": "kugou",
+          "name": "听花",
+          "artist": "麦小兜",
+          "album": "听花",
+          "cover": "https://imge.kugou.com/stdmusic/400/20200116/20200116223407818299.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=47C7E48819E79726FCEC40D5D6677EA9&album_id=35899158",
+          "lrc": "",
+          "duration": 201
+        }
+      },
+      {
+        "key": "kugou:F9B8A2A89BDFB002B721028C8C3FFED4",
+        "at": 1796041972183,
+        "track": {
+          "id": "F9B8A2A89BDFB002B721028C8C3FFED4",
+          "source": "kugou",
+          "name": "Cánh Hoa Héo Tàn (AnhVu Remix)",
+          "artist": "mochiii",
+          "album": "Cánh Hoa Héo Tàn (AnhVu Remix)",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250224/20250224170816997821.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=F9B8A2A89BDFB002B721028C8C3FFED4&album_id=138797981",
+          "lrc": "",
+          "duration": 224
+        }
+      },
+      {
+        "key": "kugou:39D1941C2AE042BD4C0E84460EC8DB5E",
+        "at": 1796041971551,
+        "track": {
+          "id": "39D1941C2AE042BD4C0E84460EC8DB5E",
+          "source": "kugou",
+          "name": "Out Of Time with Tomoko Aran",
+          "artist": "The Weeknd / 亜蘭知子",
+          "album": "Out Of Time with Tomoko Aran",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260829/20260829042711412684.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=39D1941C2AE042BD4C0E84460EC8DB5E&album_id=205354095",
+          "lrc": "",
+          "duration": 171
+        }
+      },
+      {
+        "key": "kugou:8FBFB66C704BAEAC8A9B66828B5488DC",
+        "at": 1796041970783,
+        "track": {
+          "id": "8FBFB66C704BAEAC8A9B66828B5488DC",
+          "source": "kugou",
+          "name": "Come With Me",
+          "artist": "anders",
+          "album": "Come With Me",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220621/20220621171303326591.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=8FBFB66C704BAEAC8A9B66828B5488DC&album_id=58544124",
+          "lrc": "",
+          "duration": 214
+        }
+      },
+      {
+        "key": "kugou:2D84F2D242CB4460315A86E1E1D788A6",
+        "at": 1796041969975,
+        "track": {
+          "id": "2D84F2D242CB4460315A86E1E1D788A6",
+          "source": "kugou",
+          "name": "Once In a Summer",
+          "artist": "Dept / Ashley Alisha / Kelsey Kuan",
+          "album": "Once In a Summer",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220707/20220707125803142850.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=2D84F2D242CB4460315A86E1E1D788A6&album_id=58962892",
+          "lrc": "",
+          "duration": 200
+        }
+      },
       {
         "key": "kugou:CF030F4FE4F7FD443D2F1496A955F509",
         "at": 1796041968618,
@@ -11812,211 +12022,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27588231",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27588231",
           "duration": 0
-        }
-      },
-      {
-        "key": "migu:28914059",
-        "at": 1796012993384,
-        "track": {
-          "id": "28914059",
-          "source": "migu",
-          "name": "天地苍茫论英雄",
-          "artist": "霹雳布袋戏",
-          "album": "",
-          "cover": "https://api.injahow.cn/meting/?server=netease&type=pic&id=109951166891104878",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=28914059",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=28914059",
-          "duration": 196.44
-        }
-      },
-      {
-        "key": "local:firefly-cmj",
-        "at": 1796009539725,
-        "track": {
-          "id": "firefly-cmj",
-          "source": "local",
-          "name": "萤火之森",
-          "artist": "CMJ",
-          "album": "BURGER CHAT · LOCAL",
-          "cover": "",
-          "url": "/assets/music/firefly-cmj.mp3?v=0.40.52r3",
-          "duration": 0
-        }
-      },
-      {
-        "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
-        "at": 1796009237862,
-        "track": {
-          "id": "F90BE042DC7EB01D61B0815D64328769",
-          "source": "kugou",
-          "name": "隐藏结局",
-          "artist": "南瓜造梦局",
-          "album": "您好，已封号",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=F90BE042DC7EB01D61B0815D64328769&album_id=214204169",
-          "lrc": "",
-          "duration": 307.014897
-        }
-      },
-      {
-        "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
-        "at": 1795965970266,
-        "track": {
-          "id": "D67AA91AB9CA87594FA824B44997C717",
-          "source": "kugou",
-          "name": "Eh!",
-          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
-          "album": "Eh!",
-          "cover": "https://imge.kugou.com/stdmusic/400/20231213/20231213190509476582.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=D67AA91AB9CA87594FA824B44997C717&album_id=81274712",
-          "lrc": "",
-          "duration": 200
-        }
-      },
-      {
-        "key": "netease:2638631174",
-        "at": 1795965947411,
-        "track": {
-          "id": "2638631174",
-          "source": "netease",
-          "name": "想你 (我和你的关系)",
-          "artist": "董唧唧 / 何村猪",
-          "album": "想你",
-          "cover": "https://p1.music.126.net/tbONLs8n2NgEoha7kmFWmA==/109951170144470387.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2638631174",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2638631174",
-          "duration": 239.355187
-        }
-      },
-      {
-        "key": "netease:3453304463",
-        "at": 1795950627703,
-        "track": {
-          "id": "3453304463",
-          "source": "netease",
-          "name": "降温",
-          "artist": "Zzh",
-          "album": "降温",
-          "cover": "https://p1.music.126.net/pbHcu5WSuWqOYOMdpkKaPg==/109951174163337450.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3453304463",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3453304463",
-          "duration": 199.229
-        }
-      },
-      {
-        "key": "kugou:99B4B643E4E0E39D49A1B64FE10B7D22",
-        "at": 1795950512032,
-        "track": {
-          "id": "99B4B643E4E0E39D49A1B64FE10B7D22",
-          "source": "kugou",
-          "name": "เมื่อได้พบเธอ (泰版晚风告白)",
-          "artist": "Serious Bacon",
-          "album": "เมื่อได้พบเธอ（泰版晚风告白）",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250427/20250427155231603540.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=99B4B643E4E0E39D49A1B64FE10B7D22&album_id=145760979",
-          "lrc": "",
-          "duration": 211.578934
-        }
-      },
-      {
-        "key": "kugou:DA4D2CCE1D827276B8F628B19D286211",
-        "at": 1795950112562,
-        "track": {
-          "id": "DA4D2CCE1D827276B8F628B19D286211",
-          "source": "kugou",
-          "name": "condensed milk",
-          "artist": "cyber milk ちゃん",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101024119790299.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=DA4D2CCE1D827276B8F628B19D286211&album_id=77511193",
-          "duration": 155.880294
-        }
-      },
-      {
-        "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
-        "at": 1795949243590,
-        "track": {
-          "id": "19E768B898576294A0BC4001C6B4C38B",
-          "source": "kugou",
-          "name": "Demons",
-          "artist": "Felix Snow / ROZES",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=19E768B898576294A0BC4001C6B4C38B&album_id=8573950",
-          "duration": 198.888888
-        }
-      },
-      {
-        "key": "netease:3345415048",
-        "at": 1795948656101,
-        "track": {
-          "id": "3345415048",
-          "source": "netease",
-          "name": "เมื่อได้พบเธอ",
-          "artist": "kupekung69",
-          "album": "เมื่อได้พบเธอ",
-          "cover": "https://p2.music.126.net/R3h238CPiJELhFfhyn-K4A==/109951172677717534.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3345415048",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3345415048",
-          "duration": 196
-        }
-      },
-      {
-        "key": "kugou:EDE0686FBA82BD90943F7EF67E62ADE8",
-        "at": 1795948417245,
-        "track": {
-          "id": "EDE0686FBA82BD90943F7EF67E62ADE8",
-          "source": "kugou",
-          "name": "城里的月光",
-          "artist": "许美静",
-          "album": "遗憾",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241206/20241206175539633971.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=EDE0686FBA82BD90943F7EF67E62ADE8&album_id=978310",
-          "lrc": "",
-          "duration": 321
-        }
-      },
-      {
-        "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
-        "at": 1795948407670,
-        "track": {
-          "id": "2886DB04C5D3684F108F04F22A5C0D16",
-          "source": "kugou",
-          "name": "Lunisolar",
-          "artist": "SHAUN",
-          "album": "WE LOVE VOCAL EDM, Season 4",
-          "cover": "https://imge.kugou.com/stdmusic/400/20170621/20170621081010458930.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=2886DB04C5D3684F108F04F22A5C0D16&album_id=8581598",
-          "lrc": "",
-          "duration": 222.571428
-        }
-      },
-      {
-        "key": "kugou:4EB9DCE3A13F56EFC1F612D020498AD2",
-        "at": 1795948054807,
-        "track": {
-          "id": "4EB9DCE3A13F56EFC1F612D020498AD2",
-          "source": "kugou",
-          "name": "Reckless",
-          "artist": "Jrl",
-          "album": "Reckless",
-          "cover": "https://imge.kugou.com/stdmusic/400/20181114/20181114012141338252.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=4EB9DCE3A13F56EFC1F612D020498AD2&album_id=12482018",
-          "lrc": "",
-          "duration": 168
-        }
-      },
-      {
-        "key": "kugou:63D626669932E4C02C9C858EAFA6F660",
-        "at": 1795944329348,
-        "track": {
-          "id": "63D626669932E4C02C9C858EAFA6F660",
-          "source": "kugou",
-          "name": "您点的 Claude 已转接",
-          "artist": "南瓜造梦局",
-          "album": "您好，已封号",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=63D626669932E4C02C9C858EAFA6F660&album_id=214204169",
-          "lrc": "",
-          "duration": 227
         }
       }
     ],
