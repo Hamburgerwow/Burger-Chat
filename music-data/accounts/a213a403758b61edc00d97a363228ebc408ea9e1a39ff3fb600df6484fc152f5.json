@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796009248541,
+  "updatedAt": 1796009257520,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1490,
+      "plays": 1494,
       "sources": {
         "netease": 1187,
         "tencent": 7,
         "local": 7,
-        "kugou": 202,
+        "kugou": 206,
         "kuwo": 6,
         "migu": 3
       },
@@ -11578,7 +11578,7 @@
     "bm:history": [
       {
         "key": "kugou:1E74D5C0745E2865D3D2638B3F5B8A4D",
-        "at": 1796009245925,
+        "at": 1796009255004,
         "track": {
           "id": "1E74D5C0745E2865D3D2638B3F5B8A4D",
           "source": "kugou",
@@ -11588,7 +11588,7 @@
           "cover": "https://imge.kugou.com/stdmusic/400/20261123/20261123163248900275.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=1E74D5C0745E2865D3D2638B3F5B8A4D&album_id=216079216",
           "lrc": "",
-          "duration": 212
+          "duration": 212.13136
         }
       },
       {
