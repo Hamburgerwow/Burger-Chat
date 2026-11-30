@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796034351583,
+  "updatedAt": 1796034447007,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1520,
+      "plays": 1522,
       "sources": {
         "netease": 1191,
         "tencent": 7,
         "local": 8,
-        "kugou": 217,
+        "kugou": 218,
         "kuwo": 7,
         "migu": 5
       },
@@ -11577,18 +11577,31 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:9859AD4620F09D35D1F1C1A2E4DD1CBD",
+        "at": 1796034436429,
+        "track": {
+          "id": "9859AD4620F09D35D1F1C1A2E4DD1CBD",
+          "source": "kugou",
+          "name": "find my way",
+          "artist": "fcj / Moon Jelly / shirovw",
+          "album": "find my way",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260717/20260717005922328975.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=9859AD4620F09D35D1F1C1A2E4DD1CBD&album_id=201471147",
+          "lrc": "",
+          "duration": 270
+        }
+      },
+      {
         "key": "kugou:781C7B03DAC61FDDE29F335B92344D1E",
-        "at": 1796034349448,
+        "at": 1796034426771,
         "track": {
           "id": "781C7B03DAC61FDDE29F335B92344D1E",
           "source": "kugou",
           "name": "One Day",
           "artist": "Diamond Pistols / Emily Vaughn",
-          "album": "One Day",
           "cover": "https://imge.kugou.com/stdmusic/400/20190507/20190507002302482656.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=781C7B03DAC61FDDE29F335B92344D1E&album_id=20090314",
-          "lrc": "",
-          "duration": 165
+          "duration": 164.627845
         }
       },
       {
@@ -12004,21 +12017,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=2FF5CF3808DF57AB04AE3223283799AE&album_id=36651820",
           "lrc": "",
           "duration": 210
-        }
-      },
-      {
-        "key": "kugou:974BA658991CF32B4EF415A6CE1A25FF",
-        "at": 1795943373882,
-        "track": {
-          "id": "974BA658991CF32B4EF415A6CE1A25FF",
-          "source": "kugou",
-          "name": "Outside",
-          "artist": "MdL / Palm Trees / Abi F Jones",
-          "album": "Outside",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240424/20240424000904332869.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=974BA658991CF32B4EF415A6CE1A25FF&album_id=8780123",
-          "lrc": "",
-          "duration": 178
         }
       }
     ],
