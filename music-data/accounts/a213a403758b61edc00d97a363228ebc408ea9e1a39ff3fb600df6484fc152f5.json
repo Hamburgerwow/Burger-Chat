@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796034333601,
+  "updatedAt": 1796034351583,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1519,
+      "plays": 1520,
       "sources": {
         "netease": 1191,
         "tencent": 7,
         "local": 8,
-        "kugou": 216,
+        "kugou": 217,
         "kuwo": 7,
         "migu": 5
       },
@@ -11576,6 +11576,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:781C7B03DAC61FDDE29F335B92344D1E",
+        "at": 1796034349448,
+        "track": {
+          "id": "781C7B03DAC61FDDE29F335B92344D1E",
+          "source": "kugou",
+          "name": "One Day",
+          "artist": "Diamond Pistols / Emily Vaughn",
+          "album": "One Day",
+          "cover": "https://imge.kugou.com/stdmusic/400/20190507/20190507002302482656.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=781C7B03DAC61FDDE29F335B92344D1E&album_id=20090314",
+          "lrc": "",
+          "duration": 165
+        }
+      },
       {
         "key": "kugou:FF6DCD358F450EB26796ED6C6B7D9A55",
         "at": 1796034327330,
@@ -11944,21 +11959,6 @@
           "url": "https://api.injahow.cn/meting/?server=tencent&type=url&id=003Wir1t2wevOV",
           "lrc": "https://api.injahow.cn/meting/?server=tencent&type=lrc&id=003Wir1t2wevOV",
           "duration": 276
-        }
-      },
-      {
-        "key": "kugou:781C7B03DAC61FDDE29F335B92344D1E",
-        "at": 1795944291002,
-        "track": {
-          "id": "781C7B03DAC61FDDE29F335B92344D1E",
-          "source": "kugou",
-          "name": "One Day",
-          "artist": "Diamond Pistols / Emily Vaughn",
-          "album": "One Day",
-          "cover": "https://imge.kugou.com/stdmusic/400/20190507/20190507002302482656.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=781C7B03DAC61FDDE29F335B92344D1E&album_id=20090314",
-          "lrc": "",
-          "duration": 164.627845
         }
       },
       {
