@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796009388419,
+  "updatedAt": 1796009544395,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,14 +11535,14 @@
       }
     ],
     "bm:stats": {
-      "plays": 1494,
+      "plays": 1498,
       "sources": {
         "netease": 1187,
         "tencent": 7,
-        "local": 7,
-        "kugou": 206,
+        "local": 8,
+        "kugou": 207,
         "kuwo": 6,
-        "migu": 3
+        "migu": 4
       },
       "days": [
         "2026-11-25",
@@ -11577,8 +11577,37 @@
     ],
     "bm:history": [
       {
+        "key": "migu:28914059",
+        "at": 1796009540650,
+        "track": {
+          "id": "28914059",
+          "source": "migu",
+          "name": "天地苍茫论英雄",
+          "artist": "霹雳布袋戏",
+          "album": "",
+          "cover": "https://api.injahow.cn/meting/?server=netease&type=pic&id=109951166891104878",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=28914059",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=28914059",
+          "duration": 196.44
+        }
+      },
+      {
+        "key": "local:firefly-cmj",
+        "at": 1796009539725,
+        "track": {
+          "id": "firefly-cmj",
+          "source": "local",
+          "name": "萤火之森",
+          "artist": "CMJ",
+          "album": "BURGER CHAT · LOCAL",
+          "cover": "",
+          "url": "/assets/music/firefly-cmj.mp3?v=0.40.52r3",
+          "duration": 0
+        }
+      },
+      {
         "key": "kugou:1E74D5C0745E2865D3D2638B3F5B8A4D",
-        "at": 1796009255004,
+        "at": 1796009401368,
         "track": {
           "id": "1E74D5C0745E2865D3D2638B3F5B8A4D",
           "source": "kugou",
@@ -11682,20 +11711,6 @@
         }
       },
       {
-        "key": "local:firefly-cmj",
-        "at": 1795950626360,
-        "track": {
-          "id": "firefly-cmj",
-          "source": "local",
-          "name": "萤火之森",
-          "artist": "CMJ",
-          "album": "BURGER CHAT · LOCAL",
-          "cover": "",
-          "url": "/assets/music/firefly-cmj.mp3?v=0.40.52r3",
-          "duration": 0
-        }
-      },
-      {
         "key": "kugou:99B4B643E4E0E39D49A1B64FE10B7D22",
         "at": 1795950512032,
         "track": {
@@ -11794,21 +11809,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=4EB9DCE3A13F56EFC1F612D020498AD2&album_id=12482018",
           "lrc": "",
           "duration": 168
-        }
-      },
-      {
-        "key": "migu:28914059",
-        "at": 1795948045473,
-        "track": {
-          "id": "28914059",
-          "source": "migu",
-          "name": "天地苍茫论英雄",
-          "artist": "霹雳布袋戏",
-          "album": "",
-          "cover": "https://api.injahow.cn/meting/?server=netease&type=pic&id=109951166891104878",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=28914059",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=28914059",
-          "duration": 0
         }
       },
       {
