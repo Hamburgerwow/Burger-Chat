@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796121281131,
+  "updatedAt": 1796121380431,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11506,6 +11506,33 @@
     ],
     "bm:lx-sources": [
       {
+        "name": "星澜聚合音源 (StellarWave)",
+        "description": "星澜 v4.0.2 与墨澜 v2.3.6 融合版：落月 QQ 主线路 + 云记（海堂）/HYWmusic/星海/念心等备用后端，支持母带/全景声/汽水音乐",
+        "version": "v4.0.2",
+        "author": "星澜团队",
+        "homepage": "https://github.com/your-repo/StellarWave",
+        "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/xinglan/latest.js",
+        "platforms": [
+          "kw",
+          "kg",
+          "tx",
+          "wy",
+          "mg"
+        ],
+        "qualities": [
+          "lossless",
+          "standard",
+          "low"
+        ],
+        "available": true,
+        "paid": false,
+        "buyUrl": "",
+        "enabled": true,
+        "importedAt": 1796121377411,
+        "type": "online",
+        "storeId": "found-c2vjk8"
+      },
+      {
         "name": "lx-玉宁熙-Pro",
         "description": "不出意外的话 最后一版 有缘再见",
         "version": "v1.2.2",
@@ -11678,7 +11705,7 @@
       ],
       "searches": 36,
       "imports": 1,
-      "quality": 38,
+      "quality": 40,
       "lyrics": 145,
       "nights": 24,
       "mornings": 11
