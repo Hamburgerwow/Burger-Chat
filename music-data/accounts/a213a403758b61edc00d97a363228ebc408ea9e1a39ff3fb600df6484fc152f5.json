@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796140940895,
+  "updatedAt": 1796145070064,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11593,12 +11593,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1593,
+      "plays": 1594,
       "sources": {
         "netease": 1199,
         "tencent": 7,
         "local": 8,
-        "kugou": 268,
+        "kugou": 269,
         "kuwo": 8,
         "migu": 5
       },
@@ -11616,7 +11616,7 @@
       "imports": 1,
       "quality": 40,
       "lyrics": 146,
-      "nights": 25,
+      "nights": 26,
       "mornings": 11
     },
     "bm:ach": {
@@ -11638,17 +11638,15 @@
     "bm:history": [
       {
         "key": "kugou:DC939521FA5F5736A33765D56B90E03C",
-        "at": 1796129196390,
+        "at": 1796145068753,
         "track": {
           "id": "DC939521FA5F5736A33765D56B90E03C",
           "source": "kugou",
           "name": "冷夜",
           "artist": "陈默之",
-          "album": "冷夜",
           "cover": "https://imge.kugou.com/stdmusic/400/20240131/20240131141218754280.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=DC939521FA5F5736A33765D56B90E03C&album_id=84595635",
-          "lrc": "",
-          "duration": 247
+          "duration": 247.272979
         }
       },
       {
