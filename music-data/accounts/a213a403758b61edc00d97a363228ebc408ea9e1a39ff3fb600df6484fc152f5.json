@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796110425333,
+  "updatedAt": 1796110472055,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1553,
+      "plays": 1554,
       "sources": {
         "netease": 1192,
         "tencent": 7,
         "local": 8,
-        "kugou": 244,
+        "kugou": 245,
         "kuwo": 8,
         "migu": 5
       },
@@ -11553,7 +11553,7 @@
         "2026-11-30",
         "2026-12-01"
       ],
-      "searches": 32,
+      "searches": 33,
       "imports": 1,
       "quality": 32,
       "lyrics": 138,
@@ -11577,6 +11577,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "netease:3383744478",
+        "at": 1796110463489,
+        "track": {
+          "id": "3383744478",
+          "source": "netease",
+          "name": "风月吻眉梢",
+          "artist": "江一川",
+          "album": "风月吻眉梢（2026）",
+          "cover": "https://p2.music.126.net/bm4CbSYenM9pJlr7O5mQpg==/109951173245325200.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3383744478",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3383744478",
+          "duration": 185
+        }
+      },
       {
         "key": "kugou:DDE279AF8DB58030F87ED111E108D8A8",
         "at": 1796110421404,
@@ -12009,19 +12024,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=9859AD4620F09D35D1F1C1A2E4DD1CBD&album_id=201471147",
           "lrc": "",
           "duration": 270
-        }
-      },
-      {
-        "key": "kugou:781C7B03DAC61FDDE29F335B92344D1E",
-        "at": 1796034426771,
-        "track": {
-          "id": "781C7B03DAC61FDDE29F335B92344D1E",
-          "source": "kugou",
-          "name": "One Day",
-          "artist": "Diamond Pistols / Emily Vaughn",
-          "cover": "https://imge.kugou.com/stdmusic/400/20190507/20190507002302482656.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=781C7B03DAC61FDDE29F335B92344D1E&album_id=20090314",
-          "duration": 164.627845
         }
       }
     ],
