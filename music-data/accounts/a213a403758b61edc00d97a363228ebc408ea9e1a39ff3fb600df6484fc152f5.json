@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796117228561,
+  "updatedAt": 1796117454019,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11611,7 +11611,7 @@
       }
     ],
     "bm:stats": {
-      "plays": 1568,
+      "plays": 1569,
       "sources": {
         "netease": 1194,
         "tencent": 7,
@@ -11632,7 +11632,7 @@
       "searches": 35,
       "imports": 1,
       "quality": 32,
-      "lyrics": 140,
+      "lyrics": 141,
       "nights": 24,
       "mornings": 11
     },
@@ -11653,6 +11653,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:2531F283ECC7B39E22689C864E22C8DE",
+        "at": 1796117445863,
+        "track": {
+          "id": "2531F283ECC7B39E22689C864E22C8DE",
+          "source": "kugou",
+          "name": "เรื่องเมื่อคืน (昨晚的事)",
+          "artist": "SOYBAD",
+          "album": "เรื่องเมื่อคืน",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250904/20250904000502534594.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=2531F283ECC7B39E22689C864E22C8DE&album_id=42139052",
+          "lrc": "",
+          "duration": 210
+        }
+      },
       {
         "key": "kugou:944163B244D0F221AAD9A4647C1F5641",
         "at": 1796117219990,
@@ -12085,21 +12100,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=39D1941C2AE042BD4C0E84460EC8DB5E&album_id=205354095",
           "lrc": "",
           "duration": 171
-        }
-      },
-      {
-        "key": "kugou:8FBFB66C704BAEAC8A9B66828B5488DC",
-        "at": 1796041970783,
-        "track": {
-          "id": "8FBFB66C704BAEAC8A9B66828B5488DC",
-          "source": "kugou",
-          "name": "Come With Me",
-          "artist": "anders",
-          "album": "Come With Me",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220621/20220621171303326591.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=8FBFB66C704BAEAC8A9B66828B5488DC&album_id=58544124",
-          "lrc": "",
-          "duration": 214
         }
       }
     ],
