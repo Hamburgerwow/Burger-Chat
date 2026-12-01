@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796121272334,
+  "updatedAt": 1796121281131,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11530,7 +11530,8 @@
         "enabled": true,
         "importedAt": 1796121264595,
         "type": "online",
-        "storeId": "found-vq2ck"
+        "storeId": "found-vq2ck",
+        "updatedAt": 1796121277191
       },
       {
         "name": "溯音音源",
@@ -11548,7 +11549,8 @@
         "enabled": true,
         "importedAt": 1796119532453,
         "type": "online",
-        "storeId": "found-1ibbln9"
+        "storeId": "found-1ibbln9",
+        "updatedAt": 1796121277908
       },
       {
         "name": "咪谷在线歌源",
