@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796119557349,
+  "updatedAt": 1796119701552,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11629,12 +11629,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1575,
+      "plays": 1577,
       "sources": {
         "netease": 1195,
         "tencent": 7,
         "local": 8,
-        "kugou": 258,
+        "kugou": 260,
         "kuwo": 8,
         "migu": 5
       },
@@ -11672,6 +11672,36 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:CBAB4AB8D340C977AB800C1ED4D35ED9",
+        "at": 1796119697140,
+        "track": {
+          "id": "CBAB4AB8D340C977AB800C1ED4D35ED9",
+          "source": "kugou",
+          "name": "多幸运",
+          "artist": "韩安旭",
+          "album": "多幸运",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260612/20260612154021974390.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=CBAB4AB8D340C977AB800C1ED4D35ED9&album_id=555393",
+          "lrc": "",
+          "duration": 249
+        }
+      },
+      {
+        "key": "kugou:2531F283ECC7B39E22689C864E22C8DE",
+        "at": 1796119689181,
+        "track": {
+          "id": "2531F283ECC7B39E22689C864E22C8DE",
+          "source": "kugou",
+          "name": "เรื่องเมื่อคืน (昨晚的事)",
+          "artist": "SOYBAD",
+          "album": "เรื่องเมื่อคืน",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250904/20250904000502534594.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=2531F283ECC7B39E22689C864E22C8DE&album_id=42139052",
+          "lrc": "",
+          "duration": 210
+        }
+      },
+      {
         "key": "kugou:944163B244D0F221AAD9A4647C1F5641",
         "at": 1796119555722,
         "track": {
@@ -11684,21 +11714,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=944163B244D0F221AAD9A4647C1F5641&album_id=137349361",
           "lrc": "",
           "duration": 215.322583
-        }
-      },
-      {
-        "key": "kugou:2531F283ECC7B39E22689C864E22C8DE",
-        "at": 1796119543038,
-        "track": {
-          "id": "2531F283ECC7B39E22689C864E22C8DE",
-          "source": "kugou",
-          "name": "เรื่องเมื่อคืน (昨晚的事)",
-          "artist": "SOYBAD",
-          "album": "เรื่องเมื่อคืน",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250904/20250904000502534594.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=2531F283ECC7B39E22689C864E22C8DE&album_id=42139052",
-          "lrc": "",
-          "duration": 210
         }
       },
       {
@@ -12103,21 +12118,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=F9B8A2A89BDFB002B721028C8C3FFED4&album_id=138797981",
           "lrc": "",
           "duration": 224
-        }
-      },
-      {
-        "key": "kugou:39D1941C2AE042BD4C0E84460EC8DB5E",
-        "at": 1796041971551,
-        "track": {
-          "id": "39D1941C2AE042BD4C0E84460EC8DB5E",
-          "source": "kugou",
-          "name": "Out Of Time with Tomoko Aran",
-          "artist": "The Weeknd / 亜蘭知子",
-          "album": "Out Of Time with Tomoko Aran",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260829/20260829042711412684.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=39D1941C2AE042BD4C0E84460EC8DB5E&album_id=205354095",
-          "lrc": "",
-          "duration": 171
         }
       }
     ],
