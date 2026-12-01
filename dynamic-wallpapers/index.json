@@ -1,22 +1,38 @@
 {
   "v": 1,
   "latest": {
-    "id": "wp-blue-archive-mx4pzpap",
-    "title": "白洲梓 · Blue Archive",
-    "uploader": "Blue Archive",
+    "id": "wp-plugin-mx4q4z4w",
+    "title": "中秋星野",
+    "uploader": "小鸟游星野 · 忆の尘",
     "orientation": "horizontal",
     "target": "both",
     "type": "",
     "width": 1280,
-    "height": 900,
-    "ratio": 1.422,
+    "height": 1024,
+    "ratio": 1.25,
     "mime": "video/mp4",
-    "size": 3593473,
-    "file": "wp-blue-archive-mx4pzpap.mp4",
-    "url": "/api/gh-asset/dynamic-wallpapers/wp-blue-archive-mx4pzpap.mp4",
-    "at": 1796130948049
+    "size": 7568820,
+    "file": "wp-plugin-mx4q4z4w.mp4",
+    "url": "/api/gh-asset/dynamic-wallpapers/wp-plugin-mx4q4z4w.mp4",
+    "at": 1796131194080
   },
   "wallpapers": [
+    {
+      "id": "wp-plugin-mx4q4z4w",
+      "title": "中秋星野",
+      "uploader": "小鸟游星野 · 忆の尘",
+      "orientation": "horizontal",
+      "target": "both",
+      "type": "",
+      "width": 1280,
+      "height": 1024,
+      "ratio": 1.25,
+      "mime": "video/mp4",
+      "size": 7568820,
+      "file": "wp-plugin-mx4q4z4w.mp4",
+      "url": "/api/gh-asset/dynamic-wallpapers/wp-plugin-mx4q4z4w.mp4",
+      "at": 1796131194080
+    },
     {
       "id": "wp-blue-archive-mx4pzpap",
       "title": "白洲梓 · Blue Archive",
