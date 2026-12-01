@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796121081658,
+  "updatedAt": 1796121272334,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11506,6 +11506,33 @@
     ],
     "bm:lx-sources": [
       {
+        "name": "lx-玉宁熙-Pro",
+        "description": "不出意外的话 最后一版 有缘再见",
+        "version": "v1.2.2",
+        "author": "ynx(2363768762)",
+        "homepage": "",
+        "url": "https://raw.githubusercontent.com/Macrohard0001/lx-ikun-music-sources/main/V260810/推荐/lx-玉宁熙V1.2.2.js",
+        "platforms": [
+          "kw",
+          "kg",
+          "tx",
+          "wy",
+          "mg"
+        ],
+        "qualities": [
+          "lossless",
+          "standard",
+          "low"
+        ],
+        "available": true,
+        "paid": false,
+        "buyUrl": "",
+        "enabled": true,
+        "importedAt": 1796121264595,
+        "type": "online",
+        "storeId": "found-vq2ck"
+      },
+      {
         "name": "溯音音源",
         "description": "集成QQ、网易、酷我、咪咕音乐平台 ，QQ群1078955749",
         "version": "v1",
@@ -11629,12 +11656,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1587,
+      "plays": 1588,
       "sources": {
         "netease": 1199,
         "tencent": 7,
         "local": 8,
-        "kugou": 265,
+        "kugou": 266,
         "kuwo": 8,
         "migu": 5
       },
@@ -11649,7 +11676,7 @@
       ],
       "searches": 36,
       "imports": 1,
-      "quality": 32,
+      "quality": 38,
       "lyrics": 145,
       "nights": 24,
       "mornings": 11
