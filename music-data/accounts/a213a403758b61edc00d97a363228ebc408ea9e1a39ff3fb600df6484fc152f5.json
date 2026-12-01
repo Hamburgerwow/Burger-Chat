@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796121380431,
+  "updatedAt": 1796121389159,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11578,98 +11578,6 @@
         "type": "online",
         "storeId": "found-1ibbln9",
         "updatedAt": 1796121277908
-      },
-      {
-        "name": "咪谷在线歌源",
-        "author": "BURGER STORE",
-        "version": "1.0",
-        "homepage": "",
-        "url": "store://migu",
-        "type": "builtin",
-        "storeId": "migu",
-        "platforms": [
-          "mg"
-        ],
-        "enabled": true,
-        "importedAt": 1796115118632,
-        "updatedAt": 1796115118632
-      },
-      {
-        "name": "酷沃在线歌源",
-        "author": "BURGER STORE",
-        "version": "1.0",
-        "homepage": "",
-        "url": "store://kuwo",
-        "type": "builtin",
-        "storeId": "kuwo",
-        "platforms": [
-          "kw"
-        ],
-        "enabled": true,
-        "importedAt": 1796115118632,
-        "updatedAt": 1796115118632
-      },
-      {
-        "name": "企鹅在线歌源",
-        "author": "BURGER STORE",
-        "version": "1.0",
-        "homepage": "",
-        "url": "store://tencent",
-        "type": "builtin",
-        "storeId": "tencent",
-        "platforms": [
-          "tx"
-        ],
-        "enabled": true,
-        "importedAt": 1796115118632,
-        "updatedAt": 1796115118632
-      },
-      {
-        "name": "云村在线歌源",
-        "author": "BURGER STORE",
-        "version": "1.0",
-        "homepage": "",
-        "url": "store://netease",
-        "type": "builtin",
-        "storeId": "netease",
-        "platforms": [
-          "wy"
-        ],
-        "enabled": true,
-        "importedAt": 1796115118632,
-        "updatedAt": 1796115118632
-      },
-      {
-        "name": "小狗在线歌源",
-        "author": "BURGER STORE",
-        "version": "1.0",
-        "homepage": "",
-        "url": "store://kugou",
-        "type": "builtin",
-        "storeId": "kugou",
-        "platforms": [
-          "kg"
-        ],
-        "enabled": true,
-        "importedAt": 1796114161370,
-        "updatedAt": 1796114161370
-      },
-      {
-        "name": "长青SVIP音源",
-        "description": "音源更新，关注微信公众号: 元力菌",
-        "version": "1.3.0",
-        "author": "SVIP",
-        "homepage": "微信公众号: 元力菌",
-        "url": "local://1795639300745",
-        "platforms": [
-          "kw",
-          "kg",
-          "tx",
-          "wy",
-          "mg"
-        ],
-        "enabled": true,
-        "importedAt": 1795639300746
       },
       {
         "name": "青听音源",
