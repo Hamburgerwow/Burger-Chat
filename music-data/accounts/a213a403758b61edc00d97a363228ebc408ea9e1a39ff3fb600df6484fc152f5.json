@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796117454019,
+  "updatedAt": 1796119538169,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11506,6 +11506,24 @@
     ],
     "bm:lx-sources": [
       {
+        "name": "溯音音源",
+        "description": "集成QQ、网易、酷我、咪咕音乐平台 ，QQ群1078955749",
+        "version": "v1",
+        "author": "竹佀",
+        "homepage": "",
+        "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/suyin/latest.js",
+        "platforms": [
+          "kw",
+          "tx",
+          "wy",
+          "mg"
+        ],
+        "enabled": true,
+        "importedAt": 1796119532453,
+        "type": "online",
+        "storeId": "found-1ibbln9"
+      },
+      {
         "name": "咪谷在线歌源",
         "author": "BURGER STORE",
         "version": "1.0",
@@ -11611,12 +11629,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1569,
+      "plays": 1572,
       "sources": {
-        "netease": 1194,
+        "netease": 1195,
         "tencent": 7,
         "local": 8,
-        "kugou": 254,
+        "kugou": 255,
         "kuwo": 8,
         "migu": 5
       },
@@ -11655,7 +11673,7 @@
     "bm:history": [
       {
         "key": "kugou:2531F283ECC7B39E22689C864E22C8DE",
-        "at": 1796117445863,
+        "at": 1796119516999,
         "track": {
           "id": "2531F283ECC7B39E22689C864E22C8DE",
           "source": "kugou",
@@ -11666,6 +11684,21 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=2531F283ECC7B39E22689C864E22C8DE&album_id=42139052",
           "lrc": "",
           "duration": 210
+        }
+      },
+      {
+        "key": "netease:3457793104",
+        "at": 1796119496205,
+        "track": {
+          "id": "3457793104",
+          "source": "netease",
+          "name": "小男孩",
+          "artist": "木马Muma / 范晓萱",
+          "album": "小男孩",
+          "cover": "https://p1.music.126.net/t6PqjmViJUHzCdxqv_zqmw==/109951174229636981.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3457793104",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3457793104",
+          "duration": 267.75
         }
       },
       {
@@ -11756,21 +11789,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=FBC63BFFE09666BB729891CC1ED99CC7&album_id=73177083",
           "lrc": "",
           "duration": 143.17425
-        }
-      },
-      {
-        "key": "netease:3457793104",
-        "at": 1796110947994,
-        "track": {
-          "id": "3457793104",
-          "source": "netease",
-          "name": "小男孩",
-          "artist": "木马Muma / 范晓萱",
-          "album": "小男孩",
-          "cover": "https://p1.music.126.net/t6PqjmViJUHzCdxqv_zqmw==/109951174229636981.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3457793104",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3457793104",
-          "duration": 267.75
         }
       },
       {
