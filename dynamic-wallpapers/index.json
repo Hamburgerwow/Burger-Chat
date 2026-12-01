@@ -31,7 +31,10 @@
       "size": 7265166,
       "file": "wp-brav0-mx4q8muw.mp4",
       "url": "/api/gh-asset/dynamic-wallpapers/wp-brav0-mx4q8muw.mp4",
-      "at": 1796131364792
+      "at": 1796131364792,
+      "kind": "video",
+      "poster": "https://hamburgerwow.top/api/gh-asset/dynamic-wallpapers/wp-brav0-mx4q8muw.jpg",
+      "thumb": "https://hamburgerwow.top/api/gh-asset/dynamic-wallpapers/wp-brav0-mx4q8muw.jpg"
     },
     {
       "id": "wp-plugin-mx4q6yfh",
@@ -47,7 +50,10 @@
       "size": 9430328,
       "file": "wp-plugin-mx4q6yfh.mp4",
       "url": "/api/gh-asset/dynamic-wallpapers/wp-plugin-mx4q6yfh.mp4",
-      "at": 1796131286477
+      "at": 1796131286477,
+      "kind": "video",
+      "poster": "https://hamburgerwow.top/api/gh-asset/dynamic-wallpapers/wp-plugin-mx4q6yfh.jpg",
+      "thumb": "https://hamburgerwow.top/api/gh-asset/dynamic-wallpapers/wp-plugin-mx4q6yfh.jpg"
     },
     {
       "id": "wp-plugin-mx4q4z4w",
@@ -63,7 +69,10 @@
       "size": 7568820,
       "file": "wp-plugin-mx4q4z4w.mp4",
       "url": "/api/gh-asset/dynamic-wallpapers/wp-plugin-mx4q4z4w.mp4",
-      "at": 1796131194080
+      "at": 1796131194080,
+      "kind": "video",
+      "poster": "https://hamburgerwow.top/api/gh-asset/dynamic-wallpapers/wp-plugin-mx4q4z4w.jpg",
+      "thumb": "https://hamburgerwow.top/api/gh-asset/dynamic-wallpapers/wp-plugin-mx4q4z4w.jpg"
     },
     {
       "id": "wp-blue-archive-mx4pzpap",
@@ -79,7 +88,10 @@
       "size": 3593473,
       "file": "wp-blue-archive-mx4pzpap.mp4",
       "url": "/api/gh-asset/dynamic-wallpapers/wp-blue-archive-mx4pzpap.mp4",
-      "at": 1796130948049
+      "at": 1796130948049,
+      "kind": "video",
+      "poster": "https://hamburgerwow.top/api/gh-asset/dynamic-wallpapers/wp-blue-archive-mx4pzpap.jpg",
+      "thumb": "https://hamburgerwow.top/api/gh-asset/dynamic-wallpapers/wp-blue-archive-mx4pzpap.jpg"
     },
     {
       "id": "wp-plugin-mwyuse52",
