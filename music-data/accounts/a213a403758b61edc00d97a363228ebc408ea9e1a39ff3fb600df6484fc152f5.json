@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796121389159,
+  "updatedAt": 1796121444366,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11593,7 +11593,7 @@
       }
     ],
     "bm:stats": {
-      "plays": 1588,
+      "plays": 1589,
       "sources": {
         "netease": 1199,
         "tencent": 7,
@@ -11636,8 +11636,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:D76244FB87D887575AA6858652125B52",
+        "at": 1796121443304,
+        "track": {
+          "id": "D76244FB87D887575AA6858652125B52",
+          "source": "kugou",
+          "name": "ドゥーマー (Doomer)",
+          "artist": "東京真中",
+          "album": "ドゥーマー",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260328/20260328231710574075.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=D76244FB87D887575AA6858652125B52&album_id=158683082",
+          "lrc": "",
+          "duration": 149
+        }
+      },
+      {
         "key": "kugou:BA874B5EC02D8FB8EA5642A1DCA46BFC",
-        "at": 1796121069785,
+        "at": 1796121199655,
         "track": {
           "id": "BA874B5EC02D8FB8EA5642A1DCA46BFC",
           "source": "kugou",
@@ -12067,21 +12082,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=30BA21DA500F79C0ED9E96BB4215921A&album_id=73084115",
           "lrc": "",
           "duration": 193
-        }
-      },
-      {
-        "key": "kugou:525BAEBA7194769A2A119209E82DE750",
-        "at": 1796041976478,
-        "track": {
-          "id": "525BAEBA7194769A2A119209E82DE750",
-          "source": "kugou",
-          "name": "Dream My Dreams",
-          "artist": "黄淑蔓",
-          "album": "Dream My Dreams",
-          "cover": "https://imge.kugou.com/stdmusic/400/20190515/20190515162111144802.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=525BAEBA7194769A2A119209E82DE750&album_id=20727476",
-          "lrc": "",
-          "duration": 206
         }
       }
     ],
