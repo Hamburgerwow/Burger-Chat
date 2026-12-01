@@ -29,12 +29,13 @@
       "ratio": 2.095,
       "mime": "video/mp4",
       "size": 7265166,
-      "file": "wp-brav0-mx4q8muw.mp4",
-      "url": "/api/gh-asset/dynamic-wallpapers/wp-brav0-mx4q8muw.mp4",
+      "file": "wp-hayase-yuuka.mp4",
+      "url": "/api/gh-release/wallpapers/wp-hayase-yuuka.mp4",
       "at": 1796131364792,
       "kind": "video",
-      "poster": "https://hamburgerwow.top/api/gh-asset/dynamic-wallpapers/wp-brav0-mx4q8muw.jpg",
-      "thumb": "https://hamburgerwow.top/api/gh-asset/dynamic-wallpapers/wp-brav0-mx4q8muw.jpg"
+      "poster": "https://raw.githubusercontent.com/Hamburgerwow/Burger-Chat/main/dynamic-wallpapers/wp-brav0-mx4q8muw.jpg",
+      "thumb": "https://raw.githubusercontent.com/Hamburgerwow/Burger-Chat/main/dynamic-wallpapers/wp-brav0-mx4q8muw.jpg",
+      "release": true
     },
     {
       "id": "wp-plugin-mx4q6yfh",
@@ -48,12 +49,13 @@
       "ratio": 1.778,
       "mime": "video/mp4",
       "size": 9430328,
-      "file": "wp-plugin-mx4q6yfh.mp4",
-      "url": "/api/gh-asset/dynamic-wallpapers/wp-plugin-mx4q6yfh.mp4",
+      "file": "wp-deepseek-whale-maid.mp4",
+      "url": "/api/gh-release/wallpapers/wp-deepseek-whale-maid.mp4",
       "at": 1796131286477,
       "kind": "video",
-      "poster": "https://hamburgerwow.top/api/gh-asset/dynamic-wallpapers/wp-plugin-mx4q6yfh.jpg",
-      "thumb": "https://hamburgerwow.top/api/gh-asset/dynamic-wallpapers/wp-plugin-mx4q6yfh.jpg"
+      "poster": "https://raw.githubusercontent.com/Hamburgerwow/Burger-Chat/main/dynamic-wallpapers/wp-plugin-mx4q6yfh.jpg",
+      "thumb": "https://raw.githubusercontent.com/Hamburgerwow/Burger-Chat/main/dynamic-wallpapers/wp-plugin-mx4q6yfh.jpg",
+      "release": true
     },
     {
       "id": "wp-plugin-mx4q4z4w",
@@ -67,12 +69,13 @@
       "ratio": 1.25,
       "mime": "video/mp4",
       "size": 7568820,
-      "file": "wp-plugin-mx4q4z4w.mp4",
-      "url": "/api/gh-asset/dynamic-wallpapers/wp-plugin-mx4q4z4w.mp4",
+      "file": "wp-midautumn-hoshino.mp4",
+      "url": "/api/gh-release/wallpapers/wp-midautumn-hoshino.mp4",
       "at": 1796131194080,
       "kind": "video",
-      "poster": "https://hamburgerwow.top/api/gh-asset/dynamic-wallpapers/wp-plugin-mx4q4z4w.jpg",
-      "thumb": "https://hamburgerwow.top/api/gh-asset/dynamic-wallpapers/wp-plugin-mx4q4z4w.jpg"
+      "poster": "https://raw.githubusercontent.com/Hamburgerwow/Burger-Chat/main/dynamic-wallpapers/wp-plugin-mx4q4z4w.jpg",
+      "thumb": "https://raw.githubusercontent.com/Hamburgerwow/Burger-Chat/main/dynamic-wallpapers/wp-plugin-mx4q4z4w.jpg",
+      "release": true
     },
     {
       "id": "wp-blue-archive-mx4pzpap",
@@ -86,12 +89,13 @@
       "ratio": 1.422,
       "mime": "video/mp4",
       "size": 3593473,
-      "file": "wp-blue-archive-mx4pzpap.mp4",
-      "url": "/api/gh-asset/dynamic-wallpapers/wp-blue-archive-mx4pzpap.mp4",
+      "file": "wp-shiroko-azusa.mp4",
+      "url": "/api/gh-release/wallpapers/wp-shiroko-azusa.mp4",
       "at": 1796130948049,
       "kind": "video",
-      "poster": "https://hamburgerwow.top/api/gh-asset/dynamic-wallpapers/wp-blue-archive-mx4pzpap.jpg",
-      "thumb": "https://hamburgerwow.top/api/gh-asset/dynamic-wallpapers/wp-blue-archive-mx4pzpap.jpg"
+      "poster": "https://raw.githubusercontent.com/Hamburgerwow/Burger-Chat/main/dynamic-wallpapers/wp-blue-archive-mx4pzpap.jpg",
+      "thumb": "https://raw.githubusercontent.com/Hamburgerwow/Burger-Chat/main/dynamic-wallpapers/wp-blue-archive-mx4pzpap.jpg",
+      "release": true
     },
     {
       "id": "wp-plugin-mwyuse52",
