@@ -1,22 +1,38 @@
 {
   "v": 1,
   "latest": {
-    "id": "wp-plugin-mx4q6yfh",
-    "title": "深海女仆 · 鲸鱼娘",
-    "uploader": "社区投稿",
+    "id": "wp-brav0-mx4q8muw",
+    "title": "优香 · Brav0",
+    "uploader": "RedOct.",
     "orientation": "horizontal",
     "target": "both",
     "type": "",
-    "width": 1280,
-    "height": 720,
-    "ratio": 1.778,
+    "width": 1282,
+    "height": 612,
+    "ratio": 2.095,
     "mime": "video/mp4",
-    "size": 9430328,
-    "file": "wp-plugin-mx4q6yfh.mp4",
-    "url": "/api/gh-asset/dynamic-wallpapers/wp-plugin-mx4q6yfh.mp4",
-    "at": 1796131286477
+    "size": 7265166,
+    "file": "wp-brav0-mx4q8muw.mp4",
+    "url": "/api/gh-asset/dynamic-wallpapers/wp-brav0-mx4q8muw.mp4",
+    "at": 1796131364792
   },
   "wallpapers": [
+    {
+      "id": "wp-brav0-mx4q8muw",
+      "title": "优香 · Brav0",
+      "uploader": "RedOct.",
+      "orientation": "horizontal",
+      "target": "both",
+      "type": "",
+      "width": 1282,
+      "height": 612,
+      "ratio": 2.095,
+      "mime": "video/mp4",
+      "size": 7265166,
+      "file": "wp-brav0-mx4q8muw.mp4",
+      "url": "/api/gh-asset/dynamic-wallpapers/wp-brav0-mx4q8muw.mp4",
+      "at": 1796131364792
+    },
     {
       "id": "wp-plugin-mx4q6yfh",
       "title": "深海女仆 · 鲸鱼娘",
