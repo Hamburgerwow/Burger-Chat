@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796109789213,
+  "updatedAt": 1796109836073,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1550,
+      "plays": 1551,
       "sources": {
         "netease": 1191,
         "tencent": 7,
         "local": 8,
-        "kugou": 243,
+        "kugou": 244,
         "kuwo": 8,
         "migu": 5
       },
@@ -11553,10 +11553,10 @@
         "2026-11-30",
         "2026-12-01"
       ],
-      "searches": 31,
+      "searches": 32,
       "imports": 1,
       "quality": 32,
-      "lyrics": 134,
+      "lyrics": 137,
       "nights": 24,
       "mornings": 11
     },
@@ -11577,6 +11577,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "netease:3362624120",
+        "at": 1796109832170,
+        "track": {
+          "id": "3362624120",
+          "source": "netease",
+          "name": "ภพเธอ (Fated) (From \"ภพเธอ Love Upon a Time\")",
+          "artist": "FirstOne",
+          "album": "ภพเธอ (Fated) (From \"ภพเธอ Love Upon a Time\")",
+          "cover": "https://p1.music.126.net/oaBbp_f0FHbRKJKNHKR-0A==/109951172935364274.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3362624120",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3362624120",
+          "duration": 250
+        }
+      },
       {
         "key": "kugou:AD8EB669DE709BFBBF640EE282860A6F",
         "at": 1796109785828,
@@ -12007,21 +12022,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=FF6DCD358F450EB26796ED6C6B7D9A55&album_id=59716009",
           "lrc": "",
           "duration": 196
-        }
-      },
-      {
-        "key": "kugou:7D2731B4BE3D79602E19DF76409099F6",
-        "at": 1796034305134,
-        "track": {
-          "id": "7D2731B4BE3D79602E19DF76409099F6",
-          "source": "kugou",
-          "name": "氹我",
-          "artist": "JW",
-          "album": "That`s Me",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250125/20250125121724771447.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=7D2731B4BE3D79602E19DF76409099F6&album_id=963016",
-          "lrc": "",
-          "duration": 215.992018
         }
       }
     ],
