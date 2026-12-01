@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796114385572,
+  "updatedAt": 1796115121794,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11505,6 +11505,66 @@
       }
     ],
     "bm:lx-sources": [
+      {
+        "name": "咪谷在线歌源",
+        "author": "BURGER STORE",
+        "version": "1.0",
+        "homepage": "",
+        "url": "store://migu",
+        "type": "builtin",
+        "storeId": "migu",
+        "platforms": [
+          "mg"
+        ],
+        "enabled": true,
+        "importedAt": 1796115118632,
+        "updatedAt": 1796115118632
+      },
+      {
+        "name": "酷沃在线歌源",
+        "author": "BURGER STORE",
+        "version": "1.0",
+        "homepage": "",
+        "url": "store://kuwo",
+        "type": "builtin",
+        "storeId": "kuwo",
+        "platforms": [
+          "kw"
+        ],
+        "enabled": true,
+        "importedAt": 1796115118632,
+        "updatedAt": 1796115118632
+      },
+      {
+        "name": "企鹅在线歌源",
+        "author": "BURGER STORE",
+        "version": "1.0",
+        "homepage": "",
+        "url": "store://tencent",
+        "type": "builtin",
+        "storeId": "tencent",
+        "platforms": [
+          "tx"
+        ],
+        "enabled": true,
+        "importedAt": 1796115118632,
+        "updatedAt": 1796115118632
+      },
+      {
+        "name": "云村在线歌源",
+        "author": "BURGER STORE",
+        "version": "1.0",
+        "homepage": "",
+        "url": "store://netease",
+        "type": "builtin",
+        "storeId": "netease",
+        "platforms": [
+          "wy"
+        ],
+        "enabled": true,
+        "importedAt": 1796115118632,
+        "updatedAt": 1796115118632
+      },
       {
         "name": "小狗在线歌源",
         "author": "BURGER STORE",
