@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796119538169,
+  "updatedAt": 1796119557349,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11629,12 +11629,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1572,
+      "plays": 1575,
       "sources": {
         "netease": 1195,
         "tencent": 7,
         "local": 8,
-        "kugou": 255,
+        "kugou": 258,
         "kuwo": 8,
         "migu": 5
       },
@@ -11672,8 +11672,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:944163B244D0F221AAD9A4647C1F5641",
+        "at": 1796119555722,
+        "track": {
+          "id": "944163B244D0F221AAD9A4647C1F5641",
+          "source": "kugou",
+          "name": "风月",
+          "artist": "林景云NuNew (Chawarin Perdpiriyawong)",
+          "album": "风月",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250324/20250324120805316450.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=944163B244D0F221AAD9A4647C1F5641&album_id=137349361",
+          "lrc": "",
+          "duration": 215.322583
+        }
+      },
+      {
         "key": "kugou:2531F283ECC7B39E22689C864E22C8DE",
-        "at": 1796119516999,
+        "at": 1796119543038,
         "track": {
           "id": "2531F283ECC7B39E22689C864E22C8DE",
           "source": "kugou",
@@ -11699,21 +11714,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3457793104",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3457793104",
           "duration": 267.75
-        }
-      },
-      {
-        "key": "kugou:944163B244D0F221AAD9A4647C1F5641",
-        "at": 1796117219990,
-        "track": {
-          "id": "944163B244D0F221AAD9A4647C1F5641",
-          "source": "kugou",
-          "name": "风月",
-          "artist": "林景云NuNew (Chawarin Perdpiriyawong)",
-          "album": "风月",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250324/20250324120805316450.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=944163B244D0F221AAD9A4647C1F5641&album_id=137349361",
-          "lrc": "",
-          "duration": 215
         }
       },
       {
