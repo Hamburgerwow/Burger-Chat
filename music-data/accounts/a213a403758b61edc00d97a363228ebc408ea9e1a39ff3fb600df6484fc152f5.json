@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796125768473,
+  "updatedAt": 1796129200520,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11593,12 +11593,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1590,
+      "plays": 1592,
       "sources": {
         "netease": 1199,
         "tencent": 7,
         "local": 8,
-        "kugou": 266,
+        "kugou": 267,
         "kuwo": 8,
         "migu": 5
       },
@@ -11636,17 +11636,30 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:DC939521FA5F5736A33765D56B90E03C",
+        "at": 1796129196390,
+        "track": {
+          "id": "DC939521FA5F5736A33765D56B90E03C",
+          "source": "kugou",
+          "name": "冷夜",
+          "artist": "陈默之",
+          "album": "冷夜",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240131/20240131141218754280.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=DC939521FA5F5736A33765D56B90E03C&album_id=84595635",
+          "lrc": "",
+          "duration": 247
+        }
+      },
+      {
         "key": "kugou:D76244FB87D887575AA6858652125B52",
-        "at": 1796125751351,
+        "at": 1796129144830,
         "track": {
           "id": "D76244FB87D887575AA6858652125B52",
           "source": "kugou",
           "name": "ドゥーマー (Doomer)",
           "artist": "東京真中",
-          "album": "ドゥーマー",
           "cover": "https://imge.kugou.com/stdmusic/400/20260328/20260328231710574075.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=D76244FB87D887575AA6858652125B52&album_id=158683082",
-          "lrc": "",
           "duration": 149
         }
       },
@@ -12067,21 +12080,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=99B4B643E4E0E39D49A1B64FE10B7D22&album_id=145760979",
           "lrc": "",
           "duration": 212
-        }
-      },
-      {
-        "key": "kugou:30BA21DA500F79C0ED9E96BB4215921A",
-        "at": 1796041978205,
-        "track": {
-          "id": "30BA21DA500F79C0ED9E96BB4215921A",
-          "source": "kugou",
-          "name": "Therapist",
-          "artist": "Pun",
-          "album": "Therapist",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101184807545221.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=30BA21DA500F79C0ED9E96BB4215921A&album_id=73084115",
-          "lrc": "",
-          "duration": 193
         }
       }
     ],
