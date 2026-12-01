@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796110952471,
+  "updatedAt": 1796111756096,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,12 +11535,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1559,
+      "plays": 1561,
       "sources": {
         "netease": 1193,
         "tencent": 7,
         "local": 8,
-        "kugou": 248,
+        "kugou": 249,
         "kuwo": 8,
         "migu": 5
       },
@@ -11577,6 +11577,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:FBC63BFFE09666BB729891CC1ED99CC7",
+        "at": 1796111748123,
+        "track": {
+          "id": "FBC63BFFE09666BB729891CC1ED99CC7",
+          "source": "kugou",
+          "name": "月亮啊",
+          "artist": "LBI利比（时柏尘）",
+          "album": "月亮啊",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230511/20230511183901341594.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=FBC63BFFE09666BB729891CC1ED99CC7&album_id=73177083",
+          "lrc": "",
+          "duration": 143.17425
+        }
+      },
       {
         "key": "netease:3457793104",
         "at": 1796110947994,
@@ -11725,21 +11740,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=25F0DBBF16A423910EA1D1D6C8F1A3E6&album_id=8117794",
           "lrc": "",
           "duration": 220
-        }
-      },
-      {
-        "key": "kugou:FBC63BFFE09666BB729891CC1ED99CC7",
-        "at": 1796042062582,
-        "track": {
-          "id": "FBC63BFFE09666BB729891CC1ED99CC7",
-          "source": "kugou",
-          "name": "月亮啊",
-          "artist": "LBI利比（时柏尘）",
-          "album": "月亮啊",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230511/20230511183901341594.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=FBC63BFFE09666BB729891CC1ED99CC7&album_id=73177083",
-          "lrc": "",
-          "duration": 143
         }
       },
       {
