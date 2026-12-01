@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796114167095,
+  "updatedAt": 1796114257383,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11534,7 +11534,7 @@
           "wy",
           "mg"
         ],
-        "enabled": true,
+        "enabled": false,
         "importedAt": 1795639300746
       },
       {
@@ -11545,7 +11545,7 @@
         "homepage": "微信公众号: 元力菌",
         "url": "https://13413.kstore.vip/QingMusic/music.json",
         "platforms": [],
-        "enabled": true,
+        "enabled": false,
         "importedAt": 1795638326966,
         "updatedAt": 1796114158588
       }
