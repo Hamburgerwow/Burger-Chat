@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796109836073,
+  "updatedAt": 1796110425333,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11535,9 +11535,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 1551,
+      "plays": 1553,
       "sources": {
-        "netease": 1191,
+        "netease": 1192,
         "tencent": 7,
         "local": 8,
         "kugou": 244,
@@ -11556,7 +11556,7 @@
       "searches": 32,
       "imports": 1,
       "quality": 32,
-      "lyrics": 137,
+      "lyrics": 138,
       "nights": 24,
       "mornings": 11
     },
@@ -11578,8 +11578,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:DDE279AF8DB58030F87ED111E108D8A8",
+        "at": 1796110421404,
+        "track": {
+          "id": "DDE279AF8DB58030F87ED111E108D8A8",
+          "source": "kugou",
+          "name": "风月吻眉梢",
+          "artist": "礼越",
+          "album": "风月吻眉梢",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260921/20260921114332175517.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=DDE279AF8DB58030F87ED111E108D8A8&album_id=152382604",
+          "lrc": "",
+          "duration": 206
+        }
+      },
+      {
         "key": "netease:3362624120",
-        "at": 1796109832170,
+        "at": 1796110198823,
         "track": {
           "id": "3362624120",
           "source": "netease",
@@ -11589,7 +11604,7 @@
           "cover": "https://p1.music.126.net/oaBbp_f0FHbRKJKNHKR-0A==/109951172935364274.jpg?param=240y240",
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3362624120",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3362624120",
-          "duration": 250
+          "duration": 250.455986
         }
       },
       {
@@ -12007,21 +12022,6 @@
           "cover": "https://imge.kugou.com/stdmusic/400/20190507/20190507002302482656.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=781C7B03DAC61FDDE29F335B92344D1E&album_id=20090314",
           "duration": 164.627845
-        }
-      },
-      {
-        "key": "kugou:FF6DCD358F450EB26796ED6C6B7D9A55",
-        "at": 1796034327330,
-        "track": {
-          "id": "FF6DCD358F450EB26796ED6C6B7D9A55",
-          "source": "kugou",
-          "name": "Hạ Phỏm (下垂)",
-          "artist": "Hoàng Thùy Linh",
-          "album": "LINK",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101174226896729.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=FF6DCD358F450EB26796ED6C6B7D9A55&album_id=59716009",
-          "lrc": "",
-          "duration": 196
         }
       }
     ],
