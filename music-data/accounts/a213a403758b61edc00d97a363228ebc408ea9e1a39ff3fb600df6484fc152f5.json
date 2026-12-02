@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796211633655,
+  "updatedAt": 1796211644326,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1616,
+      "plays": 1617,
       "sources": {
         "netease": 1201,
         "tencent": 7,
         "local": 8,
-        "kugou": 286,
+        "kugou": 288,
         "kuwo": 8,
         "migu": 5
       },
@@ -11700,7 +11700,7 @@
       "searches": 37,
       "imports": 1,
       "quality": 43,
-      "lyrics": 163,
+      "lyrics": 164,
       "nights": 26,
       "mornings": 11
     },
@@ -11721,6 +11721,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:49DA62D5A0C893894E24CA1595BFC9D4",
+        "at": 1796211636731,
+        "track": {
+          "id": "49DA62D5A0C893894E24CA1595BFC9D4",
+          "source": "kugou",
+          "name": "Bloom",
+          "artist": "Dabin / Dia Frampton",
+          "album": "Wild Youth",
+          "cover": "https://imge.kugou.com/stdmusic/400/20231009/20231009181704181928.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=49DA62D5A0C893894E24CA1595BFC9D4&album_id=19203694",
+          "lrc": "",
+          "duration": 240
+        }
+      },
       {
         "key": "kugou:FA7EA1545B8460DA6B796B7EA145B1C5",
         "at": 1796211629598,
@@ -12148,21 +12163,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3383744478",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3383744478",
           "duration": 185
-        }
-      },
-      {
-        "key": "netease:3362624120",
-        "at": 1796110198823,
-        "track": {
-          "id": "3362624120",
-          "source": "netease",
-          "name": "ภพเธอ (Fated) (From \"ภพเธอ Love Upon a Time\")",
-          "artist": "FirstOne",
-          "album": "ภพเธอ (Fated) (From \"ภพเธอ Love Upon a Time\")",
-          "cover": "https://p1.music.126.net/oaBbp_f0FHbRKJKNHKR-0A==/109951172935364274.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3362624120",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3362624120",
-          "duration": 250.455986
         }
       }
     ],
