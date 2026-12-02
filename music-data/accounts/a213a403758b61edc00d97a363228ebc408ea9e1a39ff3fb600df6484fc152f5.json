@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796205867633,
+  "updatedAt": 1796210489400,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1608,
+      "plays": 1610,
       "sources": {
         "netease": 1201,
         "tencent": 7,
         "local": 8,
-        "kugou": 279,
+        "kugou": 280,
         "kuwo": 8,
         "migu": 5
       },
@@ -11700,7 +11700,7 @@
       "searches": 37,
       "imports": 1,
       "quality": 43,
-      "lyrics": 157,
+      "lyrics": 158,
       "nights": 26,
       "mornings": 11
     },
@@ -11722,8 +11722,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:9859AD4620F09D35D1F1C1A2E4DD1CBD",
+        "at": 1796210482698,
+        "track": {
+          "id": "9859AD4620F09D35D1F1C1A2E4DD1CBD",
+          "source": "kugou",
+          "name": "find my way",
+          "artist": "fcj / Moon Jelly / shirovw",
+          "album": "find my way",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260717/20260717005922328975.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=9859AD4620F09D35D1F1C1A2E4DD1CBD&album_id=201471147",
+          "lrc": "",
+          "duration": 270
+        }
+      },
+      {
         "key": "kugou:781C7B03DAC61FDDE29F335B92344D1E",
-        "at": 1796204433145,
+        "at": 1796210429030,
         "track": {
           "id": "781C7B03DAC61FDDE29F335B92344D1E",
           "source": "kugou",
@@ -12149,24 +12164,9 @@
           "lrc": "",
           "duration": 206
         }
-      },
-      {
-        "key": "kugou:712203B60B33A7B6C60683C9F1F80C12",
-        "at": 1796064359125,
-        "track": {
-          "id": "712203B60B33A7B6C60683C9F1F80C12",
-          "source": "kugou",
-          "name": "你带着我的青春离去",
-          "artist": "JW",
-          "album": "你带着我的青春离去",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230301/20230301103701889896.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=712203B60B33A7B6C60683C9F1F80C12&album_id=4089617",
-          "lrc": "",
-          "duration": 233.285668
-        }
       }
     ],
-    "bm:quality": "lossless",
+    "bm:quality": "standard",
     "bm:lyric-trans": 1,
     "bm:volume": 1,
     "bm:account-meta": {
