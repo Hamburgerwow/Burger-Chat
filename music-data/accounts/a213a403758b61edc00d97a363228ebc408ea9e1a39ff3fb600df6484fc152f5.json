@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796249026411,
+  "updatedAt": 1796249195591,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,13 +11678,13 @@
       }
     ],
     "bm:stats": {
-      "plays": 1688,
+      "plays": 1690,
       "sources": {
         "netease": 1204,
         "tencent": 7,
         "local": 8,
-        "kugou": 352,
-        "kuwo": 8,
+        "kugou": 353,
+        "kuwo": 9,
         "migu": 5
       },
       "days": [
@@ -11703,7 +11703,7 @@
       "quality": 48,
       "lyrics": 206,
       "nights": 54,
-      "mornings": 13
+      "mornings": 15
     },
     "bm:ach": {
       "first": 1795590420882,
@@ -11723,8 +11723,23 @@
     ],
     "bm:history": [
       {
+        "key": "kuwo:27588231",
+        "at": 1796249188809,
+        "track": {
+          "id": "27588231",
+          "source": "kuwo",
+          "name": "一座城池",
+          "artist": "左小祖咒",
+          "album": "",
+          "cover": "https://api.injahow.cn/meting/?server=netease&type=pic&id=109951169741121026",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27588231",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27588231",
+          "duration": 0
+        }
+      },
+      {
         "key": "kugou:CBA4EA61EC25BB57A20C2ED1086D2061",
-        "at": 1796249021131,
+        "at": 1796249183584,
         "track": {
           "id": "CBA4EA61EC25BB57A20C2ED1086D2061",
           "source": "kugou",
@@ -12155,21 +12170,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=781C7B03DAC61FDDE29F335B92344D1E&album_id=20090314",
           "lrc": "",
           "duration": 164.627845
-        }
-      },
-      {
-        "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
-        "at": 1796216839778,
-        "track": {
-          "id": "1CA8E8934C5404BC8639F488B365947F",
-          "source": "kugou",
-          "name": "空白",
-          "artist": "Pank / 罗凯元（SUPER KY）",
-          "album": "空白",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251219/20251219110351733733.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=1CA8E8934C5404BC8639F488B365947F&album_id=157401094",
-          "lrc": "",
-          "duration": 171
         }
       }
     ],
