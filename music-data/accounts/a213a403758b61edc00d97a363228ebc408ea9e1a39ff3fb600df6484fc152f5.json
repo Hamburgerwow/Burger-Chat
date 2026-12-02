@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796203644116,
+  "updatedAt": 1796204165396,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,9 +11678,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 1603,
+      "plays": 1605,
       "sources": {
-        "netease": 1200,
+        "netease": 1201,
         "tencent": 7,
         "local": 8,
         "kugou": 276,
@@ -11700,7 +11700,7 @@
       "searches": 37,
       "imports": 1,
       "quality": 43,
-      "lyrics": 155,
+      "lyrics": 156,
       "nights": 26,
       "mornings": 11
     },
@@ -11722,8 +11722,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:DA493C4BF2FA75F9A51820A8E378B861",
+        "at": 1796204163405,
+        "track": {
+          "id": "DA493C4BF2FA75F9A51820A8E378B861",
+          "source": "kugou",
+          "name": "Left Alone - Slowed",
+          "artist": "MIKS",
+          "album": "Left Alone",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260827/20260827231204911801.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=DA493C4BF2FA75F9A51820A8E378B861&album_id=205321199",
+          "lrc": "",
+          "duration": 171
+        }
+      },
+      {
         "key": "netease:470573539",
-        "at": 1796203037364,
+        "at": 1796204091575,
         "track": {
           "id": "470573539",
           "source": "netease",
@@ -11733,7 +11748,7 @@
           "cover": "https://p2.music.126.net/SuCNw1Twu5gs_UT66_eQdA==/109951165981300158.jpg?param=240y240",
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=470573539",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=470573539",
-          "duration": 217
+          "duration": 217.478095
         }
       },
       {
@@ -12148,21 +12163,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=25F0DBBF16A423910EA1D1D6C8F1A3E6&album_id=8117794",
           "lrc": "",
           "duration": 220
-        }
-      },
-      {
-        "key": "kugou:A114DA60FB1D420B098665E4D419B403",
-        "at": 1796042030366,
-        "track": {
-          "id": "A114DA60FB1D420B098665E4D419B403",
-          "source": "kugou",
-          "name": "Lắm Mối Tối Ngồi Không",
-          "artist": "Hoàng Thùy Linh",
-          "album": "Hoàng",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425112103823508.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=A114DA60FB1D420B098665E4D419B403&album_id=31340103",
-          "lrc": "",
-          "duration": 195
         }
       }
     ],
