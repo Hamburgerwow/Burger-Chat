@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796221950133,
+  "updatedAt": 1796222268964,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,9 +11678,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 1648,
+      "plays": 1650,
       "sources": {
-        "netease": 1202,
+        "netease": 1203,
         "tencent": 7,
         "local": 8,
         "kugou": 315,
@@ -11700,7 +11700,7 @@
       "searches": 39,
       "imports": 1,
       "quality": 45,
-      "lyrics": 179,
+      "lyrics": 181,
       "nights": 26,
       "mornings": 11
     },
@@ -11722,8 +11722,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
+        "at": 1796222266386,
+        "track": {
+          "id": "19E768B898576294A0BC4001C6B4C38B",
+          "source": "kugou",
+          "name": "Demons",
+          "artist": "Felix Snow / ROZES",
+          "album": "Demons",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=19E768B898576294A0BC4001C6B4C38B&album_id=8573950",
+          "lrc": "",
+          "duration": 199
+        }
+      },
+      {
         "key": "netease:1903844461",
-        "at": 1796221942487,
+        "at": 1796222014833,
         "track": {
           "id": "1903844461",
           "source": "netease",
@@ -11733,7 +11748,7 @@
           "cover": "https://p2.music.126.net/IVP1Jl4aobBnlnloZuGZ7g==/109951166733573043.jpg?param=240y240",
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1903844461",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1903844461",
-          "duration": 199
+          "duration": 198.947395
         }
       },
       {
@@ -11899,21 +11914,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=781C7B03DAC61FDDE29F335B92344D1E&album_id=20090314",
           "lrc": "",
           "duration": 164.627845
-        }
-      },
-      {
-        "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
-        "at": 1796216847946,
-        "track": {
-          "id": "19E768B898576294A0BC4001C6B4C38B",
-          "source": "kugou",
-          "name": "Demons",
-          "artist": "Felix Snow / ROZES",
-          "album": "Demons",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=19E768B898576294A0BC4001C6B4C38B&album_id=8573950",
-          "lrc": "",
-          "duration": 199
         }
       },
       {
