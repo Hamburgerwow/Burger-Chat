@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796227423984,
+  "updatedAt": 1796228167433,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1658,
+      "plays": 1659,
       "sources": {
         "netease": 1204,
         "tencent": 7,
         "local": 8,
-        "kugou": 322,
+        "kugou": 323,
         "kuwo": 8,
         "migu": 5
       },
@@ -11701,8 +11701,8 @@
       "searches": 40,
       "imports": 1,
       "quality": 45,
-      "lyrics": 189,
-      "nights": 26,
+      "lyrics": 190,
+      "nights": 27,
       "mornings": 11
     },
     "bm:ach": {
@@ -11722,6 +11722,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:4255D3F001B95B07F2D5BE330D14A780",
+        "at": 1796228153761,
+        "track": {
+          "id": "4255D3F001B95B07F2D5BE330D14A780",
+          "source": "kugou",
+          "name": "不浪漫罪名",
+          "artist": "王杰",
+          "album": "万岁2001",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250125/20250125121732714403.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=4255D3F001B95B07F2D5BE330D14A780&album_id=503247",
+          "lrc": "",
+          "duration": 288
+        }
+      },
       {
         "key": "netease:116869",
         "at": 1796227178270,
@@ -12155,21 +12170,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=DA493C4BF2FA75F9A51820A8E378B861&album_id=205321199",
           "lrc": "",
           "duration": 171
-        }
-      },
-      {
-        "key": "kugou:A60535E6BE5854757316FEB9AE13808A",
-        "at": 1796204165468,
-        "track": {
-          "id": "A60535E6BE5854757316FEB9AE13808A",
-          "source": "kugou",
-          "name": "沦陷 (官方版1.3x)",
-          "artist": "贾格JuggShots",
-          "album": "沦陷",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240612/20240612094152147068.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=A60535E6BE5854757316FEB9AE13808A&album_id=95717116",
-          "lrc": "",
-          "duration": 143
         }
       }
     ],
