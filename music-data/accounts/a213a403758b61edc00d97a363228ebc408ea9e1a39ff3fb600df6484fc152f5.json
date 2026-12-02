@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796234526878,
+  "updatedAt": 1796234898503,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1675,
+      "plays": 1676,
       "sources": {
         "netease": 1204,
         "tencent": 7,
         "local": 8,
-        "kugou": 339,
+        "kugou": 340,
         "kuwo": 8,
         "migu": 5
       },
@@ -11701,8 +11701,8 @@
       "searches": 40,
       "imports": 1,
       "quality": 48,
-      "lyrics": 199,
-      "nights": 43,
+      "lyrics": 201,
+      "nights": 44,
       "mornings": 11
     },
     "bm:ach": {
@@ -11722,6 +11722,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:4B9D62D493AD3B2DA527FE7C13480FAE",
+        "at": 1796234896677,
+        "track": {
+          "id": "4B9D62D493AD3B2DA527FE7C13480FAE",
+          "source": "kugou",
+          "name": "Superstar",
+          "artist": "Jamelia",
+          "album": "Thank You",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230117/20230117014316255143.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=4B9D62D493AD3B2DA527FE7C13480FAE&album_id=39168628",
+          "lrc": "",
+          "duration": 216
+        }
+      },
       {
         "key": "kugou:DABE62F0E5F4A30899764A10B84E047A",
         "at": 1796234523168,
@@ -12155,21 +12170,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=50CCC854085DF076C0C3573AAF5DE2A8&album_id=580913",
           "lrc": "",
           "duration": 332
-        }
-      },
-      {
-        "key": "kugou:462186D3704FD977D7124A5B54A4D06C",
-        "at": 1796215457914,
-        "track": {
-          "id": "462186D3704FD977D7124A5B54A4D06C",
-          "source": "kugou",
-          "name": "Alive",
-          "artist": "Krewella",
-          "album": "Play Hard EP (Explicit)",
-          "cover": "https://imge.kugou.com/stdmusic/400/20190218/20190218163125407847.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=462186D3704FD977D7124A5B54A4D06C&album_id=580911",
-          "lrc": "",
-          "duration": 291
         }
       }
     ],
