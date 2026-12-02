@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796187997764,
+  "updatedAt": 1796200833739,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11530,7 +11530,8 @@
         "enabled": true,
         "importedAt": 1796121377411,
         "type": "online",
-        "storeId": "found-c2vjk8"
+        "storeId": "found-c2vjk8",
+        "updatedAt": 1796200825839
       },
       {
         "name": "lx-玉宁熙-Pro",
@@ -11558,7 +11559,7 @@
         "importedAt": 1796121264595,
         "type": "online",
         "storeId": "found-vq2ck",
-        "updatedAt": 1796121277191
+        "updatedAt": 1796200826443
       },
       {
         "name": "溯音音源",
@@ -11577,7 +11578,7 @@
         "importedAt": 1796119532453,
         "type": "online",
         "storeId": "found-1ibbln9",
-        "updatedAt": 1796121277908
+        "updatedAt": 1796200826771
       },
       {
         "name": "青听音源",
@@ -11589,16 +11590,16 @@
         "platforms": [],
         "enabled": true,
         "importedAt": 1795638326966,
-        "updatedAt": 1796114279101
+        "updatedAt": 1796200826926
       }
     ],
     "bm:stats": {
-      "plays": 1594,
+      "plays": 1596,
       "sources": {
         "netease": 1199,
         "tencent": 7,
         "local": 8,
-        "kugou": 269,
+        "kugou": 270,
         "kuwo": 8,
         "migu": 5
       },
@@ -11637,8 +11638,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:BA874B5EC02D8FB8EA5642A1DCA46BFC",
+        "at": 1796200831369,
+        "track": {
+          "id": "BA874B5EC02D8FB8EA5642A1DCA46BFC",
+          "source": "kugou",
+          "name": "Écoute Chérie (聆听爱人)",
+          "artist": "Vendredi sur mer",
+          "album": "Écoute Chérie",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260702/20260702143302559234.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=BA874B5EC02D8FB8EA5642A1DCA46BFC&album_id=10896511",
+          "lrc": "",
+          "duration": 224
+        }
+      },
+      {
         "key": "kugou:DC939521FA5F5736A33765D56B90E03C",
-        "at": 1796145068753,
+        "at": 1796200822952,
         "track": {
           "id": "DC939521FA5F5736A33765D56B90E03C",
           "source": "kugou",
@@ -11660,21 +11676,6 @@
           "cover": "https://imge.kugou.com/stdmusic/400/20260328/20260328231710574075.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=D76244FB87D887575AA6858652125B52&album_id=158683082",
           "duration": 149
-        }
-      },
-      {
-        "key": "kugou:BA874B5EC02D8FB8EA5642A1DCA46BFC",
-        "at": 1796121199655,
-        "track": {
-          "id": "BA874B5EC02D8FB8EA5642A1DCA46BFC",
-          "source": "kugou",
-          "name": "Écoute Chérie (聆听爱人)",
-          "artist": "Vendredi sur mer",
-          "album": "Écoute Chérie",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260702/20260702143302559234.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=BA874B5EC02D8FB8EA5642A1DCA46BFC&album_id=10896511",
-          "lrc": "",
-          "duration": 224
         }
       },
       {
