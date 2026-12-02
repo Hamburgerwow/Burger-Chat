@@ -1,0 +1,9 @@
+{
+  "email": "bctest1796208809@euploading.com",
+  "localId": "cbf73578-98ce-45ae-9502-05d6afedf269",
+  "kind": "verify",
+  "provider": "supabase",
+  "exp": 1796295222094,
+  "used": false,
+  "createdAt": 1796208822094
+}
