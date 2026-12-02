@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796221903131,
+  "updatedAt": 1796221950133,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,9 +11678,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 1647,
+      "plays": 1648,
       "sources": {
-        "netease": 1201,
+        "netease": 1202,
         "tencent": 7,
         "local": 8,
         "kugou": 315,
@@ -11697,10 +11697,10 @@
         "2026-12-01",
         "2026-12-02"
       ],
-      "searches": 38,
+      "searches": 39,
       "imports": 1,
       "quality": 45,
-      "lyrics": 178,
+      "lyrics": 179,
       "nights": 26,
       "mornings": 11
     },
@@ -11721,6 +11721,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "netease:1903844461",
+        "at": 1796221942487,
+        "track": {
+          "id": "1903844461",
+          "source": "netease",
+          "name": "Gieo Quẻ",
+          "artist": "Hoàng Thùy Linh",
+          "album": "Gieo Quẻ",
+          "cover": "https://p2.music.126.net/IVP1Jl4aobBnlnloZuGZ7g==/109951166733573043.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1903844461",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1903844461",
+          "duration": 199
+        }
+      },
       {
         "key": "netease:1968907338",
         "at": 1796221899937,
@@ -12150,21 +12165,6 @@
           "cover": "https://imge.kugou.com/stdmusic/400/20241230/20241230145543810125.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=D237CEAE1ACCC9A095CE99866CB3B31D&album_id=132728988",
           "duration": 152
-        }
-      },
-      {
-        "key": "kugou:BA874B5EC02D8FB8EA5642A1DCA46BFC",
-        "at": 1796201172926,
-        "track": {
-          "id": "BA874B5EC02D8FB8EA5642A1DCA46BFC",
-          "source": "kugou",
-          "name": "Écoute Chérie (聆听爱人)",
-          "artist": "Vendredi sur mer",
-          "album": "Écoute Chérie",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260702/20260702143302559234.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=BA874B5EC02D8FB8EA5642A1DCA46BFC&album_id=10896511",
-          "lrc": "",
-          "duration": 224.929705
         }
       }
     ],
