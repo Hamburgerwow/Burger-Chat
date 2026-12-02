@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796218635061,
+  "updatedAt": 1796219047960,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1638,
+      "plays": 1643,
       "sources": {
         "netease": 1201,
         "tencent": 7,
         "local": 8,
-        "kugou": 306,
+        "kugou": 311,
         "kuwo": 8,
         "migu": 5
       },
@@ -11700,7 +11700,7 @@
       "searches": 37,
       "imports": 1,
       "quality": 45,
-      "lyrics": 176,
+      "lyrics": 177,
       "nights": 26,
       "mornings": 11
     },
@@ -11721,6 +11721,81 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:9246B704976F82CA91E6C3C809A2C849",
+        "at": 1796219044514,
+        "track": {
+          "id": "9246B704976F82CA91E6C3C809A2C849",
+          "source": "kugou",
+          "name": "Priority",
+          "artist": "Emily Vaughn",
+          "album": "Priority",
+          "cover": "https://imge.kugou.com/stdmusic/400/20221103/20221103090625866534.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=9246B704976F82CA91E6C3C809A2C849&album_id=14062180",
+          "lrc": "",
+          "duration": 192
+        }
+      },
+      {
+        "key": "kugou:C5A69FD2AB4A4ED15F69E7993A7696A4",
+        "at": 1796219043523,
+        "track": {
+          "id": "C5A69FD2AB4A4ED15F69E7993A7696A4",
+          "source": "kugou",
+          "name": "ใจหายอ่ะ สงสัยอยู่ที่เธอ (心不见了 估计是在你那儿)(AirTag)",
+          "artist": "Praesun",
+          "album": "ใจหายอ่ะ สงสัยอยู่ที่เธอ (AirTag)",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101172149658367.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=C5A69FD2AB4A4ED15F69E7993A7696A4&album_id=54792779",
+          "lrc": "",
+          "duration": 198
+        }
+      },
+      {
+        "key": "kugou:5B1B6D79659633F1D00B9B70E63F25F4",
+        "at": 1796219042334,
+        "track": {
+          "id": "5B1B6D79659633F1D00B9B70E63F25F4",
+          "source": "kugou",
+          "name": "Ugly (English Version)",
+          "artist": "Anitta",
+          "album": "Ugly (English Version)",
+          "cover": "https://imge.kugou.com/stdmusic/400/20190410/20190410101408305952.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=5B1B6D79659633F1D00B9B70E63F25F4&album_id=18791790",
+          "lrc": "",
+          "duration": 193
+        }
+      },
+      {
+        "key": "kugou:526D8047D34A27586715D70B75FD314B",
+        "at": 1796219040306,
+        "track": {
+          "id": "526D8047D34A27586715D70B75FD314B",
+          "source": "kugou",
+          "name": "아무래도 난 - Sped Up Version (不管怎样我)",
+          "artist": "sped up 8282 / Joosiq",
+          "album": "아무래도 난 - Sped Up Version",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230515/20230515155304357467.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=526D8047D34A27586715D70B75FD314B&album_id=73268172",
+          "lrc": "",
+          "duration": 180
+        }
+      },
+      {
+        "key": "kugou:763D0F11AB7704DE2F4BEFE22906478A",
+        "at": 1796219039517,
+        "track": {
+          "id": "763D0F11AB7704DE2F4BEFE22906478A",
+          "source": "kugou",
+          "name": "浮春绘",
+          "artist": "禾初初",
+          "album": "浮春绘",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260529/20260529120702205443.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=763D0F11AB7704DE2F4BEFE22906478A&album_id=193324025",
+          "lrc": "",
+          "duration": 184
+        }
+      },
       {
         "key": "kugou:FA7EA1545B8460DA6B796B7EA145B1C5",
         "at": 1796218619413,
@@ -12086,81 +12161,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=1E93D3D628B2AD72E31A794E68909708&album_id=92377866",
           "lrc": "",
           "duration": 155
-        }
-      },
-      {
-        "key": "netease:2638922550",
-        "at": 1796121025280,
-        "track": {
-          "id": "2638922550",
-          "source": "netease",
-          "name": "Hạ Phỏm (Vietnamese Concert Edition)",
-          "artist": "Hoàng Thùy Linh",
-          "album": "VIETNAMESE CONCERT (THE ALBUM)",
-          "cover": "https://p1.music.126.net/4FVViyjSVs2_D4JD_8oGTw==/109951170064568925.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2638922550",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2638922550",
-          "duration": 184
-        }
-      },
-      {
-        "key": "netease:1968907343",
-        "at": 1796120858217,
-        "track": {
-          "id": "1968907343",
-          "source": "netease",
-          "name": "Hạ Phỏm",
-          "artist": "Hoàng Thùy Linh",
-          "album": "LINK",
-          "cover": "https://p1.music.126.net/t9SPgdZacnRwKPwTD1YONg==/109951167738633245.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1968907343",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1968907343",
-          "duration": 195.813877
-        }
-      },
-      {
-        "key": "kugou:FF6DCD358F450EB26796ED6C6B7D9A55",
-        "at": 1796120789966,
-        "track": {
-          "id": "FF6DCD358F450EB26796ED6C6B7D9A55",
-          "source": "kugou",
-          "name": "Hạ Phỏm (下垂)",
-          "artist": "Hoàng Thùy Linh",
-          "album": "LINK",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101174226896729.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=FF6DCD358F450EB26796ED6C6B7D9A55&album_id=59716009",
-          "lrc": "",
-          "duration": 196
-        }
-      },
-      {
-        "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
-        "at": 1796120770514,
-        "track": {
-          "id": "17E5E84C1A210528A998A4C1C5DAFBD3",
-          "source": "kugou",
-          "name": "Always Been You",
-          "artist": "StarlingEDM / 9ethes",
-          "album": "Always Been You",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241002/20241002010106894480.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=17E5E84C1A210528A998A4C1C5DAFBD3&album_id=83601545",
-          "lrc": "",
-          "duration": 137
-        }
-      },
-      {
-        "key": "kugou:CBAB4AB8D340C977AB800C1ED4D35ED9",
-        "at": 1796120500524,
-        "track": {
-          "id": "CBAB4AB8D340C977AB800C1ED4D35ED9",
-          "source": "kugou",
-          "name": "多幸运",
-          "artist": "韩安旭",
-          "album": "多幸运",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260612/20260612154021974390.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=CBAB4AB8D340C977AB800C1ED4D35ED9&album_id=555393",
-          "lrc": "",
-          "duration": 249
         }
       }
     ],
