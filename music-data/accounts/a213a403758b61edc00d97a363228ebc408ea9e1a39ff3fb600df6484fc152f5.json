@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796200833739,
+  "updatedAt": 1796201517962,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11594,12 +11594,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1596,
+      "plays": 1598,
       "sources": {
         "netease": 1199,
         "tencent": 7,
         "local": 8,
-        "kugou": 270,
+        "kugou": 272,
         "kuwo": 8,
         "migu": 5
       },
@@ -11616,7 +11616,7 @@
       "searches": 36,
       "imports": 1,
       "quality": 40,
-      "lyrics": 146,
+      "lyrics": 150,
       "nights": 26,
       "mornings": 11
     },
@@ -11638,8 +11638,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:D237CEAE1ACCC9A095CE99866CB3B31D",
+        "at": 1796201506482,
+        "track": {
+          "id": "D237CEAE1ACCC9A095CE99866CB3B31D",
+          "source": "kugou",
+          "name": "梦时",
+          "artist": "贾格JuggShots",
+          "album": "梦时",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241230/20241230145543810125.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=D237CEAE1ACCC9A095CE99866CB3B31D&album_id=132728988",
+          "lrc": "",
+          "duration": 152
+        }
+      },
+      {
         "key": "kugou:BA874B5EC02D8FB8EA5642A1DCA46BFC",
-        "at": 1796200831369,
+        "at": 1796201172926,
         "track": {
           "id": "BA874B5EC02D8FB8EA5642A1DCA46BFC",
           "source": "kugou",
@@ -11649,7 +11664,7 @@
           "cover": "https://imge.kugou.com/stdmusic/400/20260702/20260702143302559234.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=BA874B5EC02D8FB8EA5642A1DCA46BFC&album_id=10896511",
           "lrc": "",
-          "duration": 224
+          "duration": 224.929705
         }
       },
       {
@@ -12065,21 +12080,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=C95E5EE23193904E6A9C912EB182C420&album_id=37993457",
           "lrc": "",
           "duration": 318
-        }
-      },
-      {
-        "key": "kugou:99B4B643E4E0E39D49A1B64FE10B7D22",
-        "at": 1796041979255,
-        "track": {
-          "id": "99B4B643E4E0E39D49A1B64FE10B7D22",
-          "source": "kugou",
-          "name": "เมื่อได้พบเธอ (泰版晚风告白)",
-          "artist": "Serious Bacon",
-          "album": "เมื่อได้พบเธอ（泰版晚风告白）",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250427/20250427155231603540.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=99B4B643E4E0E39D49A1B64FE10B7D22&album_id=145760979",
-          "lrc": "",
-          "duration": 212
         }
       }
     ],
