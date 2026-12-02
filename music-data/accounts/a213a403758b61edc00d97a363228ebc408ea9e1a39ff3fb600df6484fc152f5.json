@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796215449800,
+  "updatedAt": 1796215467425,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1629,
+      "plays": 1630,
       "sources": {
         "netease": 1201,
         "tencent": 7,
         "local": 8,
-        "kugou": 297,
+        "kugou": 299,
         "kuwo": 8,
         "migu": 5
       },
@@ -11700,7 +11700,7 @@
       "searches": 37,
       "imports": 1,
       "quality": 45,
-      "lyrics": 171,
+      "lyrics": 172,
       "nights": 26,
       "mornings": 11
     },
@@ -11721,6 +11721,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:462186D3704FD977D7124A5B54A4D06C",
+        "at": 1796215457914,
+        "track": {
+          "id": "462186D3704FD977D7124A5B54A4D06C",
+          "source": "kugou",
+          "name": "Alive",
+          "artist": "Krewella",
+          "album": "Play Hard EP (Explicit)",
+          "cover": "https://imge.kugou.com/stdmusic/400/20190218/20190218163125407847.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=462186D3704FD977D7124A5B54A4D06C&album_id=580911",
+          "lrc": "",
+          "duration": 291
+        }
+      },
       {
         "key": "kugou:7A66AF1C054857487735347AEC053546",
         "at": 1796215441456,
@@ -12146,21 +12161,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2755710644",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2755710644",
           "duration": 197.384708
-        }
-      },
-      {
-        "key": "kugou:6FC23D8694067908061BB145B6DFCB87",
-        "at": 1796114148794,
-        "track": {
-          "id": "6FC23D8694067908061BB145B6DFCB87",
-          "source": "kugou",
-          "name": "time machine (Original Mix)",
-          "artist": "mj apanay、aren park",
-          "album": "time machine (feat. aren park) (Original Mix)",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101200635603632.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=6FC23D8694067908061BB145B6DFCB87&album_id=100264848",
-          "lrc": "",
-          "duration": 252.070045
         }
       }
     ],
