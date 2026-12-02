@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796228167433,
+  "updatedAt": 1796228308073,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1659,
+      "plays": 1660,
       "sources": {
         "netease": 1204,
         "tencent": 7,
         "local": 8,
-        "kugou": 323,
+        "kugou": 324,
         "kuwo": 8,
         "migu": 5
       },
@@ -11701,8 +11701,8 @@
       "searches": 40,
       "imports": 1,
       "quality": 45,
-      "lyrics": 190,
-      "nights": 27,
+      "lyrics": 191,
+      "nights": 28,
       "mornings": 11
     },
     "bm:ach": {
@@ -11722,6 +11722,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:8B5836E7474F767EA74D8FAC45413344",
+        "at": 1796228298071,
+        "track": {
+          "id": "8B5836E7474F767EA74D8FAC45413344",
+          "source": "kugou",
+          "name": "若月亮没来 (若是月亮还没来)",
+          "artist": "王宇宙Leto / 乔浚丞",
+          "album": "若月亮没来 (若是月亮还没来)",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250318/20250318151102541796.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=8B5836E7474F767EA74D8FAC45413344&album_id=82566945",
+          "lrc": "",
+          "duration": 174
+        }
+      },
       {
         "key": "kugou:4255D3F001B95B07F2D5BE330D14A780",
         "at": 1796228153761,
@@ -12155,21 +12170,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=9859AD4620F09D35D1F1C1A2E4DD1CBD&album_id=201471147",
           "lrc": "",
           "duration": 270
-        }
-      },
-      {
-        "key": "kugou:DA493C4BF2FA75F9A51820A8E378B861",
-        "at": 1796204168270,
-        "track": {
-          "id": "DA493C4BF2FA75F9A51820A8E378B861",
-          "source": "kugou",
-          "name": "Left Alone - Slowed",
-          "artist": "MIKS",
-          "album": "Left Alone",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260827/20260827231204911801.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=DA493C4BF2FA75F9A51820A8E378B861&album_id=205321199",
-          "lrc": "",
-          "duration": 171
         }
       }
     ],
