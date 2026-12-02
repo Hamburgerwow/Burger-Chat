@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796216576808,
+  "updatedAt": 1796216844051,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1633,
+      "plays": 1634,
       "sources": {
         "netease": 1201,
         "tencent": 7,
         "local": 8,
-        "kugou": 301,
+        "kugou": 302,
         "kuwo": 8,
         "migu": 5
       },
@@ -11721,6 +11721,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
+        "at": 1796216839778,
+        "track": {
+          "id": "1CA8E8934C5404BC8639F488B365947F",
+          "source": "kugou",
+          "name": "空白",
+          "artist": "Pank / 罗凯元（SUPER KY）",
+          "album": "空白",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251219/20251219110351733733.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=1CA8E8934C5404BC8639F488B365947F&album_id=157401094",
+          "lrc": "",
+          "duration": 171
+        }
+      },
       {
         "key": "kugou:63D626669932E4C02C9C858EAFA6F660",
         "at": 1796216571948,
@@ -12146,21 +12161,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=2531F283ECC7B39E22689C864E22C8DE&album_id=42139052",
           "lrc": "",
           "duration": 210
-        }
-      },
-      {
-        "key": "netease:3457793104",
-        "at": 1796119496205,
-        "track": {
-          "id": "3457793104",
-          "source": "netease",
-          "name": "小男孩",
-          "artist": "木马Muma / 范晓萱",
-          "album": "小男孩",
-          "cover": "https://p1.music.126.net/t6PqjmViJUHzCdxqv_zqmw==/109951174229636981.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3457793104",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3457793104",
-          "duration": 267.75
         }
       }
     ],
