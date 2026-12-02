@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796234257146,
+  "updatedAt": 1796234365359,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1672,
+      "plays": 1673,
       "sources": {
         "netease": 1204,
         "tencent": 7,
         "local": 8,
-        "kugou": 336,
+        "kugou": 337,
         "kuwo": 8,
         "migu": 5
       },
@@ -11701,8 +11701,8 @@
       "searches": 40,
       "imports": 1,
       "quality": 48,
-      "lyrics": 197,
-      "nights": 40,
+      "lyrics": 199,
+      "nights": 41,
       "mornings": 11
     },
     "bm:ach": {
@@ -11722,6 +11722,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:5CF7BD1BB2CC5A194C546FD29E7D26E9",
+        "at": 1796234355335,
+        "track": {
+          "id": "5CF7BD1BB2CC5A194C546FD29E7D26E9",
+          "source": "kugou",
+          "name": "Ahh Mantap Tarik Sis De Yang Gatal Bukan Pho (Remix)",
+          "artist": "DJ Desa",
+          "album": "Lagu Terbaru",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210204/20210204083303112050.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=5CF7BD1BB2CC5A194C546FD29E7D26E9&album_id=41637724",
+          "lrc": "",
+          "duration": 344
+        }
+      },
       {
         "key": "kugou:39BCC68C69CF3206E7D3B1C2BA739921",
         "at": 1796234249622,
@@ -12155,21 +12170,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=7A66AF1C054857487735347AEC053546&album_id=1782696",
           "lrc": "",
           "duration": 260
-        }
-      },
-      {
-        "key": "kugou:458C43CD2D300FF3254CB6DE73320680",
-        "at": 1796215338875,
-        "track": {
-          "id": "458C43CD2D300FF3254CB6DE73320680",
-          "source": "kugou",
-          "name": "Lonely Lonely",
-          "artist": "TrueShimo",
-          "album": "Lonely Lonely",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250427/20250427151810198815.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=458C43CD2D300FF3254CB6DE73320680&album_id=144969052",
-          "lrc": "",
-          "duration": 70
         }
       }
     ],
