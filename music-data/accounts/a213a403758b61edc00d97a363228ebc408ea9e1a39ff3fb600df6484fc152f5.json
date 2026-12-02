@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796202867380,
+  "updatedAt": 1796203049176,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,9 +11678,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 1602,
+      "plays": 1603,
       "sources": {
-        "netease": 1199,
+        "netease": 1200,
         "tencent": 7,
         "local": 8,
         "kugou": 276,
@@ -11697,10 +11697,10 @@
         "2026-12-01",
         "2026-12-02"
       ],
-      "searches": 36,
+      "searches": 37,
       "imports": 1,
       "quality": 43,
-      "lyrics": 154,
+      "lyrics": 155,
       "nights": 26,
       "mornings": 11
     },
@@ -11721,6 +11721,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "netease:470573539",
+        "at": 1796203037364,
+        "track": {
+          "id": "470573539",
+          "source": "netease",
+          "name": "My Type",
+          "artist": "The Chainsmokers / Emily Warren",
+          "album": "Memories...Do Not Open",
+          "cover": "https://p2.music.126.net/SuCNw1Twu5gs_UT66_eQdA==/109951165981300158.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=470573539",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=470573539",
+          "duration": 217
+        }
+      },
       {
         "key": "kugou:CF95651910A8FAE0FED9C5E9E35CE4EF",
         "at": 1796202857706,
@@ -12148,20 +12163,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=A114DA60FB1D420B098665E4D419B403&album_id=31340103",
           "lrc": "",
           "duration": 195
-        }
-      },
-      {
-        "key": "kuwo:57297481",
-        "at": 1796042017866,
-        "track": {
-          "id": "57297481",
-          "source": "kuwo",
-          "name": "水中月",
-          "artist": "周羽凡",
-          "album": "一切都是最好的安排",
-          "cover": "",
-          "url": "",
-          "duration": 208
         }
       }
     ],
