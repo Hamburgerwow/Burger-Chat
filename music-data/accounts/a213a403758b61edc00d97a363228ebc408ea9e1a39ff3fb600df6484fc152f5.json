@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796234898503,
+  "updatedAt": 1796235089945,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1676,
+      "plays": 1677,
       "sources": {
         "netease": 1204,
         "tencent": 7,
         "local": 8,
-        "kugou": 340,
+        "kugou": 341,
         "kuwo": 8,
         "migu": 5
       },
@@ -11701,8 +11701,8 @@
       "searches": 40,
       "imports": 1,
       "quality": 48,
-      "lyrics": 201,
-      "nights": 44,
+      "lyrics": 202,
+      "nights": 45,
       "mornings": 11
     },
     "bm:ach": {
@@ -11722,6 +11722,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:A395EBACE0B5C77FEFA034868C68EFD7",
+        "at": 1796235085289,
+        "track": {
+          "id": "A395EBACE0B5C77FEFA034868C68EFD7",
+          "source": "kugou",
+          "name": "fake ring…",
+          "artist": "429",
+          "album": "fake ring…",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241231/20241231213334638669.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=A395EBACE0B5C77FEFA034868C68EFD7&album_id=54360166",
+          "lrc": "",
+          "duration": 143
+        }
+      },
       {
         "key": "kugou:4B9D62D493AD3B2DA527FE7C13480FAE",
         "at": 1796234896677,
@@ -12155,21 +12170,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=4916742D8FA02D649E4E1CA843548EE1&album_id=187370164",
           "lrc": "",
           "duration": 213
-        }
-      },
-      {
-        "key": "kugou:50CCC854085DF076C0C3573AAF5DE2A8",
-        "at": 1796215475063,
-        "track": {
-          "id": "50CCC854085DF076C0C3573AAF5DE2A8",
-          "source": "kugou",
-          "name": "Alive (Cash Cash & Kalkutta Remix)",
-          "artist": "Krewella",
-          "album": "Play Harder Remix",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101080922869425.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=50CCC854085DF076C0C3573AAF5DE2A8&album_id=580913",
-          "lrc": "",
-          "duration": 332
         }
       }
     ],
