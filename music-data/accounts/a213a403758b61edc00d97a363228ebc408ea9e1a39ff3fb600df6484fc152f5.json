@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796226657207,
+  "updatedAt": 1796227190616,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1656,
+      "plays": 1658,
       "sources": {
-        "netease": 1203,
+        "netease": 1204,
         "tencent": 7,
         "local": 8,
-        "kugou": 320,
+        "kugou": 322,
         "kuwo": 8,
         "migu": 5
       },
@@ -11697,10 +11697,10 @@
         "2026-12-01",
         "2026-12-02"
       ],
-      "searches": 39,
+      "searches": 40,
       "imports": 1,
       "quality": 45,
-      "lyrics": 185,
+      "lyrics": 188,
       "nights": 26,
       "mornings": 11
     },
@@ -11721,6 +11721,36 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "netease:116869",
+        "at": 1796227178270,
+        "track": {
+          "id": "116869",
+          "source": "netease",
+          "name": "敢爱敢做",
+          "artist": "林子祥",
+          "album": "花街70号",
+          "cover": "https://p2.music.126.net/6hWtQD6etnGZrmae7fw8tg==/41781441856457.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=116869",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=116869",
+          "duration": 297
+        }
+      },
+      {
+        "key": "kugou:325DB5E98D0B98FFC465F8F573C332F4",
+        "at": 1796227108021,
+        "track": {
+          "id": "325DB5E98D0B98FFC465F8F573C332F4",
+          "source": "kugou",
+          "name": "敢爱敢做",
+          "artist": "林子祥",
+          "album": "十三子祥",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260406/20260406181911735360.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=325DB5E98D0B98FFC465F8F573C332F4&album_id=563210",
+          "lrc": "",
+          "duration": 299
+        }
+      },
       {
         "key": "kugou:C29F4BFF11AA7D0D24837FC6C81D22D0",
         "at": 1796226652477,
@@ -11824,21 +11854,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=9DA445E35FBDA7D813B40A211DB05E4B&album_id=51352350",
           "lrc": "",
           "duration": 199
-        }
-      },
-      {
-        "key": "kugou:325DB5E98D0B98FFC465F8F573C332F4",
-        "at": 1796221865854,
-        "track": {
-          "id": "325DB5E98D0B98FFC465F8F573C332F4",
-          "source": "kugou",
-          "name": "敢爱敢做",
-          "artist": "林子祥",
-          "album": "十三子祥",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260406/20260406181911735360.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=325DB5E98D0B98FFC465F8F573C332F4&album_id=563210",
-          "lrc": "",
-          "duration": 299
         }
       },
       {
@@ -12154,21 +12169,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=A60535E6BE5854757316FEB9AE13808A&album_id=95717116",
           "lrc": "",
           "duration": 143
-        }
-      },
-      {
-        "key": "netease:470573539",
-        "at": 1796204091575,
-        "track": {
-          "id": "470573539",
-          "source": "netease",
-          "name": "My Type",
-          "artist": "The Chainsmokers / Emily Warren",
-          "album": "Memories...Do Not Open",
-          "cover": "https://p2.music.126.net/SuCNw1Twu5gs_UT66_eQdA==/109951165981300158.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=470573539",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=470573539",
-          "duration": 217.478095
         }
       }
     ],
