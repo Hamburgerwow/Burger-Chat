@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796222268964,
+  "updatedAt": 1796225033057,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1650,
+      "plays": 1652,
       "sources": {
         "netease": 1203,
         "tencent": 7,
         "local": 8,
-        "kugou": 315,
+        "kugou": 316,
         "kuwo": 8,
         "migu": 5
       },
@@ -11700,7 +11700,7 @@
       "searches": 39,
       "imports": 1,
       "quality": 45,
-      "lyrics": 181,
+      "lyrics": 182,
       "nights": 26,
       "mornings": 11
     },
@@ -11722,8 +11722,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
+        "at": 1796225027900,
+        "track": {
+          "id": "172003E0B335817E59EA3A56072EC7AF",
+          "source": "kugou",
+          "name": "Living Death",
+          "artist": "Pun",
+          "album": "Living Death",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425084803883033.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=172003E0B335817E59EA3A56072EC7AF&album_id=144589055",
+          "lrc": "",
+          "duration": 259
+        }
+      },
+      {
         "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
-        "at": 1796222266386,
+        "at": 1796225003797,
         "track": {
           "id": "19E768B898576294A0BC4001C6B4C38B",
           "source": "kugou",
@@ -12152,19 +12167,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=CF95651910A8FAE0FED9C5E9E35CE4EF&album_id=1986222",
           "lrc": "",
           "duration": 217
-        }
-      },
-      {
-        "key": "kugou:D237CEAE1ACCC9A095CE99866CB3B31D",
-        "at": 1796202666753,
-        "track": {
-          "id": "D237CEAE1ACCC9A095CE99866CB3B31D",
-          "source": "kugou",
-          "name": "梦时",
-          "artist": "贾格JuggShots",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241230/20241230145543810125.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=D237CEAE1ACCC9A095CE99866CB3B31D&album_id=132728988",
-          "duration": 152
         }
       }
     ],
