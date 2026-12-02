@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796225249821,
+  "updatedAt": 1796226657207,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1653,
+      "plays": 1656,
       "sources": {
         "netease": 1203,
         "tencent": 7,
         "local": 8,
-        "kugou": 318,
+        "kugou": 320,
         "kuwo": 8,
         "migu": 5
       },
@@ -11700,7 +11700,7 @@
       "searches": 39,
       "imports": 1,
       "quality": 45,
-      "lyrics": 184,
+      "lyrics": 185,
       "nights": 26,
       "mornings": 11
     },
@@ -11722,8 +11722,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:C29F4BFF11AA7D0D24837FC6C81D22D0",
+        "at": 1796226652477,
+        "track": {
+          "id": "C29F4BFF11AA7D0D24837FC6C81D22D0",
+          "source": "kugou",
+          "name": "半斤八两",
+          "artist": "许冠杰",
+          "album": "环球最爱巨星系列7",
+          "cover": "https://imge.kugou.com/stdmusic/400/20160907/20160907192520435931.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=C29F4BFF11AA7D0D24837FC6C81D22D0&album_id=8168117",
+          "lrc": "",
+          "duration": 140
+        }
+      },
+      {
         "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
-        "at": 1796225241758,
+        "at": 1796226379126,
         "track": {
           "id": "2886DB04C5D3684F108F04F22A5C0D16",
           "source": "kugou",
@@ -12154,21 +12169,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=470573539",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=470573539",
           "duration": 217.478095
-        }
-      },
-      {
-        "key": "kugou:CF95651910A8FAE0FED9C5E9E35CE4EF",
-        "at": 1796202857706,
-        "track": {
-          "id": "CF95651910A8FAE0FED9C5E9E35CE4EF",
-          "source": "kugou",
-          "name": "My Type",
-          "artist": "The Chainsmokers / Emily Warren",
-          "album": "Memories...Do Not Open",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217144340536629.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=CF95651910A8FAE0FED9C5E9E35CE4EF&album_id=1986222",
-          "lrc": "",
-          "duration": 217
         }
       }
     ],
