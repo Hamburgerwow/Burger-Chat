@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796234365359,
+  "updatedAt": 1796234526878,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1673,
+      "plays": 1675,
       "sources": {
         "netease": 1204,
         "tencent": 7,
         "local": 8,
-        "kugou": 337,
+        "kugou": 339,
         "kuwo": 8,
         "migu": 5
       },
@@ -11702,7 +11702,7 @@
       "imports": 1,
       "quality": 48,
       "lyrics": 199,
-      "nights": 41,
+      "nights": 43,
       "mornings": 11
     },
     "bm:ach": {
@@ -11722,6 +11722,36 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:DABE62F0E5F4A30899764A10B84E047A",
+        "at": 1796234523168,
+        "track": {
+          "id": "DABE62F0E5F4A30899764A10B84E047A",
+          "source": "kugou",
+          "name": "Luv It Baby",
+          "artist": "HatenaPlaylist / Nqsi",
+          "album": "Luv It Baby",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101051118990961.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=DABE62F0E5F4A30899764A10B84E047A&album_id=94403675",
+          "lrc": "",
+          "duration": 166
+        }
+      },
+      {
+        "key": "kugou:526D8047D34A27586715D70B75FD314B",
+        "at": 1796234502867,
+        "track": {
+          "id": "526D8047D34A27586715D70B75FD314B",
+          "source": "kugou",
+          "name": "아무래도 난 - Sped Up Version (不管怎样我)",
+          "artist": "sped up 8282 / Joosiq",
+          "album": "아무래도 난 - Sped Up Version",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230515/20230515155304357467.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=526D8047D34A27586715D70B75FD314B&album_id=73268172",
+          "lrc": "",
+          "duration": 180
+        }
+      },
       {
         "key": "kugou:5CF7BD1BB2CC5A194C546FD29E7D26E9",
         "at": 1796234355335,
@@ -12023,21 +12053,6 @@
         }
       },
       {
-        "key": "kugou:526D8047D34A27586715D70B75FD314B",
-        "at": 1796219040306,
-        "track": {
-          "id": "526D8047D34A27586715D70B75FD314B",
-          "source": "kugou",
-          "name": "아무래도 난 - Sped Up Version (不管怎样我)",
-          "artist": "sped up 8282 / Joosiq",
-          "album": "아무래도 난 - Sped Up Version",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230515/20230515155304357467.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=526D8047D34A27586715D70B75FD314B&album_id=73268172",
-          "lrc": "",
-          "duration": 180
-        }
-      },
-      {
         "key": "kugou:763D0F11AB7704DE2F4BEFE22906478A",
         "at": 1796219039517,
         "track": {
@@ -12155,21 +12170,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=462186D3704FD977D7124A5B54A4D06C&album_id=580911",
           "lrc": "",
           "duration": 291
-        }
-      },
-      {
-        "key": "kugou:7A66AF1C054857487735347AEC053546",
-        "at": 1796215441456,
-        "track": {
-          "id": "7A66AF1C054857487735347AEC053546",
-          "source": "kugou",
-          "name": "Die For You",
-          "artist": "The Weeknd",
-          "album": "Starboy (Clean)",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261008/20261008030641102465.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=7A66AF1C054857487735347AEC053546&album_id=1782696",
-          "lrc": "",
-          "duration": 260
         }
       }
     ],
