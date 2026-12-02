@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796215485395,
+  "updatedAt": 1796216576808,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1631,
+      "plays": 1633,
       "sources": {
         "netease": 1201,
         "tencent": 7,
         "local": 8,
-        "kugou": 300,
+        "kugou": 301,
         "kuwo": 8,
         "migu": 5
       },
@@ -11721,6 +11721,36 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:63D626669932E4C02C9C858EAFA6F660",
+        "at": 1796216571948,
+        "track": {
+          "id": "63D626669932E4C02C9C858EAFA6F660",
+          "source": "kugou",
+          "name": "您点的 Claude 已转接",
+          "artist": "南瓜造梦局",
+          "album": "您好，已封号",
+          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=63D626669932E4C02C9C858EAFA6F660&album_id=214204169",
+          "lrc": "",
+          "duration": 227
+        }
+      },
+      {
+        "key": "kugou:4916742D8FA02D649E4E1CA843548EE1",
+        "at": 1796216565719,
+        "track": {
+          "id": "4916742D8FA02D649E4E1CA843548EE1",
+          "source": "kugou",
+          "name": "ผิดมากไหม (What’s Wrong?)",
+          "artist": "NANON",
+          "album": "ผิดมากไหม (What’s Wrong?) - Single",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260424/20260424011010226139.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=4916742D8FA02D649E4E1CA843548EE1&album_id=187370164",
+          "lrc": "",
+          "duration": 213
+        }
+      },
       {
         "key": "kugou:50CCC854085DF076C0C3573AAF5DE2A8",
         "at": 1796215475063,
@@ -12131,36 +12161,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3457793104",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3457793104",
           "duration": 267.75
-        }
-      },
-      {
-        "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
-        "at": 1796117201633,
-        "track": {
-          "id": "19E768B898576294A0BC4001C6B4C38B",
-          "source": "kugou",
-          "name": "Demons",
-          "artist": "Felix Snow / ROZES",
-          "album": "Demons",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=19E768B898576294A0BC4001C6B4C38B&album_id=8573950",
-          "lrc": "",
-          "duration": 199
-        }
-      },
-      {
-        "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
-        "at": 1796117100754,
-        "track": {
-          "id": "B4E07B87001AB6130040B8A1440B19FE",
-          "source": "kugou",
-          "name": "Lần Hẹn Hò Đầu Tiên (越南甜妹舞)",
-          "artist": "Erceso",
-          "album": "Lần Hẹn Hò Đầu Tiên(越南甜妹舞)",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101193012843584.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=B4E07B87001AB6130040B8A1440B19FE&album_id=90054464",
-          "lrc": "",
-          "duration": 208
         }
       }
     ],
