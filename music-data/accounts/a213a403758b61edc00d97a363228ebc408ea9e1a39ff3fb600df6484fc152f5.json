@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796202695095,
+  "updatedAt": 1796202705390,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11530,7 +11530,8 @@
         "enabled": true,
         "importedAt": 1796202682710,
         "type": "online",
-        "storeId": "found-j53qbz"
+        "storeId": "found-j53qbz",
+        "updatedAt": 1796202694624
       },
       {
         "name": "全豆要[聚合音源]",
@@ -11557,7 +11558,8 @@
         "enabled": true,
         "importedAt": 1796202682336,
         "type": "online",
-        "storeId": "found-rrxwdv"
+        "storeId": "found-rrxwdv",
+        "updatedAt": 1796202695218
       },
       {
         "name": "星海音乐源",
@@ -11584,7 +11586,8 @@
         "enabled": true,
         "importedAt": 1796202681968,
         "type": "online",
-        "storeId": "found-tpwxwd"
+        "storeId": "found-tpwxwd",
+        "updatedAt": 1796202695681
       },
       {
         "name": "星澜聚合音源 (StellarWave)",
@@ -11671,7 +11674,7 @@
         "platforms": [],
         "enabled": true,
         "importedAt": 1795638326966,
-        "updatedAt": 1796200826926
+        "updatedAt": 1796202698301
       }
     ],
     "bm:stats": {
@@ -12164,7 +12167,7 @@
         }
       }
     ],
-    "bm:quality": "lossless",
+    "bm:quality": "standard",
     "bm:lyric-trans": 1,
     "bm:volume": 1,
     "bm:account-meta": {
