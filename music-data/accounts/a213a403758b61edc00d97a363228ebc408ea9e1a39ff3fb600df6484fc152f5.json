@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796215467425,
+  "updatedAt": 1796215485395,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1630,
+      "plays": 1631,
       "sources": {
         "netease": 1201,
         "tencent": 7,
         "local": 8,
-        "kugou": 299,
+        "kugou": 300,
         "kuwo": 8,
         "migu": 5
       },
@@ -11700,7 +11700,7 @@
       "searches": 37,
       "imports": 1,
       "quality": 45,
-      "lyrics": 172,
+      "lyrics": 173,
       "nights": 26,
       "mornings": 11
     },
@@ -11721,6 +11721,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:50CCC854085DF076C0C3573AAF5DE2A8",
+        "at": 1796215475063,
+        "track": {
+          "id": "50CCC854085DF076C0C3573AAF5DE2A8",
+          "source": "kugou",
+          "name": "Alive (Cash Cash & Kalkutta Remix)",
+          "artist": "Krewella",
+          "album": "Play Harder Remix",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101080922869425.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=50CCC854085DF076C0C3573AAF5DE2A8&album_id=580913",
+          "lrc": "",
+          "duration": 332
+        }
+      },
       {
         "key": "kugou:462186D3704FD977D7124A5B54A4D06C",
         "at": 1796215457914,
@@ -12146,21 +12161,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=B4E07B87001AB6130040B8A1440B19FE&album_id=90054464",
           "lrc": "",
           "duration": 208
-        }
-      },
-      {
-        "key": "netease:2755710644",
-        "at": 1796114258604,
-        "track": {
-          "id": "2755710644",
-          "source": "netease",
-          "name": "左转灯 (1000 Times +1)",
-          "artist": "派伟俊 / mac ova seas",
-          "album": "左转灯 (1000 Times +1)",
-          "cover": "https://p2.music.126.net/ODlrxB8b_86bDZTuCXGK1w==/109951172153456358.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2755710644",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2755710644",
-          "duration": 197.384708
         }
       }
     ],
