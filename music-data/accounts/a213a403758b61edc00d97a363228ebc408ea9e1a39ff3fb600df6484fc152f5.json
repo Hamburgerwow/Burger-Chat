@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796221885180,
+  "updatedAt": 1796221903131,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1646,
+      "plays": 1647,
       "sources": {
         "netease": 1201,
         "tencent": 7,
         "local": 8,
-        "kugou": 314,
+        "kugou": 315,
         "kuwo": 8,
         "migu": 5
       },
@@ -11697,7 +11697,7 @@
         "2026-12-01",
         "2026-12-02"
       ],
-      "searches": 37,
+      "searches": 38,
       "imports": 1,
       "quality": 45,
       "lyrics": 178,
@@ -11721,6 +11721,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "netease:1968907338",
+        "at": 1796221899937,
+        "track": {
+          "id": "1968907338",
+          "source": "netease",
+          "name": "Gieo Quẻ",
+          "artist": "Hoàng Thùy Linh / Đen",
+          "album": "LINK",
+          "cover": "https://p2.music.126.net/t9SPgdZacnRwKPwTD1YONg==/109951167738633245.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1968907338",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1968907338",
+          "duration": 199
+        }
+      },
       {
         "key": "kugou:9DA445E35FBDA7D813B40A211DB05E4B",
         "at": 1796221883317,
@@ -12150,19 +12165,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=BA874B5EC02D8FB8EA5642A1DCA46BFC&album_id=10896511",
           "lrc": "",
           "duration": 224.929705
-        }
-      },
-      {
-        "key": "kugou:DC939521FA5F5736A33765D56B90E03C",
-        "at": 1796200822952,
-        "track": {
-          "id": "DC939521FA5F5736A33765D56B90E03C",
-          "source": "kugou",
-          "name": "冷夜",
-          "artist": "陈默之",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240131/20240131141218754280.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=DC939521FA5F5736A33765D56B90E03C&album_id=84595635",
-          "duration": 247.272979
         }
       }
     ],
