@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796219084258,
+  "updatedAt": 1796221885180,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1644,
+      "plays": 1646,
       "sources": {
         "netease": 1201,
         "tencent": 7,
         "local": 8,
-        "kugou": 313,
+        "kugou": 314,
         "kuwo": 8,
         "migu": 5
       },
@@ -11721,6 +11721,36 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:9DA445E35FBDA7D813B40A211DB05E4B",
+        "at": 1796221883317,
+        "track": {
+          "id": "9DA445E35FBDA7D813B40A211DB05E4B",
+          "source": "kugou",
+          "name": "Gieo Quẻ (卜卦)",
+          "artist": "Hoàng Thùy Linh / Đen",
+          "album": "Gieo Quẻ",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101174347227651.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=9DA445E35FBDA7D813B40A211DB05E4B&album_id=51352350",
+          "lrc": "",
+          "duration": 199
+        }
+      },
+      {
+        "key": "kugou:325DB5E98D0B98FFC465F8F573C332F4",
+        "at": 1796221865854,
+        "track": {
+          "id": "325DB5E98D0B98FFC465F8F573C332F4",
+          "source": "kugou",
+          "name": "敢爱敢做",
+          "artist": "林子祥",
+          "album": "十三子祥",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260406/20260406181911735360.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=325DB5E98D0B98FFC465F8F573C332F4&album_id=563210",
+          "lrc": "",
+          "duration": 299
+        }
+      },
       {
         "key": "kugou:AD8EB669DE709BFBBF640EE282860A6F",
         "at": 1796219073985,
@@ -11977,21 +12007,6 @@
         }
       },
       {
-        "key": "kugou:325DB5E98D0B98FFC465F8F573C332F4",
-        "at": 1796214874213,
-        "track": {
-          "id": "325DB5E98D0B98FFC465F8F573C332F4",
-          "source": "kugou",
-          "name": "敢爱敢做",
-          "artist": "林子祥",
-          "album": "十三子祥",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260406/20260406181911735360.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=325DB5E98D0B98FFC465F8F573C332F4&album_id=563210",
-          "lrc": "",
-          "duration": 299
-        }
-      },
-      {
         "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
         "at": 1796214502028,
         "track": {
@@ -12148,19 +12163,6 @@
           "cover": "https://imge.kugou.com/stdmusic/400/20240131/20240131141218754280.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=DC939521FA5F5736A33765D56B90E03C&album_id=84595635",
           "duration": 247.272979
-        }
-      },
-      {
-        "key": "kugou:D76244FB87D887575AA6858652125B52",
-        "at": 1796129144830,
-        "track": {
-          "id": "D76244FB87D887575AA6858652125B52",
-          "source": "kugou",
-          "name": "ドゥーマー (Doomer)",
-          "artist": "東京真中",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260328/20260328231710574075.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=D76244FB87D887575AA6858652125B52&album_id=158683082",
-          "duration": 149
         }
       }
     ],
