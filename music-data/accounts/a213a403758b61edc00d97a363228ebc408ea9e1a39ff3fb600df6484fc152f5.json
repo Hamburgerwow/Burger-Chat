@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796251323058,
+  "updatedAt": 1796266895692,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,13 +11678,13 @@
       }
     ],
     "bm:stats": {
-      "plays": 1691,
+      "plays": 1693,
       "sources": {
         "netease": 1204,
         "tencent": 7,
         "local": 8,
-        "kugou": 353,
-        "kuwo": 10,
+        "kugou": 354,
+        "kuwo": 11,
         "migu": 5
       },
       "days": [
@@ -11701,7 +11701,7 @@
       "searches": 40,
       "imports": 1,
       "quality": 48,
-      "lyrics": 207,
+      "lyrics": 209,
       "nights": 54,
       "mornings": 16
     },
@@ -11723,8 +11723,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:A395EBACE0B5C77FEFA034868C68EFD7",
+        "at": 1796266889152,
+        "track": {
+          "id": "A395EBACE0B5C77FEFA034868C68EFD7",
+          "source": "kugou",
+          "name": "fake ring…",
+          "artist": "429",
+          "album": "fake ring…",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241231/20241231213334638669.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=A395EBACE0B5C77FEFA034868C68EFD7&album_id=54360166",
+          "lrc": "",
+          "duration": 143
+        }
+      },
+      {
         "key": "kuwo:27588231",
-        "at": 1796249188809,
+        "at": 1796266810993,
         "track": {
           "id": "27588231",
           "source": "kuwo",
@@ -11734,7 +11749,7 @@
           "cover": "https://api.injahow.cn/meting/?server=netease&type=pic&id=109951169741121026",
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27588231",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27588231",
-          "duration": 0
+          "duration": 166.979666
         }
       },
       {
@@ -11765,21 +11780,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=8680BAD7010F8954ECED890C86B37790&album_id=83192750",
           "lrc": "",
           "duration": 242
-        }
-      },
-      {
-        "key": "kugou:A395EBACE0B5C77FEFA034868C68EFD7",
-        "at": 1796235085289,
-        "track": {
-          "id": "A395EBACE0B5C77FEFA034868C68EFD7",
-          "source": "kugou",
-          "name": "fake ring…",
-          "artist": "429",
-          "album": "fake ring…",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241231/20241231213334638669.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=A395EBACE0B5C77FEFA034868C68EFD7&album_id=54360166",
-          "lrc": "",
-          "duration": 143
         }
       },
       {
