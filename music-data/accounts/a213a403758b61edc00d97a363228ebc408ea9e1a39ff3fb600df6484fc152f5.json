@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796268678310,
+  "updatedAt": 1796268696356,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1704,
+      "plays": 1706,
       "sources": {
         "netease": 1204,
         "tencent": 7,
         "local": 8,
-        "kugou": 364,
+        "kugou": 366,
         "kuwo": 11,
         "migu": 5
       },
@@ -11723,8 +11723,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:D237CEAE1ACCC9A095CE99866CB3B31D",
+        "at": 1796268694653,
+        "track": {
+          "id": "D237CEAE1ACCC9A095CE99866CB3B31D",
+          "source": "kugou",
+          "name": "梦时",
+          "artist": "贾格JuggShots",
+          "album": "梦时",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241230/20241230145543810125.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=D237CEAE1ACCC9A095CE99866CB3B31D&album_id=132728988",
+          "lrc": "",
+          "duration": 152
+        }
+      },
+      {
         "key": "kugou:8D3D7F6B06001DF81E8F033F0DA7929A",
-        "at": 1796268673457,
+        "at": 1796268690465,
         "track": {
           "id": "8D3D7F6B06001DF81E8F033F0DA7929A",
           "source": "kugou",
@@ -12155,21 +12170,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=AD8EB669DE709BFBBF640EE282860A6F&album_id=180640284",
           "lrc": "",
           "duration": 250
-        }
-      },
-      {
-        "key": "kugou:9246B704976F82CA91E6C3C809A2C849",
-        "at": 1796219044514,
-        "track": {
-          "id": "9246B704976F82CA91E6C3C809A2C849",
-          "source": "kugou",
-          "name": "Priority",
-          "artist": "Emily Vaughn",
-          "album": "Priority",
-          "cover": "https://imge.kugou.com/stdmusic/400/20221103/20221103090625866534.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=9246B704976F82CA91E6C3C809A2C849&album_id=14062180",
-          "lrc": "",
-          "duration": 192
         }
       }
     ],
