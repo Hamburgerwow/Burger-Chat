@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796280642877,
+  "updatedAt": 1796281618106,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1720,
+      "plays": 1722,
       "sources": {
-        "netease": 1205,
+        "netease": 1206,
         "tencent": 7,
         "local": 8,
-        "kugou": 377,
+        "kugou": 379,
         "kuwo": 11,
         "migu": 5
       },
@@ -11698,10 +11698,10 @@
         "2026-12-02",
         "2026-12-03"
       ],
-      "searches": 41,
+      "searches": 42,
       "imports": 1,
       "quality": 48,
-      "lyrics": 224,
+      "lyrics": 228,
       "nights": 54,
       "mornings": 16
     },
@@ -11722,6 +11722,36 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "netease:1830190033",
+        "at": 1796281608213,
+        "track": {
+          "id": "1830190033",
+          "source": "netease",
+          "name": "Floating Star",
+          "artist": "Kirara Magic / Shion Lee",
+          "album": "Floating Star",
+          "cover": "https://p2.music.126.net/E0BDTR7BomvzrYu_4ixzuA==/109951165811598413.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1830190033",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1830190033",
+          "duration": 249
+        }
+      },
+      {
+        "key": "kugou:3537969D986FC8C9B94464942D98E80A",
+        "at": 1796281531179,
+        "track": {
+          "id": "3537969D986FC8C9B94464942D98E80A",
+          "source": "kugou",
+          "name": "Floating Star",
+          "artist": "Kirara Magic / Shion Lee",
+          "album": "Floating Star",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210317/20210317163706150023.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=3537969D986FC8C9B94464942D98E80A&album_id=42617035",
+          "lrc": "",
+          "duration": 249
+        }
+      },
       {
         "key": "kugou:38698C9A8BB6637CDDE413C6E210FA54",
         "at": 1796280640158,
@@ -11948,21 +11978,6 @@
         }
       },
       {
-        "key": "kugou:3537969D986FC8C9B94464942D98E80A",
-        "at": 1796268077833,
-        "track": {
-          "id": "3537969D986FC8C9B94464942D98E80A",
-          "source": "kugou",
-          "name": "Floating Star",
-          "artist": "Kirara Magic / Shion Lee",
-          "album": "Floating Star",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210317/20210317163706150023.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=3537969D986FC8C9B94464942D98E80A&album_id=42617035",
-          "lrc": "",
-          "duration": 249
-        }
-      },
-      {
         "key": "kugou:A395EBACE0B5C77FEFA034868C68EFD7",
         "at": 1796268070403,
         "track": {
@@ -12155,21 +12170,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=2A480F248FC8652270EC1D2B540AC8BB&album_id=156282037",
           "lrc": "",
           "duration": 172
-        }
-      },
-      {
-        "key": "kugou:4255D3F001B95B07F2D5BE330D14A780",
-        "at": 1796228348683,
-        "track": {
-          "id": "4255D3F001B95B07F2D5BE330D14A780",
-          "source": "kugou",
-          "name": "不浪漫罪名",
-          "artist": "王杰",
-          "album": "万岁2001",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250125/20250125121732714403.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=4255D3F001B95B07F2D5BE330D14A780&album_id=503247",
-          "lrc": "",
-          "duration": 288
         }
       }
     ],
