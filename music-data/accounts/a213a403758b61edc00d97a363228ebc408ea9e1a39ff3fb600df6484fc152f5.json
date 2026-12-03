@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796320620619,
+  "updatedAt": 1796329565845,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11724,6 +11724,21 @@
     ],
     "bm:history": [
       {
+        "key": "netease:442016694",
+        "at": 1796329555511,
+        "track": {
+          "id": "442016694",
+          "source": "netease",
+          "name": "天ノ弱 -うぃんぐPiano Ver.-",
+          "artist": "Akie秋绘",
+          "album": "天ノ弱 -うぃんぐPiano Ver.-",
+          "cover": "https://p2.music.126.net/z68-4CoPo6UQVSPPUKQjeQ==/109951167762964914.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=442016694",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=442016694",
+          "duration": 273.369614
+        }
+      },
+      {
         "key": "kugou:9B0E40C6CE14FB3E6962780E7650820A",
         "at": 1796297437675,
         "track": {
@@ -12154,21 +12169,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27588231",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27588231",
           "duration": 166.979666
-        }
-      },
-      {
-        "key": "kugou:CBA4EA61EC25BB57A20C2ED1086D2061",
-        "at": 1796249183584,
-        "track": {
-          "id": "CBA4EA61EC25BB57A20C2ED1086D2061",
-          "source": "kugou",
-          "name": "Let Me Be With You",
-          "artist": "ラウンド・テーブル",
-          "album": "ちょびっツ - Let Me Be With You",
-          "cover": "https://imge.kugou.com/stdmusic/400/20150718/20150718114103416375.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=CBA4EA61EC25BB57A20C2ED1086D2061&album_id=586323",
-          "lrc": "",
-          "duration": 271
         }
       }
     ],
