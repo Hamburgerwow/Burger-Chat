@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796268669625,
+  "updatedAt": 1796268678310,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1703,
+      "plays": 1704,
       "sources": {
         "netease": 1204,
         "tencent": 7,
         "local": 8,
-        "kugou": 363,
+        "kugou": 364,
         "kuwo": 11,
         "migu": 5
       },
@@ -11722,6 +11722,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:8D3D7F6B06001DF81E8F033F0DA7929A",
+        "at": 1796268673457,
+        "track": {
+          "id": "8D3D7F6B06001DF81E8F033F0DA7929A",
+          "source": "kugou",
+          "name": "慢性失眠 (官方版1.3x)",
+          "artist": "贾格JuggShots",
+          "album": "慢性失眠",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250307/20250307163531149309.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=8D3D7F6B06001DF81E8F033F0DA7929A&album_id=139984281",
+          "lrc": "",
+          "duration": 142
+        }
+      },
       {
         "key": "kugou:910B8DE4E7DDA95CAA64EF6D9826C11F",
         "at": 1796268665432,
@@ -12155,21 +12170,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=9246B704976F82CA91E6C3C809A2C849&album_id=14062180",
           "lrc": "",
           "duration": 192
-        }
-      },
-      {
-        "key": "kugou:C5A69FD2AB4A4ED15F69E7993A7696A4",
-        "at": 1796219043523,
-        "track": {
-          "id": "C5A69FD2AB4A4ED15F69E7993A7696A4",
-          "source": "kugou",
-          "name": "ใจหายอ่ะ สงสัยอยู่ที่เธอ (心不见了 估计是在你那儿)(AirTag)",
-          "artist": "Praesun",
-          "album": "ใจหายอ่ะ สงสัยอยู่ที่เธอ (AirTag)",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101172149658367.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=C5A69FD2AB4A4ED15F69E7993A7696A4&album_id=54792779",
-          "lrc": "",
-          "duration": 198
         }
       }
     ],
