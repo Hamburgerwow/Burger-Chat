@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796269602648,
+  "updatedAt": 1796269612008,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1712,
+      "plays": 1713,
       "sources": {
         "netease": 1205,
         "tencent": 7,
         "local": 8,
-        "kugou": 371,
+        "kugou": 372,
         "kuwo": 11,
         "migu": 5
       },
@@ -11722,6 +11722,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:781C7B03DAC61FDDE29F335B92344D1E",
+        "at": 1796269601663,
+        "track": {
+          "id": "781C7B03DAC61FDDE29F335B92344D1E",
+          "source": "kugou",
+          "name": "One Day",
+          "artist": "Diamond Pistols / Emily Vaughn",
+          "album": "One Day",
+          "cover": "https://imge.kugou.com/stdmusic/400/20190507/20190507002302482656.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=781C7B03DAC61FDDE29F335B92344D1E&album_id=20090314",
+          "lrc": "",
+          "duration": 165
+        }
+      },
       {
         "key": "kugou:88F049DE14CA450D1D1647B0DA12AD86",
         "at": 1796269596897,
@@ -12155,21 +12170,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=172003E0B335817E59EA3A56072EC7AF&album_id=144589055",
           "lrc": "",
           "duration": 259
-        }
-      },
-      {
-        "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
-        "at": 1796225003797,
-        "track": {
-          "id": "19E768B898576294A0BC4001C6B4C38B",
-          "source": "kugou",
-          "name": "Demons",
-          "artist": "Felix Snow / ROZES",
-          "album": "Demons",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=19E768B898576294A0BC4001C6B4C38B&album_id=8573950",
-          "lrc": "",
-          "duration": 199
         }
       }
     ],
