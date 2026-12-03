@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796268894815,
+  "updatedAt": 1796269176965,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1708,
+      "plays": 1710,
       "sources": {
-        "netease": 1204,
+        "netease": 1205,
         "tencent": 7,
         "local": 8,
-        "kugou": 368,
+        "kugou": 370,
         "kuwo": 11,
         "migu": 5
       },
@@ -11698,10 +11698,10 @@
         "2026-12-02",
         "2026-12-03"
       ],
-      "searches": 40,
+      "searches": 41,
       "imports": 1,
       "quality": 48,
-      "lyrics": 217,
+      "lyrics": 219,
       "nights": 54,
       "mornings": 16
     },
@@ -11722,6 +11722,36 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "netease:2156585082",
+        "at": 1796269170265,
+        "track": {
+          "id": "2156585082",
+          "source": "netease",
+          "name": "マニマニ",
+          "artist": "7co",
+          "album": "マニマニ",
+          "cover": "https://p2.music.126.net/xxazqLxGwq1KuGjWVcJYsg==/109951169594953906.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2156585082",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2156585082",
+          "duration": 221
+        }
+      },
+      {
+        "key": "kugou:910B8DE4E7DDA95CAA64EF6D9826C11F",
+        "at": 1796269145250,
+        "track": {
+          "id": "910B8DE4E7DDA95CAA64EF6D9826C11F",
+          "source": "kugou",
+          "name": "マニマニ (随心所欲)",
+          "artist": "7co",
+          "album": "マニマニ",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101050817891349.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=910B8DE4E7DDA95CAA64EF6D9826C11F&album_id=94896121",
+          "lrc": "",
+          "duration": 221
+        }
+      },
       {
         "key": "kugou:8CE80CF10A01F37354D63E49C1B60B60",
         "at": 1796268892307,
@@ -11780,21 +11810,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=8D3D7F6B06001DF81E8F033F0DA7929A&album_id=139984281",
           "lrc": "",
           "duration": 142
-        }
-      },
-      {
-        "key": "kugou:910B8DE4E7DDA95CAA64EF6D9826C11F",
-        "at": 1796268665432,
-        "track": {
-          "id": "910B8DE4E7DDA95CAA64EF6D9826C11F",
-          "source": "kugou",
-          "name": "マニマニ (随心所欲)",
-          "artist": "7co",
-          "album": "マニマニ",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101050817891349.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=910B8DE4E7DDA95CAA64EF6D9826C11F&album_id=94896121",
-          "lrc": "",
-          "duration": 221
         }
       },
       {
@@ -12155,21 +12170,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1903844461",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1903844461",
           "duration": 198.947395
-        }
-      },
-      {
-        "key": "netease:1968907338",
-        "at": 1796221899937,
-        "track": {
-          "id": "1968907338",
-          "source": "netease",
-          "name": "Gieo Quẻ",
-          "artist": "Hoàng Thùy Linh / Đen",
-          "album": "LINK",
-          "cover": "https://p2.music.126.net/t9SPgdZacnRwKPwTD1YONg==/109951167738633245.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1968907338",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1968907338",
-          "duration": 199
         }
       }
     ],
