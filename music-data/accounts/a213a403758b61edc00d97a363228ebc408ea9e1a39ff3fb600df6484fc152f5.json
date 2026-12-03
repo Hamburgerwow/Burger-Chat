@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796268858833,
+  "updatedAt": 1796268894815,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1707,
+      "plays": 1708,
       "sources": {
         "netease": 1204,
         "tencent": 7,
         "local": 8,
-        "kugou": 367,
+        "kugou": 368,
         "kuwo": 11,
         "migu": 5
       },
@@ -11722,6 +11722,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:8CE80CF10A01F37354D63E49C1B60B60",
+        "at": 1796268892307,
+        "track": {
+          "id": "8CE80CF10A01F37354D63E49C1B60B60",
+          "source": "kugou",
+          "name": "我记得",
+          "artist": "赵雷",
+          "album": "署前街少年",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240102/20240102130103910385.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=8CE80CF10A01F37354D63E49C1B60B60&album_id=60018447",
+          "lrc": "",
+          "duration": 330
+        }
+      },
       {
         "key": "kugou:8D4AC9EE20948CB6F23077BBC2D4DBA8",
         "at": 1796268851973,
@@ -12154,21 +12169,6 @@
           "cover": "https://p2.music.126.net/t9SPgdZacnRwKPwTD1YONg==/109951167738633245.jpg?param=240y240",
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1968907338",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1968907338",
-          "duration": 199
-        }
-      },
-      {
-        "key": "kugou:9DA445E35FBDA7D813B40A211DB05E4B",
-        "at": 1796221883317,
-        "track": {
-          "id": "9DA445E35FBDA7D813B40A211DB05E4B",
-          "source": "kugou",
-          "name": "Gieo Quẻ (卜卦)",
-          "artist": "Hoàng Thùy Linh / Đen",
-          "album": "Gieo Quẻ",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101174347227651.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=9DA445E35FBDA7D813B40A211DB05E4B&album_id=51352350",
-          "lrc": "",
           "duration": 199
         }
       }
