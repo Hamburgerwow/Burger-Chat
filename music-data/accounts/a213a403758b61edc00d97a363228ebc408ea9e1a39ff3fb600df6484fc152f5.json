@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796293788494,
+  "updatedAt": 1796293864156,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1728,
+      "plays": 1731,
       "sources": {
-        "netease": 1208,
+        "netease": 1209,
         "tencent": 7,
         "local": 8,
-        "kugou": 381,
+        "kugou": 384,
         "kuwo": 11,
         "migu": 5
       },
@@ -11698,10 +11698,10 @@
         "2026-12-02",
         "2026-12-03"
       ],
-      "searches": 42,
+      "searches": 44,
       "imports": 1,
       "quality": 49,
-      "lyrics": 230,
+      "lyrics": 231,
       "nights": 54,
       "mornings": 16
     },
@@ -11723,8 +11723,23 @@
     ],
     "bm:history": [
       {
+        "key": "netease:1973665667",
+        "at": 1796293852999,
+        "track": {
+          "id": "1973665667",
+          "source": "netease",
+          "name": "海屿你",
+          "artist": "马也_Crabbit",
+          "album": "海屿你",
+          "cover": "https://p2.music.126.net/RfguLkQJ8aMVkiIaxdy70Q==/109951170483263672.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1973665667",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1973665667",
+          "duration": 296
+        }
+      },
+      {
         "key": "kugou:AC28F0C68FB09ABCBCD170A857357AD8",
-        "at": 1796293785209,
+        "at": 1796293796089,
         "track": {
           "id": "AC28F0C68FB09ABCBCD170A857357AD8",
           "source": "kugou",
@@ -11739,7 +11754,7 @@
       },
       {
         "key": "kugou:AD8EB669DE709BFBBF640EE282860A6F",
-        "at": 1796293732946,
+        "at": 1796293794888,
         "track": {
           "id": "AD8EB669DE709BFBBF640EE282860A6F",
           "source": "kugou",
@@ -12155,21 +12170,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=4B9D62D493AD3B2DA527FE7C13480FAE&album_id=39168628",
           "lrc": "",
           "duration": 216
-        }
-      },
-      {
-        "key": "kugou:5CF7BD1BB2CC5A194C546FD29E7D26E9",
-        "at": 1796234355335,
-        "track": {
-          "id": "5CF7BD1BB2CC5A194C546FD29E7D26E9",
-          "source": "kugou",
-          "name": "Ahh Mantap Tarik Sis De Yang Gatal Bukan Pho (Remix)",
-          "artist": "DJ Desa",
-          "album": "Lagu Terbaru",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210204/20210204083303112050.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=5CF7BD1BB2CC5A194C546FD29E7D26E9&album_id=41637724",
-          "lrc": "",
-          "duration": 344
         }
       }
     ],
