@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796283616763,
+  "updatedAt": 1796285528939,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,9 +11678,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 1724,
+      "plays": 1725,
       "sources": {
-        "netease": 1207,
+        "netease": 1208,
         "tencent": 7,
         "local": 8,
         "kugou": 379,
@@ -11700,8 +11700,8 @@
       ],
       "searches": 42,
       "imports": 1,
-      "quality": 48,
-      "lyrics": 228,
+      "quality": 49,
+      "lyrics": 229,
       "nights": 54,
       "mornings": 16
     },
@@ -11722,6 +11722,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:AD8EB669DE709BFBBF640EE282860A6F",
+        "at": 1796285520470,
+        "track": {
+          "id": "AD8EB669DE709BFBBF640EE282860A6F",
+          "source": "kugou",
+          "name": "ภพเธอ (Fated)(From \"ภพเธอ Love Upon a Time\")",
+          "artist": "FirstOne",
+          "album": "ภพเธอ (Fated) (From \"ภพเธอ Love Upon a Time\")",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260324/20260324171421280547.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=AD8EB669DE709BFBBF640EE282860A6F&album_id=180640284",
+          "lrc": "",
+          "duration": 250
+        }
+      },
       {
         "key": "netease:1830190033",
         "at": 1796283611614,
@@ -12156,24 +12171,9 @@
           "lrc": "",
           "duration": 214
         }
-      },
-      {
-        "key": "kugou:2A480F248FC8652270EC1D2B540AC8BB",
-        "at": 1796234011395,
-        "track": {
-          "id": "2A480F248FC8652270EC1D2B540AC8BB",
-          "source": "kugou",
-          "name": "The King",
-          "artist": "Paperman",
-          "album": "The King",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250801/20250801153758421911.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=2A480F248FC8652270EC1D2B540AC8BB&album_id=156282037",
-          "lrc": "",
-          "duration": 172
-        }
       }
     ],
-    "bm:quality": "standard",
+    "bm:quality": "lossless",
     "bm:lyric-trans": 1,
     "bm:volume": 1,
     "bm:account-meta": {
