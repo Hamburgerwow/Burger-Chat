@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796311259752,
+  "updatedAt": 1796311290531,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1749,
+      "plays": 1750,
       "sources": {
         "netease": 1212,
         "tencent": 7,
         "local": 8,
-        "kugou": 395,
+        "kugou": 396,
         "kuwo": 11,
         "migu": 5
       },
@@ -11698,10 +11698,10 @@
         "2026-12-02",
         "2026-12-03"
       ],
-      "searches": 48,
+      "searches": 49,
       "imports": 1,
       "quality": 49,
-      "lyrics": 244,
+      "lyrics": 245,
       "nights": 54,
       "mornings": 16
     },
@@ -11722,6 +11722,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "netease:4885597",
+        "at": 1796311275599,
+        "track": {
+          "id": "4885597",
+          "source": "netease",
+          "name": "天ノ弱",
+          "artist": "164 / GUMI",
+          "album": "EXIT TUNES PRESENTS GUMitive from Megpoid",
+          "cover": "https://p2.music.126.net/WhiQJTwFTVYUtcu0DVRaMA==/109951163598697468.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=4885597",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=4885597",
+          "duration": 188
+        }
+      },
       {
         "key": "kugou:F35ADAE5A6CECB88A2088458459873F9",
         "at": 1796311251236,
@@ -12153,21 +12168,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=526D8047D34A27586715D70B75FD314B&album_id=73268172",
           "lrc": "",
           "duration": 180
-        }
-      },
-      {
-        "key": "kugou:DABE62F0E5F4A30899764A10B84E047A",
-        "at": 1796267095853,
-        "track": {
-          "id": "DABE62F0E5F4A30899764A10B84E047A",
-          "source": "kugou",
-          "name": "Luv It Baby",
-          "artist": "HatenaPlaylist / Nqsi",
-          "album": "Luv It Baby",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101051118990961.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=DABE62F0E5F4A30899764A10B84E047A&album_id=94403675",
-          "lrc": "",
-          "duration": 166
         }
       }
     ],
