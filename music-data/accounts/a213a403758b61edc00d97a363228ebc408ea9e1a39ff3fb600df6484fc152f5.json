@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796311131066,
+  "updatedAt": 1796311259752,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,9 +11678,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 1747,
+      "plays": 1749,
       "sources": {
-        "netease": 1211,
+        "netease": 1212,
         "tencent": 7,
         "local": 8,
         "kugou": 395,
@@ -11698,10 +11698,10 @@
         "2026-12-02",
         "2026-12-03"
       ],
-      "searches": 45,
+      "searches": 48,
       "imports": 1,
       "quality": 49,
-      "lyrics": 242,
+      "lyrics": 244,
       "nights": 54,
       "mornings": 16
     },
@@ -11723,8 +11723,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:F35ADAE5A6CECB88A2088458459873F9",
+        "at": 1796311251236,
+        "track": {
+          "id": "F35ADAE5A6CECB88A2088458459873F9",
+          "source": "kugou",
+          "name": "天ノ弱",
+          "artist": "Akie秋绘",
+          "album": "天ノ弱 -うぃんぐPiano Ver.-",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220114/20220114125002785472.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=F35ADAE5A6CECB88A2088458459873F9&album_id=53110464",
+          "lrc": "",
+          "duration": 273
+        }
+      },
+      {
         "key": "netease:442016694",
-        "at": 1796311089810,
+        "at": 1796311197439,
         "track": {
           "id": "442016694",
           "source": "netease",
@@ -11734,21 +11749,6 @@
           "cover": "https://p2.music.126.net/z68-4CoPo6UQVSPPUKQjeQ==/109951167762964914.jpg?param=240y240",
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=442016694",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=442016694",
-          "duration": 273
-        }
-      },
-      {
-        "key": "kugou:F35ADAE5A6CECB88A2088458459873F9",
-        "at": 1796311066607,
-        "track": {
-          "id": "F35ADAE5A6CECB88A2088458459873F9",
-          "source": "kugou",
-          "name": "天ノ弱 (天之弱)(うぃんぐPiano Ver.)",
-          "artist": "Akie秋绘",
-          "album": "天ノ弱 -うぃんぐPiano Ver.-",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220114/20220114125002785472.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=F35ADAE5A6CECB88A2088458459873F9&album_id=53110464",
-          "lrc": "",
           "duration": 273
         }
       },
