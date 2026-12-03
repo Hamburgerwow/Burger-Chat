@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796267706719,
+  "updatedAt": 1796267896385,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1697,
+      "plays": 1698,
       "sources": {
         "netease": 1204,
         "tencent": 7,
         "local": 8,
-        "kugou": 357,
+        "kugou": 358,
         "kuwo": 11,
         "migu": 5
       },
@@ -11701,7 +11701,7 @@
       "searches": 40,
       "imports": 1,
       "quality": 48,
-      "lyrics": 212,
+      "lyrics": 213,
       "nights": 54,
       "mornings": 16
     },
@@ -11722,6 +11722,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:23C1FFA9FF2A6F6F9481A43E9702B0C3",
+        "at": 1796267892524,
+        "track": {
+          "id": "23C1FFA9FF2A6F6F9481A43E9702B0C3",
+          "source": "kugou",
+          "name": "Sugar",
+          "artist": "Maroon 5",
+          "album": "V (Deluxe Version)",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250207/20250207161311213331.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=23C1FFA9FF2A6F6F9481A43E9702B0C3&album_id=957491",
+          "lrc": "",
+          "duration": 236
+        }
+      },
       {
         "key": "kugou:14F2DB8CACD537C7DB8BAC0706C68EC0",
         "at": 1796267702526,
@@ -12155,21 +12170,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=763D0F11AB7704DE2F4BEFE22906478A&album_id=193324025",
           "lrc": "",
           "duration": 184
-        }
-      },
-      {
-        "key": "kugou:FA7EA1545B8460DA6B796B7EA145B1C5",
-        "at": 1796218619413,
-        "track": {
-          "id": "FA7EA1545B8460DA6B796B7EA145B1C5",
-          "source": "kugou",
-          "name": "19",
-          "artist": "Lazy Weekends",
-          "album": "19",
-          "cover": "https://imge.kugou.com/stdmusic/400/20190619/20190619193804217725.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=FA7EA1545B8460DA6B796B7EA145B1C5&album_id=23077103",
-          "lrc": "",
-          "duration": 182
         }
       }
     ],
