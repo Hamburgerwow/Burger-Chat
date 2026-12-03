@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796297100845,
+  "updatedAt": 1796297439791,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1733,
+      "plays": 1735,
       "sources": {
         "netease": 1210,
         "tencent": 7,
         "local": 8,
-        "kugou": 384,
+        "kugou": 385,
         "kuwo": 11,
         "migu": 5
       },
@@ -11701,7 +11701,7 @@
       "searches": 44,
       "imports": 1,
       "quality": 49,
-      "lyrics": 232,
+      "lyrics": 234,
       "nights": 54,
       "mornings": 16
     },
@@ -11723,18 +11723,31 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:9B0E40C6CE14FB3E6962780E7650820A",
+        "at": 1796297437675,
+        "track": {
+          "id": "9B0E40C6CE14FB3E6962780E7650820A",
+          "source": "kugou",
+          "name": "单程票",
+          "artist": "派伟俊",
+          "album": "单程票",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260210/20260210100611273593.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=9B0E40C6CE14FB3E6962780E7650820A&album_id=176107264",
+          "lrc": "",
+          "duration": 221
+        }
+      },
+      {
         "key": "kugou:9859AD4620F09D35D1F1C1A2E4DD1CBD",
-        "at": 1796297092521,
+        "at": 1796297284657,
         "track": {
           "id": "9859AD4620F09D35D1F1C1A2E4DD1CBD",
           "source": "kugou",
           "name": "find my way",
           "artist": "fcj / Moon Jelly / shirovw",
-          "album": "find my way",
           "cover": "https://imge.kugou.com/stdmusic/400/20260717/20260717005922328975.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=9859AD4620F09D35D1F1C1A2E4DD1CBD&album_id=201471147",
-          "lrc": "",
-          "duration": 270
+          "duration": 270.344829
         }
       },
       {
@@ -12155,21 +12168,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=CBA4EA61EC25BB57A20C2ED1086D2061&album_id=586323",
           "lrc": "",
           "duration": 271
-        }
-      },
-      {
-        "key": "kugou:8680BAD7010F8954ECED890C86B37790",
-        "at": 1796235534694,
-        "track": {
-          "id": "8680BAD7010F8954ECED890C86B37790",
-          "source": "kugou",
-          "name": "一首积极向上的新年歌",
-          "artist": "闻人听書_ / 洛劫 / 橘猫烧鲷鱼 / 落屹二号机 / 景长凌 / 倪浩毅",
-          "album": "贰零贰肆·一首积极向上的新年歌",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230810/20230810192200369235.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=8680BAD7010F8954ECED890C86B37790&album_id=83192750",
-          "lrc": "",
-          "duration": 242
         }
       }
     ],
