@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796384015204,
+  "updatedAt": 1796385172016,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1774,
+      "plays": 1776,
       "sources": {
         "netease": 1212,
         "tencent": 7,
         "local": 8,
-        "kugou": 418,
+        "kugou": 420,
         "kuwo": 11,
         "migu": 5
       },
@@ -11702,7 +11702,7 @@
       "searches": 45,
       "imports": 1,
       "quality": 49,
-      "lyrics": 264,
+      "lyrics": 265,
       "nights": 54,
       "mornings": 16
     },
@@ -11724,17 +11724,30 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
+        "at": 1796385164297,
+        "track": {
+          "id": "172003E0B335817E59EA3A56072EC7AF",
+          "source": "kugou",
+          "name": "Living Death",
+          "artist": "Pun",
+          "album": "Living Death",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425084803883033.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=172003E0B335817E59EA3A56072EC7AF&album_id=144589055",
+          "lrc": "",
+          "duration": 259
+        }
+      },
+      {
         "key": "kugou:3B2442F938DEB7466523D12D94F322CD",
-        "at": 1796384005728,
+        "at": 1796385151346,
         "track": {
           "id": "3B2442F938DEB7466523D12D94F322CD",
           "source": "kugou",
           "name": "กอดอุ่น (温暖的拥抱)",
           "artist": "Butterbear",
-          "album": "กอดอุ่น(温暖的拥抱)",
           "cover": "https://imge.kugou.com/stdmusic/400/20250314/20250314181602265699.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=3B2442F938DEB7466523D12D94F322CD&album_id=140791357",
-          "lrc": "",
           "duration": 190
         }
       },
@@ -12150,21 +12163,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1973665667",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1973665667",
           "duration": 295.940062
-        }
-      },
-      {
-        "key": "kugou:AC28F0C68FB09ABCBCD170A857357AD8",
-        "at": 1796293796089,
-        "track": {
-          "id": "AC28F0C68FB09ABCBCD170A857357AD8",
-          "source": "kugou",
-          "name": "海屿你 (疯狂对你执着)",
-          "artist": "王村长",
-          "album": "海屿你（疯狂对你执着）",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260727/20260727170526388270.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=AC28F0C68FB09ABCBCD170A857357AD8&album_id=201074687",
-          "lrc": "",
-          "duration": 293
         }
       }
     ],
