@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796380087536,
+  "updatedAt": 1796380105987,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1758,
+      "plays": 1759,
       "sources": {
         "netease": 1210,
         "tencent": 7,
         "local": 8,
-        "kugou": 405,
+        "kugou": 407,
         "kuwo": 11,
         "migu": 5
       },
@@ -11702,7 +11702,7 @@
       "searches": 44,
       "imports": 1,
       "quality": 49,
-      "lyrics": 253,
+      "lyrics": 254,
       "nights": 54,
       "mornings": 16
     },
@@ -11723,6 +11723,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:36BDD7DCF0394A409EC2BD1476DEC8FB",
+        "at": 1796380086098,
+        "track": {
+          "id": "36BDD7DCF0394A409EC2BD1476DEC8FB",
+          "source": "kugou",
+          "name": "姊妹淘",
+          "artist": "邓丽欣",
+          "album": "十分。爱精选",
+          "cover": "https://imge.kugou.com/stdmusic/400/20190519/20190519005202494261.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=36BDD7DCF0394A409EC2BD1476DEC8FB&album_id=991014",
+          "lrc": "",
+          "duration": 229
+        }
+      },
       {
         "key": "kugou:982A473ACB01DB5BDB84AC451012FE94",
         "at": 1796380076221,
@@ -12149,21 +12164,6 @@
           "cover": "https://p2.music.126.net/xxazqLxGwq1KuGjWVcJYsg==/109951169594953906.jpg?param=240y240",
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2156585082",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2156585082",
-          "duration": 221
-        }
-      },
-      {
-        "key": "kugou:910B8DE4E7DDA95CAA64EF6D9826C11F",
-        "at": 1796269145250,
-        "track": {
-          "id": "910B8DE4E7DDA95CAA64EF6D9826C11F",
-          "source": "kugou",
-          "name": "マニマニ (随心所欲)",
-          "artist": "7co",
-          "album": "マニマニ",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101050817891349.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=910B8DE4E7DDA95CAA64EF6D9826C11F&album_id=94896121",
-          "lrc": "",
           "duration": 221
         }
       }
