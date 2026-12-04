@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796379546032,
+  "updatedAt": 1796379635287,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1754,
+      "plays": 1755,
       "sources": {
         "netease": 1210,
         "tencent": 7,
         "local": 8,
-        "kugou": 402,
+        "kugou": 403,
         "kuwo": 11,
         "migu": 5
       },
@@ -11702,7 +11702,7 @@
       "searches": 44,
       "imports": 1,
       "quality": 49,
-      "lyrics": 247,
+      "lyrics": 249,
       "nights": 54,
       "mornings": 16
     },
@@ -11723,6 +11723,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:59BD27D6D8F30512A4BB2B0B1328EF2D",
+        "at": 1796379624124,
+        "track": {
+          "id": "59BD27D6D8F30512A4BB2B0B1328EF2D",
+          "source": "kugou",
+          "name": "乡愁",
+          "artist": "陈亦洺 / 崔博源 / 祥嘞嘞",
+          "album": "乡愁",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260818/20260818195142587587.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=59BD27D6D8F30512A4BB2B0B1328EF2D&album_id=136313717",
+          "lrc": "",
+          "duration": 192
+        }
+      },
       {
         "key": "kugou:B2087052328115D91094C37AABFFA394",
         "at": 1796379536836,
@@ -12150,21 +12165,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=D237CEAE1ACCC9A095CE99866CB3B31D&album_id=132728988",
           "lrc": "",
           "duration": 152
-        }
-      },
-      {
-        "key": "kugou:8D3D7F6B06001DF81E8F033F0DA7929A",
-        "at": 1796268690465,
-        "track": {
-          "id": "8D3D7F6B06001DF81E8F033F0DA7929A",
-          "source": "kugou",
-          "name": "慢性失眠 (官方版1.3x)",
-          "artist": "贾格JuggShots",
-          "album": "慢性失眠",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250307/20250307163531149309.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=8D3D7F6B06001DF81E8F033F0DA7929A&album_id=139984281",
-          "lrc": "",
-          "duration": 142
         }
       }
     ],
