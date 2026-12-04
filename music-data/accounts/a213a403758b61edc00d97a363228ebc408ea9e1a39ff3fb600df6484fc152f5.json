@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796403013604,
+  "updatedAt": 1796403179193,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1788,
+      "plays": 1790,
       "sources": {
         "netease": 1212,
         "tencent": 7,
         "local": 8,
-        "kugou": 430,
+        "kugou": 432,
         "kuwo": 11,
         "migu": 5
       },
@@ -11704,7 +11704,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 273,
-      "nights": 55,
+      "nights": 57,
       "mornings": 16
     },
     "bm:ach": {
@@ -11725,17 +11725,30 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:DDE279AF8DB58030F87ED111E108D8A8",
+        "at": 1796403176038,
+        "track": {
+          "id": "DDE279AF8DB58030F87ED111E108D8A8",
+          "source": "kugou",
+          "name": "风月吻眉梢",
+          "artist": "礼越",
+          "album": "风月吻眉梢",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260921/20260921114332175517.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=DDE279AF8DB58030F87ED111E108D8A8&album_id=152382604",
+          "lrc": "",
+          "duration": 206
+        }
+      },
+      {
         "key": "kugou:C29F4BFF11AA7D0D24837FC6C81D22D0",
-        "at": 1796399900297,
+        "at": 1796403150954,
         "track": {
           "id": "C29F4BFF11AA7D0D24837FC6C81D22D0",
           "source": "kugou",
           "name": "半斤八两",
           "artist": "许冠杰",
-          "album": "环球最爱巨星系列7",
           "cover": "https://imge.kugou.com/stdmusic/400/20160907/20160907192520435931.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=C29F4BFF11AA7D0D24837FC6C81D22D0&album_id=8168117",
-          "lrc": "",
           "duration": 140
         }
       },
@@ -12151,21 +12164,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=DA2FC4D4A6518707E487E4A2DBC4F5A1&album_id=174957073",
           "lrc": "",
           "duration": 145
-        }
-      },
-      {
-        "key": "kugou:835A1579AAB672EEF37F77D7018E364C",
-        "at": 1796368361724,
-        "track": {
-          "id": "835A1579AAB672EEF37F77D7018E364C",
-          "source": "kugou",
-          "name": "YEU 5 (Remix)",
-          "artist": "妄遇Music",
-          "album": "YEU 5",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210306/20210306104008931061.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=835A1579AAB672EEF37F77D7018E364C&album_id=43774030",
-          "lrc": "",
-          "duration": 208
         }
       }
     ],
