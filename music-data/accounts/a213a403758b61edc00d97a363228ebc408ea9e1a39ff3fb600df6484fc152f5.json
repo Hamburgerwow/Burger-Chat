@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796403289516,
+  "updatedAt": 1796406151525,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11531,7 +11531,7 @@
         "importedAt": 1796202682710,
         "type": "online",
         "storeId": "found-j53qbz",
-        "updatedAt": 1796202694624
+        "updatedAt": 1796405970167
       },
       {
         "name": "全豆要[聚合音源]",
@@ -11559,7 +11559,7 @@
         "importedAt": 1796202682336,
         "type": "online",
         "storeId": "found-rrxwdv",
-        "updatedAt": 1796202695218
+        "updatedAt": 1796405970185
       },
       {
         "name": "星海音乐源",
@@ -11587,7 +11587,7 @@
         "importedAt": 1796202681968,
         "type": "online",
         "storeId": "found-tpwxwd",
-        "updatedAt": 1796202695681
+        "updatedAt": 1796405970208
       },
       {
         "name": "星澜聚合音源 (StellarWave)",
@@ -11615,7 +11615,7 @@
         "importedAt": 1796121377411,
         "type": "online",
         "storeId": "found-c2vjk8",
-        "updatedAt": 1796202709049
+        "updatedAt": 1796405970213
       },
       {
         "name": "lx-玉宁熙-Pro",
@@ -11643,7 +11643,7 @@
         "importedAt": 1796121264595,
         "type": "online",
         "storeId": "found-vq2ck",
-        "updatedAt": 1796202710156
+        "updatedAt": 1796405970400
       },
       {
         "name": "溯音音源",
@@ -11662,7 +11662,7 @@
         "importedAt": 1796119532453,
         "type": "online",
         "storeId": "found-1ibbln9",
-        "updatedAt": 1796202710400
+        "updatedAt": 1796405970732
       },
       {
         "name": "青听音源",
@@ -11674,16 +11674,16 @@
         "platforms": [],
         "enabled": true,
         "importedAt": 1795638326966,
-        "updatedAt": 1796202698301
+        "updatedAt": 1796405970883
       }
     ],
     "bm:stats": {
-      "plays": 1793,
+      "plays": 1795,
       "sources": {
         "netease": 1212,
         "tencent": 7,
         "local": 8,
-        "kugou": 435,
+        "kugou": 437,
         "kuwo": 11,
         "migu": 5
       },
@@ -11703,8 +11703,8 @@
       "searches": 48,
       "imports": 1,
       "quality": 49,
-      "lyrics": 275,
-      "nights": 60,
+      "lyrics": 279,
+      "nights": 62,
       "mornings": 16
     },
     "bm:ach": {
@@ -11725,17 +11725,30 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:D237CEAE1ACCC9A095CE99866CB3B31D",
+        "at": 1796406143564,
+        "track": {
+          "id": "D237CEAE1ACCC9A095CE99866CB3B31D",
+          "source": "kugou",
+          "name": "梦时",
+          "artist": "贾格JuggShots",
+          "album": "梦时",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241230/20241230145543810125.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=D237CEAE1ACCC9A095CE99866CB3B31D&album_id=132728988",
+          "lrc": "",
+          "duration": 152
+        }
+      },
+      {
         "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
-        "at": 1796403278833,
+        "at": 1796405968041,
         "track": {
           "id": "2886DB04C5D3684F108F04F22A5C0D16",
           "source": "kugou",
           "name": "Lunisolar",
           "artist": "SHAUN",
-          "album": "WE LOVE VOCAL EDM, Season 4",
           "cover": "https://imge.kugou.com/stdmusic/400/20170621/20170621081010458930.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=2886DB04C5D3684F108F04F22A5C0D16&album_id=8581598",
-          "lrc": "",
           "duration": 223
         }
       },
@@ -12151,21 +12164,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=325DB5E98D0B98FFC465F8F573C332F4&album_id=563210",
           "lrc": "",
           "duration": 299
-        }
-      },
-      {
-        "key": "kugou:39BCC68C69CF3206E7D3B1C2BA739921",
-        "at": 1796378853252,
-        "track": {
-          "id": "39BCC68C69CF3206E7D3B1C2BA739921",
-          "source": "kugou",
-          "name": "梦色轨迹",
-          "artist": "hanser",
-          "album": "梦色轨迹",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260227/20260227003711372263.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=39BCC68C69CF3206E7D3B1C2BA739921&album_id=176577053",
-          "lrc": "",
-          "duration": 214
         }
       }
     ],
