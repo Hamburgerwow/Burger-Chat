@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796424449832,
+  "updatedAt": 1796424665868,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1808,
+      "plays": 1812,
       "sources": {
         "netease": 1212,
         "tencent": 7,
         "local": 8,
-        "kugou": 450,
+        "kugou": 454,
         "kuwo": 11,
         "migu": 5
       },
@@ -11703,9 +11703,9 @@
       "searches": 48,
       "imports": 1,
       "quality": 49,
-      "lyrics": 286,
+      "lyrics": 287,
       "nights": 66,
-      "mornings": 25
+      "mornings": 29
     },
     "bm:ach": {
       "first": 1795590420882,
@@ -11725,23 +11725,23 @@
     ],
     "bm:history": [
       {
-        "key": "kugou:AC8E800C362D917159118FEE893C6147",
-        "at": 1796424440606,
+        "key": "kugou:F199FD4D6EDA91177BB227EB64C850F0",
+        "at": 1796424659962,
         "track": {
-          "id": "AC8E800C362D917159118FEE893C6147",
+          "id": "F199FD4D6EDA91177BB227EB64C850F0",
           "source": "kugou",
-          "name": "Cheating on You",
-          "artist": "Charlie Puth",
-          "album": "Cheating on You",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160403195710.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=AC8E800C362D917159118FEE893C6147&album_id=29592656",
+          "name": "Thinkin Bout You",
+          "artist": "Martin Fritzon / Um41k",
+          "album": "Thinkin Bout You",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101123554493416.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=F199FD4D6EDA91177BB227EB64C850F0&album_id=9506595",
           "lrc": "",
-          "duration": 197
+          "duration": 198
         }
       },
       {
         "key": "kugou:AD8EB669DE709BFBBF640EE282860A6F",
-        "at": 1796424081643,
+        "at": 1796424659513,
         "track": {
           "id": "AD8EB669DE709BFBBF640EE282860A6F",
           "source": "kugou",
@@ -11752,6 +11752,21 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=AD8EB669DE709BFBBF640EE282860A6F&album_id=180640284",
           "lrc": "",
           "duration": 250
+        }
+      },
+      {
+        "key": "kugou:AC8E800C362D917159118FEE893C6147",
+        "at": 1796424492787,
+        "track": {
+          "id": "AC8E800C362D917159118FEE893C6147",
+          "source": "kugou",
+          "name": "Cheating on You",
+          "artist": "Charlie Puth",
+          "album": "Cheating on You",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160403195710.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=AC8E800C362D917159118FEE893C6147&album_id=29592656",
+          "lrc": "",
+          "duration": 197
         }
       },
       {
@@ -12149,21 +12164,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=7D2731B4BE3D79602E19DF76409099F6&album_id=963016",
           "lrc": "",
           "duration": 216
-        }
-      },
-      {
-        "key": "kugou:4255D3F001B95B07F2D5BE330D14A780",
-        "at": 1796379338635,
-        "track": {
-          "id": "4255D3F001B95B07F2D5BE330D14A780",
-          "source": "kugou",
-          "name": "不浪漫罪名",
-          "artist": "王杰",
-          "album": "万岁2001",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250125/20250125121732714403.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=4255D3F001B95B07F2D5BE330D14A780&album_id=503247",
-          "lrc": "",
-          "duration": 288
         }
       }
     ],
