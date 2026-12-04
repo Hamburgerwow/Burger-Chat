@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796403279699,
+  "updatedAt": 1796403289516,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1792,
+      "plays": 1793,
       "sources": {
         "netease": 1212,
         "tencent": 7,
         "local": 8,
-        "kugou": 434,
+        "kugou": 435,
         "kuwo": 11,
         "migu": 5
       },
@@ -11703,8 +11703,8 @@
       "searches": 48,
       "imports": 1,
       "quality": 49,
-      "lyrics": 274,
-      "nights": 59,
+      "lyrics": 275,
+      "nights": 60,
       "mornings": 16
     },
     "bm:ach": {
@@ -11724,6 +11724,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
+        "at": 1796403278833,
+        "track": {
+          "id": "2886DB04C5D3684F108F04F22A5C0D16",
+          "source": "kugou",
+          "name": "Lunisolar",
+          "artist": "SHAUN",
+          "album": "WE LOVE VOCAL EDM, Season 4",
+          "cover": "https://imge.kugou.com/stdmusic/400/20170621/20170621081010458930.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=2886DB04C5D3684F108F04F22A5C0D16&album_id=8581598",
+          "lrc": "",
+          "duration": 223
+        }
+      },
       {
         "key": "kugou:464C607C5BAEF1831267DB77A06EFEAA",
         "at": 1796403268481,
@@ -12151,19 +12166,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=39BCC68C69CF3206E7D3B1C2BA739921&album_id=176577053",
           "lrc": "",
           "duration": 214
-        }
-      },
-      {
-        "key": "kugou:9B0E40C6CE14FB3E6962780E7650820A",
-        "at": 1796378410272,
-        "track": {
-          "id": "9B0E40C6CE14FB3E6962780E7650820A",
-          "source": "kugou",
-          "name": "单程票",
-          "artist": "派伟俊",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260210/20260210100611273593.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=9B0E40C6CE14FB3E6962780E7650820A&album_id=176107264",
-          "duration": 221.952979
         }
       }
     ],
