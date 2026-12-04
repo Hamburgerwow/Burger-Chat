@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796388709441,
+  "updatedAt": 1796388724196,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1783,
+      "plays": 1784,
       "sources": {
         "netease": 1212,
         "tencent": 7,
         "local": 8,
-        "kugou": 425,
+        "kugou": 426,
         "kuwo": 11,
         "migu": 5
       },
@@ -11723,6 +11723,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:FBC63BFFE09666BB729891CC1ED99CC7",
+        "at": 1796388702320,
+        "track": {
+          "id": "FBC63BFFE09666BB729891CC1ED99CC7",
+          "source": "kugou",
+          "name": "月亮啊",
+          "artist": "LBI利比（时柏尘）",
+          "album": "月亮啊",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230511/20230511183901341594.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=FBC63BFFE09666BB729891CC1ED99CC7&album_id=73177083",
+          "lrc": "",
+          "duration": 143
+        }
+      },
       {
         "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
         "at": 1796388693319,
@@ -12150,19 +12165,6 @@
           "cover": "https://imge.kugou.com/stdmusic/400/20220527/20220527170633750866.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=7AE65F3CB52E2C3F28749213EAB15F98&album_id=57786396",
           "duration": 221.249979
-        }
-      },
-      {
-        "key": "kugou:9859AD4620F09D35D1F1C1A2E4DD1CBD",
-        "at": 1796297284657,
-        "track": {
-          "id": "9859AD4620F09D35D1F1C1A2E4DD1CBD",
-          "source": "kugou",
-          "name": "find my way",
-          "artist": "fcj / Moon Jelly / shirovw",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260717/20260717005922328975.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=9859AD4620F09D35D1F1C1A2E4DD1CBD&album_id=201471147",
-          "duration": 270.344829
         }
       }
     ],
