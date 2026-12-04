@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796425074601,
+  "updatedAt": 1796425484670,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1815,
+      "plays": 1817,
       "sources": {
         "netease": 1212,
         "tencent": 7,
         "local": 8,
-        "kugou": 457,
+        "kugou": 459,
         "kuwo": 11,
         "migu": 5
       },
@@ -11705,7 +11705,7 @@
       "quality": 49,
       "lyrics": 289,
       "nights": 66,
-      "mornings": 32
+      "mornings": 34
     },
     "bm:ach": {
       "first": 1795590420882,
@@ -11726,17 +11726,15 @@
     "bm:history": [
       {
         "key": "kugou:325DB5E98D0B98FFC465F8F573C332F4",
-        "at": 1796425072520,
+        "at": 1796425479536,
         "track": {
           "id": "325DB5E98D0B98FFC465F8F573C332F4",
           "source": "kugou",
           "name": "敢爱敢做",
           "artist": "林子祥",
-          "album": "十三子祥",
           "cover": "https://imge.kugou.com/stdmusic/400/20260406/20260406181911735360.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=325DB5E98D0B98FFC465F8F573C332F4&album_id=563210",
-          "lrc": "",
-          "duration": 299
+          "duration": 296.573333
         }
       },
       {
