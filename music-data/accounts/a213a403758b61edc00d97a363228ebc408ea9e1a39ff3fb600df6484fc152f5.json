@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796385172016,
+  "updatedAt": 1796386862157,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1776,
+      "plays": 1778,
       "sources": {
         "netease": 1212,
         "tencent": 7,
         "local": 8,
-        "kugou": 420,
+        "kugou": 421,
         "kuwo": 11,
         "migu": 5
       },
@@ -11724,8 +11724,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:49DA62D5A0C893894E24CA1595BFC9D4",
+        "at": 1796386856637,
+        "track": {
+          "id": "49DA62D5A0C893894E24CA1595BFC9D4",
+          "source": "kugou",
+          "name": "Bloom",
+          "artist": "Dabin / Dia Frampton",
+          "album": "Wild Youth",
+          "cover": "https://imge.kugou.com/stdmusic/400/20231009/20231009181704181928.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=49DA62D5A0C893894E24CA1595BFC9D4&album_id=19203694",
+          "lrc": "",
+          "duration": 240
+        }
+      },
+      {
         "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
-        "at": 1796385164297,
+        "at": 1796386849769,
         "track": {
           "id": "172003E0B335817E59EA3A56072EC7AF",
           "source": "kugou",
@@ -11735,7 +11750,7 @@
           "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425084803883033.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=172003E0B335817E59EA3A56072EC7AF&album_id=144589055",
           "lrc": "",
-          "duration": 259
+          "duration": 258.82356
         }
       },
       {
@@ -12148,21 +12163,6 @@
           "cover": "https://imge.kugou.com/stdmusic/400/20260717/20260717005922328975.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=9859AD4620F09D35D1F1C1A2E4DD1CBD&album_id=201471147",
           "duration": 270.344829
-        }
-      },
-      {
-        "key": "netease:1973665667",
-        "at": 1796296709172,
-        "track": {
-          "id": "1973665667",
-          "source": "netease",
-          "name": "海屿你",
-          "artist": "马也_Crabbit",
-          "album": "海屿你",
-          "cover": "https://p2.music.126.net/RfguLkQJ8aMVkiIaxdy70Q==/109951170483263672.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1973665667",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1973665667",
-          "duration": 295.940062
         }
       }
     ],
