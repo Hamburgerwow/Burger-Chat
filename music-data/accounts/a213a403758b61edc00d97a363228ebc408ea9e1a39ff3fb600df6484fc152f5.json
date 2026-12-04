@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796406151525,
+  "updatedAt": 1796406939471,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1795,
+      "plays": 1799,
       "sources": {
         "netease": 1212,
         "tencent": 7,
         "local": 8,
-        "kugou": 437,
+        "kugou": 441,
         "kuwo": 11,
         "migu": 5
       },
@@ -11703,8 +11703,8 @@
       "searches": 48,
       "imports": 1,
       "quality": 49,
-      "lyrics": 279,
-      "nights": 62,
+      "lyrics": 280,
+      "nights": 66,
       "mornings": 16
     },
     "bm:ach": {
@@ -11725,8 +11725,38 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
+        "at": 1796406937379,
+        "track": {
+          "id": "B4E07B87001AB6130040B8A1440B19FE",
+          "source": "kugou",
+          "name": "Lần Hẹn Hò Đầu Tiên (越南甜妹舞)",
+          "artist": "Erceso",
+          "album": "Lần Hẹn Hò Đầu Tiên(越南甜妹舞)",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101193012843584.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=B4E07B87001AB6130040B8A1440B19FE&album_id=90054464",
+          "lrc": "",
+          "duration": 208
+        }
+      },
+      {
+        "key": "kugou:86AFF895456085F766C5EC427A3055CB",
+        "at": 1796406935570,
+        "track": {
+          "id": "86AFF895456085F766C5EC427A3055CB",
+          "source": "kugou",
+          "name": "Escape",
+          "artist": "Megan Nicole",
+          "album": "Escape",
+          "cover": "https://imge.kugou.com/stdmusic/400/20150720/20150720145510131750.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=86AFF895456085F766C5EC427A3055CB&album_id=980326",
+          "lrc": "",
+          "duration": 254
+        }
+      },
+      {
         "key": "kugou:D237CEAE1ACCC9A095CE99866CB3B31D",
-        "at": 1796406143564,
+        "at": 1796406545650,
         "track": {
           "id": "D237CEAE1ACCC9A095CE99866CB3B31D",
           "source": "kugou",
@@ -11864,21 +11894,6 @@
           "cover": "https://imge.kugou.com/stdmusic/400/20250314/20250314181602265699.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=3B2442F938DEB7466523D12D94F322CD&album_id=140791357",
           "duration": 190
-        }
-      },
-      {
-        "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
-        "at": 1796383984873,
-        "track": {
-          "id": "B4E07B87001AB6130040B8A1440B19FE",
-          "source": "kugou",
-          "name": "Lần Hẹn Hò Đầu Tiên (越南甜妹舞)",
-          "artist": "Erceso",
-          "album": "Lần Hẹn Hò Đầu Tiên(越南甜妹舞)",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101193012843584.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=B4E07B87001AB6130040B8A1440B19FE&album_id=90054464",
-          "lrc": "",
-          "duration": 208
         }
       },
       {
@@ -12149,21 +12164,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=3537969D986FC8C9B94464942D98E80A&album_id=42617035",
           "lrc": "",
           "duration": 249
-        }
-      },
-      {
-        "key": "kugou:325DB5E98D0B98FFC465F8F573C332F4",
-        "at": 1796379066465,
-        "track": {
-          "id": "325DB5E98D0B98FFC465F8F573C332F4",
-          "source": "kugou",
-          "name": "敢爱敢做",
-          "artist": "林子祥",
-          "album": "十三子祥",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260406/20260406181911735360.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=325DB5E98D0B98FFC465F8F573C332F4&album_id=563210",
-          "lrc": "",
-          "duration": 299
         }
       }
     ],
