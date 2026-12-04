@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796388724196,
+  "updatedAt": 1796389373593,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1784,
+      "plays": 1785,
       "sources": {
         "netease": 1212,
         "tencent": 7,
         "local": 8,
-        "kugou": 426,
+        "kugou": 428,
         "kuwo": 11,
         "migu": 5
       },
@@ -11702,7 +11702,7 @@
       "searches": 45,
       "imports": 1,
       "quality": 49,
-      "lyrics": 269,
+      "lyrics": 272,
       "nights": 54,
       "mornings": 16
     },
@@ -11723,6 +11723,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:9859AD4620F09D35D1F1C1A2E4DD1CBD",
+        "at": 1796389359555,
+        "track": {
+          "id": "9859AD4620F09D35D1F1C1A2E4DD1CBD",
+          "source": "kugou",
+          "name": "find my way",
+          "artist": "fcj / Moon Jelly / shirovw",
+          "album": "find my way",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260717/20260717005922328975.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=9859AD4620F09D35D1F1C1A2E4DD1CBD&album_id=201471147",
+          "lrc": "",
+          "duration": 270
+        }
+      },
       {
         "key": "kugou:FBC63BFFE09666BB729891CC1ED99CC7",
         "at": 1796388702320,
@@ -12152,19 +12167,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=835A1579AAB672EEF37F77D7018E364C&album_id=43774030",
           "lrc": "",
           "duration": 208
-        }
-      },
-      {
-        "key": "kugou:7AE65F3CB52E2C3F28749213EAB15F98",
-        "at": 1796368315121,
-        "track": {
-          "id": "7AE65F3CB52E2C3F28749213EAB15F98",
-          "source": "kugou",
-          "name": "丁达尔效应",
-          "artist": "伊格赛听 / 傅梦彤",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220527/20220527170633750866.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=7AE65F3CB52E2C3F28749213EAB15F98&album_id=57786396",
-          "duration": 221.249979
         }
       }
     ],
