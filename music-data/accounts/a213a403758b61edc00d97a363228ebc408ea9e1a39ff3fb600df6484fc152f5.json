@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796386862157,
+  "updatedAt": 1796388709441,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1778,
+      "plays": 1783,
       "sources": {
         "netease": 1212,
         "tencent": 7,
         "local": 8,
-        "kugou": 421,
+        "kugou": 425,
         "kuwo": 11,
         "migu": 5
       },
@@ -11702,7 +11702,7 @@
       "searches": 45,
       "imports": 1,
       "quality": 49,
-      "lyrics": 265,
+      "lyrics": 269,
       "nights": 54,
       "mornings": 16
     },
@@ -11724,8 +11724,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
+        "at": 1796388693319,
+        "track": {
+          "id": "172003E0B335817E59EA3A56072EC7AF",
+          "source": "kugou",
+          "name": "Living Death",
+          "artist": "Pun",
+          "album": "Living Death",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425084803883033.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=172003E0B335817E59EA3A56072EC7AF&album_id=144589055",
+          "lrc": "",
+          "duration": 259
+        }
+      },
+      {
         "key": "kugou:49DA62D5A0C893894E24CA1595BFC9D4",
-        "at": 1796386856637,
+        "at": 1796388556543,
         "track": {
           "id": "49DA62D5A0C893894E24CA1595BFC9D4",
           "source": "kugou",
@@ -11736,21 +11751,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=49DA62D5A0C893894E24CA1595BFC9D4&album_id=19203694",
           "lrc": "",
           "duration": 240
-        }
-      },
-      {
-        "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
-        "at": 1796386849769,
-        "track": {
-          "id": "172003E0B335817E59EA3A56072EC7AF",
-          "source": "kugou",
-          "name": "Living Death",
-          "artist": "Pun",
-          "album": "Living Death",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425084803883033.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=172003E0B335817E59EA3A56072EC7AF&album_id=144589055",
-          "lrc": "",
-          "duration": 258.82356
         }
       },
       {
