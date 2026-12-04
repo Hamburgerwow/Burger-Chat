@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796379401454,
+  "updatedAt": 1796379546032,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1752,
+      "plays": 1754,
       "sources": {
         "netease": 1210,
         "tencent": 7,
         "local": 8,
-        "kugou": 400,
+        "kugou": 402,
         "kuwo": 11,
         "migu": 5
       },
@@ -11702,7 +11702,7 @@
       "searches": 44,
       "imports": 1,
       "quality": 49,
-      "lyrics": 245,
+      "lyrics": 247,
       "nights": 54,
       "mornings": 16
     },
@@ -11723,6 +11723,36 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:B2087052328115D91094C37AABFFA394",
+        "at": 1796379536836,
+        "track": {
+          "id": "B2087052328115D91094C37AABFFA394",
+          "source": "kugou",
+          "name": "this is what winter feels like",
+          "artist": "JVKE",
+          "album": "this is what winter feels like",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240112/20240112120301678717.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=B2087052328115D91094C37AABFFA394&album_id=82264532",
+          "lrc": "",
+          "duration": 195
+        }
+      },
+      {
+        "key": "kugou:8B5836E7474F767EA74D8FAC45413344",
+        "at": 1796379493895,
+        "track": {
+          "id": "8B5836E7474F767EA74D8FAC45413344",
+          "source": "kugou",
+          "name": "若月亮没来 (若是月亮还没来)",
+          "artist": "王宇宙Leto / 乔浚丞",
+          "album": "若月亮没来 (若是月亮还没来)",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250318/20250318151102541796.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=8B5836E7474F767EA74D8FAC45413344&album_id=82566945",
+          "lrc": "",
+          "duration": 174
+        }
+      },
       {
         "key": "kugou:7D2731B4BE3D79602E19DF76409099F6",
         "at": 1796379389362,
@@ -11988,21 +12018,6 @@
         }
       },
       {
-        "key": "kugou:8B5836E7474F767EA74D8FAC45413344",
-        "at": 1796280230542,
-        "track": {
-          "id": "8B5836E7474F767EA74D8FAC45413344",
-          "source": "kugou",
-          "name": "若月亮没来 (若是月亮还没来)",
-          "artist": "王宇宙Leto / 乔浚丞",
-          "album": "若月亮没来 (若是月亮还没来)",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250318/20250318151102541796.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=8B5836E7474F767EA74D8FAC45413344&album_id=82566945",
-          "lrc": "",
-          "duration": 174
-        }
-      },
-      {
         "key": "kugou:2531F283ECC7B39E22689C864E22C8DE",
         "at": 1796278413596,
         "track": {
@@ -12150,21 +12165,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=8D3D7F6B06001DF81E8F033F0DA7929A&album_id=139984281",
           "lrc": "",
           "duration": 142
-        }
-      },
-      {
-        "key": "kugou:0EE14C2FBF2831D8D218577CB54A6899",
-        "at": 1796268458551,
-        "track": {
-          "id": "0EE14C2FBF2831D8D218577CB54A6899",
-          "source": "kugou",
-          "name": "Dreams",
-          "artist": "Alex Ross / Dakota / T-Pain",
-          "album": "Dreams",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260113/20260113162711742432.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=0EE14C2FBF2831D8D218577CB54A6899&album_id=2017346",
-          "lrc": "",
-          "duration": 198
         }
       }
     ],
