@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796378867759,
+  "updatedAt": 1796379273757,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1747,
+      "plays": 1750,
       "sources": {
         "netease": 1210,
         "tencent": 7,
         "local": 8,
-        "kugou": 394,
+        "kugou": 397,
         "kuwo": 11,
         "migu": 5
       },
@@ -11702,7 +11702,7 @@
       "searches": 44,
       "imports": 1,
       "quality": 49,
-      "lyrics": 239,
+      "lyrics": 242,
       "nights": 54,
       "mornings": 16
     },
@@ -11723,6 +11723,51 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:61EA154DBDD022EB610F9D58EC1B0FEC",
+        "at": 1796379268239,
+        "track": {
+          "id": "61EA154DBDD022EB610F9D58EC1B0FEC",
+          "source": "kugou",
+          "name": "日本娃娃",
+          "artist": "许冠杰",
+          "album": "最紧要好玩",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101083219735393.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=61EA154DBDD022EB610F9D58EC1B0FEC&album_id=8270033",
+          "lrc": "",
+          "duration": 191
+        }
+      },
+      {
+        "key": "kugou:3537969D986FC8C9B94464942D98E80A",
+        "at": 1796379189587,
+        "track": {
+          "id": "3537969D986FC8C9B94464942D98E80A",
+          "source": "kugou",
+          "name": "Floating Star",
+          "artist": "Kirara Magic / Shion Lee",
+          "album": "Floating Star",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210317/20210317163706150023.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=3537969D986FC8C9B94464942D98E80A&album_id=42617035",
+          "lrc": "",
+          "duration": 249
+        }
+      },
+      {
+        "key": "kugou:325DB5E98D0B98FFC465F8F573C332F4",
+        "at": 1796379066465,
+        "track": {
+          "id": "325DB5E98D0B98FFC465F8F573C332F4",
+          "source": "kugou",
+          "name": "敢爱敢做",
+          "artist": "林子祥",
+          "album": "十三子祥",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260406/20260406181911735360.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=325DB5E98D0B98FFC465F8F573C332F4&album_id=563210",
+          "lrc": "",
+          "duration": 299
+        }
+      },
       {
         "key": "kugou:C29F4BFF11AA7D0D24837FC6C81D22D0",
         "at": 1796378865867,
@@ -11898,21 +11943,6 @@
         }
       },
       {
-        "key": "kugou:3537969D986FC8C9B94464942D98E80A",
-        "at": 1796281531179,
-        "track": {
-          "id": "3537969D986FC8C9B94464942D98E80A",
-          "source": "kugou",
-          "name": "Floating Star",
-          "artist": "Kirara Magic / Shion Lee",
-          "album": "Floating Star",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210317/20210317163706150023.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=3537969D986FC8C9B94464942D98E80A&album_id=42617035",
-          "lrc": "",
-          "duration": 249
-        }
-      },
-      {
         "key": "kugou:38698C9A8BB6637CDDE413C6E210FA54",
         "at": 1796280640158,
         "track": {
@@ -11955,21 +11985,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=2531F283ECC7B39E22689C864E22C8DE&album_id=42139052",
           "lrc": "",
           "duration": 210
-        }
-      },
-      {
-        "key": "kugou:325DB5E98D0B98FFC465F8F573C332F4",
-        "at": 1796277955478,
-        "track": {
-          "id": "325DB5E98D0B98FFC465F8F573C332F4",
-          "source": "kugou",
-          "name": "敢爱敢做",
-          "artist": "林子祥",
-          "album": "十三子祥",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260406/20260406181911735360.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=325DB5E98D0B98FFC465F8F573C332F4&album_id=563210",
-          "lrc": "",
-          "duration": 299
         }
       },
       {
@@ -12150,21 +12165,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=6D14620B7E33F2E0BCAF65FB10738651&album_id=29485885",
           "lrc": "",
           "duration": 160
-        }
-      },
-      {
-        "key": "kugou:23C1FFA9FF2A6F6F9481A43E9702B0C3",
-        "at": 1796267892524,
-        "track": {
-          "id": "23C1FFA9FF2A6F6F9481A43E9702B0C3",
-          "source": "kugou",
-          "name": "Sugar",
-          "artist": "Maroon 5",
-          "album": "V (Deluxe Version)",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250207/20250207161311213331.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=23C1FFA9FF2A6F6F9481A43E9702B0C3&album_id=957491",
-          "lrc": "",
-          "duration": 236
         }
       }
     ],
