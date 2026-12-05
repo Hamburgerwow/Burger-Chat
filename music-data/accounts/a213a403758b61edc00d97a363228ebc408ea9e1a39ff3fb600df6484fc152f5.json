@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796437516313,
+  "updatedAt": 1796437614394,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1829,
+      "plays": 1830,
       "sources": {
         "netease": 1212,
         "tencent": 7,
         "local": 8,
-        "kugou": 470,
+        "kugou": 471,
         "kuwo": 11,
         "migu": 5
       },
@@ -11703,7 +11703,7 @@
       "searches": 48,
       "imports": 1,
       "quality": 49,
-      "lyrics": 298,
+      "lyrics": 299,
       "nights": 66,
       "mornings": 37
     },
@@ -11724,6 +11724,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:9AA24A9387DCAA71AC2864D4D821E10D",
+        "at": 1796437609584,
+        "track": {
+          "id": "9AA24A9387DCAA71AC2864D4D821E10D",
+          "source": "kugou",
+          "name": "SAYONARAベイベー (再见了宝贝)",
+          "artist": "加藤ミリヤ",
+          "album": "Ring",
+          "cover": "https://imge.kugou.com/stdmusic/400/20150718/20150718081546245966.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=9AA24A9387DCAA71AC2864D4D821E10D&album_id=1595359",
+          "lrc": "",
+          "duration": 269
+        }
+      },
       {
         "key": "kugou:835A1579AAB672EEF37F77D7018E364C",
         "at": 1796437512807,
@@ -12149,21 +12164,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=9DA445E35FBDA7D813B40A211DB05E4B&album_id=51352350",
           "lrc": "",
           "duration": 199
-        }
-      },
-      {
-        "key": "kugou:36BDD7DCF0394A409EC2BD1476DEC8FB",
-        "at": 1796380086098,
-        "track": {
-          "id": "36BDD7DCF0394A409EC2BD1476DEC8FB",
-          "source": "kugou",
-          "name": "姊妹淘",
-          "artist": "邓丽欣",
-          "album": "十分。爱精选",
-          "cover": "https://imge.kugou.com/stdmusic/400/20190519/20190519005202494261.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=36BDD7DCF0394A409EC2BD1476DEC8FB&album_id=991014",
-          "lrc": "",
-          "duration": 229
         }
       }
     ],
