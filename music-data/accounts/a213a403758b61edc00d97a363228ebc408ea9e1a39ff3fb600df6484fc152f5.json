@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796445132047,
+  "updatedAt": 1796450213852,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11531,7 +11531,7 @@
         "importedAt": 1796202682710,
         "type": "online",
         "storeId": "found-j53qbz",
-        "updatedAt": 1796405970167
+        "updatedAt": 1796449440977
       },
       {
         "name": "全豆要[聚合音源]",
@@ -11559,7 +11559,7 @@
         "importedAt": 1796202682336,
         "type": "online",
         "storeId": "found-rrxwdv",
-        "updatedAt": 1796405970185
+        "updatedAt": 1796449449507
       },
       {
         "name": "星海音乐源",
@@ -11587,7 +11587,7 @@
         "importedAt": 1796202681968,
         "type": "online",
         "storeId": "found-tpwxwd",
-        "updatedAt": 1796405970208
+        "updatedAt": 1796449449891
       },
       {
         "name": "星澜聚合音源 (StellarWave)",
@@ -11615,7 +11615,7 @@
         "importedAt": 1796121377411,
         "type": "online",
         "storeId": "found-c2vjk8",
-        "updatedAt": 1796405970213
+        "updatedAt": 1796449450298
       },
       {
         "name": "lx-玉宁熙-Pro",
@@ -11643,7 +11643,7 @@
         "importedAt": 1796121264595,
         "type": "online",
         "storeId": "found-vq2ck",
-        "updatedAt": 1796405970400
+        "updatedAt": 1796449451081
       },
       {
         "name": "溯音音源",
@@ -11662,7 +11662,7 @@
         "importedAt": 1796119532453,
         "type": "online",
         "storeId": "found-1ibbln9",
-        "updatedAt": 1796405970732
+        "updatedAt": 1796449451964
       },
       {
         "name": "青听音源",
@@ -11674,16 +11674,16 @@
         "platforms": [],
         "enabled": true,
         "importedAt": 1795638326966,
-        "updatedAt": 1796405970883
+        "updatedAt": 1796449452108
       }
     ],
     "bm:stats": {
-      "plays": 1841,
+      "plays": 1844,
       "sources": {
         "netease": 1215,
         "tencent": 7,
         "local": 8,
-        "kugou": 478,
+        "kugou": 480,
         "kuwo": 11,
         "migu": 5
       },
@@ -11703,7 +11703,7 @@
       "searches": 49,
       "imports": 1,
       "quality": 49,
-      "lyrics": 312,
+      "lyrics": 316,
       "nights": 66,
       "mornings": 37
     },
@@ -11724,6 +11724,51 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:5DE97483AD0351D3DC7371957CD734B5",
+        "at": 1796450197202,
+        "track": {
+          "id": "5DE97483AD0351D3DC7371957CD734B5",
+          "source": "kugou",
+          "name": "願い〜あの頃のキミへ〜 (祈愿～致那个时候的你～)",
+          "artist": "當山みれい",
+          "album": "願い E.P.",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230603/20230603155751694243.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=5DE97483AD0351D3DC7371957CD734B5&album_id=37982685",
+          "lrc": "",
+          "duration": 340
+        }
+      },
+      {
+        "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
+        "at": 1796450015215,
+        "track": {
+          "id": "172003E0B335817E59EA3A56072EC7AF",
+          "source": "kugou",
+          "name": "Living Death",
+          "artist": "Pun",
+          "album": "Living Death",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425084803883033.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=172003E0B335817E59EA3A56072EC7AF&album_id=144589055",
+          "lrc": "",
+          "duration": 259
+        }
+      },
+      {
+        "key": "kugou:464C607C5BAEF1831267DB77A06EFEAA",
+        "at": 1796449426958,
+        "track": {
+          "id": "464C607C5BAEF1831267DB77A06EFEAA",
+          "source": "kugou",
+          "name": "Secret",
+          "artist": "茶太",
+          "album": "eclipse 改",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101074627273338.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=464C607C5BAEF1831267DB77A06EFEAA&album_id=1595020",
+          "lrc": "",
+          "duration": 275
+        }
+      },
       {
         "key": "tencent:0041nTYP2qqXlT",
         "at": 1796445129106,
@@ -11797,36 +11842,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=19E768B898576294A0BC4001C6B4C38B&album_id=8573950",
           "lrc": "",
           "duration": 199
-        }
-      },
-      {
-        "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
-        "at": 1796443109343,
-        "track": {
-          "id": "172003E0B335817E59EA3A56072EC7AF",
-          "source": "kugou",
-          "name": "Living Death",
-          "artist": "Pun",
-          "album": "Living Death",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425084803883033.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=172003E0B335817E59EA3A56072EC7AF&album_id=144589055",
-          "lrc": "",
-          "duration": 259
-        }
-      },
-      {
-        "key": "kugou:464C607C5BAEF1831267DB77A06EFEAA",
-        "at": 1796442530583,
-        "track": {
-          "id": "464C607C5BAEF1831267DB77A06EFEAA",
-          "source": "kugou",
-          "name": "Secret",
-          "artist": "茶太",
-          "album": "eclipse 改",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101074627273338.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=464C607C5BAEF1831267DB77A06EFEAA&album_id=1595020",
-          "lrc": "",
-          "duration": 275
         }
       },
       {
@@ -12151,21 +12166,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1868534117",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1868534117",
           "duration": 241
-        }
-      },
-      {
-        "key": "kugou:0D082DB6472C93567FCB5A32B88CF911",
-        "at": 1796383547144,
-        "track": {
-          "id": "0D082DB6472C93567FCB5A32B88CF911",
-          "source": "kugou",
-          "name": "Ballin’ (Explicit)",
-          "artist": "DJ Mustard / Roddy Ricch",
-          "album": "HipHop & Trap (Explicit)",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251207/20251207063750759165.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=0D082DB6472C93567FCB5A32B88CF911&album_id=74218015",
-          "lrc": "",
-          "duration": 180
         }
       }
     ],
