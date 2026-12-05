@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796462835514,
+  "updatedAt": 1796471484177,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,7 +11678,7 @@
       }
     ],
     "bm:stats": {
-      "plays": 1851,
+      "plays": 1852,
       "sources": {
         "netease": 1218,
         "tencent": 7,
@@ -11726,7 +11726,7 @@
     "bm:history": [
       {
         "key": "netease:3345295380",
-        "at": 1796462833312,
+        "at": 1796471476340,
         "track": {
           "id": "3345295380",
           "source": "netease",
@@ -11736,7 +11736,7 @@
           "cover": "https://p1.music.126.net/8jQazT32N7EO5wErw2lj8g==/109951172675586590.jpg?param=240y240",
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3345295380",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3345295380",
-          "duration": 248
+          "duration": 248.333333
         }
       },
       {
