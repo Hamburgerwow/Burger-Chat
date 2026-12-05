@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796450249523,
+  "updatedAt": 1796455541838,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1845,
+      "plays": 1849,
       "sources": {
-        "netease": 1216,
+        "netease": 1217,
         "tencent": 7,
         "local": 8,
-        "kugou": 481,
+        "kugou": 483,
         "kuwo": 11,
         "migu": 5
       },
@@ -11703,7 +11703,7 @@
       "searches": 50,
       "imports": 1,
       "quality": 49,
-      "lyrics": 317,
+      "lyrics": 318,
       "nights": 66,
       "mornings": 37
     },
@@ -11726,7 +11726,7 @@
     "bm:history": [
       {
         "key": "netease:488388942",
-        "at": 1796450237881,
+        "at": 1796455536392,
         "track": {
           "id": "488388942",
           "source": "netease",
@@ -11736,12 +11736,12 @@
           "cover": "https://p1.music.126.net/bfr3FRWXzPBIJSo2HCK2PA==/109951171924374807.jpg?param=240y240",
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=488388942",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=488388942",
-          "duration": 340
+          "duration": 340.426666
         }
       },
       {
         "key": "kugou:5DE97483AD0351D3DC7371957CD734B5",
-        "at": 1796450197202,
+        "at": 1796455535198,
         "track": {
           "id": "5DE97483AD0351D3DC7371957CD734B5",
           "source": "kugou",
