@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796435941367,
+  "updatedAt": 1796436110918,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,7 +11678,7 @@
       }
     ],
     "bm:stats": {
-      "plays": 1825,
+      "plays": 1826,
       "sources": {
         "netease": 1212,
         "tencent": 7,
@@ -11724,6 +11724,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:712203B60B33A7B6C60683C9F1F80C12",
+        "at": 1796436107957,
+        "track": {
+          "id": "712203B60B33A7B6C60683C9F1F80C12",
+          "source": "kugou",
+          "name": "你带着我的青春离去",
+          "artist": "JW",
+          "album": "你带着我的青春离去",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230301/20230301103701889896.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=712203B60B33A7B6C60683C9F1F80C12&album_id=4089617",
+          "lrc": "",
+          "duration": 233
+        }
+      },
       {
         "key": "kugou:7D2731B4BE3D79602E19DF76409099F6",
         "at": 1796435934851,
@@ -12149,21 +12164,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=14938CC403096382343AF95EA90745D9&album_id=56841519",
           "lrc": "",
           "duration": 265
-        }
-      },
-      {
-        "key": "kugou:59BD27D6D8F30512A4BB2B0B1328EF2D",
-        "at": 1796379624124,
-        "track": {
-          "id": "59BD27D6D8F30512A4BB2B0B1328EF2D",
-          "source": "kugou",
-          "name": "乡愁",
-          "artist": "陈亦洺 / 崔博源 / 祥嘞嘞",
-          "album": "乡愁",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260818/20260818195142587587.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=59BD27D6D8F30512A4BB2B0B1328EF2D&album_id=136313717",
-          "lrc": "",
-          "duration": 192
         }
       }
     ],
