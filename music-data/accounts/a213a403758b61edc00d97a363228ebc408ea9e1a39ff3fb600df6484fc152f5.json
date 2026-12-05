@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796436110918,
+  "updatedAt": 1796437327971,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1826,
+      "plays": 1827,
       "sources": {
         "netease": 1212,
         "tencent": 7,
         "local": 8,
-        "kugou": 467,
+        "kugou": 469,
         "kuwo": 11,
         "migu": 5
       },
@@ -11703,7 +11703,7 @@
       "searches": 48,
       "imports": 1,
       "quality": 49,
-      "lyrics": 294,
+      "lyrics": 297,
       "nights": 66,
       "mornings": 37
     },
@@ -11724,6 +11724,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:DA493C4BF2FA75F9A51820A8E378B861",
+        "at": 1796437316178,
+        "track": {
+          "id": "DA493C4BF2FA75F9A51820A8E378B861",
+          "source": "kugou",
+          "name": "Left Alone - Slowed",
+          "artist": "MIKS",
+          "album": "Left Alone",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260827/20260827231204911801.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=DA493C4BF2FA75F9A51820A8E378B861&album_id=205321199",
+          "lrc": "",
+          "duration": 171
+        }
+      },
       {
         "key": "kugou:712203B60B33A7B6C60683C9F1F80C12",
         "at": 1796436107957,
@@ -12149,21 +12164,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=022F2792E5A26D7C56062160C4617079&album_id=10489959",
           "lrc": "",
           "duration": 262
-        }
-      },
-      {
-        "key": "kugou:14938CC403096382343AF95EA90745D9",
-        "at": 1796379718127,
-        "track": {
-          "id": "14938CC403096382343AF95EA90745D9",
-          "source": "kugou",
-          "name": "Starlight Delight",
-          "artist": "Aika / Moon Jelly",
-          "album": "Starlight Delight",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220526/20220526165335230890.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=14938CC403096382343AF95EA90745D9&album_id=56841519",
-          "lrc": "",
-          "duration": 265
         }
       }
     ],
