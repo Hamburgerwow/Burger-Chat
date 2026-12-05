@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796450213852,
+  "updatedAt": 1796450249523,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1844,
+      "plays": 1845,
       "sources": {
-        "netease": 1215,
+        "netease": 1216,
         "tencent": 7,
         "local": 8,
-        "kugou": 480,
+        "kugou": 481,
         "kuwo": 11,
         "migu": 5
       },
@@ -11700,10 +11700,10 @@
         "2026-12-04",
         "2026-12-05"
       ],
-      "searches": 49,
+      "searches": 50,
       "imports": 1,
       "quality": 49,
-      "lyrics": 316,
+      "lyrics": 317,
       "nights": 66,
       "mornings": 37
     },
@@ -11724,6 +11724,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "netease:488388942",
+        "at": 1796450237881,
+        "track": {
+          "id": "488388942",
+          "source": "netease",
+          "name": "願い～あの頃のキミへ～",
+          "artist": "當山みれい",
+          "album": "願い E.P.",
+          "cover": "https://p1.music.126.net/bfr3FRWXzPBIJSo2HCK2PA==/109951171924374807.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=488388942",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=488388942",
+          "duration": 340
+        }
+      },
       {
         "key": "kugou:5DE97483AD0351D3DC7371957CD734B5",
         "at": 1796450197202,
@@ -12151,21 +12166,6 @@
           "cover": "https://imge.kugou.com/stdmusic/400/20250314/20250314181602265699.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=3B2442F938DEB7466523D12D94F322CD&album_id=140791357",
           "duration": 190
-        }
-      },
-      {
-        "key": "netease:1868534117",
-        "at": 1796383615463,
-        "track": {
-          "id": "1868534117",
-          "source": "netease",
-          "name": "Ballin' (Explicit)",
-          "artist": "Scoundrels / 8 Ball / MJG / Too $hort / Pastor Troy / Jazze Pha / Bun B / Bone Crusher / B.G",
-          "album": "4-Ever Gullie",
-          "cover": "https://p2.music.126.net/5HgpVdjddawvJSwo2v3kWg==/109951166271696336.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1868534117",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1868534117",
-          "duration": 241
         }
       }
     ],
