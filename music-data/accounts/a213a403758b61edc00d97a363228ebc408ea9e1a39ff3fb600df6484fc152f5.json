@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796437614394,
+  "updatedAt": 1796437660638,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1830,
+      "plays": 1831,
       "sources": {
-        "netease": 1212,
+        "netease": 1213,
         "tencent": 7,
         "local": 8,
-        "kugou": 471,
+        "kugou": 472,
         "kuwo": 11,
         "migu": 5
       },
@@ -11700,10 +11700,10 @@
         "2026-12-04",
         "2026-12-05"
       ],
-      "searches": 48,
+      "searches": 49,
       "imports": 1,
       "quality": 49,
-      "lyrics": 299,
+      "lyrics": 301,
       "nights": 66,
       "mornings": 37
     },
@@ -11724,6 +11724,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "netease:27971408",
+        "at": 1796437651267,
+        "track": {
+          "id": "27971408",
+          "source": "netease",
+          "name": "SAYONARAベイベー",
+          "artist": "加藤ミリヤ",
+          "album": "Ring",
+          "cover": "https://p1.music.126.net/IS36LvaeSkk5MLU2Bv7OdA==/109951166201760936.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27971408",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27971408",
+          "duration": 269
+        }
+      },
       {
         "key": "kugou:9AA24A9387DCAA71AC2864D4D821E10D",
         "at": 1796437609584,
@@ -12148,21 +12163,6 @@
           "cover": "https://p1.music.126.net/t9SPgdZacnRwKPwTD1YONg==/109951167738633245.jpg?param=240y240",
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1968907338",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1968907338",
-          "duration": 199
-        }
-      },
-      {
-        "key": "kugou:9DA445E35FBDA7D813B40A211DB05E4B",
-        "at": 1796380199963,
-        "track": {
-          "id": "9DA445E35FBDA7D813B40A211DB05E4B",
-          "source": "kugou",
-          "name": "Gieo Quẻ (卜卦)",
-          "artist": "Hoàng Thùy Linh / Đen",
-          "album": "Gieo Quẻ",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101174347227651.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=9DA445E35FBDA7D813B40A211DB05E4B&album_id=51352350",
-          "lrc": "",
           "duration": 199
         }
       }
