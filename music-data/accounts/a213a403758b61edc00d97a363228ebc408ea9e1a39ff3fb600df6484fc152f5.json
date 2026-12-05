@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796444924979,
+  "updatedAt": 1796445051087,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,7 +11678,7 @@
       }
     ],
     "bm:stats": {
-      "plays": 1839,
+      "plays": 1840,
       "sources": {
         "netease": 1215,
         "tencent": 7,
@@ -11724,6 +11724,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:6FC23D8694067908061BB145B6DFCB87",
+        "at": 1796445047331,
+        "track": {
+          "id": "6FC23D8694067908061BB145B6DFCB87",
+          "source": "kugou",
+          "name": "time machine (feat. aren park)(Original Mix)",
+          "artist": "mj apanay / aren park",
+          "album": "time machine (feat. aren park) (Original Mix)",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101200635603632.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=6FC23D8694067908061BB145B6DFCB87&album_id=100264848",
+          "lrc": "",
+          "duration": 226
+        }
+      },
       {
         "key": "kugou:C29F4BFF11AA7D0D24837FC6C81D22D0",
         "at": 1796444914621,
@@ -12151,21 +12166,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=2531F283ECC7B39E22689C864E22C8DE&album_id=42139052",
           "lrc": "",
           "duration": 210
-        }
-      },
-      {
-        "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
-        "at": 1796381711838,
-        "track": {
-          "id": "D67AA91AB9CA87594FA824B44997C717",
-          "source": "kugou",
-          "name": "Eh!",
-          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
-          "album": "Eh!",
-          "cover": "https://imge.kugou.com/stdmusic/400/20231213/20231213190509476582.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=D67AA91AB9CA87594FA824B44997C717&album_id=81274712",
-          "lrc": "",
-          "duration": 200
         }
       }
     ],
