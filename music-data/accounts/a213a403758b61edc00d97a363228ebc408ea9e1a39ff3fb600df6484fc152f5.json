@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796437444420,
+  "updatedAt": 1796437516313,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,7 +11678,7 @@
       }
     ],
     "bm:stats": {
-      "plays": 1828,
+      "plays": 1829,
       "sources": {
         "netease": 1212,
         "tencent": 7,
@@ -11724,6 +11724,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:835A1579AAB672EEF37F77D7018E364C",
+        "at": 1796437512807,
+        "track": {
+          "id": "835A1579AAB672EEF37F77D7018E364C",
+          "source": "kugou",
+          "name": "YEU 5 (Remix)",
+          "artist": "妄遇Music",
+          "album": "YEU 5",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210306/20210306104008931061.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=835A1579AAB672EEF37F77D7018E364C&album_id=43774030",
+          "lrc": "",
+          "duration": 208
+        }
+      },
       {
         "key": "kugou:1E93D3D628B2AD72E31A794E68909708",
         "at": 1796437434146,
@@ -12149,21 +12164,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=36BDD7DCF0394A409EC2BD1476DEC8FB&album_id=991014",
           "lrc": "",
           "duration": 229
-        }
-      },
-      {
-        "key": "kugou:982A473ACB01DB5BDB84AC451012FE94",
-        "at": 1796380076221,
-        "track": {
-          "id": "982A473ACB01DB5BDB84AC451012FE94",
-          "source": "kugou",
-          "name": "云和雨",
-          "artist": "WiFi歪歪",
-          "album": "云和雨",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250328/20250328182804949988.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=982A473ACB01DB5BDB84AC451012FE94&album_id=89993715",
-          "lrc": "",
-          "duration": 223
         }
       }
     ],
