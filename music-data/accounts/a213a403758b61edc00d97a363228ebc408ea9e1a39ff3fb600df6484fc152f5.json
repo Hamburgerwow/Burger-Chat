@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796442543945,
+  "updatedAt": 1796443122555,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1834,
+      "plays": 1836,
       "sources": {
         "netease": 1215,
         "tencent": 7,
         "local": 8,
-        "kugou": 472,
+        "kugou": 474,
         "kuwo": 11,
         "migu": 5
       },
@@ -11703,7 +11703,7 @@
       "searches": 49,
       "imports": 1,
       "quality": 49,
-      "lyrics": 303,
+      "lyrics": 306,
       "nights": 66,
       "mornings": 37
     },
@@ -11724,6 +11724,36 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
+        "at": 1796443119933,
+        "track": {
+          "id": "19E768B898576294A0BC4001C6B4C38B",
+          "source": "kugou",
+          "name": "Demons",
+          "artist": "Felix Snow / ROZES",
+          "album": "Demons",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=19E768B898576294A0BC4001C6B4C38B&album_id=8573950",
+          "lrc": "",
+          "duration": 199
+        }
+      },
+      {
+        "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
+        "at": 1796443109343,
+        "track": {
+          "id": "172003E0B335817E59EA3A56072EC7AF",
+          "source": "kugou",
+          "name": "Living Death",
+          "artist": "Pun",
+          "album": "Living Death",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425084803883033.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=172003E0B335817E59EA3A56072EC7AF&album_id=144589055",
+          "lrc": "",
+          "duration": 259
+        }
+      },
       {
         "key": "kugou:464C607C5BAEF1831267DB77A06EFEAA",
         "at": 1796442530583,
@@ -12034,21 +12064,6 @@
         }
       },
       {
-        "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
-        "at": 1796388693319,
-        "track": {
-          "id": "172003E0B335817E59EA3A56072EC7AF",
-          "source": "kugou",
-          "name": "Living Death",
-          "artist": "Pun",
-          "album": "Living Death",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425084803883033.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=172003E0B335817E59EA3A56072EC7AF&album_id=144589055",
-          "lrc": "",
-          "duration": 259
-        }
-      },
-      {
         "key": "kugou:49DA62D5A0C893894E24CA1595BFC9D4",
         "at": 1796388556543,
         "track": {
@@ -12149,21 +12164,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=F90BE042DC7EB01D61B0815D64328769&album_id=214204169",
           "lrc": "",
           "duration": 307
-        }
-      },
-      {
-        "key": "netease:1968907338",
-        "at": 1796380211701,
-        "track": {
-          "id": "1968907338",
-          "source": "netease",
-          "name": "Gieo Quẻ",
-          "artist": "Hoàng Thùy Linh / Đen",
-          "album": "LINK",
-          "cover": "https://p1.music.126.net/t9SPgdZacnRwKPwTD1YONg==/109951167738633245.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1968907338",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1968907338",
-          "duration": 199
         }
       }
     ],
