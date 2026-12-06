@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796533479496,
+  "updatedAt": 1796533667381,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,7 +11678,7 @@
       }
     ],
     "bm:stats": {
-      "plays": 1871,
+      "plays": 1872,
       "sources": {
         "netease": 1221,
         "tencent": 7,
@@ -11725,6 +11725,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:5746D1B83D0427574F475619A174D8E0",
+        "at": 1796533656115,
+        "track": {
+          "id": "5746D1B83D0427574F475619A174D8E0",
+          "source": "kugou",
+          "name": "自由自在",
+          "artist": "凤凰传奇",
+          "album": "最好的时代",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250207/20250207161233866363.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=5746D1B83D0427574F475619A174D8E0&album_id=972577",
+          "lrc": "",
+          "duration": 235
+        }
+      },
       {
         "key": "kugou:FBFFE3FA425F5580D85A3432A9679C5E",
         "at": 1796533466210,
@@ -12158,21 +12173,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=DA493C4BF2FA75F9A51820A8E378B861&album_id=205321199",
           "lrc": "",
           "duration": 171
-        }
-      },
-      {
-        "key": "kugou:712203B60B33A7B6C60683C9F1F80C12",
-        "at": 1796436107957,
-        "track": {
-          "id": "712203B60B33A7B6C60683C9F1F80C12",
-          "source": "kugou",
-          "name": "你带着我的青春离去",
-          "artist": "JW",
-          "album": "你带着我的青春离去",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230301/20230301103701889896.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=712203B60B33A7B6C60683C9F1F80C12&album_id=4089617",
-          "lrc": "",
-          "duration": 233
         }
       }
     ],
