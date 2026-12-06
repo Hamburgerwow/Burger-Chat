@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796527826710,
+  "updatedAt": 1796528013005,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1863,
+      "plays": 1864,
       "sources": {
         "netease": 1221,
         "tencent": 7,
         "local": 8,
-        "kugou": 490,
+        "kugou": 491,
         "kuwo": 11,
         "migu": 5
       },
@@ -11701,10 +11701,10 @@
         "2026-12-05",
         "2026-12-06"
       ],
-      "searches": 51,
+      "searches": 52,
       "imports": 1,
       "quality": 49,
-      "lyrics": 327,
+      "lyrics": 328,
       "nights": 67,
       "mornings": 37
     },
@@ -11725,6 +11725,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:0F17A73A2EAA4A7391FA3E9084B56008",
+        "at": 1796528010725,
+        "track": {
+          "id": "0F17A73A2EAA4A7391FA3E9084B56008",
+          "source": "kugou",
+          "name": "我唔知咩嘢叫做爱",
+          "artist": "步步高先生 / 阿牛",
+          "album": "我唔知咩嘢叫做爱",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250319/20250319130421864010.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=0F17A73A2EAA4A7391FA3E9084B56008&album_id=74316394",
+          "lrc": "",
+          "duration": 155
+        }
+      },
       {
         "key": "kugou:68BB833C7005D57B52F60A8BD7ADFC4C",
         "at": 1796527818415,
@@ -12158,21 +12173,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=AD8EB669DE709BFBBF640EE282860A6F&album_id=180640284",
           "lrc": "",
           "duration": 250
-        }
-      },
-      {
-        "key": "kugou:AC8E800C362D917159118FEE893C6147",
-        "at": 1796424492787,
-        "track": {
-          "id": "AC8E800C362D917159118FEE893C6147",
-          "source": "kugou",
-          "name": "Cheating on You",
-          "artist": "Charlie Puth",
-          "album": "Cheating on You",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160403195710.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=AC8E800C362D917159118FEE893C6147&album_id=29592656",
-          "lrc": "",
-          "duration": 197
         }
       }
     ],
