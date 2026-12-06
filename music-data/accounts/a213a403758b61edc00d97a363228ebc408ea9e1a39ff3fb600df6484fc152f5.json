@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796528013005,
+  "updatedAt": 1796528094028,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1864,
+      "plays": 1865,
       "sources": {
         "netease": 1221,
         "tencent": 7,
         "local": 8,
-        "kugou": 491,
+        "kugou": 492,
         "kuwo": 11,
         "migu": 5
       },
@@ -11704,7 +11704,7 @@
       "searches": 52,
       "imports": 1,
       "quality": 49,
-      "lyrics": 328,
+      "lyrics": 329,
       "nights": 67,
       "mornings": 37
     },
@@ -11725,6 +11725,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:44780B06F65DC861FCD71C899C2D2C54",
+        "at": 1796528092042,
+        "track": {
+          "id": "44780B06F65DC861FCD71C899C2D2C54",
+          "source": "kugou",
+          "name": "Planez (Neon Tribe Remix)",
+          "artist": "Neon Tribe / Katelyn Tarver",
+          "album": "Planez (Neon Tribe Remix)",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101111456162066.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=44780B06F65DC861FCD71C899C2D2C54&album_id=14949134",
+          "lrc": "",
+          "duration": 210
+        }
+      },
       {
         "key": "kugou:0F17A73A2EAA4A7391FA3E9084B56008",
         "at": 1796528010725,
@@ -12158,21 +12173,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=F199FD4D6EDA91177BB227EB64C850F0&album_id=9506595",
           "lrc": "",
           "duration": 198
-        }
-      },
-      {
-        "key": "kugou:AD8EB669DE709BFBBF640EE282860A6F",
-        "at": 1796424659513,
-        "track": {
-          "id": "AD8EB669DE709BFBBF640EE282860A6F",
-          "source": "kugou",
-          "name": "ภพเธอ (Fated)(From \"ภพเธอ Love Upon a Time\")",
-          "artist": "FirstOne",
-          "album": "ภพเธอ (Fated) (From \"ภพเธอ Love Upon a Time\")",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260324/20260324171421280547.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=AD8EB669DE709BFBBF640EE282860A6F&album_id=180640284",
-          "lrc": "",
-          "duration": 250
         }
       }
     ],
