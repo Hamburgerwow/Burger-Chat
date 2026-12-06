@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796528094028,
+  "updatedAt": 1796528183491,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1865,
+      "plays": 1867,
       "sources": {
         "netease": 1221,
         "tencent": 7,
         "local": 8,
-        "kugou": 492,
+        "kugou": 493,
         "kuwo": 11,
         "migu": 5
       },
@@ -11726,8 +11726,23 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:61495D418C85023C967EDC8CC8D27767",
+        "at": 1796528176813,
+        "track": {
+          "id": "61495D418C85023C967EDC8CC8D27767",
+          "source": "kugou",
+          "name": "流光记",
+          "artist": "银临",
+          "album": "流光记",
+          "cover": "https://imge.kugou.com/stdmusic/400/20181120/20181120143724619572.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=61495D418C85023C967EDC8CC8D27767&album_id=12771423",
+          "lrc": "",
+          "duration": 285
+        }
+      },
+      {
         "key": "kugou:44780B06F65DC861FCD71C899C2D2C54",
-        "at": 1796528092042,
+        "at": 1796528162617,
         "track": {
           "id": "44780B06F65DC861FCD71C899C2D2C54",
           "source": "kugou",
@@ -12158,21 +12173,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=D237CEAE1ACCC9A095CE99866CB3B31D&album_id=132728988",
           "lrc": "",
           "duration": 152
-        }
-      },
-      {
-        "key": "kugou:F199FD4D6EDA91177BB227EB64C850F0",
-        "at": 1796424730712,
-        "track": {
-          "id": "F199FD4D6EDA91177BB227EB64C850F0",
-          "source": "kugou",
-          "name": "Thinkin Bout You",
-          "artist": "Martin Fritzon / Um41k",
-          "album": "Thinkin Bout You",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101123554493416.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=F199FD4D6EDA91177BB227EB64C850F0&album_id=9506595",
-          "lrc": "",
-          "duration": 198
         }
       }
     ],
