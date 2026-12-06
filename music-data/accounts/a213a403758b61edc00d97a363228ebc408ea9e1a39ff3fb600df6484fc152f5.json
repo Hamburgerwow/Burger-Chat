@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796560757513,
+  "updatedAt": 1796560776313,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1883,
+      "plays": 1888,
       "sources": {
         "netease": 1221,
         "tencent": 7,
         "local": 8,
-        "kugou": 509,
+        "kugou": 514,
         "kuwo": 11,
         "migu": 5
       },
@@ -11725,6 +11725,81 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:0937B07E7BD632B92FC9432EB9648C55",
+        "at": 1796560760659,
+        "track": {
+          "id": "0937B07E7BD632B92FC9432EB9648C55",
+          "source": "kugou",
+          "name": "Sweet Sensation",
+          "artist": "Mose N / MD DJ",
+          "album": "Sweet Sensation",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250221/20250221114644997739.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=0937B07E7BD632B92FC9432EB9648C55&album_id=15311283",
+          "lrc": "",
+          "duration": 181
+        }
+      },
+      {
+        "key": "kugou:47CC73F38D6FF7FC7A2ED09EC2320E91",
+        "at": 1796560759963,
+        "track": {
+          "id": "47CC73F38D6FF7FC7A2ED09EC2320E91",
+          "source": "kugou",
+          "name": "ごまかし (欺瞒)",
+          "artist": "TrySail",
+          "album": "ごまかし",
+          "cover": "https://imge.kugou.com/stdmusic/400/20200109/20200109165519370008.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=47CC73F38D6FF7FC7A2ED09EC2320E91&album_id=35743294",
+          "lrc": "",
+          "duration": 251
+        }
+      },
+      {
+        "key": "kugou:B55CD1A339313B5C1FB1A51FC143297B",
+        "at": 1796560758574,
+        "track": {
+          "id": "B55CD1A339313B5C1FB1A51FC143297B",
+          "source": "kugou",
+          "name": "小酒窝",
+          "artist": "林俊杰 / 蔡卓妍",
+          "album": "JJ陆",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241118/20241118160625225560.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=B55CD1A339313B5C1FB1A51FC143297B&album_id=963179",
+          "lrc": "",
+          "duration": 218
+        }
+      },
+      {
+        "key": "kugou:DC3F13CD22EE8F225C6D652FBBC5ABDE",
+        "at": 1796560757251,
+        "track": {
+          "id": "DC3F13CD22EE8F225C6D652FBBC5ABDE",
+          "source": "kugou",
+          "name": "夏、透明な青に惹かれて。 (夏日,被透明的蓝色所吸引)",
+          "artist": "ハコニワリリィ",
+          "album": "Lily's Plage",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220912/20220912131604170278.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=DC3F13CD22EE8F225C6D652FBBC5ABDE&album_id=61565647",
+          "lrc": "",
+          "duration": 170
+        }
+      },
+      {
+        "key": "kugou:BF40EB8F8826F022FFFF2A218666A7BF",
+        "at": 1796560756188,
+        "track": {
+          "id": "BF40EB8F8826F022FFFF2A218666A7BF",
+          "source": "kugou",
+          "name": "ダンスホール (Dance hall)",
+          "artist": "Mrs. GREEN APPLE",
+          "album": "ダンスホール",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250311/20250311104944288098.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=BF40EB8F8826F022FFFF2A218666A7BF&album_id=57670224",
+          "lrc": "",
+          "duration": 203
+        }
+      },
       {
         "key": "kugou:6C835E7E9E3204C1765D130CDB25C014",
         "at": 1796560754783,
@@ -12098,81 +12173,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=5DE97483AD0351D3DC7371957CD734B5&album_id=37982685",
           "lrc": "",
           "duration": 340
-        }
-      },
-      {
-        "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
-        "at": 1796450015215,
-        "track": {
-          "id": "172003E0B335817E59EA3A56072EC7AF",
-          "source": "kugou",
-          "name": "Living Death",
-          "artist": "Pun",
-          "album": "Living Death",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425084803883033.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=172003E0B335817E59EA3A56072EC7AF&album_id=144589055",
-          "lrc": "",
-          "duration": 259
-        }
-      },
-      {
-        "key": "kugou:464C607C5BAEF1831267DB77A06EFEAA",
-        "at": 1796449426958,
-        "track": {
-          "id": "464C607C5BAEF1831267DB77A06EFEAA",
-          "source": "kugou",
-          "name": "Secret",
-          "artist": "茶太",
-          "album": "eclipse 改",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101074627273338.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=464C607C5BAEF1831267DB77A06EFEAA&album_id=1595020",
-          "lrc": "",
-          "duration": 275
-        }
-      },
-      {
-        "key": "tencent:0041nTYP2qqXlT",
-        "at": 1796445129106,
-        "track": {
-          "id": "0041nTYP2qqXlT",
-          "source": "tencent",
-          "name": "time machine (feat. aren park) (Original Mix)",
-          "artist": "mj apanay / aren park",
-          "album": "time machine (feat. aren park) (Original Mix)",
-          "cover": "https://api.injahow.cn/meting/?server=tencent&type=pic&id=0041nTYP2qqXlT",
-          "url": "https://api.injahow.cn/meting/?server=tencent&type=url&id=0041nTYP2qqXlT",
-          "lrc": "https://api.injahow.cn/meting/?server=tencent&type=lrc&id=0041nTYP2qqXlT",
-          "duration": 225
-        }
-      },
-      {
-        "key": "kugou:6FC23D8694067908061BB145B6DFCB87",
-        "at": 1796445047331,
-        "track": {
-          "id": "6FC23D8694067908061BB145B6DFCB87",
-          "source": "kugou",
-          "name": "time machine (feat. aren park)(Original Mix)",
-          "artist": "mj apanay / aren park",
-          "album": "time machine (feat. aren park) (Original Mix)",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101200635603632.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=6FC23D8694067908061BB145B6DFCB87&album_id=100264848",
-          "lrc": "",
-          "duration": 226
-        }
-      },
-      {
-        "key": "kugou:C29F4BFF11AA7D0D24837FC6C81D22D0",
-        "at": 1796444914621,
-        "track": {
-          "id": "C29F4BFF11AA7D0D24837FC6C81D22D0",
-          "source": "kugou",
-          "name": "半斤八两",
-          "artist": "许冠杰",
-          "album": "环球最爱巨星系列7",
-          "cover": "https://imge.kugou.com/stdmusic/400/20160907/20160907192520435931.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=C29F4BFF11AA7D0D24837FC6C81D22D0&album_id=8168117",
-          "lrc": "",
-          "duration": 140
         }
       }
     ],
