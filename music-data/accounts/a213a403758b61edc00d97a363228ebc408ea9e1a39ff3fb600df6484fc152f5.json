@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796527599120,
+  "updatedAt": 1796527751786,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1860,
+      "plays": 1861,
       "sources": {
         "netease": 1221,
         "tencent": 7,
         "local": 8,
-        "kugou": 487,
+        "kugou": 488,
         "kuwo": 11,
         "migu": 5
       },
@@ -11704,7 +11704,7 @@
       "searches": 51,
       "imports": 1,
       "quality": 49,
-      "lyrics": 325,
+      "lyrics": 327,
       "nights": 67,
       "mornings": 37
     },
@@ -11725,6 +11725,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:4C17B1F38DDDDCEA3B0947B8C52C5BDD",
+        "at": 1796527741415,
+        "track": {
+          "id": "4C17B1F38DDDDCEA3B0947B8C52C5BDD",
+          "source": "kugou",
+          "name": "初恋日記 feat.音街ウナ (初恋日记)",
+          "artist": "香椎モイミ / 音街ウナ",
+          "album": "Una-Chance！2",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101003505960167.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=4C17B1F38DDDDCEA3B0947B8C52C5BDD&album_id=64272750",
+          "lrc": "",
+          "duration": 191
+        }
+      },
       {
         "key": "kugou:BCC69669338CC7FC2051D2A2299D5008",
         "at": 1796527591781,
@@ -12158,19 +12173,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=86AFF895456085F766C5EC427A3055CB&album_id=980326",
           "lrc": "",
           "duration": 254
-        }
-      },
-      {
-        "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
-        "at": 1796405968041,
-        "track": {
-          "id": "2886DB04C5D3684F108F04F22A5C0D16",
-          "source": "kugou",
-          "name": "Lunisolar",
-          "artist": "SHAUN",
-          "cover": "https://imge.kugou.com/stdmusic/400/20170621/20170621081010458930.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=2886DB04C5D3684F108F04F22A5C0D16&album_id=8581598",
-          "duration": 223
         }
       }
     ],
