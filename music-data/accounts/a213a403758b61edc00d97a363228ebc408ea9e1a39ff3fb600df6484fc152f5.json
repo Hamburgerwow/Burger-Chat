@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796533667381,
+  "updatedAt": 1796533676177,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1872,
+      "plays": 1876,
       "sources": {
         "netease": 1221,
         "tencent": 7,
         "local": 8,
-        "kugou": 498,
+        "kugou": 502,
         "kuwo": 11,
         "migu": 5
       },
@@ -11726,6 +11726,51 @@
     ],
     "bm:history": [
       {
+        "key": "kugou:4F3E3BE3280357D3588FF2A7CF51550B",
+        "at": 1796533672638,
+        "track": {
+          "id": "4F3E3BE3280357D3588FF2A7CF51550B",
+          "source": "kugou",
+          "name": "Breathe",
+          "artist": "kenzie",
+          "album": "Breathe",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210713/20210713180514732070.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=4F3E3BE3280357D3588FF2A7CF51550B&album_id=4138230",
+          "lrc": "",
+          "duration": 209
+        }
+      },
+      {
+        "key": "kugou:ECC993B4FA386A58E1B18E0455EA1518",
+        "at": 1796533671295,
+        "track": {
+          "id": "ECC993B4FA386A58E1B18E0455EA1518",
+          "source": "kugou",
+          "name": "小手拉大手",
+          "artist": "梁静茹",
+          "album": "现在开始我爱你",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250125/20250125121849111761.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=ECC993B4FA386A58E1B18E0455EA1518&album_id=2997268",
+          "lrc": "",
+          "duration": 247
+        }
+      },
+      {
+        "key": "kugou:FBFFE3FA425F5580D85A3432A9679C5E",
+        "at": 1796533669887,
+        "track": {
+          "id": "FBFFE3FA425F5580D85A3432A9679C5E",
+          "source": "kugou",
+          "name": "Make You Mine",
+          "artist": "Tyron Hapi / Jordie Ireland / Cassadee Pope",
+          "album": "Make You Mine",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230116/20230116112101848996.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=FBFFE3FA425F5580D85A3432A9679C5E&album_id=56112796",
+          "lrc": "",
+          "duration": 165.083015
+        }
+      },
+      {
         "key": "kugou:5746D1B83D0427574F475619A174D8E0",
         "at": 1796533656115,
         "track": {
@@ -11738,21 +11783,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=5746D1B83D0427574F475619A174D8E0&album_id=972577",
           "lrc": "",
           "duration": 235
-        }
-      },
-      {
-        "key": "kugou:FBFFE3FA425F5580D85A3432A9679C5E",
-        "at": 1796533466210,
-        "track": {
-          "id": "FBFFE3FA425F5580D85A3432A9679C5E",
-          "source": "kugou",
-          "name": "Make You Mine",
-          "artist": "Tyron Hapi / Jordie Ireland / Cassadee Pope",
-          "album": "Make You Mine",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230116/20230116112101848996.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=FBFFE3FA425F5580D85A3432A9679C5E&album_id=56112796",
-          "lrc": "",
-          "duration": 165
         }
       },
       {
@@ -12143,36 +12173,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=835A1579AAB672EEF37F77D7018E364C&album_id=43774030",
           "lrc": "",
           "duration": 208
-        }
-      },
-      {
-        "key": "kugou:1E93D3D628B2AD72E31A794E68909708",
-        "at": 1796437434146,
-        "track": {
-          "id": "1E93D3D628B2AD72E31A794E68909708",
-          "source": "kugou",
-          "name": "MILLION DOLLAR BABY (VHS)",
-          "artist": "Tommy Richman",
-          "album": "MILLION DOLLAR BABY",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240504/20240504035801880684.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=1E93D3D628B2AD72E31A794E68909708&album_id=92377866",
-          "lrc": "",
-          "duration": 155
-        }
-      },
-      {
-        "key": "kugou:DA493C4BF2FA75F9A51820A8E378B861",
-        "at": 1796437316178,
-        "track": {
-          "id": "DA493C4BF2FA75F9A51820A8E378B861",
-          "source": "kugou",
-          "name": "Left Alone - Slowed",
-          "artist": "MIKS",
-          "album": "Left Alone",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260827/20260827231204911801.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=DA493C4BF2FA75F9A51820A8E378B861&album_id=205321199",
-          "lrc": "",
-          "duration": 171
         }
       }
     ],
