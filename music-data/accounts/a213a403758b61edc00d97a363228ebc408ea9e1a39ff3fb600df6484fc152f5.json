@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796493024436,
+  "updatedAt": 1796525044559,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1854,
+      "plays": 1858,
       "sources": {
-        "netease": 1219,
+        "netease": 1221,
         "tencent": 7,
         "local": 8,
-        "kugou": 484,
+        "kugou": 485,
         "kuwo": 11,
         "migu": 5
       },
@@ -11704,7 +11704,7 @@
       "searches": 51,
       "imports": 1,
       "quality": 49,
-      "lyrics": 322,
+      "lyrics": 323,
       "nights": 67,
       "mornings": 37
     },
@@ -11726,23 +11726,23 @@
     ],
     "bm:history": [
       {
-        "key": "netease:3345295380",
-        "at": 1796480897138,
+        "key": "kugou:9B0E40C6CE14FB3E6962780E7650820A",
+        "at": 1796525036567,
         "track": {
-          "id": "3345295380",
-          "source": "netease",
-          "name": "ใครเพื่อนแก",
-          "artist": "bamm",
-          "album": "ใครเพื่อนแก",
-          "cover": "https://p1.music.126.net/8jQazT32N7EO5wErw2lj8g==/109951172675586590.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3345295380",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3345295380",
-          "duration": 248.333333
+          "id": "9B0E40C6CE14FB3E6962780E7650820A",
+          "source": "kugou",
+          "name": "单程票",
+          "artist": "派伟俊",
+          "album": "单程票",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260210/20260210100611273593.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=9B0E40C6CE14FB3E6962780E7650820A&album_id=176107264",
+          "lrc": "",
+          "duration": 221
         }
       },
       {
         "key": "kugou:24F02FB6D524DDF88ED3DB73DBC8C7A0",
-        "at": 1796455699675,
+        "at": 1796525025047,
         "track": {
           "id": "24F02FB6D524DDF88ED3DB73DBC8C7A0",
           "source": "kugou",
@@ -11753,6 +11753,21 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=24F02FB6D524DDF88ED3DB73DBC8C7A0&album_id=59838521",
           "lrc": "",
           "duration": 248
+        }
+      },
+      {
+        "key": "netease:3345295380",
+        "at": 1796524948721,
+        "track": {
+          "id": "3345295380",
+          "source": "netease",
+          "name": "ใครเพื่อนแก",
+          "artist": "bamm",
+          "album": "ใครเพื่อนแก",
+          "cover": "https://p1.music.126.net/8jQazT32N7EO5wErw2lj8g==/109951172675586590.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3345295380",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3345295380",
+          "duration": 248.333333
         }
       },
       {
@@ -12154,21 +12169,6 @@
           "cover": "https://imge.kugou.com/stdmusic/400/20260717/20260717005922328975.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=9859AD4620F09D35D1F1C1A2E4DD1CBD&album_id=201471147",
           "duration": 270
-        }
-      },
-      {
-        "key": "kugou:FBC63BFFE09666BB729891CC1ED99CC7",
-        "at": 1796388702320,
-        "track": {
-          "id": "FBC63BFFE09666BB729891CC1ED99CC7",
-          "source": "kugou",
-          "name": "月亮啊",
-          "artist": "LBI利比（时柏尘）",
-          "album": "月亮啊",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230511/20230511183901341594.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=FBC63BFFE09666BB729891CC1ED99CC7&album_id=73177083",
-          "lrc": "",
-          "duration": 143
         }
       }
     ],
