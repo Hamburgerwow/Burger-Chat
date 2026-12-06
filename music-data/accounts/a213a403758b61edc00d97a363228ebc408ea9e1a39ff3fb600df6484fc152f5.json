@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796560696275,
+  "updatedAt": 1796560757513,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1878,
+      "plays": 1883,
       "sources": {
         "netease": 1221,
         "tencent": 7,
         "local": 8,
-        "kugou": 504,
+        "kugou": 509,
         "kuwo": 11,
         "migu": 5
       },
@@ -11725,6 +11725,81 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:6C835E7E9E3204C1765D130CDB25C014",
+        "at": 1796560754783,
+        "track": {
+          "id": "6C835E7E9E3204C1765D130CDB25C014",
+          "source": "kugou",
+          "name": "secret base~君がくれたもの~ (secret base~你给我的所有~)",
+          "artist": "Silent Siren",
+          "album": "八月の夜",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210420/20210420125001984982.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=6C835E7E9E3204C1765D130CDB25C014&album_id=553391",
+          "lrc": "",
+          "duration": 342
+        }
+      },
+      {
+        "key": "kugou:271C635E8B388B3B12DDEDFD1971EE8B",
+        "at": 1796560753208,
+        "track": {
+          "id": "271C635E8B388B3B12DDEDFD1971EE8B",
+          "source": "kugou",
+          "name": "sweets parade",
+          "artist": "花澤香菜",
+          "album": "妖狐×僕SS ENDING SONG Vol.3",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101170226933570.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=271C635E8B388B3B12DDEDFD1971EE8B&album_id=82064893",
+          "lrc": "",
+          "duration": 240
+        }
+      },
+      {
+        "key": "kugou:F86AD39B4EFFB5AC97FB476B8E764BD9",
+        "at": 1796560752486,
+        "track": {
+          "id": "F86AD39B4EFFB5AC97FB476B8E764BD9",
+          "source": "kugou",
+          "name": "恋のうた (恋歌)",
+          "artist": "Yunomi / 鬼頭明里",
+          "album": "恋のうた (feat. 由崎司)",
+          "cover": "https://imge.kugou.com/stdmusic/400/20261104/20261104175010379684.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=F86AD39B4EFFB5AC97FB476B8E764BD9&album_id=40015133",
+          "lrc": "",
+          "duration": 209
+        }
+      },
+      {
+        "key": "kugou:DC5289B741FEC8AC8DB2D074C68D0BAF",
+        "at": 1796560751833,
+        "track": {
+          "id": "DC5289B741FEC8AC8DB2D074C68D0BAF",
+          "source": "kugou",
+          "name": "Miku",
+          "artist": "Anamanaguchi / 初音ミク",
+          "album": "Miku",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230131/20230131001559402047.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=DC5289B741FEC8AC8DB2D074C68D0BAF&album_id=2858489",
+          "lrc": "",
+          "duration": 223
+        }
+      },
+      {
+        "key": "kugou:C34E39D38BA327A0312E95680B5695BE",
+        "at": 1796560750232,
+        "track": {
+          "id": "C34E39D38BA327A0312E95680B5695BE",
+          "source": "kugou",
+          "name": "打上花火",
+          "artist": "米津玄師 / Daoko",
+          "album": "打上花火 (初回限定盤)",
+          "cover": "https://imge.kugou.com/stdmusic/400/20170810/20170810111013866169.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=C34E39D38BA327A0312E95680B5695BE&album_id=2982391",
+          "lrc": "",
+          "duration": 289
+        }
+      },
       {
         "key": "kugou:5746D1B83D0427574F475619A174D8E0",
         "at": 1796560684359,
@@ -12098,81 +12173,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=C29F4BFF11AA7D0D24837FC6C81D22D0&album_id=8168117",
           "lrc": "",
           "duration": 140
-        }
-      },
-      {
-        "key": "kugou:781C7B03DAC61FDDE29F335B92344D1E",
-        "at": 1796444806012,
-        "track": {
-          "id": "781C7B03DAC61FDDE29F335B92344D1E",
-          "source": "kugou",
-          "name": "One Day",
-          "artist": "Diamond Pistols / Emily Vaughn",
-          "album": "One Day",
-          "cover": "https://imge.kugou.com/stdmusic/400/20190507/20190507002302482656.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=781C7B03DAC61FDDE29F335B92344D1E&album_id=20090314",
-          "lrc": "",
-          "duration": 165
-        }
-      },
-      {
-        "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
-        "at": 1796444715740,
-        "track": {
-          "id": "19E768B898576294A0BC4001C6B4C38B",
-          "source": "kugou",
-          "name": "Demons",
-          "artist": "Felix Snow / ROZES",
-          "album": "Demons",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=19E768B898576294A0BC4001C6B4C38B&album_id=8573950",
-          "lrc": "",
-          "duration": 199
-        }
-      },
-      {
-        "key": "netease:27971408",
-        "at": 1796442427356,
-        "track": {
-          "id": "27971408",
-          "source": "netease",
-          "name": "SAYONARAベイベー",
-          "artist": "加藤ミリヤ",
-          "album": "Ring",
-          "cover": "https://p1.music.126.net/IS36LvaeSkk5MLU2Bv7OdA==/109951166201760936.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=27971408",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=27971408",
-          "duration": 269.444353
-        }
-      },
-      {
-        "key": "kugou:9AA24A9387DCAA71AC2864D4D821E10D",
-        "at": 1796437609584,
-        "track": {
-          "id": "9AA24A9387DCAA71AC2864D4D821E10D",
-          "source": "kugou",
-          "name": "SAYONARAベイベー (再见了宝贝)",
-          "artist": "加藤ミリヤ",
-          "album": "Ring",
-          "cover": "https://imge.kugou.com/stdmusic/400/20150718/20150718081546245966.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=9AA24A9387DCAA71AC2864D4D821E10D&album_id=1595359",
-          "lrc": "",
-          "duration": 269
-        }
-      },
-      {
-        "key": "kugou:835A1579AAB672EEF37F77D7018E364C",
-        "at": 1796437512807,
-        "track": {
-          "id": "835A1579AAB672EEF37F77D7018E364C",
-          "source": "kugou",
-          "name": "YEU 5 (Remix)",
-          "artist": "妄遇Music",
-          "album": "YEU 5",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210306/20210306104008931061.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=835A1579AAB672EEF37F77D7018E364C&album_id=43774030",
-          "lrc": "",
-          "duration": 208
         }
       }
     ],
