@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796527751786,
+  "updatedAt": 1796527761313,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1861,
+      "plays": 1862,
       "sources": {
         "netease": 1221,
         "tencent": 7,
         "local": 8,
-        "kugou": 488,
+        "kugou": 489,
         "kuwo": 11,
         "migu": 5
       },
@@ -11725,6 +11725,21 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "kugou:9022CD27AAFA61BF47379F32393F32FC",
+        "at": 1796527753911,
+        "track": {
+          "id": "9022CD27AAFA61BF47379F32393F32FC",
+          "source": "kugou",
+          "name": "戒色",
+          "artist": "揽佬SKAI ISYOURGOD",
+          "album": "八方来财",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251227/20251227014021620914.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=9022CD27AAFA61BF47379F32393F32FC&album_id=102054947",
+          "lrc": "",
+          "duration": 175
+        }
+      },
       {
         "key": "kugou:4C17B1F38DDDDCEA3B0947B8C52C5BDD",
         "at": 1796527741415,
@@ -12158,21 +12173,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=B4E07B87001AB6130040B8A1440B19FE&album_id=90054464",
           "lrc": "",
           "duration": 208
-        }
-      },
-      {
-        "key": "kugou:86AFF895456085F766C5EC427A3055CB",
-        "at": 1796406935570,
-        "track": {
-          "id": "86AFF895456085F766C5EC427A3055CB",
-          "source": "kugou",
-          "name": "Escape",
-          "artist": "Megan Nicole",
-          "album": "Escape",
-          "cover": "https://imge.kugou.com/stdmusic/400/20150720/20150720145510131750.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=86AFF895456085F766C5EC427A3055CB&album_id=980326",
-          "lrc": "",
-          "duration": 254
         }
       }
     ],
