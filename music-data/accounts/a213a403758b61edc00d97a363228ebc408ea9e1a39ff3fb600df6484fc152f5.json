@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796627320389,
+  "updatedAt": 1796656548101,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,7 +11678,7 @@
       }
     ],
     "bm:stats": {
-      "plays": 1892,
+      "plays": 1893,
       "sources": {
         "netease": 1221,
         "tencent": 7,
@@ -11728,16 +11728,14 @@
     "bm:history": [
       {
         "key": "kugou:04BF97D7F46445917D6AD69113C476EB",
-        "at": 1796627316971,
+        "at": 1796656546575,
         "track": {
           "id": "04BF97D7F46445917D6AD69113C476EB",
           "source": "kugou",
           "name": "Once upon a Time",
           "artist": "Max Oazo / Moonessa",
-          "album": "Once upon a Time",
           "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217144540186255.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=04BF97D7F46445917D6AD69113C476EB&album_id=11637532",
-          "lrc": "",
           "duration": 206
         }
       },
