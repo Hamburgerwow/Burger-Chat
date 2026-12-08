@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796722070353,
+  "updatedAt": 1796723433233,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11531,7 +11531,7 @@
         "importedAt": 1796202682710,
         "type": "online",
         "storeId": "found-j53qbz",
-        "updatedAt": 1796449440977
+        "updatedAt": 1796723426011
       },
       {
         "name": "全豆要[聚合音源]",
@@ -11559,7 +11559,7 @@
         "importedAt": 1796202682336,
         "type": "online",
         "storeId": "found-rrxwdv",
-        "updatedAt": 1796449449507
+        "updatedAt": 1796723426342
       },
       {
         "name": "星海音乐源",
@@ -11587,7 +11587,7 @@
         "importedAt": 1796202681968,
         "type": "online",
         "storeId": "found-tpwxwd",
-        "updatedAt": 1796449449891
+        "updatedAt": 1796723426700
       },
       {
         "name": "星澜聚合音源 (StellarWave)",
@@ -11615,7 +11615,7 @@
         "importedAt": 1796121377411,
         "type": "online",
         "storeId": "found-c2vjk8",
-        "updatedAt": 1796449450298
+        "updatedAt": 1796723426875
       },
       {
         "name": "lx-玉宁熙-Pro",
@@ -11643,7 +11643,7 @@
         "importedAt": 1796121264595,
         "type": "online",
         "storeId": "found-vq2ck",
-        "updatedAt": 1796449451081
+        "updatedAt": 1796723427279
       },
       {
         "name": "溯音音源",
@@ -11662,7 +11662,7 @@
         "importedAt": 1796119532453,
         "type": "online",
         "storeId": "found-1ibbln9",
-        "updatedAt": 1796449451964
+        "updatedAt": 1796723427457
       },
       {
         "name": "青听音源",
@@ -11674,16 +11674,16 @@
         "platforms": [],
         "enabled": true,
         "importedAt": 1795638326966,
-        "updatedAt": 1796449452108
+        "updatedAt": 1796723427636
       }
     ],
     "bm:stats": {
-      "plays": 1895,
+      "plays": 1897,
       "sources": {
         "netease": 1221,
         "tencent": 7,
         "local": 8,
-        "kugou": 520,
+        "kugou": 521,
         "kuwo": 11,
         "migu": 5
       },
@@ -11728,21 +11728,8 @@
     ],
     "bm:history": [
       {
-        "key": "kugou:5B9834202642933A7E4F226B806BDDFF",
-        "at": 1796722061063,
-        "track": {
-          "id": "5B9834202642933A7E4F226B806BDDFF",
-          "source": "kugou",
-          "name": "彼女は旅に出る (她踏上了旅程)",
-          "artist": "鎖那",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241203/20241203170759318169.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=5B9834202642933A7E4F226B806BDDFF&album_id=4094405",
-          "duration": 221
-        }
-      },
-      {
         "key": "kugou:04BF97D7F46445917D6AD69113C476EB",
-        "at": 1796707665564,
+        "at": 1796723425865,
         "track": {
           "id": "04BF97D7F46445917D6AD69113C476EB",
           "source": "kugou",
@@ -11751,6 +11738,19 @@
           "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217144540186255.jpg",
           "url": "/burger-music/api/bm/kugou-stream?hash=04BF97D7F46445917D6AD69113C476EB&album_id=11637532",
           "duration": 206.373605
+        }
+      },
+      {
+        "key": "kugou:5B9834202642933A7E4F226B806BDDFF",
+        "at": 1796723423146,
+        "track": {
+          "id": "5B9834202642933A7E4F226B806BDDFF",
+          "source": "kugou",
+          "name": "彼女は旅に出る (她踏上了旅程)",
+          "artist": "鎖那",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241203/20241203170759318169.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=5B9834202642933A7E4F226B806BDDFF&album_id=4094405",
+          "duration": 220.506303
         }
       },
       {
