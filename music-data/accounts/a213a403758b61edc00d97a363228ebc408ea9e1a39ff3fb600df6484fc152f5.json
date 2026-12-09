@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796750618676,
+  "updatedAt": 1796827585053,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -11678,12 +11678,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1900,
+      "plays": 1902,
       "sources": {
         "netease": 1221,
         "tencent": 7,
         "local": 8,
-        "kugou": 524,
+        "kugou": 525,
         "kuwo": 11,
         "migu": 5
       },
@@ -11704,7 +11704,7 @@
         "2026-12-08",
         "2026-12-09"
       ],
-      "searches": 52,
+      "searches": 53,
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
@@ -11728,6 +11728,34 @@
       "netease:28403111"
     ],
     "bm:history": [
+      {
+        "key": "netease:169243",
+        "at": 1796827582164,
+        "track": {
+          "id": "169243",
+          "source": "netease",
+          "name": "认真的雪",
+          "artist": "薛之谦",
+          "album": "薛之谦",
+          "cover": "https://p1.music.126.net/XDeJ0DaAyhiV08u9s86SoQ==/109951171269080648.jpg?param=240y240",
+          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=169243",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=169243",
+          "duration": 259
+        }
+      },
+      {
+        "key": "kugou:4F3E3BE3280357D3588FF2A7CF51550B",
+        "at": 1796827565519,
+        "track": {
+          "id": "4F3E3BE3280357D3588FF2A7CF51550B",
+          "source": "kugou",
+          "name": "Breathe",
+          "artist": "kenzie",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210713/20210713180514732070.jpg",
+          "url": "/burger-music/api/bm/kugou-stream?hash=4F3E3BE3280357D3588FF2A7CF51550B&album_id=4138230",
+          "duration": 208.95
+        }
+      },
       {
         "key": "kugou:04BF97D7F46445917D6AD69113C476EB",
         "at": 1796750612033,
@@ -11932,21 +11960,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=FBFFE3FA425F5580D85A3432A9679C5E&album_id=56112796",
           "lrc": "",
           "duration": 165.083015
-        }
-      },
-      {
-        "key": "kugou:4F3E3BE3280357D3588FF2A7CF51550B",
-        "at": 1796533672638,
-        "track": {
-          "id": "4F3E3BE3280357D3588FF2A7CF51550B",
-          "source": "kugou",
-          "name": "Breathe",
-          "artist": "kenzie",
-          "album": "Breathe",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210713/20210713180514732070.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=4F3E3BE3280357D3588FF2A7CF51550B&album_id=4138230",
-          "lrc": "",
-          "duration": 209
         }
       },
       {
@@ -12157,21 +12170,6 @@
           "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3345295380",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3345295380",
           "duration": 248.333333
-        }
-      },
-      {
-        "key": "netease:488388942",
-        "at": 1796455536392,
-        "track": {
-          "id": "488388942",
-          "source": "netease",
-          "name": "願い～あの頃のキミへ～",
-          "artist": "當山みれい",
-          "album": "願い E.P.",
-          "cover": "https://p1.music.126.net/bfr3FRWXzPBIJSo2HCK2PA==/109951171924374807.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=488388942",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=488388942",
-          "duration": 340.426666
         }
       }
     ],
