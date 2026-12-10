@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796913213419,
+  "updatedAt": 1796916350124,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1916,
+      "plays": 1920,
       "sources": {
         "netease": 1228,
         "tencent": 7,
         "local": 8,
-        "kugou": 532,
+        "kugou": 536,
         "kuwo": 11,
         "migu": 5
       },
@@ -13818,8 +13818,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:464C607C5BAEF1831267DB77A06EFEAA",
+        "at": 1796916341703,
+        "track": {
+          "id": "464C607C5BAEF1831267DB77A06EFEAA",
+          "source": "kugou",
+          "name": "Secret",
+          "artist": "茶太",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101074627273338.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612102325%2F1fd500c78ffbc50e6d3519f841ff6b01%2Fv3%2F464c607c5baef1831267db77a06efeaa%2Fyp%2Ffull%2Fap1005_pi1_s4013036519.mp3",
+          "lrc": "",
+          "duration": 275.971678
+        }
+      },
+      {
         "key": "kugou:712203B60B33A7B6C60683C9F1F80C12",
-        "at": 1796913205298,
+        "at": 1796916085891,
         "track": {
           "id": "712203B60B33A7B6C60683C9F1F80C12",
           "source": "kugou",
@@ -14250,21 +14265,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=BCC69669338CC7FC2051D2A2299D5008&album_id=82039176",
           "lrc": "",
           "duration": 147
-        }
-      },
-      {
-        "key": "kugou:4E8BB1A848253FF836B40090F92095C7",
-        "at": 1796527570814,
-        "track": {
-          "id": "4E8BB1A848253FF836B40090F92095C7",
-          "source": "kugou",
-          "name": "跟悲伤结了帐",
-          "artist": "Gareth.T / 揽佬SKAI ISYOURGOD",
-          "album": "跟悲伤结了帐",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251028/20251028190503259320.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=4E8BB1A848253FF836B40090F92095C7&album_id=165940202",
-          "lrc": "",
-          "duration": 183
         }
       }
     ],
