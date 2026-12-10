@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796910191553,
+  "updatedAt": 1796910434285,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1906,
+      "plays": 1909,
       "sources": {
-        "netease": 1221,
+        "netease": 1222,
         "tencent": 7,
         "local": 8,
-        "kugou": 529,
+        "kugou": 531,
         "kuwo": 11,
         "migu": 5
       },
@@ -13818,8 +13818,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "netease:169243",
+        "at": 1796910422984,
+        "track": {
+          "id": "169243",
+          "source": "netease",
+          "name": "认真的雪",
+          "artist": "薛之谦",
+          "album": "",
+          "cover": "https://p1.music.126.net/XDeJ0DaAyhiV08u9s86SoQ==/109951171269080648.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261210221202%2F1907ef4710d7a9e4fb8fae09aa7bee7f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F9746353786%2F2030%2F5423%2F3710%2F37f8bfd0bf6bf8ea5b3b2fd99781b9b3.mp3",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=169243",
+          "duration": 259.041768
+        }
+      },
+      {
         "key": "kugou:FBFFE3FA425F5580D85A3432A9679C5E",
-        "at": 1796910181455,
+        "at": 1796910398911,
         "track": {
           "id": "FBFFE3FA425F5580D85A3432A9679C5E",
           "source": "kugou",
@@ -13830,21 +13845,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612102141%2F5d1940c7895e10161295baebb43c782e%2Fv3%2Ffbffe3fa425f5580d85a3432a9679c5e%2Fyp%2Ffull%2Fap1005_pi1_s2272396459.mp3",
           "lrc": "",
           "duration": 165.083015
-        }
-      },
-      {
-        "key": "netease:169243",
-        "at": 1796827582164,
-        "track": {
-          "id": "169243",
-          "source": "netease",
-          "name": "认真的雪",
-          "artist": "薛之谦",
-          "album": "薛之谦",
-          "cover": "https://p1.music.126.net/XDeJ0DaAyhiV08u9s86SoQ==/109951171269080648.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=169243",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=169243",
-          "duration": 259
         }
       },
       {
