@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796912559902,
+  "updatedAt": 1796912588546,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,9 +13768,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 1911,
+      "plays": 1913,
       "sources": {
-        "netease": 1224,
+        "netease": 1226,
         "tencent": 7,
         "local": 8,
         "kugou": 531,
@@ -13818,8 +13818,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "netease:1903844461",
+        "at": 1796912581678,
+        "track": {
+          "id": "1903844461",
+          "source": "netease",
+          "name": "Gieo Quẻ",
+          "artist": "Hoàng Thùy Linh",
+          "album": "",
+          "cover": "https://p1.music.126.net/IVP1Jl4aobBnlnloZuGZ7g==/109951166733573043.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261210224758%2F57b4496395f77ab45d39552bff6e1cf9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45692769578%2F2541%2F2f2c%2Fad21%2F50004aaea93141424480213bb278aa66.mp3",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1903844461",
+          "duration": 198.947395
+        }
+      },
+      {
         "key": "netease:1968907338",
-        "at": 1796912551692,
+        "at": 1796912571646,
         "track": {
           "id": "1968907338",
           "source": "netease",
@@ -14250,21 +14265,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=9B0E40C6CE14FB3E6962780E7650820A&album_id=176107264",
           "lrc": "",
           "duration": 221
-        }
-      },
-      {
-        "key": "kugou:24F02FB6D524DDF88ED3DB73DBC8C7A0",
-        "at": 1796525025047,
-        "track": {
-          "id": "24F02FB6D524DDF88ED3DB73DBC8C7A0",
-          "source": "kugou",
-          "name": "ใครเพื่อนแก",
-          "artist": "Bamm",
-          "album": "เศร้าศาสตร์ (Explicit)",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220811/20220811142406772134.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=24F02FB6D524DDF88ED3DB73DBC8C7A0&album_id=59838521",
-          "lrc": "",
-          "duration": 248
         }
       }
     ],
