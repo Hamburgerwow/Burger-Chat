@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796916350124,
+  "updatedAt": 1796916363277,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1920,
+      "plays": 1921,
       "sources": {
         "netease": 1228,
         "tencent": 7,
         "local": 8,
-        "kugou": 536,
+        "kugou": 537,
         "kuwo": 11,
         "migu": 5
       },
@@ -13817,6 +13817,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
+        "at": 1796916346986,
+        "track": {
+          "id": "1CA8E8934C5404BC8639F488B365947F",
+          "source": "kugou",
+          "name": "空白",
+          "artist": "Pank / 罗凯元（SUPER KY）",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251219/20251219110351733733.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261210234637%2F00b4ac48aff9c0ab1f085a446a2e8dce%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61849418606%2F9931%2F7aba%2F7b3d%2Fded3a8598efe13d6f96f8960b3680386.mp3",
+          "lrc": "",
+          "duration": 174.805291
+        }
+      },
       {
         "key": "kugou:464C607C5BAEF1831267DB77A06EFEAA",
         "at": 1796916341703,
@@ -14250,21 +14265,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=4C17B1F38DDDDCEA3B0947B8C52C5BDD&album_id=64272750",
           "lrc": "",
           "duration": 191
-        }
-      },
-      {
-        "key": "kugou:BCC69669338CC7FC2051D2A2299D5008",
-        "at": 1796527591781,
-        "track": {
-          "id": "BCC69669338CC7FC2051D2A2299D5008",
-          "source": "kugou",
-          "name": "天顶揽粒星",
-          "artist": "揽佬SKAI ISYOURGOD",
-          "album": "天顶揽粒星",
-          "cover": "https://imge.kugou.com/stdmusic/400/20231111/20231111111318169618.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=BCC69669338CC7FC2051D2A2299D5008&album_id=82039176",
-          "lrc": "",
-          "duration": 147
         }
       }
     ],
