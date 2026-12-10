@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796910434285,
+  "updatedAt": 1796912559902,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,9 +13768,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 1909,
+      "plays": 1911,
       "sources": {
-        "netease": 1222,
+        "netease": 1224,
         "tencent": 7,
         "local": 8,
         "kugou": 531,
@@ -13818,8 +13818,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "netease:1968907338",
+        "at": 1796912551692,
+        "track": {
+          "id": "1968907338",
+          "source": "netease",
+          "name": "Gieo Quẻ",
+          "artist": "Hoàng Thùy Linh / Đen",
+          "album": "",
+          "cover": "https://p1.music.126.net/t9SPgdZacnRwKPwTD1YONg==/109951167738633245.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261210224730%2Fa8101338bb6ba1c91931d501bf2454a8%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F76780208883%2Fd7bc%2F5176%2F8eb0%2F7663b2065e6c60794291264ae3dad0d2.mp3",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1968907338",
+          "duration": 199.018231
+        }
+      },
+      {
         "key": "netease:169243",
-        "at": 1796910422984,
+        "at": 1796910650608,
         "track": {
           "id": "169243",
           "source": "netease",
@@ -14250,21 +14265,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=24F02FB6D524DDF88ED3DB73DBC8C7A0&album_id=59838521",
           "lrc": "",
           "duration": 248
-        }
-      },
-      {
-        "key": "netease:3345295380",
-        "at": 1796524948721,
-        "track": {
-          "id": "3345295380",
-          "source": "netease",
-          "name": "ใครเพื่อนแก",
-          "artist": "bamm",
-          "album": "ใครเพื่อนแก",
-          "cover": "https://p1.music.126.net/8jQazT32N7EO5wErw2lj8g==/109951172675586590.jpg?param=240y240",
-          "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3345295380",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3345295380",
-          "duration": 248.333333
         }
       }
     ],
