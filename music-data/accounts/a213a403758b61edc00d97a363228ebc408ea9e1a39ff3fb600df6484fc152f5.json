@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796995181053,
+  "updatedAt": 1797009949629,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1950,
+      "plays": 1952,
       "sources": {
-        "netease": 1239,
+        "netease": 1240,
         "tencent": 7,
         "local": 8,
-        "kugou": 555,
+        "kugou": 556,
         "kuwo": 11,
         "migu": 5
       },
@@ -13794,13 +13794,14 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
       "searches": 53,
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 68,
+      "nights": 69,
       "mornings": 37
     },
     "bm:ach": {
@@ -13819,8 +13820,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:C11C4C7ED556C9DB56ACB957DDDE3878",
+        "at": 1797009943330,
+        "track": {
+          "id": "C11C4C7ED556C9DB56ACB957DDDE3878",
+          "source": "kugou",
+          "name": "人是猫",
+          "artist": "张卡斯 / 洛天依",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260622/20260622180211539313.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612120125%2Ffa16dd1e805b8f8b6c327252758965b7%2Fv3%2Fc11c4c7ed556c9db56acb957ddde3878%2Fyp%2Ffull%2Fap1005_pi1_s950370712.mp3",
+          "lrc": "",
+          "duration": 136.231473
+        }
+      },
+      {
         "key": "netease:2673185380",
-        "at": 1796995158078,
+        "at": 1796996704602,
         "track": {
           "id": "2673185380",
           "source": "netease",
@@ -14251,21 +14267,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=5746D1B83D0427574F475619A174D8E0&album_id=972577",
           "lrc": "",
           "duration": 234.837052
-        }
-      },
-      {
-        "key": "kugou:ECC993B4FA386A58E1B18E0455EA1518",
-        "at": 1796533671295,
-        "track": {
-          "id": "ECC993B4FA386A58E1B18E0455EA1518",
-          "source": "kugou",
-          "name": "小手拉大手",
-          "artist": "梁静茹",
-          "album": "现在开始我爱你",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250125/20250125121849111761.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=ECC993B4FA386A58E1B18E0455EA1518&album_id=2997268",
-          "lrc": "",
-          "duration": 247
         }
       }
     ],
