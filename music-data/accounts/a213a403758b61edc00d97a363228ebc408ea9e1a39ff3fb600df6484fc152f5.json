@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796985050116,
+  "updatedAt": 1796986873344,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1939,
+      "plays": 1941,
       "sources": {
         "netease": 1238,
         "tencent": 7,
         "local": 8,
-        "kugou": 545,
+        "kugou": 547,
         "kuwo": 11,
         "migu": 5
       },
@@ -13818,6 +13818,36 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:974BA658991CF32B4EF415A6CE1A25FF",
+        "at": 1796986866440,
+        "track": {
+          "id": "974BA658991CF32B4EF415A6CE1A25FF",
+          "source": "kugou",
+          "name": "Outside",
+          "artist": "MdL / Palm Trees / Abi F Jones",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240424/20240424000904332869.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612111901%2Fd903a03f5e850c03745d4a342b56853c%2Fv3%2F974ba658991cf32b4ef415a6ce1a25ff%2Fyp%2Ffull%2Fap1005_pi1_s2606947899.mp3",
+          "lrc": "",
+          "duration": 177.474353
+        }
+      },
+      {
+        "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
+        "at": 1796986861782,
+        "track": {
+          "id": "B4E07B87001AB6130040B8A1440B19FE",
+          "source": "kugou",
+          "name": "Lần Hẹn Hò Đầu Tiên (越南甜妹舞)",
+          "artist": "Erceso",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101193012843584.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612111901%2F62eb9b9ea2f156a354fba2188ec93fda%2Fv3%2Fb4e07b87001ab6130040b8a1440b19fe%2Fyp%2Ffull%2Fap1005_pi1_s286565875.mp3",
+          "lrc": "",
+          "duration": 207.75
+        }
+      },
       {
         "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
         "at": 1796984153091,
@@ -14236,36 +14266,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=61495D418C85023C967EDC8CC8D27767&album_id=12771423",
           "lrc": "",
           "duration": 285
-        }
-      },
-      {
-        "key": "kugou:44780B06F65DC861FCD71C899C2D2C54",
-        "at": 1796528162617,
-        "track": {
-          "id": "44780B06F65DC861FCD71C899C2D2C54",
-          "source": "kugou",
-          "name": "Planez (Neon Tribe Remix)",
-          "artist": "Neon Tribe / Katelyn Tarver",
-          "album": "Planez (Neon Tribe Remix)",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101111456162066.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=44780B06F65DC861FCD71C899C2D2C54&album_id=14949134",
-          "lrc": "",
-          "duration": 210
-        }
-      },
-      {
-        "key": "kugou:0F17A73A2EAA4A7391FA3E9084B56008",
-        "at": 1796528010725,
-        "track": {
-          "id": "0F17A73A2EAA4A7391FA3E9084B56008",
-          "source": "kugou",
-          "name": "我唔知咩嘢叫做爱",
-          "artist": "步步高先生 / 阿牛",
-          "album": "我唔知咩嘢叫做爱",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250319/20250319130421864010.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=0F17A73A2EAA4A7391FA3E9084B56008&album_id=74316394",
-          "lrc": "",
-          "duration": 155
         }
       }
     ],
