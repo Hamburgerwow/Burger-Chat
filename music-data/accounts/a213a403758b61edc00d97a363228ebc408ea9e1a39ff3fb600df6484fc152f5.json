@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796974663693,
+  "updatedAt": 1796984079568,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1932,
+      "plays": 1938,
       "sources": {
-        "netease": 1233,
+        "netease": 1238,
         "tencent": 7,
         "local": 8,
-        "kugou": 543,
+        "kugou": 544,
         "kuwo": 11,
         "migu": 5
       },
@@ -13819,8 +13819,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
+        "at": 1796984068197,
+        "track": {
+          "id": "19E768B898576294A0BC4001C6B4C38B",
+          "source": "kugou",
+          "name": "Demons",
+          "artist": "Felix Snow / ROZES",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261211183923%2Ffd459b7a83347475ad79ad6c987181a5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17237897813%2Ff125%2Fe408%2F0168%2F3a5772ae97ddb63b9bdd87976d51b542.mp3",
+          "lrc": "",
+          "duration": 198.888888
+        }
+      },
+      {
         "key": "netease:1321708996",
-        "at": 1796974652102,
+        "at": 1796983992815,
         "track": {
           "id": "1321708996",
           "source": "netease",
@@ -14251,21 +14266,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=0F17A73A2EAA4A7391FA3E9084B56008&album_id=74316394",
           "lrc": "",
           "duration": 155
-        }
-      },
-      {
-        "key": "kugou:68BB833C7005D57B52F60A8BD7ADFC4C",
-        "at": 1796527818415,
-        "track": {
-          "id": "68BB833C7005D57B52F60A8BD7ADFC4C",
-          "source": "kugou",
-          "name": "善恶终有报",
-          "artist": "揽佬SKAI ISYOURGOD / 步步高先生 / 阿牛 / PlayerJ",
-          "album": "八方来财",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251227/20251227014021620914.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=68BB833C7005D57B52F60A8BD7ADFC4C&album_id=102054947",
-          "lrc": "",
-          "duration": 192
         }
       }
     ],
