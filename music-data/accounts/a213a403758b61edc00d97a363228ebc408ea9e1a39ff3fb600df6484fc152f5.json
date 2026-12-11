@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797009949629,
+  "updatedAt": 1797010033116,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1952,
+      "plays": 1953,
       "sources": {
         "netease": 1240,
         "tencent": 7,
         "local": 8,
-        "kugou": 556,
+        "kugou": 557,
         "kuwo": 11,
         "migu": 5
       },
@@ -13801,7 +13801,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 69,
+      "nights": 70,
       "mornings": 37
     },
     "bm:ach": {
@@ -13820,8 +13820,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:41FEF78217B2CADFF3D8EF6BFB5E7DB8",
+        "at": 1797010019313,
+        "track": {
+          "id": "41FEF78217B2CADFF3D8EF6BFB5E7DB8",
+          "source": "kugou",
+          "name": "唱山",
+          "artist": "洛天依",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260528/20260528143612429108.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612120126%2Fdc47dfc22f89005256f8254601e6dff2%2Fv3%2F41fef78217b2cadff3d8ef6bfb5e7db8%2Fyp%2Ffull%2Fap1005_pi1_s1246999730.mp3",
+          "lrc": "",
+          "duration": 257.088616
+        }
+      },
+      {
         "key": "kugou:C11C4C7ED556C9DB56ACB957DDDE3878",
-        "at": 1797009943330,
+        "at": 1797009957363,
         "track": {
           "id": "C11C4C7ED556C9DB56ACB957DDDE3878",
           "source": "kugou",
@@ -14252,21 +14267,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=C34E39D38BA327A0312E95680B5695BE&album_id=2982391",
           "lrc": "",
           "duration": 289
-        }
-      },
-      {
-        "key": "kugou:5746D1B83D0427574F475619A174D8E0",
-        "at": 1796560684359,
-        "track": {
-          "id": "5746D1B83D0427574F475619A174D8E0",
-          "source": "kugou",
-          "name": "自由自在",
-          "artist": "凤凰传奇",
-          "album": "最好的时代",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250207/20250207161233866363.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=5746D1B83D0427574F475619A174D8E0&album_id=972577",
-          "lrc": "",
-          "duration": 234.837052
         }
       }
     ],
