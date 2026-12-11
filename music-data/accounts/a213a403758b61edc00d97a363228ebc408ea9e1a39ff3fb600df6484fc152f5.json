@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796986897031,
+  "updatedAt": 1796987309379,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1942,
+      "plays": 1944,
       "sources": {
         "netease": 1238,
         "tencent": 7,
         "local": 8,
-        "kugou": 548,
+        "kugou": 550,
         "kuwo": 11,
         "migu": 5
       },
@@ -13819,8 +13819,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:944163B244D0F221AAD9A4647C1F5641",
+        "at": 1796987291458,
+        "track": {
+          "id": "944163B244D0F221AAD9A4647C1F5641",
+          "source": "kugou",
+          "name": "风月",
+          "artist": "林景云NuNew (Chawarin Perdpiriyawong)",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250324/20250324120805316450.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261211192925%2Fc4c8ea113b88cbb08a8ebf0f217c100f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58088528356%2F17cf%2F91dd%2Fdcf9%2Fd647723bf37acf13adf8d94d2a46b7c2.mp3",
+          "lrc": "",
+          "duration": 215.322583
+        }
+      },
+      {
         "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
-        "at": 1796986886647,
+        "at": 1796987042146,
         "track": {
           "id": "D67AA91AB9CA87594FA824B44997C717",
           "source": "kugou",
@@ -14251,21 +14266,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=92B0077D60E7BDBC7C0D174E6B840568&album_id=2429418",
           "lrc": "",
           "duration": 206
-        }
-      },
-      {
-        "key": "kugou:022F2792E5A26D7C56062160C4617079",
-        "at": 1796529323414,
-        "track": {
-          "id": "022F2792E5A26D7C56062160C4617079",
-          "source": "kugou",
-          "name": "Mirror",
-          "artist": "HoneyComeBear",
-          "album": "Mirror",
-          "cover": "https://imge.kugou.com/stdmusic/400/20180920/20180920095603599352.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=022F2792E5A26D7C56062160C4617079&album_id=10489959",
-          "lrc": "",
-          "duration": 262
         }
       }
     ],
