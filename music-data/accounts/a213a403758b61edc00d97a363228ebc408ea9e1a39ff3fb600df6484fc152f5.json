@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797010033116,
+  "updatedAt": 1797010447404,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1953,
+      "plays": 1955,
       "sources": {
         "netease": 1240,
         "tencent": 7,
         "local": 8,
-        "kugou": 557,
+        "kugou": 559,
         "kuwo": 11,
         "migu": 5
       },
@@ -13801,7 +13801,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 70,
+      "nights": 72,
       "mornings": 37
     },
     "bm:ach": {
@@ -13820,8 +13820,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:A15787991A3009965D11A4F8D42D4A96",
+        "at": 1797010439423,
+        "track": {
+          "id": "A15787991A3009965D11A4F8D42D4A96",
+          "source": "kugou",
+          "name": "rainy lady",
+          "artist": "しぐれうい",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240617/20240617201527241569.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612120133%2F660223f347d9e2e14c5876ed4b265240%2Fv3%2Fa15787991a3009965d11a4f8d42d4a96%2Fyp%2Ffull%2Fap1005_pi1_s4000519935.mp3",
+          "lrc": "",
+          "duration": 254.613333
+        }
+      },
+      {
         "key": "kugou:41FEF78217B2CADFF3D8EF6BFB5E7DB8",
-        "at": 1797010019313,
+        "at": 1797010326034,
         "track": {
           "id": "41FEF78217B2CADFF3D8EF6BFB5E7DB8",
           "source": "kugou",
@@ -14252,21 +14267,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=DC5289B741FEC8AC8DB2D074C68D0BAF&album_id=2858489",
           "lrc": "",
           "duration": 223
-        }
-      },
-      {
-        "key": "kugou:C34E39D38BA327A0312E95680B5695BE",
-        "at": 1796560750232,
-        "track": {
-          "id": "C34E39D38BA327A0312E95680B5695BE",
-          "source": "kugou",
-          "name": "打上花火",
-          "artist": "米津玄師 / Daoko",
-          "album": "打上花火 (初回限定盤)",
-          "cover": "https://imge.kugou.com/stdmusic/400/20170810/20170810111013866169.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=C34E39D38BA327A0312E95680B5695BE&album_id=2982391",
-          "lrc": "",
-          "duration": 289
         }
       }
     ],
