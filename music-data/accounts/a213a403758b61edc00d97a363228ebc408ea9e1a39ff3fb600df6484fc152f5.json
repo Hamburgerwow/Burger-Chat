@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797010447404,
+  "updatedAt": 1797010679060,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1955,
+      "plays": 1956,
       "sources": {
         "netease": 1240,
         "tencent": 7,
         "local": 8,
-        "kugou": 559,
+        "kugou": 560,
         "kuwo": 11,
         "migu": 5
       },
@@ -13801,7 +13801,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 72,
+      "nights": 73,
       "mornings": 37
     },
     "bm:ach": {
@@ -13819,6 +13819,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:BCC69669338CC7FC2051D2A2299D5008",
+        "at": 1797010671101,
+        "track": {
+          "id": "BCC69669338CC7FC2051D2A2299D5008",
+          "source": "kugou",
+          "name": "天顶揽粒星",
+          "artist": "揽佬SKAI ISYOURGOD",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20231111/20231111111318169618.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612120137%2F7ec2d30ada13e0471df1479021957a0f%2Fv3%2Fbcc69669338cc7fc2051d2a2299d5008%2Fyp%2Ffull%2Fap1005_pi1_s3028203580.mp3",
+          "lrc": "",
+          "duration": 147.25873
+        }
+      },
       {
         "key": "kugou:A15787991A3009965D11A4F8D42D4A96",
         "at": 1797010439423,
@@ -14252,21 +14267,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=F86AD39B4EFFB5AC97FB476B8E764BD9&album_id=40015133",
           "lrc": "",
           "duration": 209
-        }
-      },
-      {
-        "key": "kugou:DC5289B741FEC8AC8DB2D074C68D0BAF",
-        "at": 1796560751833,
-        "track": {
-          "id": "DC5289B741FEC8AC8DB2D074C68D0BAF",
-          "source": "kugou",
-          "name": "Miku",
-          "artist": "Anamanaguchi / 初音ミク",
-          "album": "Miku",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230131/20230131001559402047.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=DC5289B741FEC8AC8DB2D074C68D0BAF&album_id=2858489",
-          "lrc": "",
-          "duration": 223
         }
       }
     ],
