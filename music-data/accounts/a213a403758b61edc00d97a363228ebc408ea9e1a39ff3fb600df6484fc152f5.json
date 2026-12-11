@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796986873344,
+  "updatedAt": 1796986897031,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1941,
+      "plays": 1942,
       "sources": {
         "netease": 1238,
         "tencent": 7,
         "local": 8,
-        "kugou": 547,
+        "kugou": 548,
         "kuwo": 11,
         "migu": 5
       },
@@ -13818,6 +13818,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
+        "at": 1796986886647,
+        "track": {
+          "id": "D67AA91AB9CA87594FA824B44997C717",
+          "source": "kugou",
+          "name": "Eh!",
+          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20231213/20231213190509476582.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261211192624%2F8062740459ff20b25c6cf5234e31b470%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32097800162%2Fedf0%2F736a%2F17df%2F0df6c949fc5b12eec5a7e42dc6cfea74.mp3",
+          "lrc": "",
+          "duration": 200.443562
+        }
+      },
       {
         "key": "kugou:974BA658991CF32B4EF415A6CE1A25FF",
         "at": 1796986866440,
@@ -14251,21 +14266,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=022F2792E5A26D7C56062160C4617079&album_id=10489959",
           "lrc": "",
           "duration": 262
-        }
-      },
-      {
-        "key": "kugou:61495D418C85023C967EDC8CC8D27767",
-        "at": 1796528176813,
-        "track": {
-          "id": "61495D418C85023C967EDC8CC8D27767",
-          "source": "kugou",
-          "name": "流光记",
-          "artist": "银临",
-          "album": "流光记",
-          "cover": "https://imge.kugou.com/stdmusic/400/20181120/20181120143724619572.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=61495D418C85023C967EDC8CC8D27767&album_id=12771423",
-          "lrc": "",
-          "duration": 285
         }
       }
     ],
