@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796971310270,
+  "updatedAt": 1796974366637,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1921,
+      "plays": 1928,
       "sources": {
-        "netease": 1228,
+        "netease": 1229,
         "tencent": 7,
         "local": 8,
-        "kugou": 537,
+        "kugou": 543,
         "kuwo": 11,
         "migu": 5
       },
@@ -13793,7 +13793,8 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "searches": 53,
       "imports": 1,
@@ -13818,8 +13819,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "netease:2080119520",
+        "at": 1796974357965,
+        "track": {
+          "id": "2080119520",
+          "source": "netease",
+          "name": "copines - Sped Up",
+          "artist": "Jutidy",
+          "album": "",
+          "cover": "https://p1.music.126.net/Qo1BMP2Pxssd8_iU-cpv_A==/109951168898643637.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261211155737%2Fdbde1db1b34f55465a206476099aee24%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F30304064861%2F110c%2F5921%2F3404%2Fbd95d41f5daf982e834a620990732d40.mp3",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2080119520",
+          "duration": 152.163265
+        }
+      },
+      {
         "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
-        "at": 1796916346986,
+        "at": 1796917372606,
         "track": {
           "id": "1CA8E8934C5404BC8639F488B365947F",
           "source": "kugou",
@@ -14250,21 +14266,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=9022CD27AAFA61BF47379F32393F32FC&album_id=102054947",
           "lrc": "",
           "duration": 175
-        }
-      },
-      {
-        "key": "kugou:4C17B1F38DDDDCEA3B0947B8C52C5BDD",
-        "at": 1796527741415,
-        "track": {
-          "id": "4C17B1F38DDDDCEA3B0947B8C52C5BDD",
-          "source": "kugou",
-          "name": "初恋日記 feat.音街ウナ (初恋日记)",
-          "artist": "香椎モイミ / 音街ウナ",
-          "album": "Una-Chance！2",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101003505960167.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=4C17B1F38DDDDCEA3B0947B8C52C5BDD&album_id=64272750",
-          "lrc": "",
-          "duration": 191
         }
       }
     ],
