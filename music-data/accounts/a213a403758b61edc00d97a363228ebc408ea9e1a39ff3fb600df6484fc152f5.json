@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1796974366637,
+  "updatedAt": 1796974402166,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,9 +13768,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 1928,
+      "plays": 1929,
       "sources": {
-        "netease": 1229,
+        "netease": 1230,
         "tencent": 7,
         "local": 8,
         "kugou": 543,
@@ -13818,6 +13818,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:1321708996",
+        "at": 1796974388958,
+        "track": {
+          "id": "1321708996",
+          "source": "netease",
+          "name": "Copines",
+          "artist": "Aya Nakamura",
+          "album": "",
+          "cover": "https://p1.music.126.net/NUlxsEHTX95wI97aQvplKg==/109951163850090671.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261211155808%2F80bfdb1c88602c94b8d9bb8ddc71756e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17120714072%2Fafd3%2F6088%2F9291%2Fc5fdfbd2e2eb72b345e4425132d315ac.mp3",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1321708996",
+          "duration": 171.72
+        }
+      },
       {
         "key": "netease:2080119520",
         "at": 1796974357965,
@@ -14251,21 +14266,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=68BB833C7005D57B52F60A8BD7ADFC4C&album_id=102054947",
           "lrc": "",
           "duration": 192
-        }
-      },
-      {
-        "key": "kugou:9022CD27AAFA61BF47379F32393F32FC",
-        "at": 1796527753911,
-        "track": {
-          "id": "9022CD27AAFA61BF47379F32393F32FC",
-          "source": "kugou",
-          "name": "戒色",
-          "artist": "揽佬SKAI ISYOURGOD",
-          "album": "八方来财",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251227/20251227014021620914.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=9022CD27AAFA61BF47379F32393F32FC&album_id=102054947",
-          "lrc": "",
-          "duration": 175
         }
       }
     ],
