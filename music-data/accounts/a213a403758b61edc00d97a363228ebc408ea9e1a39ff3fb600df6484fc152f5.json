@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797010679060,
+  "updatedAt": 1797049317612,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1956,
+      "plays": 1958,
       "sources": {
         "netease": 1240,
         "tencent": 7,
         "local": 8,
-        "kugou": 560,
+        "kugou": 562,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,8 +13820,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:0F6F31B53F19BB6668C8D2CFE9E815BB",
+        "at": 1797049306773,
+        "track": {
+          "id": "0F6F31B53F19BB6668C8D2CFE9E815BB",
+          "source": "kugou",
+          "name": "星降る海 (Starry Sea)",
+          "artist": "aqu3ra / 早見沙織",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260118/20260118025901925128.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121221%2Fa84569dcd77d8d71869d4c14d517ea7c%2Fv3%2F0f6f31b53f19bb6668c8d2cfe9e815bb%2Fyp%2Ffull%2Fap1005_pi1_s3863666011.mp3",
+          "lrc": "",
+          "duration": 253.441383
+        }
+      },
+      {
         "key": "kugou:BCC69669338CC7FC2051D2A2299D5008",
-        "at": 1797010671101,
+        "at": 1797049093352,
         "track": {
           "id": "BCC69669338CC7FC2051D2A2299D5008",
           "source": "kugou",
@@ -14252,21 +14267,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=271C635E8B388B3B12DDEDFD1971EE8B&album_id=82064893",
           "lrc": "",
           "duration": 240
-        }
-      },
-      {
-        "key": "kugou:F86AD39B4EFFB5AC97FB476B8E764BD9",
-        "at": 1796560752486,
-        "track": {
-          "id": "F86AD39B4EFFB5AC97FB476B8E764BD9",
-          "source": "kugou",
-          "name": "恋のうた (恋歌)",
-          "artist": "Yunomi / 鬼頭明里",
-          "album": "恋のうた (feat. 由崎司)",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261104/20261104175010379684.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=F86AD39B4EFFB5AC97FB476B8E764BD9&album_id=40015133",
-          "lrc": "",
-          "duration": 209
         }
       }
     ],
