@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797051398471,
+  "updatedAt": 1797051423846,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1977,
+      "plays": 1978,
       "sources": {
         "netease": 1244,
         "tencent": 7,
         "local": 8,
-        "kugou": 577,
+        "kugou": 578,
         "kuwo": 11,
         "migu": 5
       },
@@ -13819,6 +13819,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:BA874B5EC02D8FB8EA5642A1DCA46BFC",
+        "at": 1797051409943,
+        "track": {
+          "id": "BA874B5EC02D8FB8EA5642A1DCA46BFC",
+          "source": "kugou",
+          "name": "Écoute Chérie (聆听爱人)",
+          "artist": "Vendredi sur mer",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260702/20260702143302559234.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121256%2Fb87c31a2ef5f555b45b294474e8800e7%2Fv3%2Fba874b5ec02d8fb8ea5642a1dca46bfc%2Fyp%2Ffull%2Fap1005_pi1_s750704610.mp3",
+          "lrc": "",
+          "duration": 224.929705
+        }
+      },
       {
         "key": "kugou:66BDF0FDF5147A4956C4B691A1C54A08",
         "at": 1797051382893,
@@ -14252,21 +14267,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=4F3E3BE3280357D3588FF2A7CF51550B&album_id=4138230",
           "lrc": "",
           "duration": 208.95
-        }
-      },
-      {
-        "key": "kugou:04BF97D7F46445917D6AD69113C476EB",
-        "at": 1796750612033,
-        "track": {
-          "id": "04BF97D7F46445917D6AD69113C476EB",
-          "source": "kugou",
-          "name": "Once upon a Time",
-          "artist": "Max Oazo / Moonessa",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217144540186255.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=04BF97D7F46445917D6AD69113C476EB&album_id=11637532",
-          "lrc": "",
-          "duration": 206.373605
         }
       }
     ],
