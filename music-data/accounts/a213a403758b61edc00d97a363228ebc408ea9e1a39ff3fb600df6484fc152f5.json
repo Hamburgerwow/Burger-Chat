@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797050675260,
+  "updatedAt": 1797051398471,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1971,
+      "plays": 1977,
       "sources": {
         "netease": 1244,
         "tencent": 7,
         "local": 8,
-        "kugou": 571,
+        "kugou": 577,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,8 +13820,38 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:66BDF0FDF5147A4956C4B691A1C54A08",
+        "at": 1797051382893,
+        "track": {
+          "id": "66BDF0FDF5147A4956C4B691A1C54A08",
+          "source": "kugou",
+          "name": "Mind Games",
+          "artist": "Seeped / Speedy Audio / Speed Up Songs",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220621/20220621131801945953.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121256%2F875dfc199e96f5b34cfd5777001475d0%2Fv3%2F66bdf0fdf5147a4956c4b691a1c54a08%2Fyp%2Ffull%2Fap1005_pi1_s3667811459.mp3",
+          "lrc": "",
+          "duration": 230.879818
+        }
+      },
+      {
+        "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
+        "at": 1797051287358,
+        "track": {
+          "id": "D67AA91AB9CA87594FA824B44997C717",
+          "source": "kugou",
+          "name": "Eh!",
+          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20231213/20231213190509476582.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261212131945%2Fdfee978da86d3bdb06cadabca2d6ad5f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32097800162%2Fedf0%2F736a%2F17df%2F0df6c949fc5b12eec5a7e42dc6cfea74.mp3",
+          "lrc": "",
+          "duration": 200.443562
+        }
+      },
+      {
         "key": "kugou:EDE0686FBA82BD90943F7EF67E62ADE8",
-        "at": 1797050661222,
+        "at": 1797051271774,
         "track": {
           "id": "EDE0686FBA82BD90943F7EF67E62ADE8",
           "source": "kugou",
@@ -14045,21 +14075,6 @@
         }
       },
       {
-        "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
-        "at": 1796987042146,
-        "track": {
-          "id": "D67AA91AB9CA87594FA824B44997C717",
-          "source": "kugou",
-          "name": "Eh!",
-          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20231213/20231213190509476582.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261211192624%2F8062740459ff20b25c6cf5234e31b470%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32097800162%2Fedf0%2F736a%2F17df%2F0df6c949fc5b12eec5a7e42dc6cfea74.mp3",
-          "lrc": "",
-          "duration": 200.443562
-        }
-      },
-      {
         "key": "kugou:974BA658991CF32B4EF415A6CE1A25FF",
         "at": 1796986866440,
         "track": {
@@ -14252,21 +14267,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=04BF97D7F46445917D6AD69113C476EB&album_id=11637532",
           "lrc": "",
           "duration": 206.373605
-        }
-      },
-      {
-        "key": "kugou:0937B07E7BD632B92FC9432EB9648C55",
-        "at": 1796724971824,
-        "track": {
-          "id": "0937B07E7BD632B92FC9432EB9648C55",
-          "source": "kugou",
-          "name": "Sweet Sensation",
-          "artist": "Mose N / MD DJ",
-          "album": "Sweet Sensation",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250221/20250221114644997739.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=0937B07E7BD632B92FC9432EB9648C55&album_id=15311283",
-          "lrc": "",
-          "duration": 181
         }
       }
     ],
