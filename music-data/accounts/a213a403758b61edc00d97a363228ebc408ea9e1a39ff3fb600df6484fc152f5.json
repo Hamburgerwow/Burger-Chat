@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797050292759,
+  "updatedAt": 1797050314835,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1967,
+      "plays": 1968,
       "sources": {
         "netease": 1242,
         "tencent": 7,
         "local": 8,
-        "kugou": 569,
+        "kugou": 570,
         "kuwo": 11,
         "migu": 5
       },
@@ -13819,6 +13819,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:14F2DB8CACD537C7DB8BAC0706C68EC0",
+        "at": 1797050303416,
+        "track": {
+          "id": "14F2DB8CACD537C7DB8BAC0706C68EC0",
+          "source": "kugou",
+          "name": "放大",
+          "artist": "徐子未",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251218/20251218180421807517.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212130322%2Facf1907d1af5ad6fb9a8279cdba64ab5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61871486852%2F3495%2Fb883%2Fd31f%2F48890d9ba83bde193bc3908f8ce9c7e7.mp3",
+          "lrc": "",
+          "duration": 205.2
+        }
+      },
       {
         "key": "kugou:BA5EDD359ADAFBC788C5C9DBD9CF0028",
         "at": 1797050286016,
@@ -14252,21 +14267,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=47CC73F38D6FF7FC7A2ED09EC2320E91&album_id=35743294",
           "lrc": "",
           "duration": 251
-        }
-      },
-      {
-        "key": "kugou:B55CD1A339313B5C1FB1A51FC143297B",
-        "at": 1796560758574,
-        "track": {
-          "id": "B55CD1A339313B5C1FB1A51FC143297B",
-          "source": "kugou",
-          "name": "小酒窝",
-          "artist": "林俊杰 / 蔡卓妍",
-          "album": "JJ陆",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241118/20241118160625225560.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=B55CD1A339313B5C1FB1A51FC143297B&album_id=963179",
-          "lrc": "",
-          "duration": 218
         }
       }
     ],
