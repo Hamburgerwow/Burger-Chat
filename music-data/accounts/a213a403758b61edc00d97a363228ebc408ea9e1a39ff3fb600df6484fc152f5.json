@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797068117872,
+  "updatedAt": 1797068261929,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2003,
+      "plays": 2004,
       "sources": {
         "netease": 1249,
         "tencent": 7,
         "local": 8,
-        "kugou": 598,
+        "kugou": 599,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,8 +13820,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:E7B336B635930F9F9F0255B5487CAE12",
+        "at": 1797068248582,
+        "track": {
+          "id": "E7B336B635930F9F9F0255B5487CAE12",
+          "source": "kugou",
+          "name": "DINOSAUR",
+          "artist": "AKMU",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210112/20210112205735668433.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212180227%2F94845a41bd03f85928be4129d66ce300%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F16395695189%2Fc4d7%2Faaa8%2F8ce8%2F5e6ff0927224e76a8d4ba55b7db13077.mp3",
+          "lrc": "",
+          "duration": 240.571655
+        }
+      },
+      {
         "key": "kugou:F199FD4D6EDA91177BB227EB64C850F0",
-        "at": 1797068108388,
+        "at": 1797068164532,
         "track": {
           "id": "F199FD4D6EDA91177BB227EB64C850F0",
           "source": "kugou",
@@ -14252,21 +14267,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261211183923%2Ffd459b7a83347475ad79ad6c987181a5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17237897813%2Ff125%2Fe408%2F0168%2F3a5772ae97ddb63b9bdd87976d51b542.mp3",
           "lrc": "",
           "duration": 198.888888
-        }
-      },
-      {
-        "key": "netease:1321708996",
-        "at": 1796983992815,
-        "track": {
-          "id": "1321708996",
-          "source": "netease",
-          "name": "Copines",
-          "artist": "Aya Nakamura",
-          "album": "",
-          "cover": "https://p1.music.126.net/NUlxsEHTX95wI97aQvplKg==/109951163850090671.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261211155808%2F80bfdb1c88602c94b8d9bb8ddc71756e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17120714072%2Fafd3%2F6088%2F9291%2Fc5fdfbd2e2eb72b345e4425132d315ac.mp3",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1321708996",
-          "duration": 171.72
         }
       }
     ],
