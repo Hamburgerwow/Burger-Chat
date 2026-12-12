@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797050195350,
+  "updatedAt": 1797050292759,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1966,
+      "plays": 1967,
       "sources": {
         "netease": 1242,
         "tencent": 7,
         "local": 8,
-        "kugou": 568,
+        "kugou": 569,
         "kuwo": 11,
         "migu": 5
       },
@@ -13819,6 +13819,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:BA5EDD359ADAFBC788C5C9DBD9CF0028",
+        "at": 1797050286016,
+        "track": {
+          "id": "BA5EDD359ADAFBC788C5C9DBD9CF0028",
+          "source": "kugou",
+          "name": "星空剪影",
+          "artist": "蓝心羽",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241203/20241203144147403279.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261212130304%2Ffa8326bdb0afd54f6842bccc184bdd2e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81680775419%2Fce06%2F851d%2Fce9c%2Fbde18078b3b7c717758553668bcfe13a.mp3%3Fvuutv%3DicYtbh%2FkEXvLZByUPmIN1beG1FAv9nDEzqbNBWfjj%2F9xGrbcu3kMBH53Sz13METVOkVWKWoumfwNM3FOM1OhA5ZE0E2KXRdMz7Ygni9N3kg%3D%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 101.166666
+        }
+      },
       {
         "key": "kugou:C9A5E8D4A308946A6A3192FCE2A8BC45",
         "at": 1797050185060,
@@ -14252,21 +14267,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=B55CD1A339313B5C1FB1A51FC143297B&album_id=963179",
           "lrc": "",
           "duration": 218
-        }
-      },
-      {
-        "key": "kugou:DC3F13CD22EE8F225C6D652FBBC5ABDE",
-        "at": 1796560757251,
-        "track": {
-          "id": "DC3F13CD22EE8F225C6D652FBBC5ABDE",
-          "source": "kugou",
-          "name": "夏、透明な青に惹かれて。 (夏日,被透明的蓝色所吸引)",
-          "artist": "ハコニワリリィ",
-          "album": "Lily's Plage",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220912/20220912131604170278.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=DC3F13CD22EE8F225C6D652FBBC5ABDE&album_id=61565647",
-          "lrc": "",
-          "duration": 170
         }
       }
     ],
