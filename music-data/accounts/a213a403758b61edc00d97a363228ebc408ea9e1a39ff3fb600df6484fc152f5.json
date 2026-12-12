@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797076130883,
+  "updatedAt": 1797080104388,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2014,
+      "plays": 2018,
       "sources": {
-        "netease": 1251,
+        "netease": 1254,
         "tencent": 7,
         "local": 8,
-        "kugou": 607,
+        "kugou": 608,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,8 +13820,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:2AA3B9E20CBAAB2905A93B53B23647C8",
+        "at": 1797080088439,
+        "track": {
+          "id": "2AA3B9E20CBAAB2905A93B53B23647C8",
+          "source": "kugou",
+          "name": "I really ∞",
+          "artist": "Warma",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20191010/20191010052658186207.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612122054%2Fa6043deb66f6492c8c1a371b940dd69e%2Fv3%2F2aa3b9e20cbaab2905a93b53b23647c8%2Fyp%2Ffull%2Fap1005_pi1_s3502171865.mp3",
+          "lrc": "",
+          "duration": 135.737709
+        }
+      },
+      {
         "key": "netease:98EB07AD8EAF74BF56DECE55518AD63E",
-        "at": 1797076125731,
+        "at": 1797076870442,
         "track": {
           "id": "98EB07AD8EAF74BF56DECE55518AD63E",
           "source": "netease",
@@ -14252,21 +14267,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612120126%2Fdc47dfc22f89005256f8254601e6dff2%2Fv3%2F41fef78217b2cadff3d8ef6bfb5e7db8%2Fyp%2Ffull%2Fap1005_pi1_s1246999730.mp3",
           "lrc": "",
           "duration": 257.088616
-        }
-      },
-      {
-        "key": "kugou:C11C4C7ED556C9DB56ACB957DDDE3878",
-        "at": 1797009957363,
-        "track": {
-          "id": "C11C4C7ED556C9DB56ACB957DDDE3878",
-          "source": "kugou",
-          "name": "人是猫",
-          "artist": "张卡斯 / 洛天依",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260622/20260622180211539313.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612120125%2Ffa16dd1e805b8f8b6c327252758965b7%2Fv3%2Fc11c4c7ed556c9db56acb957ddde3878%2Fyp%2Ffull%2Fap1005_pi1_s950370712.mp3",
-          "lrc": "",
-          "duration": 136.231473
         }
       }
     ],
