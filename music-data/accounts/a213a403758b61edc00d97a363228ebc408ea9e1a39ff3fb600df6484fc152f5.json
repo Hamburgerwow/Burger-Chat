@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797051499004,
+  "updatedAt": 1797063695655,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1979,
+      "plays": 1984,
       "sources": {
         "netease": 1244,
         "tencent": 7,
         "local": 8,
-        "kugou": 579,
+        "kugou": 584,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,8 +13820,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:14938CC403096382343AF95EA90745D9",
+        "at": 1797063679019,
+        "track": {
+          "id": "14938CC403096382343AF95EA90745D9",
+          "source": "kugou",
+          "name": "Starlight Delight",
+          "artist": "Aika / Moon Jelly",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220526/20220526165335230890.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121621%2Fc04d0827354384ae78bc00f95efa06a7%2Fv3%2F14938cc403096382343af95ea90745d9%2Fyp%2Ffull%2Fap1005_pi1_s1476365678.mp3",
+          "lrc": "",
+          "duration": 265.312494
+        }
+      },
+      {
         "key": "kugou:DCB1235F9A67D551FCE152BF60545FE6",
-        "at": 1797051482240,
+        "at": 1797063566885,
         "track": {
           "id": "DCB1235F9A67D551FCE152BF60545FE6",
           "source": "kugou",
@@ -14252,21 +14267,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261210221202%2F1907ef4710d7a9e4fb8fae09aa7bee7f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F9746353786%2F2030%2F5423%2F3710%2F37f8bfd0bf6bf8ea5b3b2fd99781b9b3.mp3",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=169243",
           "duration": 259.041768
-        }
-      },
-      {
-        "key": "kugou:FBFFE3FA425F5580D85A3432A9679C5E",
-        "at": 1796910398911,
-        "track": {
-          "id": "FBFFE3FA425F5580D85A3432A9679C5E",
-          "source": "kugou",
-          "name": "Make You Mine",
-          "artist": "Tyron Hapi / Jordie Ireland / Cassadee Pope",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230116/20230116112101848996.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612102141%2F5d1940c7895e10161295baebb43c782e%2Fv3%2Ffbffe3fa425f5580d85a3432a9679c5e%2Fyp%2Ffull%2Fap1005_pi1_s2272396459.mp3",
-          "lrc": "",
-          "duration": 165.083015
         }
       }
     ],
