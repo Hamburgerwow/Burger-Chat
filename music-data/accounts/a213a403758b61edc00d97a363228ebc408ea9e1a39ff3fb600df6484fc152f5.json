@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797068261929,
+  "updatedAt": 1797068395750,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2004,
+      "plays": 2005,
       "sources": {
         "netease": 1249,
         "tencent": 7,
         "local": 8,
-        "kugou": 599,
+        "kugou": 600,
         "kuwo": 11,
         "migu": 5
       },
@@ -13819,6 +13819,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:FBFFE3FA425F5580D85A3432A9679C5E",
+        "at": 1797068381999,
+        "track": {
+          "id": "FBFFE3FA425F5580D85A3432A9679C5E",
+          "source": "kugou",
+          "name": "Make You Mine",
+          "artist": "Tyron Hapi / Jordie Ireland / Cassadee Pope",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230116/20230116112101848996.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121739%2F30d2dddd792ef0c24062935de136ebd5%2Fv3%2Ffbffe3fa425f5580d85a3432a9679c5e%2Fyp%2Ffull%2Fap1005_pi1_s2272396459.mp3",
+          "lrc": "",
+          "duration": 165.083015
+        }
+      },
       {
         "key": "kugou:E7B336B635930F9F9F0255B5487CAE12",
         "at": 1797068248582,
@@ -14252,21 +14267,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612111901%2F62eb9b9ea2f156a354fba2188ec93fda%2Fv3%2Fb4e07b87001ab6130040b8a1440b19fe%2Fyp%2Ffull%2Fap1005_pi1_s286565875.mp3",
           "lrc": "",
           "duration": 207.75
-        }
-      },
-      {
-        "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
-        "at": 1796984153091,
-        "track": {
-          "id": "19E768B898576294A0BC4001C6B4C38B",
-          "source": "kugou",
-          "name": "Demons",
-          "artist": "Felix Snow / ROZES",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261211183923%2Ffd459b7a83347475ad79ad6c987181a5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17237897813%2Ff125%2Fe408%2F0168%2F3a5772ae97ddb63b9bdd87976d51b542.mp3",
-          "lrc": "",
-          "duration": 198.888888
         }
       }
     ],
