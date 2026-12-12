@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797064286087,
+  "updatedAt": 1797064359518,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1988,
+      "plays": 1989,
       "sources": {
         "netease": 1244,
         "tencent": 7,
         "local": 8,
-        "kugou": 588,
+        "kugou": 589,
         "kuwo": 11,
         "migu": 5
       },
@@ -13819,6 +13819,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:CF95651910A8FAE0FED9C5E9E35CE4EF",
+        "at": 1797064346697,
+        "track": {
+          "id": "CF95651910A8FAE0FED9C5E9E35CE4EF",
+          "source": "kugou",
+          "name": "My Type",
+          "artist": "The Chainsmokers / Emily Warren",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217144340536629.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261212165723%2F6d8297212fd1a23a8931c0e3eef6c3ef%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32071373724%2F85be%2F7e75%2F186c%2Fbfcf106292d6dd166a23e7de0db4b4cd.mp3",
+          "lrc": "",
+          "duration": 217.478095
+        }
+      },
       {
         "key": "kugou:8037AA7F8E59E3A370F6509E3FCA553C",
         "at": 1797064277364,
@@ -14252,21 +14267,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261210225824%2F4d7b975e14b21d33552627d1ccc385c3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F25389104166%2Fda41%2Fda6d%2Fd979%2F769466f590a9086da0cb2a72df80d50b.mp3",
           "lrc": "",
           "duration": 233.285668
-        }
-      },
-      {
-        "key": "netease:1968907338",
-        "at": 1796912571646,
-        "track": {
-          "id": "1968907338",
-          "source": "netease",
-          "name": "Gieo Quẻ",
-          "artist": "Hoàng Thùy Linh / Đen",
-          "album": "",
-          "cover": "https://p1.music.126.net/t9SPgdZacnRwKPwTD1YONg==/109951167738633245.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261210224730%2Fa8101338bb6ba1c91931d501bf2454a8%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F76780208883%2Fd7bc%2F5176%2F8eb0%2F7663b2065e6c60794291264ae3dad0d2.mp3",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1968907338",
-          "duration": 199.018231
         }
       }
     ],
