@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797075519231,
+  "updatedAt": 1797075985134,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2009,
+      "plays": 2013,
       "sources": {
         "netease": 1250,
         "tencent": 7,
         "local": 8,
-        "kugou": 603,
+        "kugou": 607,
         "kuwo": 11,
         "migu": 5
       },
@@ -13821,7 +13821,7 @@
     "bm:history": [
       {
         "key": "kugou:98EB07AD8EAF74BF56DECE55518AD63E",
-        "at": 1797075511576,
+        "at": 1797075977172,
         "track": {
           "id": "98EB07AD8EAF74BF56DECE55518AD63E",
           "source": "kugou",
@@ -13835,26 +13835,26 @@
         }
       },
       {
-        "key": "netease:D6845B1E388EF72645458BDE5D2DBAA7",
-        "at": 1797075482788,
+        "key": "kugou:D6845B1E388EF72645458BDE5D2DBAA7",
+        "at": 1797075938686,
         "track": {
           "id": "D6845B1E388EF72645458BDE5D2DBAA7",
-          "source": "netease",
+          "source": "kugou",
           "name": "After Hours",
           "artist": "The Weeknd",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160404661255.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212180605%2F7d772433901a6e7c524d97bc8b120fb9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F33451070216%2F920c%2F9a37%2Fdb3e%2Fc6be320fd8c674b88dd44441fa83d483.mp3",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212200343%2F6977780b16817f8f1885645b6edc92bd%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F33451070216%2F920c%2F9a37%2Fdb3e%2Fc6be320fd8c674b88dd44441fa83d483.mp3",
           "lrc": "",
           "duration": 361.026666
         }
       },
       {
-        "key": "kugou:D6845B1E388EF72645458BDE5D2DBAA7",
-        "at": 1797068466363,
+        "key": "netease:D6845B1E388EF72645458BDE5D2DBAA7",
+        "at": 1797075482788,
         "track": {
           "id": "D6845B1E388EF72645458BDE5D2DBAA7",
-          "source": "kugou",
+          "source": "netease",
           "name": "After Hours",
           "artist": "The Weeknd",
           "album": "",
@@ -14270,7 +14270,7 @@
         }
       }
     ],
-    "bm:quality": "lossless",
+    "bm:quality": "low",
     "bm:lyric-trans": 1,
     "bm:volume": 1,
     "bm:account-meta": {
