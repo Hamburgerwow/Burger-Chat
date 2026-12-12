@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797068474316,
+  "updatedAt": 1797075495500,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,9 +13768,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2007,
+      "plays": 2008,
       "sources": {
-        "netease": 1249,
+        "netease": 1250,
         "tencent": 7,
         "local": 8,
         "kugou": 602,
@@ -13819,6 +13819,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:D6845B1E388EF72645458BDE5D2DBAA7",
+        "at": 1797075482788,
+        "track": {
+          "id": "D6845B1E388EF72645458BDE5D2DBAA7",
+          "source": "netease",
+          "name": "After Hours",
+          "artist": "The Weeknd",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160404661255.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212180605%2F7d772433901a6e7c524d97bc8b120fb9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F33451070216%2F920c%2F9a37%2Fdb3e%2Fc6be320fd8c674b88dd44441fa83d483.mp3",
+          "lrc": "",
+          "duration": 361.026666
+        }
+      },
       {
         "key": "kugou:D6845B1E388EF72645458BDE5D2DBAA7",
         "at": 1797068466363,
@@ -14252,21 +14267,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261211192925%2Fc4c8ea113b88cbb08a8ebf0f217c100f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58088528356%2F17cf%2F91dd%2Fdcf9%2Fd647723bf37acf13adf8d94d2a46b7c2.mp3",
           "lrc": "",
           "duration": 215.322583
-        }
-      },
-      {
-        "key": "kugou:974BA658991CF32B4EF415A6CE1A25FF",
-        "at": 1796986866440,
-        "track": {
-          "id": "974BA658991CF32B4EF415A6CE1A25FF",
-          "source": "kugou",
-          "name": "Outside",
-          "artist": "MdL / Palm Trees / Abi F Jones",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240424/20240424000904332869.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612111901%2Fd903a03f5e850c03745d4a342b56853c%2Fv3%2F974ba658991cf32b4ef415a6ce1a25ff%2Fyp%2Ffull%2Fap1005_pi1_s2606947899.mp3",
-          "lrc": "",
-          "duration": 177.474353
         }
       }
     ],
