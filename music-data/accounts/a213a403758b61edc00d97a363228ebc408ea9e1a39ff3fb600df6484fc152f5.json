@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797063695655,
+  "updatedAt": 1797064286087,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1984,
+      "plays": 1988,
       "sources": {
         "netease": 1244,
         "tencent": 7,
         "local": 8,
-        "kugou": 584,
+        "kugou": 588,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,8 +13820,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:8037AA7F8E59E3A370F6509E3FCA553C",
+        "at": 1797064277364,
+        "track": {
+          "id": "8037AA7F8E59E3A370F6509E3FCA553C",
+          "source": "kugou",
+          "name": "曖昧トリップ (暧昧触发)",
+          "artist": "桃箱 / miko",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20171101/20171101102113826656.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121631%2F9d26beac46530e407323ff1f5003d078%2Fv3%2F8037aa7f8e59e3a370f6509e3fca553c%2Fyp%2Ffull%2Fap1005_pi1_s4015755820.mp3",
+          "lrc": "",
+          "duration": 184.843514
+        }
+      },
+      {
         "key": "kugou:14938CC403096382343AF95EA90745D9",
-        "at": 1797063679019,
+        "at": 1797064124962,
         "track": {
           "id": "14938CC403096382343AF95EA90745D9",
           "source": "kugou",
@@ -14252,21 +14267,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261210224730%2Fa8101338bb6ba1c91931d501bf2454a8%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F76780208883%2Fd7bc%2F5176%2F8eb0%2F7663b2065e6c60794291264ae3dad0d2.mp3",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1968907338",
           "duration": 199.018231
-        }
-      },
-      {
-        "key": "netease:169243",
-        "at": 1796910650608,
-        "track": {
-          "id": "169243",
-          "source": "netease",
-          "name": "认真的雪",
-          "artist": "薛之谦",
-          "album": "",
-          "cover": "https://p1.music.126.net/XDeJ0DaAyhiV08u9s86SoQ==/109951171269080648.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261210221202%2F1907ef4710d7a9e4fb8fae09aa7bee7f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F9746353786%2F2030%2F5423%2F3710%2F37f8bfd0bf6bf8ea5b3b2fd99781b9b3.mp3",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=169243",
-          "duration": 259.041768
         }
       }
     ],
