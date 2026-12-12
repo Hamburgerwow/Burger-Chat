@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797075985134,
+  "updatedAt": 1797076130883,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,9 +13768,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2013,
+      "plays": 2014,
       "sources": {
-        "netease": 1250,
+        "netease": 1251,
         "tencent": 7,
         "local": 8,
         "kugou": 607,
@@ -13820,8 +13820,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "netease:98EB07AD8EAF74BF56DECE55518AD63E",
+        "at": 1797076125731,
+        "track": {
+          "id": "98EB07AD8EAF74BF56DECE55518AD63E",
+          "source": "netease",
+          "name": "Bleeding Love",
+          "artist": "Ni/Co",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160441821685.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121938%2F35d9b214db02dfbdce58b84207f55eb5%2Fv3%2F98eb07ad8eaf74bf56dece55518ad63e%2Fyp%2Ffull%2Fap1005_pi1_s2367304621.mp3",
+          "lrc": "",
+          "duration": 152.020657
+        }
+      },
+      {
         "key": "kugou:98EB07AD8EAF74BF56DECE55518AD63E",
-        "at": 1797075977172,
+        "at": 1797075996897,
         "track": {
           "id": "98EB07AD8EAF74BF56DECE55518AD63E",
           "source": "kugou",
@@ -14252,21 +14267,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612120125%2Ffa16dd1e805b8f8b6c327252758965b7%2Fv3%2Fc11c4c7ed556c9db56acb957ddde3878%2Fyp%2Ffull%2Fap1005_pi1_s950370712.mp3",
           "lrc": "",
           "duration": 136.231473
-        }
-      },
-      {
-        "key": "netease:2673185380",
-        "at": 1796996704602,
-        "track": {
-          "id": "2673185380",
-          "source": "netease",
-          "name": "风月",
-          "artist": "林景云NuNew (Chawarin Perdpiriyawong)",
-          "album": "",
-          "cover": "https://p1.music.126.net/5bievwwGY7kBFbe0KUcxeg==/109951174134507684.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261211214414%2F46c97e82a1c052d95a643672ca41ceef%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58088528356%2F17cf%2F91dd%2Fdcf9%2Fd647723bf37acf13adf8d94d2a46b7c2.mp3",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2673185380",
-          "duration": 215.322583
         }
       }
     ],
