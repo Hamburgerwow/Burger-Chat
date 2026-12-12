@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797050051823,
+  "updatedAt": 1797050195350,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1965,
+      "plays": 1966,
       "sources": {
         "netease": 1242,
         "tencent": 7,
         "local": 8,
-        "kugou": 567,
+        "kugou": 568,
         "kuwo": 11,
         "migu": 5
       },
@@ -13819,6 +13819,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:C9A5E8D4A308946A6A3192FCE2A8BC45",
+        "at": 1797050185060,
+        "track": {
+          "id": "C9A5E8D4A308946A6A3192FCE2A8BC45",
+          "source": "kugou",
+          "name": "伯虎说 (feat.唐伯虎Annie)",
+          "artist": "伯爵Johnny / 唐伯虎Annie",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20201125/20201125143517229044.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261212130123%2F6e9dcc7fbce0ac3338a6f85afd41cc8f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F14096658157%2F5c14%2Fd8b9%2F2181%2Fe8c82c57e38f1995a7a9373976c8089e.mp3",
+          "lrc": "",
+          "duration": 220.204583
+        }
+      },
       {
         "key": "kugou:5FB771D357022F4A23A94B469299863A",
         "at": 1797050037344,
@@ -14252,21 +14267,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=DC3F13CD22EE8F225C6D652FBBC5ABDE&album_id=61565647",
           "lrc": "",
           "duration": 170
-        }
-      },
-      {
-        "key": "kugou:BF40EB8F8826F022FFFF2A218666A7BF",
-        "at": 1796560756188,
-        "track": {
-          "id": "BF40EB8F8826F022FFFF2A218666A7BF",
-          "source": "kugou",
-          "name": "ダンスホール (Dance hall)",
-          "artist": "Mrs. GREEN APPLE",
-          "album": "ダンスホール",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250311/20250311104944288098.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=BF40EB8F8826F022FFFF2A218666A7BF&album_id=57670224",
-          "lrc": "",
-          "duration": 203
         }
       }
     ],
