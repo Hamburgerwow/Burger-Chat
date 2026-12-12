@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797050388685,
+  "updatedAt": 1797050675260,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1969,
+      "plays": 1971,
       "sources": {
-        "netease": 1243,
+        "netease": 1244,
         "tencent": 7,
         "local": 8,
-        "kugou": 570,
+        "kugou": 571,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,8 +13820,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:EDE0686FBA82BD90943F7EF67E62ADE8",
+        "at": 1797050661222,
+        "track": {
+          "id": "EDE0686FBA82BD90943F7EF67E62ADE8",
+          "source": "kugou",
+          "name": "城里的月光",
+          "artist": "许美静",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241206/20241206175539633971.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212130918%2Fd762dcebfcc43d58da47478172f396d1%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28261734362%2F7830%2Fae76%2F0093%2Ff36fcda453f3eb5ae9e045c005fe9ff6.mp3",
+          "lrc": "",
+          "duration": 316.4
+        }
+      },
+      {
         "key": "netease:28152562",
-        "at": 1797050376736,
+        "at": 1797050467277,
         "track": {
           "id": "28152562",
           "source": "netease",
@@ -14252,21 +14267,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=0937B07E7BD632B92FC9432EB9648C55&album_id=15311283",
           "lrc": "",
           "duration": 181
-        }
-      },
-      {
-        "key": "kugou:5B9834202642933A7E4F226B806BDDFF",
-        "at": 1796723423146,
-        "track": {
-          "id": "5B9834202642933A7E4F226B806BDDFF",
-          "source": "kugou",
-          "name": "彼女は旅に出る (她踏上了旅程)",
-          "artist": "鎖那",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241203/20241203170759318169.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=5B9834202642933A7E4F226B806BDDFF&album_id=4094405",
-          "lrc": "",
-          "duration": 220.506303
         }
       }
     ],
