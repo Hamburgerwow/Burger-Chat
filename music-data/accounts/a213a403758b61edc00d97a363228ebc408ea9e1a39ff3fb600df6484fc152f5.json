@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797065067105,
+  "updatedAt": 1797067979700,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1994,
+      "plays": 2000,
       "sources": {
-        "netease": 1244,
+        "netease": 1249,
         "tencent": 7,
         "local": 8,
-        "kugou": 594,
+        "kugou": 595,
         "kuwo": 11,
         "migu": 5
       },
@@ -13819,6 +13819,36 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:7CCB262E25D7511BBFFDB9E51BBBAF16",
+        "at": 1797067970152,
+        "track": {
+          "id": "7CCB262E25D7511BBFFDB9E51BBBAF16",
+          "source": "kugou",
+          "name": "花月成双",
+          "artist": "泠鸢yousa",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210419/20210419182550677446.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121732%2F8e5380bafb0a95f710621427a44afdb8%2Fv3%2F7ccb262e25d7511bbffdb9e51bbbaf16%2Fyp%2Ffull%2Fap1005_pi1_s1147431751.mp3",
+          "lrc": "",
+          "duration": 197.333446
+        }
+      },
+      {
+        "key": "netease:2E9563113CEB8432A913043C02FCCD48",
+        "at": 1797067961524,
+        "track": {
+          "id": "2E9563113CEB8432A913043C02FCCD48",
+          "source": "netease",
+          "name": "心跳23事",
+          "artist": "小野道ono",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260811/20260811010225515320.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121648%2F35d865c359ed37d3bddf96dac4bb9c57%2Fv3%2F2e9563113ceb8432a913043c02fccd48%2Fyp%2Ffull%2Fap1005_pi1_s43081324.mp3",
+          "lrc": "",
+          "duration": 260.79102
+        }
+      },
       {
         "key": "kugou:A4591086004A7A588C1D9847D951BB50",
         "at": 1797065044618,
@@ -14237,36 +14267,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261211155737%2Fdbde1db1b34f55465a206476099aee24%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F30304064861%2F110c%2F5921%2F3404%2Fbd95d41f5daf982e834a620990732d40.mp3",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2080119520",
           "duration": 152.163265
-        }
-      },
-      {
-        "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
-        "at": 1796917372606,
-        "track": {
-          "id": "1CA8E8934C5404BC8639F488B365947F",
-          "source": "kugou",
-          "name": "空白",
-          "artist": "Pank / 罗凯元（SUPER KY）",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251219/20251219110351733733.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261210234637%2F00b4ac48aff9c0ab1f085a446a2e8dce%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61849418606%2F9931%2F7aba%2F7b3d%2Fded3a8598efe13d6f96f8960b3680386.mp3",
-          "lrc": "",
-          "duration": 174.805291
-        }
-      },
-      {
-        "key": "kugou:464C607C5BAEF1831267DB77A06EFEAA",
-        "at": 1796916341703,
-        "track": {
-          "id": "464C607C5BAEF1831267DB77A06EFEAA",
-          "source": "kugou",
-          "name": "Secret",
-          "artist": "茶太",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101074627273338.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612102325%2F1fd500c78ffbc50e6d3519f841ff6b01%2Fv3%2F464c607c5baef1831267db77a06efeaa%2Fyp%2Ffull%2Fap1005_pi1_s4013036519.mp3",
-          "lrc": "",
-          "duration": 275.971678
         }
       }
     ],
