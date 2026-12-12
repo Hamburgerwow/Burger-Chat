@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797064359518,
+  "updatedAt": 1797064890631,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1989,
+      "plays": 1993,
       "sources": {
         "netease": 1244,
         "tencent": 7,
         "local": 8,
-        "kugou": 589,
+        "kugou": 593,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,8 +13820,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:A4591086004A7A588C1D9847D951BB50",
+        "at": 1797064876694,
+        "track": {
+          "id": "A4591086004A7A588C1D9847D951BB50",
+          "source": "kugou",
+          "name": "By Your Side",
+          "artist": "Jonas Blue / RAYE",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160302736171.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261212170615%2Fc3fd0ebf191e4627e9429e6c939fc185%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19429890144%2Fa90d%2F8c68%2Ffee1%2F3f1ad24fcc0ba92fb628dea6971309e3.mp3",
+          "lrc": "",
+          "duration": 201.053333
+        }
+      },
+      {
         "key": "kugou:CF95651910A8FAE0FED9C5E9E35CE4EF",
-        "at": 1797064346697,
+        "at": 1797064842273,
         "track": {
           "id": "CF95651910A8FAE0FED9C5E9E35CE4EF",
           "source": "kugou",
@@ -14252,21 +14267,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612102325%2F1fd500c78ffbc50e6d3519f841ff6b01%2Fv3%2F464c607c5baef1831267db77a06efeaa%2Fyp%2Ffull%2Fap1005_pi1_s4013036519.mp3",
           "lrc": "",
           "duration": 275.971678
-        }
-      },
-      {
-        "key": "kugou:712203B60B33A7B6C60683C9F1F80C12",
-        "at": 1796916085891,
-        "track": {
-          "id": "712203B60B33A7B6C60683C9F1F80C12",
-          "source": "kugou",
-          "name": "你带着我的青春离去",
-          "artist": "JW",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230301/20230301103701889896.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261210225824%2F4d7b975e14b21d33552627d1ccc385c3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F25389104166%2Fda41%2Fda6d%2Fd979%2F769466f590a9086da0cb2a72df80d50b.mp3",
-          "lrc": "",
-          "duration": 233.285668
         }
       }
     ],
