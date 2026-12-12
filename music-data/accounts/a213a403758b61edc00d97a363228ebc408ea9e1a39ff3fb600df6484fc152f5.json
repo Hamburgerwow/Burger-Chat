@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797051423846,
+  "updatedAt": 1797051499004,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1978,
+      "plays": 1979,
       "sources": {
         "netease": 1244,
         "tencent": 7,
         "local": 8,
-        "kugou": 578,
+        "kugou": 579,
         "kuwo": 11,
         "migu": 5
       },
@@ -13819,6 +13819,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:DCB1235F9A67D551FCE152BF60545FE6",
+        "at": 1797051482240,
+        "track": {
+          "id": "DCB1235F9A67D551FCE152BF60545FE6",
+          "source": "kugou",
+          "name": "Tip Toe (Sped Up)",
+          "artist": "Automotivo Das Mushab",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240202/20240202173801410237.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121258%2F29e21f2579bf793617449ad756fc6344%2Fv3%2Fdcb1235f9a67d551fce152bf60545fe6%2Fyp%2Ffull%2Fap1005_pi1_s367409139.mp3",
+          "lrc": "",
+          "duration": 202.210975
+        }
+      },
       {
         "key": "kugou:BA874B5EC02D8FB8EA5642A1DCA46BFC",
         "at": 1797051409943,
@@ -14252,21 +14267,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612102141%2F5d1940c7895e10161295baebb43c782e%2Fv3%2Ffbffe3fa425f5580d85a3432a9679c5e%2Fyp%2Ffull%2Fap1005_pi1_s2272396459.mp3",
           "lrc": "",
           "duration": 165.083015
-        }
-      },
-      {
-        "key": "kugou:4F3E3BE3280357D3588FF2A7CF51550B",
-        "at": 1796827565519,
-        "track": {
-          "id": "4F3E3BE3280357D3588FF2A7CF51550B",
-          "source": "kugou",
-          "name": "Breathe",
-          "artist": "kenzie",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210713/20210713180514732070.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=4F3E3BE3280357D3588FF2A7CF51550B&album_id=4138230",
-          "lrc": "",
-          "duration": 208.95
         }
       }
     ],
