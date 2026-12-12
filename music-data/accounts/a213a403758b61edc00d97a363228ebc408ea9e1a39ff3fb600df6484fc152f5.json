@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797068400233,
+  "updatedAt": 1797068474316,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2005,
+      "plays": 2007,
       "sources": {
         "netease": 1249,
         "tencent": 7,
         "local": 8,
-        "kugou": 600,
+        "kugou": 602,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,8 +13820,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:D6845B1E388EF72645458BDE5D2DBAA7",
+        "at": 1797068466363,
+        "track": {
+          "id": "D6845B1E388EF72645458BDE5D2DBAA7",
+          "source": "kugou",
+          "name": "After Hours",
+          "artist": "The Weeknd",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160404661255.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212180605%2F7d772433901a6e7c524d97bc8b120fb9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F33451070216%2F920c%2F9a37%2Fdb3e%2Fc6be320fd8c674b88dd44441fa83d483.mp3",
+          "lrc": "",
+          "duration": 361.026666
+        }
+      },
+      {
         "key": "kugou:FBFFE3FA425F5580D85A3432A9679C5E",
-        "at": 1797068381999,
+        "at": 1797068398226,
         "track": {
           "id": "FBFFE3FA425F5580D85A3432A9679C5E",
           "source": "kugou",
@@ -14252,21 +14267,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612111901%2Fd903a03f5e850c03745d4a342b56853c%2Fv3%2F974ba658991cf32b4ef415a6ce1a25ff%2Fyp%2Ffull%2Fap1005_pi1_s2606947899.mp3",
           "lrc": "",
           "duration": 177.474353
-        }
-      },
-      {
-        "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
-        "at": 1796986861782,
-        "track": {
-          "id": "B4E07B87001AB6130040B8A1440B19FE",
-          "source": "kugou",
-          "name": "Lần Hẹn Hò Đầu Tiên (越南甜妹舞)",
-          "artist": "Erceso",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101193012843584.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612111901%2F62eb9b9ea2f156a354fba2188ec93fda%2Fv3%2Fb4e07b87001ab6130040b8a1440b19fe%2Fyp%2Ffull%2Fap1005_pi1_s286565875.mp3",
-          "lrc": "",
-          "duration": 207.75
         }
       }
     ],
