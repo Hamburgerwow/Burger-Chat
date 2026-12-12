@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797067979700,
+  "updatedAt": 1797068117872,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2000,
+      "plays": 2003,
       "sources": {
         "netease": 1249,
         "tencent": 7,
         "local": 8,
-        "kugou": 595,
+        "kugou": 598,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,8 +13820,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:F199FD4D6EDA91177BB227EB64C850F0",
+        "at": 1797068108388,
+        "track": {
+          "id": "F199FD4D6EDA91177BB227EB64C850F0",
+          "source": "kugou",
+          "name": "Thinkin Bout You",
+          "artist": "Martin Fritzon / Um41k",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101123554493416.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212180006%2F666d50fdd925aaf87c00d052da7d3b85%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11851243817%2Fed02%2Fc54c%2Ffca6%2Fec3e4322ddda36b006bf1351bd16e951.mp3",
+          "lrc": "",
+          "duration": 198.444875
+        }
+      },
+      {
         "key": "kugou:7CCB262E25D7511BBFFDB9E51BBBAF16",
-        "at": 1797067970152,
+        "at": 1797068089203,
         "track": {
           "id": "7CCB262E25D7511BBFFDB9E51BBBAF16",
           "source": "kugou",
@@ -14252,21 +14267,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261211155808%2F80bfdb1c88602c94b8d9bb8ddc71756e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17120714072%2Fafd3%2F6088%2F9291%2Fc5fdfbd2e2eb72b345e4425132d315ac.mp3",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1321708996",
           "duration": 171.72
-        }
-      },
-      {
-        "key": "netease:2080119520",
-        "at": 1796974357965,
-        "track": {
-          "id": "2080119520",
-          "source": "netease",
-          "name": "copines - Sped Up",
-          "artist": "Jutidy",
-          "album": "",
-          "cover": "https://p1.music.126.net/Qo1BMP2Pxssd8_iU-cpv_A==/109951168898643637.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261211155737%2Fdbde1db1b34f55465a206476099aee24%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F30304064861%2F110c%2F5921%2F3404%2Fbd95d41f5daf982e834a620990732d40.mp3",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2080119520",
-          "duration": 152.163265
         }
       }
     ],
