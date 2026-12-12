@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797049317612,
+  "updatedAt": 1797049979422,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 1958,
+      "plays": 1964,
       "sources": {
-        "netease": 1240,
+        "netease": 1242,
         "tencent": 7,
         "local": 8,
-        "kugou": 562,
+        "kugou": 566,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,8 +13820,38 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:603DC192911733D818CD1B8F5D275F91",
+        "at": 1797049971158,
+        "track": {
+          "id": "603DC192911733D818CD1B8F5D275F91",
+          "source": "kugou",
+          "name": "Say So (Japanese Version)",
+          "artist": "Rainych",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220628/20220628120805148209.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212125750%2F45c00278658c41a0908740f87412aa1b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F60670542841%2Fd374%2F51b7%2F6736%2F640136590ddcf88c4a01657afe67a3a7.mp3",
+          "lrc": "",
+          "duration": 242.393106
+        }
+      },
+      {
+        "key": "netease:1903844461",
+        "at": 1797049938089,
+        "track": {
+          "id": "1903844461",
+          "source": "netease",
+          "name": "Gieo Quẻ",
+          "artist": "Hoàng Thùy Linh",
+          "album": "",
+          "cover": "https://p2.music.126.net/IVP1Jl4aobBnlnloZuGZ7g==/109951166733573043.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212125455%2F6ad8519432951327f72cf14f876b670b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45692769578%2F2541%2F2f2c%2Fad21%2F50004aaea93141424480213bb278aa66.mp3",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1903844461",
+          "duration": 198.947395
+        }
+      },
+      {
         "key": "kugou:0F6F31B53F19BB6668C8D2CFE9E815BB",
-        "at": 1797049306773,
+        "at": 1797049756283,
         "track": {
           "id": "0F6F31B53F19BB6668C8D2CFE9E815BB",
           "source": "kugou",
@@ -14060,21 +14090,6 @@
         }
       },
       {
-        "key": "netease:1903844461",
-        "at": 1796912873105,
-        "track": {
-          "id": "1903844461",
-          "source": "netease",
-          "name": "Gieo Quẻ",
-          "artist": "Hoàng Thùy Linh",
-          "album": "",
-          "cover": "https://p1.music.126.net/IVP1Jl4aobBnlnloZuGZ7g==/109951166733573043.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261210224758%2F57b4496395f77ab45d39552bff6e1cf9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45692769578%2F2541%2F2f2c%2Fad21%2F50004aaea93141424480213bb278aa66.mp3",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1903844461",
-          "duration": 198.947395
-        }
-      },
-      {
         "key": "netease:1968907338",
         "at": 1796912571646,
         "track": {
@@ -14252,21 +14267,6 @@
           "url": "/burger-music/api/bm/kugou-stream?hash=6C835E7E9E3204C1765D130CDB25C014&album_id=553391",
           "lrc": "",
           "duration": 342
-        }
-      },
-      {
-        "key": "kugou:271C635E8B388B3B12DDEDFD1971EE8B",
-        "at": 1796560753208,
-        "track": {
-          "id": "271C635E8B388B3B12DDEDFD1971EE8B",
-          "source": "kugou",
-          "name": "sweets parade",
-          "artist": "花澤香菜",
-          "album": "妖狐×僕SS ENDING SONG Vol.3",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101170226933570.jpg",
-          "url": "/burger-music/api/bm/kugou-stream?hash=271C635E8B388B3B12DDEDFD1971EE8B&album_id=82064893",
-          "lrc": "",
-          "duration": 240
         }
       }
     ],
