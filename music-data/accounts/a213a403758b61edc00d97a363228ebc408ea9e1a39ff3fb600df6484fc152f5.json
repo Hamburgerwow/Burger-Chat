@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797155681417,
+  "updatedAt": 1797155804613,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2022,
+      "plays": 2024,
       "sources": {
         "netease": 1255,
         "tencent": 7,
         "local": 8,
-        "kugou": 611,
+        "kugou": 613,
         "kuwo": 11,
         "migu": 5
       },
@@ -13821,8 +13821,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:539F536FCC0BEA512F9D0BBFF6AE1D60",
+        "at": 1797155795176,
+        "track": {
+          "id": "539F536FCC0BEA512F9D0BBFF6AE1D60",
+          "source": "kugou",
+          "name": "Love Birds",
+          "artist": "Ujico*/Snail's house",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210303/20210303125208836899.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261213182134%2F3f9c53000962f975c590f446ccec71bf%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F7731282030%2F90d1%2F1dca%2F1e08%2F0b30be587f1da375350d7f6882ef9365.mp3",
+          "lrc": "",
+          "duration": 270.949818
+        }
+      },
+      {
         "key": "kugou:D02E9A483A07E5AC46C27894A952F77F",
-        "at": 1797155619763,
+        "at": 1797155750248,
         "track": {
           "id": "D02E9A483A07E5AC46C27894A952F77F",
           "source": "kugou",
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212125750%2F45c00278658c41a0908740f87412aa1b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F60670542841%2Fd374%2F51b7%2F6736%2F640136590ddcf88c4a01657afe67a3a7.mp3",
           "lrc": "",
           "duration": 242.393106
-        }
-      },
-      {
-        "key": "netease:1903844461",
-        "at": 1797049938089,
-        "track": {
-          "id": "1903844461",
-          "source": "netease",
-          "name": "Gieo Quẻ",
-          "artist": "Hoàng Thùy Linh",
-          "album": "",
-          "cover": "https://p2.music.126.net/IVP1Jl4aobBnlnloZuGZ7g==/109951166733573043.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212125455%2F6ad8519432951327f72cf14f876b670b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45692769578%2F2541%2F2f2c%2Fad21%2F50004aaea93141424480213bb278aa66.mp3",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1903844461",
-          "duration": 198.947395
         }
       }
     ],
