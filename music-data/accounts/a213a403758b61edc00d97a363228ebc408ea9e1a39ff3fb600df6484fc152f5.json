@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797170361311,
+  "updatedAt": 1797170465251,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2093,
+      "plays": 2094,
       "sources": {
         "netease": 1264,
         "tencent": 7,
         "local": 8,
-        "kugou": 673,
+        "kugou": 674,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,6 +13820,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:2E9563113CEB8432A913043C02FCCD48",
+        "at": 1797170452795,
+        "track": {
+          "id": "2E9563113CEB8432A913043C02FCCD48",
+          "source": "kugou",
+          "name": "心跳23事",
+          "artist": "小野道ono",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260811/20260811010225515320.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132200%2Ffda46c92348493b3d0df4a22d213f32e%2Fv3%2F2e9563113ceb8432a913043c02fccd48%2Fyp%2Ffull%2Fap1005_pi1_s43081324.mp3",
+          "lrc": "",
+          "duration": 260.79102
+        }
+      },
       {
         "key": "kugou:92F38212D339297260EE1573B7BF0BB6",
         "at": 1797170346330,
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612131800%2F7aa7241c5fc1aff2099c946fa80edc12%2Fv3%2Fa3fb8e6c57a7e5519a8512b0bd1da4ca%2Fyp%2Ffull%2Fap1005_pi1_s1213568668.mp3",
           "lrc": "",
           "duration": 176.842108
-        }
-      },
-      {
-        "key": "kugou:F1AF8D6933623B7C06A25914E7DD49BE",
-        "at": 1797155933420,
-        "track": {
-          "id": "F1AF8D6933623B7C06A25914E7DD49BE",
-          "source": "kugou",
-          "name": "Blue Canvas",
-          "artist": "ClariS",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101190303499870.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261213182353%2Ff4e877563d31afd1ae131069881df277%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32049121683%2F5c04%2F8432%2F900f%2Fe272332b06e4e8fddde10482c30e5909.mp3",
-          "lrc": "",
-          "duration": 227.230476
         }
       }
     ],
