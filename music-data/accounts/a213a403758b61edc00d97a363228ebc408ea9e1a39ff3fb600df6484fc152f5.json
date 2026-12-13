@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797174730196,
+  "updatedAt": 1797176370107,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2101,
+      "plays": 2121,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 680,
+        "kugou": 700,
         "kuwo": 11,
         "migu": 5
       },
@@ -13821,8 +13821,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:7EBF1BB68F8996ABF1AFEB5CCE6855E4",
+        "at": 1797176349803,
+        "track": {
+          "id": "7EBF1BB68F8996ABF1AFEB5CCE6855E4",
+          "source": "kugou",
+          "name": "Is There Someone Else?",
+          "artist": "The Weeknd",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260802/20260802035151113267.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213233643%2F516492f0d54080127bc3ea5deba31aa5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F27286731745%2F8398%2Fbefb%2F1e6f%2F5746d2a81af60a34bfaa1e6d18004c52.mp3",
+          "lrc": "",
+          "duration": 199.111111
+        }
+      },
+      {
         "key": "kugou:9402DC19E926DE38F52EFC54BDAB928D",
-        "at": 1797174714529,
+        "at": 1797175261820,
         "track": {
           "id": "9402DC19E926DE38F52EFC54BDAB928D",
           "source": "kugou",
@@ -13836,18 +13851,18 @@
         }
       },
       {
-        "key": "kugou:7EBF1BB68F8996ABF1AFEB5CCE6855E4",
-        "at": 1797174711879,
+        "key": "kugou:9421B8856BD205C3CE852FC14EA7FA36",
+        "at": 1797175146657,
         "track": {
-          "id": "7EBF1BB68F8996ABF1AFEB5CCE6855E4",
+          "id": "9421B8856BD205C3CE852FC14EA7FA36",
           "source": "kugou",
-          "name": "Is There Someone Else?",
-          "artist": "The Weeknd",
+          "name": "晚安小埋",
+          "artist": "月底没钱君",
           "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260802/20260802035151113267.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213233643%2F516492f0d54080127bc3ea5deba31aa5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F27286731745%2F8398%2Fbefb%2F1e6f%2F5746d2a81af60a34bfaa1e6d18004c52.mp3",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251229/20251229110542656134.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132318%2Fbaf0063397cade1184b5054096de2dc8%2Fv3%2F9421b8856bd205c3ce852fc14ea7fa36%2Fyp%2Ffull%2Fap1005_pi1_s1032681143.mp3",
           "lrc": "",
-          "duration": 199.111111
+          "duration": 234.30399
         }
       },
       {
@@ -14013,21 +14028,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132146%2F62724bab54dc976e3fcd184263d48906%2Fv3%2F6cefd03d85f4894331c91de243db79c8%2Fyp%2Ffull%2Fap1005_pi1_s892870844.mp3",
           "lrc": "",
           "duration": 148
-        }
-      },
-      {
-        "key": "kugou:9421B8856BD205C3CE852FC14EA7FA36",
-        "at": 1797168377182,
-        "track": {
-          "id": "9421B8856BD205C3CE852FC14EA7FA36",
-          "source": "kugou",
-          "name": "晚安小埋",
-          "artist": "月底没钱君",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251229/20251229110542656134.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132126%2Fea9f1548f36a63931e1793e495ec942d%2Fv3%2F9421b8856bd205c3ce852fc14ea7fa36%2Fyp%2Ffull%2Fap1005_pi1_s1032681143.mp3",
-          "lrc": "",
-          "duration": 234.30399
         }
       },
       {
