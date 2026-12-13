@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797155503850,
+  "updatedAt": 1797155612152,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2020,
+      "plays": 2021,
       "sources": {
         "netease": 1255,
         "tencent": 7,
         "local": 8,
-        "kugou": 609,
+        "kugou": 610,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,6 +13820,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:2FF5CF3808DF57AB04AE3223283799AE",
+        "at": 1797155601099,
+        "track": {
+          "id": "2FF5CF3808DF57AB04AE3223283799AE",
+          "source": "kugou",
+          "name": "SKYLINE",
+          "artist": "김세정",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20200317/20200317151108334831.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261213181820%2F44e5c4abcea6e3bb06aabd05c2ef62e9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F80107595719%2F4c99%2F68b8%2F3e60%2F6e24e54ecb9df4884a79671b81eea57b.mp3",
+          "lrc": "",
+          "duration": 209.49043
+        }
+      },
       {
         "key": "netease:442867523",
         "at": 1797155493236,
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121221%2Fa84569dcd77d8d71869d4c14d517ea7c%2Fv3%2F0f6f31b53f19bb6668c8d2cfe9e815bb%2Fyp%2Ffull%2Fap1005_pi1_s3863666011.mp3",
           "lrc": "",
           "duration": 253.441383
-        }
-      },
-      {
-        "key": "kugou:BCC69669338CC7FC2051D2A2299D5008",
-        "at": 1797049093352,
-        "track": {
-          "id": "BCC69669338CC7FC2051D2A2299D5008",
-          "source": "kugou",
-          "name": "天顶揽粒星",
-          "artist": "揽佬SKAI ISYOURGOD",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20231111/20231111111318169618.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612120137%2F7ec2d30ada13e0471df1479021957a0f%2Fv3%2Fbcc69669338cc7fc2051d2a2299d5008%2Fyp%2Ffull%2Fap1005_pi1_s3028203580.mp3",
-          "lrc": "",
-          "duration": 147.25873
         }
       }
     ],
