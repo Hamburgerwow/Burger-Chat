@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797170465251,
+  "updatedAt": 1797171423570,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,9 +13768,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2094,
+      "plays": 2095,
       "sources": {
-        "netease": 1264,
+        "netease": 1265,
         "tencent": 7,
         "local": 8,
         "kugou": 674,
@@ -13820,6 +13820,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:1840235144",
+        "at": 1797171406907,
+        "track": {
+          "id": "1840235144",
+          "source": "netease",
+          "name": "パノプティコン 2021",
+          "artist": "r-906 / 初音ミク",
+          "album": "",
+          "cover": "https://p1.music.126.net/i4mnpFIVuxe3xagqPdTVhQ==/109951165924021606.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261213224144%2Ff499e47cf3278c872e4e8c5a97b05956%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F8664861371%2Fd725%2F8311%2Fde21%2Fcfd16c319185e8507054d83c8f283add.mp3",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1840235144",
+          "duration": 262.00619
+        }
+      },
       {
         "key": "kugou:2E9563113CEB8432A913043C02FCCD48",
         "at": 1797170452795,
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213182712%2Fc6b9cecf54cb26eb22ccdc58962ddc6f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19429890144%2Fa90d%2F8c68%2Ffee1%2F3f1ad24fcc0ba92fb628dea6971309e3.mp3",
           "lrc": "",
           "duration": 201.053333
-        }
-      },
-      {
-        "key": "kugou:A3FB8E6C57A7E5519A8512B0BD1DA4CA",
-        "at": 1797156028274,
-        "track": {
-          "id": "A3FB8E6C57A7E5519A8512B0BD1DA4CA",
-          "source": "kugou",
-          "name": "Hands in the Fire (Explicit)",
-          "artist": "Nevve / James Carter",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20180914/20180914152146493156.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612131800%2F7aa7241c5fc1aff2099c946fa80edc12%2Fv3%2Fa3fb8e6c57a7e5519a8512b0bd1da4ca%2Fyp%2Ffull%2Fap1005_pi1_s1213568668.mp3",
-          "lrc": "",
-          "duration": 176.842108
         }
       }
     ],
