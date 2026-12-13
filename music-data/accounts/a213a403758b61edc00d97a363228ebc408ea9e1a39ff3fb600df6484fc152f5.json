@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797196361888,
+  "updatedAt": 1797196384776,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2155,
+      "plays": 2156,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 734,
+        "kugou": 735,
         "kuwo": 11,
         "migu": 5
       },
@@ -13804,7 +13804,7 @@
       "quality": 49,
       "lyrics": 347,
       "nights": 92,
-      "mornings": 47
+      "mornings": 48
     },
     "bm:ach": {
       "first": 1795590420882,
@@ -13821,6 +13821,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:C29F4BFF11AA7D0D24837FC6C81D22D0",
+        "at": 1797196373597,
+        "track": {
+          "id": "C29F4BFF11AA7D0D24837FC6C81D22D0",
+          "source": "kugou",
+          "name": "半斤八两",
+          "artist": "许冠杰",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20160907/20160907192520435931.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612140512%2Ff4cb589600dd8a9cdeadef26b56a4944%2Fv3%2Fc29f4bff11aa7d0d24837fc6c81d22d0%2Fyp%2Ffull%2Fap1005_pi1_s1953746498.mp3",
+          "lrc": "",
+          "duration": 140.068571
+        }
+      },
       {
         "key": "kugou:A4E85174E01BFD13784371A48A160902",
         "at": 1797196344844,
@@ -14254,21 +14269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612131806%2F2c7eea05381015842f55904ca36706c6%2Fv3%2F68bb833c7005d57b52f60a8bd7adfc4c%2Fyp%2Ffull%2Fap1005_pi1_s1523472603.mp3",
           "lrc": "",
           "duration": 192.177913
-        }
-      },
-      {
-        "key": "kugou:E20287EDCEBDBAFAF9FEC94AE9772AE4",
-        "at": 1797156333956,
-        "track": {
-          "id": "E20287EDCEBDBAFAF9FEC94AE9772AE4",
-          "source": "kugou",
-          "name": "凑热闹",
-          "artist": "BY2",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250125/20250125121903458317.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213183033%2F284e8367f25030c189d9fee7d5672596%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F9560206506%2Fd102%2F869d%2F5530%2Ff5e0a46384dcf2bab655ea46a2441a53.mp3",
-          "lrc": "",
-          "duration": 239.986938
         }
       }
     ],
