@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797161560578,
+  "updatedAt": 1797165472820,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2041,
+      "plays": 2053,
       "sources": {
-        "netease": 1259,
+        "netease": 1261,
         "tencent": 7,
         "local": 8,
-        "kugou": 626,
+        "kugou": 636,
         "kuwo": 11,
         "migu": 5
       },
@@ -13821,8 +13821,38 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:82B7C4FF83C21D4C0D843EAAD9C4D0A1",
+        "at": 1797165450873,
+        "track": {
+          "id": "82B7C4FF83C21D4C0D843EAAD9C4D0A1",
+          "source": "kugou",
+          "name": "roundabout",
+          "artist": "fcj / Ivoris / RYCE",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220224/20220224092401686209.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132037%2Faa8e6d20cc34699cf2bb41ecca21a5e7%2Fv3%2F82b7c4ff83c21d4c0d843eaad9c4d0a1%2Fyp%2Ffull%2Fap1005_pi1_s676946036.mp3",
+          "lrc": "",
+          "duration": 132.931043
+        }
+      },
+      {
+        "key": "netease:2648028095",
+        "at": 1797165423139,
+        "track": {
+          "id": "2648028095",
+          "source": "netease",
+          "name": "normal no more",
+          "artist": "Hoàng Đức Quang",
+          "album": "",
+          "cover": "https://p1.music.126.net/B264W4eMKy7z0hJHs-dNhw==/109951170167748463.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213205957%2F71c15040eea8f7118d7672041a9c9a1c%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F56584480499%2Fccb1%2Fd2ed%2F6ff8%2Fd2b51696a730efe25d7dd9f6e688194c.mp3",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2648028095",
+          "duration": 199.875623
+        }
+      },
+      {
         "key": "kugou:61495D418C85023C967EDC8CC8D27767",
-        "at": 1797161547100,
+        "at": 1797165272192,
         "track": {
           "id": "61495D418C85023C967EDC8CC8D27767",
           "source": "kugou",
@@ -13833,21 +13863,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612131932%2F7272674d512955bf86e5b80787f0717f%2Fv3%2F61495d418c85023c967edc8cc8d27767%2Fyp%2Ffull%2Fap1005_pi1_s191788902.mp3",
           "lrc": "",
           "duration": 285
-        }
-      },
-      {
-        "key": "netease:2648028095",
-        "at": 1797161511646,
-        "track": {
-          "id": "2648028095",
-          "source": "netease",
-          "name": "normal no more",
-          "artist": "Hoàng Đức Quang",
-          "album": "",
-          "cover": "https://p1.music.126.net/B264W4eMKy7z0hJHs-dNhw==/109951170167748463.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213195323%2F65138012f168c421dc65eac2bc2f0d39%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F56584480499%2Fccb1%2Fd2ed%2F6ff8%2Fd2b51696a730efe25d7dd9f6e688194c.mp3",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2648028095",
-          "duration": 199.875623
         }
       },
       {
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261212165723%2F6d8297212fd1a23a8931c0e3eef6c3ef%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32071373724%2F85be%2F7e75%2F186c%2Fbfcf106292d6dd166a23e7de0db4b4cd.mp3",
           "lrc": "",
           "duration": 217.478095
-        }
-      },
-      {
-        "key": "kugou:8037AA7F8E59E3A370F6509E3FCA553C",
-        "at": 1797064277364,
-        "track": {
-          "id": "8037AA7F8E59E3A370F6509E3FCA553C",
-          "source": "kugou",
-          "name": "曖昧トリップ (暧昧触发)",
-          "artist": "桃箱 / miko",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20171101/20171101102113826656.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121631%2F9d26beac46530e407323ff1f5003d078%2Fv3%2F8037aa7f8e59e3a370f6509e3fca553c%2Fyp%2Ffull%2Fap1005_pi1_s4015755820.mp3",
-          "lrc": "",
-          "duration": 184.843514
         }
       }
     ],
