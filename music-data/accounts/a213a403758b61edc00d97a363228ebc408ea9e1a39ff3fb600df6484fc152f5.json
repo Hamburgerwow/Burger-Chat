@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797155612152,
+  "updatedAt": 1797155637910,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2021,
+      "plays": 2022,
       "sources": {
         "netease": 1255,
         "tencent": 7,
         "local": 8,
-        "kugou": 610,
+        "kugou": 611,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,6 +13820,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:D02E9A483A07E5AC46C27894A952F77F",
+        "at": 1797155619763,
+        "track": {
+          "id": "D02E9A483A07E5AC46C27894A952F77F",
+          "source": "kugou",
+          "name": "One Last Kiss",
+          "artist": "宇多田ヒカル",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250311/20250311105020570162.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213181837%2F034c22e547ae017b4cafe903c8bde035%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58953304214%2F974c%2Fc6a5%2F2858%2F85aced1e34bf6ba9bd1e6dc0ec8dc27a.mp3",
+          "lrc": "",
+          "duration": 252.026666
+        }
+      },
       {
         "key": "kugou:2FF5CF3808DF57AB04AE3223283799AE",
         "at": 1797155601099,
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212125455%2F6ad8519432951327f72cf14f876b670b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45692769578%2F2541%2F2f2c%2Fad21%2F50004aaea93141424480213bb278aa66.mp3",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1903844461",
           "duration": 198.947395
-        }
-      },
-      {
-        "key": "kugou:0F6F31B53F19BB6668C8D2CFE9E815BB",
-        "at": 1797049756283,
-        "track": {
-          "id": "0F6F31B53F19BB6668C8D2CFE9E815BB",
-          "source": "kugou",
-          "name": "星降る海 (Starry Sea)",
-          "artist": "aqu3ra / 早見沙織",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260118/20260118025901925128.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121221%2Fa84569dcd77d8d71869d4c14d517ea7c%2Fv3%2F0f6f31b53f19bb6668c8d2cfe9e815bb%2Fyp%2Ffull%2Fap1005_pi1_s3863666011.mp3",
-          "lrc": "",
-          "duration": 253.441383
         }
       }
     ],
