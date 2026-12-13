@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797195644328,
+  "updatedAt": 1797196361888,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2146,
+      "plays": 2155,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 725,
+        "kugou": 734,
         "kuwo": 11,
         "migu": 5
       },
@@ -13804,7 +13804,7 @@
       "quality": 49,
       "lyrics": 347,
       "nights": 92,
-      "mornings": 38
+      "mornings": 47
     },
     "bm:ach": {
       "first": 1795590420882,
@@ -13822,8 +13822,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:A4E85174E01BFD13784371A48A160902",
+        "at": 1797196344844,
+        "track": {
+          "id": "A4E85174E01BFD13784371A48A160902",
+          "source": "kugou",
+          "name": "水中月",
+          "artist": "原来是萝卜丫",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250418/20250418113655866862.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214053720%2F4b00898e66f5626a59c6364d4fe894c3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45107068824%2F42a4%2Fac9c%2F001d%2F725cea0d371c73965b2504d0554c5880.mp3",
+          "lrc": "",
+          "duration": 238.596062
+        }
+      },
+      {
         "key": "kugou:F9B8A2A89BDFB002B721028C8C3FFED4",
-        "at": 1797195635435,
+        "at": 1797196308690,
         "track": {
           "id": "F9B8A2A89BDFB002B721028C8C3FFED4",
           "source": "kugou",
@@ -14254,21 +14269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213183033%2F284e8367f25030c189d9fee7d5672596%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F9560206506%2Fd102%2F869d%2F5530%2Ff5e0a46384dcf2bab655ea46a2441a53.mp3",
           "lrc": "",
           "duration": 239.986938
-        }
-      },
-      {
-        "key": "kugou:208A053F33C2EC9B33869A8AE0865489",
-        "at": 1797156293922,
-        "track": {
-          "id": "208A053F33C2EC9B33869A8AE0865489",
-          "source": "kugou",
-          "name": "宠坏 (可不可以你把我宠坏)",
-          "artist": "李俊佑 / 小潘潘（潘柚彤）",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160409542815.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612131804%2Fdf6894a33052275e97260824a062b08d%2Fv3%2F208a053f33c2ec9b33869a8ae0865489%2Fyp%2Ffull%2Fap1005_pi1_s1841964552.mp3",
-          "lrc": "",
-          "duration": 196.707233
         }
       }
     ],
