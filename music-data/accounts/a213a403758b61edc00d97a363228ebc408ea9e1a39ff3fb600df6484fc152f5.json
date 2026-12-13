@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797167163149,
+  "updatedAt": 1797168390165,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2068,
+      "plays": 2070,
       "sources": {
         "netease": 1262,
         "tencent": 7,
         "local": 8,
-        "kugou": 650,
+        "kugou": 652,
         "kuwo": 11,
         "migu": 5
       },
@@ -13821,8 +13821,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:9421B8856BD205C3CE852FC14EA7FA36",
+        "at": 1797168377182,
+        "track": {
+          "id": "9421B8856BD205C3CE852FC14EA7FA36",
+          "source": "kugou",
+          "name": "晚安小埋",
+          "artist": "月底没钱君",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251229/20251229110542656134.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132126%2Fea9f1548f36a63931e1793e495ec942d%2Fv3%2F9421b8856bd205c3ce852fc14ea7fa36%2Fyp%2Ffull%2Fap1005_pi1_s1032681143.mp3",
+          "lrc": "",
+          "duration": 234.30399
+        }
+      },
+      {
         "key": "kugou:7EBF1BB68F8996ABF1AFEB5CCE6855E4",
-        "at": 1797167134060,
+        "at": 1797168327629,
         "track": {
           "id": "7EBF1BB68F8996ABF1AFEB5CCE6855E4",
           "source": "kugou",
@@ -14251,21 +14266,6 @@
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160404661255.jpg",
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212200343%2F6977780b16817f8f1885645b6edc92bd%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F33451070216%2F920c%2F9a37%2Fdb3e%2Fc6be320fd8c674b88dd44441fa83d483.mp3",
-          "lrc": "",
-          "duration": 361.026666
-        }
-      },
-      {
-        "key": "netease:D6845B1E388EF72645458BDE5D2DBAA7",
-        "at": 1797075482788,
-        "track": {
-          "id": "D6845B1E388EF72645458BDE5D2DBAA7",
-          "source": "netease",
-          "name": "After Hours",
-          "artist": "The Weeknd",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160404661255.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212180605%2F7d772433901a6e7c524d97bc8b120fb9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F33451070216%2F920c%2F9a37%2Fdb3e%2Fc6be320fd8c674b88dd44441fa83d483.mp3",
           "lrc": "",
           "duration": 361.026666
         }
