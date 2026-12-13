@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797196384776,
+  "updatedAt": 1797197871008,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2156,
+      "plays": 2169,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 735,
+        "kugou": 748,
         "kuwo": 11,
         "migu": 5
       },
@@ -13804,7 +13804,7 @@
       "quality": 49,
       "lyrics": 347,
       "nights": 92,
-      "mornings": 48
+      "mornings": 61
     },
     "bm:ach": {
       "first": 1795590420882,
@@ -13822,8 +13822,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
+        "at": 1797197862815,
+        "track": {
+          "id": "17E5E84C1A210528A998A4C1C5DAFBD3",
+          "source": "kugou",
+          "name": "Always Been You",
+          "artist": "StarlingEDM / 9ethes",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241002/20241002010106894480.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612140537%2F0522b01090bd6421e6fee79062d2ae00%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
+          "lrc": "",
+          "duration": 137.142879
+        }
+      },
+      {
         "key": "kugou:C29F4BFF11AA7D0D24837FC6C81D22D0",
-        "at": 1797196373597,
+        "at": 1797197859153,
         "track": {
           "id": "C29F4BFF11AA7D0D24837FC6C81D22D0",
           "source": "kugou",
@@ -13831,9 +13846,24 @@
           "artist": "许冠杰",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20160907/20160907192520435931.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612140512%2Ff4cb589600dd8a9cdeadef26b56a4944%2Fv3%2Fc29f4bff11aa7d0d24837fc6c81d22d0%2Fyp%2Ffull%2Fap1005_pi1_s1953746498.mp3",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612140531%2Ff9a233644c4b0cfa2add9093ab065357%2Fv3%2Fc29f4bff11aa7d0d24837fc6c81d22d0%2Fyp%2Ffull%2Fap1005_pi1_s1953746498.mp3",
           "lrc": "",
           "duration": 140.068571
+        }
+      },
+      {
+        "key": "kugou:61EA154DBDD022EB610F9D58EC1B0FEC",
+        "at": 1797197465881,
+        "track": {
+          "id": "61EA154DBDD022EB610F9D58EC1B0FEC",
+          "source": "kugou",
+          "name": "日本娃娃",
+          "artist": "许冠杰",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101083219735393.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214055605%2F58ef62de3897f78dd17be6eae3de3637%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32362608008%2F014c%2F1958%2F7561%2F453bd343af654e83a5dcb175ebb85165.mp3",
+          "lrc": "",
+          "duration": 195.186938
         }
       },
       {
@@ -14137,21 +14167,6 @@
         }
       },
       {
-        "key": "kugou:61EA154DBDD022EB610F9D58EC1B0FEC",
-        "at": 1797165619346,
-        "track": {
-          "id": "61EA154DBDD022EB610F9D58EC1B0FEC",
-          "source": "kugou",
-          "name": "日本娃娃",
-          "artist": "许冠杰",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101083219735393.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213210451%2F72ff6f2a008f4b9594ea31a7da8e0525%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81264738059%2F3a3e%2F6c36%2F6b52%2F50692ba4835e5109d08e5bfeac24f09f.mp3",
-          "lrc": "",
-          "duration": 194.906666
-        }
-      },
-      {
         "key": "kugou:82B7C4FF83C21D4C0D843EAAD9C4D0A1",
         "at": 1797165526297,
         "track": {
@@ -14254,21 +14269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612131806%2F6127aaabc8dc6d6782717978982048df%2Fv3%2Fa82677c272d3a5c3682981741e42ef7c%2Fyp%2Ffull%2Fap1005_pi1_s3127974000.mp3",
           "lrc": "",
           "duration": 198.749342
-        }
-      },
-      {
-        "key": "kugou:68BB833C7005D57B52F60A8BD7ADFC4C",
-        "at": 1797156369137,
-        "track": {
-          "id": "68BB833C7005D57B52F60A8BD7ADFC4C",
-          "source": "kugou",
-          "name": "善恶终有报",
-          "artist": "揽佬SKAI ISYOURGOD / 步步高先生 / 阿牛 / PlayerJ",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251227/20251227014021620914.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612131806%2F2c7eea05381015842f55904ca36706c6%2Fv3%2F68bb833c7005d57b52f60a8bd7adfc4c%2Fyp%2Ffull%2Fap1005_pi1_s1523472603.mp3",
-          "lrc": "",
-          "duration": 192.177913
         }
       }
     ],
