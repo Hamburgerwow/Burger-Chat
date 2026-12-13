@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797156041374,
+  "updatedAt": 1797156260925,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2027,
+      "plays": 2030,
       "sources": {
         "netease": 1255,
         "tencent": 7,
         "local": 8,
-        "kugou": 616,
+        "kugou": 619,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,6 +13820,36 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:67E3AB7C4BD9AAEFD1057343B0D5D804",
+        "at": 1797156252062,
+        "track": {
+          "id": "67E3AB7C4BD9AAEFD1057343B0D5D804",
+          "source": "kugou",
+          "name": "Go Again (feat. ELYSA)",
+          "artist": "King CAAN / ELYSA",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220531/20220531011011250084.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612131804%2F7e242f6649699e28575235b0ab181ae1%2Fv3%2F67e3ab7c4bd9aaefd1057343b0d5d804%2Fyp%2Ffull%2Fap1005_pi1_s3097461504.mp3",
+          "lrc": "",
+          "duration": 179.160725
+        }
+      },
+      {
+        "key": "kugou:A4591086004A7A588C1D9847D951BB50",
+        "at": 1797156229631,
+        "track": {
+          "id": "A4591086004A7A588C1D9847D951BB50",
+          "source": "kugou",
+          "name": "By Your Side",
+          "artist": "Jonas Blue / RAYE",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160302736171.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213182712%2Fc6b9cecf54cb26eb22ccdc58962ddc6f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19429890144%2Fa90d%2F8c68%2Ffee1%2F3f1ad24fcc0ba92fb628dea6971309e3.mp3",
+          "lrc": "",
+          "duration": 201.053333
+        }
+      },
       {
         "key": "kugou:A3FB8E6C57A7E5519A8512B0BD1DA4CA",
         "at": 1797156028274,
@@ -14076,21 +14106,6 @@
         }
       },
       {
-        "key": "kugou:A4591086004A7A588C1D9847D951BB50",
-        "at": 1797065044618,
-        "track": {
-          "id": "A4591086004A7A588C1D9847D951BB50",
-          "source": "kugou",
-          "name": "By Your Side",
-          "artist": "Jonas Blue / RAYE",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160302736171.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261212170615%2Fc3fd0ebf191e4627e9429e6c939fc185%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19429890144%2Fa90d%2F8c68%2Ffee1%2F3f1ad24fcc0ba92fb628dea6971309e3.mp3",
-          "lrc": "",
-          "duration": 201.053333
-        }
-      },
-      {
         "key": "kugou:CF95651910A8FAE0FED9C5E9E35CE4EF",
         "at": 1797064842273,
         "track": {
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261212130304%2Ffa8326bdb0afd54f6842bccc184bdd2e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81680775419%2Fce06%2F851d%2Fce9c%2Fbde18078b3b7c717758553668bcfe13a.mp3%3Fvuutv%3DicYtbh%2FkEXvLZByUPmIN1beG1FAv9nDEzqbNBWfjj%2F9xGrbcu3kMBH53Sz13METVOkVWKWoumfwNM3FOM1OhA5ZE0E2KXRdMz7Ygni9N3kg%3D%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
           "lrc": "",
           "duration": 101.166666
-        }
-      },
-      {
-        "key": "kugou:C9A5E8D4A308946A6A3192FCE2A8BC45",
-        "at": 1797050185060,
-        "track": {
-          "id": "C9A5E8D4A308946A6A3192FCE2A8BC45",
-          "source": "kugou",
-          "name": "伯虎说 (feat.唐伯虎Annie)",
-          "artist": "伯爵Johnny / 唐伯虎Annie",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20201125/20201125143517229044.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261212130123%2F6e9dcc7fbce0ac3338a6f85afd41cc8f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F14096658157%2F5c14%2Fd8b9%2F2181%2Fe8c82c57e38f1995a7a9373976c8089e.mp3",
-          "lrc": "",
-          "duration": 220.204583
         }
       }
     ],
