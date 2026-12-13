@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797165899743,
+  "updatedAt": 1797166151029,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2059,
+      "plays": 2060,
       "sources": {
         "netease": 1262,
         "tencent": 7,
         "local": 8,
-        "kugou": 641,
+        "kugou": 642,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,6 +13820,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:9402DC19E926DE38F52EFC54BDAB928D",
+        "at": 1797166137794,
+        "track": {
+          "id": "9402DC19E926DE38F52EFC54BDAB928D",
+          "source": "kugou",
+          "name": "Best Friends",
+          "artist": "The Weeknd",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260802/20260802035151113267.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213211108%2Fa06f4d3fb078e638e17b3f9f14772817%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F29327890888%2F3a8f%2F8607%2F723c%2F6bd02bc18a9b28edb739f3c9846142ac.mp3",
+          "lrc": "",
+          "duration": 163.504058
+        }
+      },
       {
         "key": "kugou:6C57B4C89863B825B812D968E7488232",
         "at": 1797165890720,
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121739%2F30d2dddd792ef0c24062935de136ebd5%2Fv3%2Ffbffe3fa425f5580d85a3432a9679c5e%2Fyp%2Ffull%2Fap1005_pi1_s2272396459.mp3",
           "lrc": "",
           "duration": 165.083015
-        }
-      },
-      {
-        "key": "kugou:E7B336B635930F9F9F0255B5487CAE12",
-        "at": 1797068248582,
-        "track": {
-          "id": "E7B336B635930F9F9F0255B5487CAE12",
-          "source": "kugou",
-          "name": "DINOSAUR",
-          "artist": "AKMU",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210112/20210112205735668433.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212180227%2F94845a41bd03f85928be4129d66ce300%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F16395695189%2Fc4d7%2Faaa8%2F8ce8%2F5e6ff0927224e76a8d4ba55b7db13077.mp3",
-          "lrc": "",
-          "duration": 240.571655
         }
       }
     ],
