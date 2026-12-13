@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797168390165,
+  "updatedAt": 1797169594099,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2070,
+      "plays": 2084,
       "sources": {
         "netease": 1262,
         "tencent": 7,
         "local": 8,
-        "kugou": 652,
+        "kugou": 666,
         "kuwo": 11,
         "migu": 5
       },
@@ -13821,6 +13821,51 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:6CEFD03D85F4894331C91DE243DB79C8",
+        "at": 1797169586297,
+        "track": {
+          "id": "6CEFD03D85F4894331C91DE243DB79C8",
+          "source": "kugou",
+          "name": "测不准的距离",
+          "artist": "Tsuki酱 / 清水_M1saki",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230401/20230401143239791057.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132146%2F62724bab54dc976e3fcd184263d48906%2Fv3%2F6cefd03d85f4894331c91de243db79c8%2Fyp%2Ffull%2Fap1005_pi1_s892870844.mp3",
+          "lrc": "",
+          "duration": 148
+        }
+      },
+      {
+        "key": "kugou:7EBF1BB68F8996ABF1AFEB5CCE6855E4",
+        "at": 1797169530599,
+        "track": {
+          "id": "7EBF1BB68F8996ABF1AFEB5CCE6855E4",
+          "source": "kugou",
+          "name": "Is There Someone Else?",
+          "artist": "The Weeknd",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260802/20260802035151113267.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213221024%2F9e6eea53afc3ec0f6d8cce73c8ea0033%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F27286731745%2F8398%2Fbefb%2F1e6f%2F5746d2a81af60a34bfaa1e6d18004c52.mp3",
+          "lrc": "",
+          "duration": 199.111111
+        }
+      },
+      {
+        "key": "kugou:9402DC19E926DE38F52EFC54BDAB928D",
+        "at": 1797169508232,
+        "track": {
+          "id": "9402DC19E926DE38F52EFC54BDAB928D",
+          "source": "kugou",
+          "name": "Best Friends",
+          "artist": "The Weeknd",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260802/20260802035151113267.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213221008%2Fd73fdde39eb5ab86e7501efc49730fe4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F29327890888%2F3a8f%2F8607%2F723c%2F6bd02bc18a9b28edb739f3c9846142ac.mp3",
+          "lrc": "",
+          "duration": 163.504058
+        }
+      },
+      {
         "key": "kugou:9421B8856BD205C3CE852FC14EA7FA36",
         "at": 1797168377182,
         "track": {
@@ -13833,36 +13878,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132126%2Fea9f1548f36a63931e1793e495ec942d%2Fv3%2F9421b8856bd205c3ce852fc14ea7fa36%2Fyp%2Ffull%2Fap1005_pi1_s1032681143.mp3",
           "lrc": "",
           "duration": 234.30399
-        }
-      },
-      {
-        "key": "kugou:7EBF1BB68F8996ABF1AFEB5CCE6855E4",
-        "at": 1797168327629,
-        "track": {
-          "id": "7EBF1BB68F8996ABF1AFEB5CCE6855E4",
-          "source": "kugou",
-          "name": "Is There Someone Else?",
-          "artist": "The Weeknd",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260802/20260802035151113267.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213211603%2F91053c1cf3752cf6a8ef1f57b7d534b9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F27286731745%2F8398%2Fbefb%2F1e6f%2F5746d2a81af60a34bfaa1e6d18004c52.mp3",
-          "lrc": "",
-          "duration": 199.111111
-        }
-      },
-      {
-        "key": "kugou:9402DC19E926DE38F52EFC54BDAB928D",
-        "at": 1797166236289,
-        "track": {
-          "id": "9402DC19E926DE38F52EFC54BDAB928D",
-          "source": "kugou",
-          "name": "Best Friends",
-          "artist": "The Weeknd",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260802/20260802035151113267.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213211108%2Fa06f4d3fb078e638e17b3f9f14772817%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F29327890888%2F3a8f%2F8607%2F723c%2F6bd02bc18a9b28edb739f3c9846142ac.mp3",
-          "lrc": "",
-          "duration": 163.504058
         }
       },
       {
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121938%2F35d9b214db02dfbdce58b84207f55eb5%2Fv3%2F98eb07ad8eaf74bf56dece55518ad63e%2Fyp%2Ffull%2Fap1005_pi1_s2367304621.mp3",
           "lrc": "",
           "duration": 152.020657
-        }
-      },
-      {
-        "key": "kugou:D6845B1E388EF72645458BDE5D2DBAA7",
-        "at": 1797075938686,
-        "track": {
-          "id": "D6845B1E388EF72645458BDE5D2DBAA7",
-          "source": "kugou",
-          "name": "After Hours",
-          "artist": "The Weeknd",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160404661255.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212200343%2F6977780b16817f8f1885645b6edc92bd%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F33451070216%2F920c%2F9a37%2Fdb3e%2Fc6be320fd8c674b88dd44441fa83d483.mp3",
-          "lrc": "",
-          "duration": 361.026666
         }
       }
     ],
