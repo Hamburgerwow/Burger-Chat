@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797161315061,
+  "updatedAt": 1797161560578,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2038,
+      "plays": 2041,
       "sources": {
-        "netease": 1257,
+        "netease": 1259,
         "tencent": 7,
         "local": 8,
-        "kugou": 625,
+        "kugou": 626,
         "kuwo": 11,
         "migu": 5
       },
@@ -13821,8 +13821,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:61495D418C85023C967EDC8CC8D27767",
+        "at": 1797161547100,
+        "track": {
+          "id": "61495D418C85023C967EDC8CC8D27767",
+          "source": "kugou",
+          "name": "流光记",
+          "artist": "银临",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20181120/20181120143724619572.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612131932%2F7272674d512955bf86e5b80787f0717f%2Fv3%2F61495d418c85023c967edc8cc8d27767%2Fyp%2Ffull%2Fap1005_pi1_s191788902.mp3",
+          "lrc": "",
+          "duration": 285
+        }
+      },
+      {
         "key": "netease:2648028095",
-        "at": 1797161303691,
+        "at": 1797161511646,
         "track": {
           "id": "2648028095",
           "source": "netease",
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121631%2F9d26beac46530e407323ff1f5003d078%2Fv3%2F8037aa7f8e59e3a370f6509e3fca553c%2Fyp%2Ffull%2Fap1005_pi1_s4015755820.mp3",
           "lrc": "",
           "duration": 184.843514
-        }
-      },
-      {
-        "key": "kugou:14938CC403096382343AF95EA90745D9",
-        "at": 1797064124962,
-        "track": {
-          "id": "14938CC403096382343AF95EA90745D9",
-          "source": "kugou",
-          "name": "Starlight Delight",
-          "artist": "Aika / Moon Jelly",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220526/20220526165335230890.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121621%2Fc04d0827354384ae78bc00f95efa06a7%2Fv3%2F14938cc403096382343af95ea90745d9%2Fyp%2Ffull%2Fap1005_pi1_s1476365678.mp3",
-          "lrc": "",
-          "duration": 265.312494
         }
       }
     ],
