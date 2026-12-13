@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797169594099,
+  "updatedAt": 1797169720607,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,9 +13768,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2084,
+      "plays": 2085,
       "sources": {
-        "netease": 1262,
+        "netease": 1263,
         "tencent": 7,
         "local": 8,
         "kugou": 666,
@@ -13820,6 +13820,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:6CEFD03D85F4894331C91DE243DB79C8",
+        "at": 1797169709939,
+        "track": {
+          "id": "6CEFD03D85F4894331C91DE243DB79C8",
+          "source": "netease",
+          "name": "测不准的距离",
+          "artist": "Tsuki酱 / 清水_M1saki",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230401/20230401143239791057.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132146%2F62724bab54dc976e3fcd184263d48906%2Fv3%2F6cefd03d85f4894331c91de243db79c8%2Fyp%2Ffull%2Fap1005_pi1_s892870844.mp3",
+          "lrc": "",
+          "duration": 148
+        }
+      },
       {
         "key": "kugou:6CEFD03D85F4894331C91DE243DB79C8",
         "at": 1797169586297,
@@ -14246,21 +14261,6 @@
         "track": {
           "id": "98EB07AD8EAF74BF56DECE55518AD63E",
           "source": "netease",
-          "name": "Bleeding Love",
-          "artist": "Ni/Co",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160441821685.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121938%2F35d9b214db02dfbdce58b84207f55eb5%2Fv3%2F98eb07ad8eaf74bf56dece55518ad63e%2Fyp%2Ffull%2Fap1005_pi1_s2367304621.mp3",
-          "lrc": "",
-          "duration": 152.020657
-        }
-      },
-      {
-        "key": "kugou:98EB07AD8EAF74BF56DECE55518AD63E",
-        "at": 1797075996897,
-        "track": {
-          "id": "98EB07AD8EAF74BF56DECE55518AD63E",
-          "source": "kugou",
           "name": "Bleeding Love",
           "artist": "Ni/Co",
           "album": "",
