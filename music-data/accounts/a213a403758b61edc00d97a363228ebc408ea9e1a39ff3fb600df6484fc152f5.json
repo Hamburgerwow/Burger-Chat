@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797166151029,
+  "updatedAt": 1797166273640,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2060,
+      "plays": 2062,
       "sources": {
         "netease": 1262,
         "tencent": 7,
         "local": 8,
-        "kugou": 642,
+        "kugou": 644,
         "kuwo": 11,
         "migu": 5
       },
@@ -13821,8 +13821,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:7EBF1BB68F8996ABF1AFEB5CCE6855E4",
+        "at": 1797166263761,
+        "track": {
+          "id": "7EBF1BB68F8996ABF1AFEB5CCE6855E4",
+          "source": "kugou",
+          "name": "Is There Someone Else?",
+          "artist": "The Weeknd",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260802/20260802035151113267.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213211603%2F91053c1cf3752cf6a8ef1f57b7d534b9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F27286731745%2F8398%2Fbefb%2F1e6f%2F5746d2a81af60a34bfaa1e6d18004c52.mp3",
+          "lrc": "",
+          "duration": 199.111111
+        }
+      },
+      {
         "key": "kugou:9402DC19E926DE38F52EFC54BDAB928D",
-        "at": 1797166137794,
+        "at": 1797166236289,
         "track": {
           "id": "9402DC19E926DE38F52EFC54BDAB928D",
           "source": "kugou",
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212180605%2F7d772433901a6e7c524d97bc8b120fb9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F33451070216%2F920c%2F9a37%2Fdb3e%2Fc6be320fd8c674b88dd44441fa83d483.mp3",
           "lrc": "",
           "duration": 361.026666
-        }
-      },
-      {
-        "key": "kugou:FBFFE3FA425F5580D85A3432A9679C5E",
-        "at": 1797068398226,
-        "track": {
-          "id": "FBFFE3FA425F5580D85A3432A9679C5E",
-          "source": "kugou",
-          "name": "Make You Mine",
-          "artist": "Tyron Hapi / Jordie Ireland / Cassadee Pope",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230116/20230116112101848996.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121739%2F30d2dddd792ef0c24062935de136ebd5%2Fv3%2Ffbffe3fa425f5580d85a3432a9679c5e%2Fyp%2Ffull%2Fap1005_pi1_s2272396459.mp3",
-          "lrc": "",
-          "duration": 165.083015
         }
       }
     ],
