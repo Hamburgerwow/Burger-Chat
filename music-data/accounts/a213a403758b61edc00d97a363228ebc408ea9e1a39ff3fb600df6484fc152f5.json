@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797171471429,
+  "updatedAt": 1797174730196,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2096,
+      "plays": 2101,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 675,
+        "kugou": 680,
         "kuwo": 11,
         "migu": 5
       },
@@ -13821,8 +13821,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:9402DC19E926DE38F52EFC54BDAB928D",
+        "at": 1797174714529,
+        "track": {
+          "id": "9402DC19E926DE38F52EFC54BDAB928D",
+          "source": "kugou",
+          "name": "Best Friends",
+          "artist": "The Weeknd",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260802/20260802035151113267.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213233538%2Fef9efa132f427e22d6b27cb6b1e4cac4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F29327890888%2F3a8f%2F8607%2F723c%2F6bd02bc18a9b28edb739f3c9846142ac.mp3",
+          "lrc": "",
+          "duration": 163.504058
+        }
+      },
+      {
         "key": "kugou:7EBF1BB68F8996ABF1AFEB5CCE6855E4",
-        "at": 1797171459537,
+        "at": 1797174711879,
         "track": {
           "id": "7EBF1BB68F8996ABF1AFEB5CCE6855E4",
           "source": "kugou",
@@ -13830,9 +13845,9 @@
           "artist": "The Weeknd",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20260802/20260802035151113267.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffreetyst.nf.migu.cn%2Fpublic%2Fproduct9th%2Fproduct45%2F2022%2F01%2F2420%2F2022%25E5%25B9%25B401%25E6%259C%258807%25E6%2597%25A521%25E7%2582%25B920%25E5%2588%2586%25E7%25B4%25A7%25E6%2580%25A5%25E5%2586%2585%25E5%25AE%25B9%25E5%2587%2586%25E5%2585%25A5%25E6%25AD%25A3%25E4%25B8%259C1%25E9%25A6%2596854100%2F%25E6%25AD%258C%25E6%259B%25B2%25E4%25B8%258B%25E8%25BD%25BD%2Fflac%2F6005663UPG6203913.flac%3Fchannelid%3D02%26msisdn%3Db2c040d0-74ed-4419-87a1-128fb32fcfaf%26Tim%3D1797171758520%26Key%3D9cfedda704f3115b%26playSessionId%3Db18a6600a4ea49f8907fdba47a963b46%26encodeType%3D62%26cdnParams%3D4AKyqPKMGZKy9XuiS4lZgA3pIiVcNb7LWcFYvwzsnoq53kejySXZkxjmMFKEcIYB34oXVqPyC13RORwm4BlZg4x4b2POvihgfAStIGOTxuYSxbKRAsVjXCMfLhUqh1oBCqBQLqPmtnc7GuOqKalXBtTjgr8FcvQ2TmOX8jEWkz91b142UhcrUYBKGhX69CfgNCFypCLPw2QV9cnBpmjqAreKLbqM8eywTeJ6SFRn7ofUlFA911YgPaPIWn94ffnjyR",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213233643%2F516492f0d54080127bc3ea5deba31aa5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F27286731745%2F8398%2Fbefb%2F1e6f%2F5746d2a81af60a34bfaa1e6d18004c52.mp3",
           "lrc": "",
-          "duration": 199.111125
+          "duration": 199.111111
         }
       },
       {
@@ -13998,21 +14013,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132146%2F62724bab54dc976e3fcd184263d48906%2Fv3%2F6cefd03d85f4894331c91de243db79c8%2Fyp%2Ffull%2Fap1005_pi1_s892870844.mp3",
           "lrc": "",
           "duration": 148
-        }
-      },
-      {
-        "key": "kugou:9402DC19E926DE38F52EFC54BDAB928D",
-        "at": 1797169508232,
-        "track": {
-          "id": "9402DC19E926DE38F52EFC54BDAB928D",
-          "source": "kugou",
-          "name": "Best Friends",
-          "artist": "The Weeknd",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260802/20260802035151113267.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213221008%2Fd73fdde39eb5ab86e7501efc49730fe4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F29327890888%2F3a8f%2F8607%2F723c%2F6bd02bc18a9b28edb739f3c9846142ac.mp3",
-          "lrc": "",
-          "duration": 163.504058
         }
       },
       {
