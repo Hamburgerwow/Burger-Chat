@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797166273640,
+  "updatedAt": 1797167158986,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2062,
+      "plays": 2068,
       "sources": {
         "netease": 1262,
         "tencent": 7,
         "local": 8,
-        "kugou": 644,
+        "kugou": 650,
         "kuwo": 11,
         "migu": 5
       },
@@ -13822,7 +13822,7 @@
     "bm:history": [
       {
         "key": "kugou:7EBF1BB68F8996ABF1AFEB5CCE6855E4",
-        "at": 1797166263761,
+        "at": 1797167134060,
         "track": {
           "id": "7EBF1BB68F8996ABF1AFEB5CCE6855E4",
           "source": "kugou",
@@ -14281,5 +14281,5 @@
     }
   },
   "__sha": "c59b589c36a622e60c88df940302b204d8e1b82d",
-  "mood": ""
+  "mood": "今晚想听点慢的"
 }
