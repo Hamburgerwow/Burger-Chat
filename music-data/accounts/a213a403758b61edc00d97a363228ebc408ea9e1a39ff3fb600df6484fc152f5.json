@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797156416609,
+  "updatedAt": 1797156451784,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2034,
+      "plays": 2035,
       "sources": {
         "netease": 1255,
         "tencent": 7,
         "local": 8,
-        "kugou": 623,
+        "kugou": 624,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,6 +13820,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:7A34DF734728D49A309040E14FF22A54",
+        "at": 1797156441130,
+        "track": {
+          "id": "7A34DF734728D49A309040E14FF22A54",
+          "source": "kugou",
+          "name": "PHONE CALL",
+          "artist": "PlayerJ / 阿牛",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250321/20250321051505182082.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261213183220%2Ff7ed035eb54c0fa9b42cb09d21cc5c80%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F29337084639%2Ff9b0%2F2945%2F9e81%2Ff5ffdb399250de79065072cc962a5115.mp3",
+          "lrc": "",
+          "duration": 146.76
+        }
+      },
       {
         "key": "kugou:A82677C272D3A5C3682981741E42EF7C",
         "at": 1797156407920,
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121256%2F875dfc199e96f5b34cfd5777001475d0%2Fv3%2F66bdf0fdf5147a4956c4b691a1c54a08%2Fyp%2Ffull%2Fap1005_pi1_s3667811459.mp3",
           "lrc": "",
           "duration": 230.879818
-        }
-      },
-      {
-        "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
-        "at": 1797051287358,
-        "track": {
-          "id": "D67AA91AB9CA87594FA824B44997C717",
-          "source": "kugou",
-          "name": "Eh!",
-          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20231213/20231213190509476582.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261212131945%2Fdfee978da86d3bdb06cadabca2d6ad5f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32097800162%2Fedf0%2F736a%2F17df%2F0df6c949fc5b12eec5a7e42dc6cfea74.mp3",
-          "lrc": "",
-          "duration": 200.443562
         }
       }
     ],
