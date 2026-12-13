@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797194751434,
+  "updatedAt": 1797195644328,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2142,
+      "plays": 2146,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 721,
+        "kugou": 725,
         "kuwo": 11,
         "migu": 5
       },
@@ -13803,8 +13803,8 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 89,
-      "mornings": 37
+      "nights": 92,
+      "mornings": 38
     },
     "bm:ach": {
       "first": 1795590420882,
@@ -13822,8 +13822,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:F9B8A2A89BDFB002B721028C8C3FFED4",
+        "at": 1797195635435,
+        "track": {
+          "id": "F9B8A2A89BDFB002B721028C8C3FFED4",
+          "source": "kugou",
+          "name": "Cánh Hoa Héo Tàn (AnhVu Remix)",
+          "artist": "mochiii",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250224/20250224170816997821.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214052534%2Fc583704e368597e9fe35a3a0e66d61b7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58364590379%2F6747%2Fb56e%2F2577%2Fa4e2bd1e7c331957253b64fabfc0e54b.mp3",
+          "lrc": "",
+          "duration": 224.272312
+        }
+      },
+      {
         "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
-        "at": 1797194743648,
+        "at": 1797195498933,
         "track": {
           "id": "F90BE042DC7EB01D61B0815D64328769",
           "source": "kugou",
@@ -14254,21 +14269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612131804%2Fdf6894a33052275e97260824a062b08d%2Fv3%2F208a053f33c2ec9b33869a8ae0865489%2Fyp%2Ffull%2Fap1005_pi1_s1841964552.mp3",
           "lrc": "",
           "duration": 196.707233
-        }
-      },
-      {
-        "key": "kugou:67E3AB7C4BD9AAEFD1057343B0D5D804",
-        "at": 1797156252062,
-        "track": {
-          "id": "67E3AB7C4BD9AAEFD1057343B0D5D804",
-          "source": "kugou",
-          "name": "Go Again (feat. ELYSA)",
-          "artist": "King CAAN / ELYSA",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220531/20220531011011250084.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612131804%2F7e242f6649699e28575235b0ab181ae1%2Fv3%2F67e3ab7c4bd9aaefd1057343b0d5d804%2Fyp%2Ffull%2Fap1005_pi1_s3097461504.mp3",
-          "lrc": "",
-          "duration": 179.160725
         }
       }
     ],
