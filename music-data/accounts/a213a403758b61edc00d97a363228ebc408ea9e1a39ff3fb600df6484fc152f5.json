@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797165472820,
+  "updatedAt": 1797165601589,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2053,
+      "plays": 2055,
       "sources": {
         "netease": 1261,
         "tencent": 7,
         "local": 8,
-        "kugou": 636,
+        "kugou": 638,
         "kuwo": 11,
         "migu": 5
       },
@@ -13821,8 +13821,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:61EA154DBDD022EB610F9D58EC1B0FEC",
+        "at": 1797165592335,
+        "track": {
+          "id": "61EA154DBDD022EB610F9D58EC1B0FEC",
+          "source": "kugou",
+          "name": "日本娃娃",
+          "artist": "许冠杰",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101083219735393.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213210451%2F72ff6f2a008f4b9594ea31a7da8e0525%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81264738059%2F3a3e%2F6c36%2F6b52%2F50692ba4835e5109d08e5bfeac24f09f.mp3",
+          "lrc": "",
+          "duration": 194.906666
+        }
+      },
+      {
         "key": "kugou:82B7C4FF83C21D4C0D843EAAD9C4D0A1",
-        "at": 1797165450873,
+        "at": 1797165526297,
         "track": {
           "id": "82B7C4FF83C21D4C0D843EAAD9C4D0A1",
           "source": "kugou",
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121648%2F35d865c359ed37d3bddf96dac4bb9c57%2Fv3%2F2e9563113ceb8432a913043c02fccd48%2Fyp%2Ffull%2Fap1005_pi1_s43081324.mp3",
           "lrc": "",
           "duration": 260.79102
-        }
-      },
-      {
-        "key": "kugou:CF95651910A8FAE0FED9C5E9E35CE4EF",
-        "at": 1797064842273,
-        "track": {
-          "id": "CF95651910A8FAE0FED9C5E9E35CE4EF",
-          "source": "kugou",
-          "name": "My Type",
-          "artist": "The Chainsmokers / Emily Warren",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217144340536629.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261212165723%2F6d8297212fd1a23a8931c0e3eef6c3ef%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32071373724%2F85be%2F7e75%2F186c%2Fbfcf106292d6dd166a23e7de0db4b4cd.mp3",
-          "lrc": "",
-          "duration": 217.478095
         }
       }
     ],
