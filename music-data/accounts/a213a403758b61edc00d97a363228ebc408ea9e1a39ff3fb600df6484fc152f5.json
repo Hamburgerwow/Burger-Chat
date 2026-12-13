@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797170229826,
+  "updatedAt": 1797170266919,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2090,
+      "plays": 2091,
       "sources": {
         "netease": 1264,
         "tencent": 7,
         "local": 8,
-        "kugou": 670,
+        "kugou": 671,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,6 +13820,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:779E97A69D95BE062A7196BA375F85AB",
+        "at": 1797170246375,
+        "track": {
+          "id": "779E97A69D95BE062A7196BA375F85AB",
+          "source": "kugou",
+          "name": "Sokka",
+          "artist": "YOU / yuya yamaguchi",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20200401/20200401125310506580.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132157%2F089b1cf8af0d73e93a758bb617dc4eb5%2Fv3%2F779e97a69d95be062a7196ba375f85ab%2Fyp%2Ffull%2Fap1005_pi1_s2084515258.mp3",
+          "lrc": "",
+          "duration": 161.5
+        }
+      },
       {
         "key": "kugou:D9CE6087685FB2885A590A57FF3790B1",
         "at": 1797170211978,
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213181837%2F034c22e547ae017b4cafe903c8bde035%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58953304214%2F974c%2Fc6a5%2F2858%2F85aced1e34bf6ba9bd1e6dc0ec8dc27a.mp3",
           "lrc": "",
           "duration": 252.026666
-        }
-      },
-      {
-        "key": "kugou:2FF5CF3808DF57AB04AE3223283799AE",
-        "at": 1797155601099,
-        "track": {
-          "id": "2FF5CF3808DF57AB04AE3223283799AE",
-          "source": "kugou",
-          "name": "SKYLINE",
-          "artist": "김세정",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20200317/20200317151108334831.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261213181820%2F44e5c4abcea6e3bb06aabd05c2ef62e9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F80107595719%2F4c99%2F68b8%2F3e60%2F6e24e54ecb9df4884a79671b81eea57b.mp3",
-          "lrc": "",
-          "duration": 209.49043
         }
       }
     ],
