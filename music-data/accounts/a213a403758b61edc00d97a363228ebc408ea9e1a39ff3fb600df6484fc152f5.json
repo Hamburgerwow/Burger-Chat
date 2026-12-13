@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797156451784,
+  "updatedAt": 1797156487629,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2035,
+      "plays": 2036,
       "sources": {
         "netease": 1255,
         "tencent": 7,
         "local": 8,
-        "kugou": 624,
+        "kugou": 625,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,6 +13820,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:D237CEAE1ACCC9A095CE99866CB3B31D",
+        "at": 1797156474502,
+        "track": {
+          "id": "D237CEAE1ACCC9A095CE99866CB3B31D",
+          "source": "kugou",
+          "name": "梦时",
+          "artist": "贾格JuggShots",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241230/20241230145543810125.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213183253%2Ff57708286a34bfb5ccbe03ae0166f5a7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F57234223945%2F7b1f%2F9519%2F0b8d%2F0555991eb446d9ab1d92233e5a9f58f5.mp3",
+          "lrc": "",
+          "duration": 152
+        }
+      },
       {
         "key": "kugou:7A34DF734728D49A309040E14FF22A54",
         "at": 1797156441130,
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121256%2Fb87c31a2ef5f555b45b294474e8800e7%2Fv3%2Fba874b5ec02d8fb8ea5642a1dca46bfc%2Fyp%2Ffull%2Fap1005_pi1_s750704610.mp3",
           "lrc": "",
           "duration": 224.929705
-        }
-      },
-      {
-        "key": "kugou:66BDF0FDF5147A4956C4B691A1C54A08",
-        "at": 1797051382893,
-        "track": {
-          "id": "66BDF0FDF5147A4956C4B691A1C54A08",
-          "source": "kugou",
-          "name": "Mind Games",
-          "artist": "Seeped / Speedy Audio / Speed Up Songs",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220621/20220621131801945953.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121256%2F875dfc199e96f5b34cfd5777001475d0%2Fv3%2F66bdf0fdf5147a4956c4b691a1c54a08%2Fyp%2Ffull%2Fap1005_pi1_s3667811459.mp3",
-          "lrc": "",
-          "duration": 230.879818
         }
       }
     ],
