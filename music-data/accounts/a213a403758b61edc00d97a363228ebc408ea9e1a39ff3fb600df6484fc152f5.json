@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797080104388,
+  "updatedAt": 1797155408018,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2018,
+      "plays": 2019,
       "sources": {
         "netease": 1254,
         "tencent": 7,
         "local": 8,
-        "kugou": 608,
+        "kugou": 609,
         "kuwo": 11,
         "migu": 5
       },
@@ -13795,7 +13795,8 @@
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ],
       "searches": 53,
       "imports": 1,
@@ -13819,6 +13820,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
+        "at": 1797155396737,
+        "track": {
+          "id": "172003E0B335817E59EA3A56072EC7AF",
+          "source": "kugou",
+          "name": "Living Death",
+          "artist": "Pun",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425084803883033.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213181336%2F097ec9db0cb623166549c687deb2d608%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F59578182929%2Fe011%2Facee%2Fe0ed%2F42d20cfde706819087bb63c87abc4644.mp3",
+          "lrc": "",
+          "duration": 258.82356
+        }
+      },
       {
         "key": "kugou:2AA3B9E20CBAAB2905A93B53B23647C8",
         "at": 1797080088439,
@@ -14252,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612120133%2F660223f347d9e2e14c5876ed4b265240%2Fv3%2Fa15787991a3009965d11a4f8d42d4a96%2Fyp%2Ffull%2Fap1005_pi1_s4000519935.mp3",
           "lrc": "",
           "duration": 254.613333
-        }
-      },
-      {
-        "key": "kugou:41FEF78217B2CADFF3D8EF6BFB5E7DB8",
-        "at": 1797010326034,
-        "track": {
-          "id": "41FEF78217B2CADFF3D8EF6BFB5E7DB8",
-          "source": "kugou",
-          "name": "唱山",
-          "artist": "洛天依",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260528/20260528143612429108.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612120126%2Fdc47dfc22f89005256f8254601e6dff2%2Fv3%2F41fef78217b2cadff3d8ef6bfb5e7db8%2Fyp%2Ffull%2Fap1005_pi1_s1246999730.mp3",
-          "lrc": "",
-          "duration": 257.088616
         }
       }
     ],
