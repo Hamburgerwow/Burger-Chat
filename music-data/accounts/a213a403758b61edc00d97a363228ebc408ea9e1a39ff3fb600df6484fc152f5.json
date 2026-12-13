@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797169720607,
+  "updatedAt": 1797169845316,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2085,
+      "plays": 2087,
       "sources": {
-        "netease": 1263,
+        "netease": 1264,
         "tencent": 7,
         "local": 8,
-        "kugou": 666,
+        "kugou": 667,
         "kuwo": 11,
         "migu": 5
       },
@@ -13821,8 +13821,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:6D14620B7E33F2E0BCAF65FB10738651",
+        "at": 1797169837526,
+        "track": {
+          "id": "6D14620B7E33F2E0BCAF65FB10738651",
+          "source": "kugou",
+          "name": "Wanted",
+          "artist": "NOTD / Daya",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210826/20210826174634478308.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213221537%2F226a0ae14370e4b5e633c3b508e73960%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19639801712%2F0df0%2F811a%2Fc81f%2F40a55a7fb803b69b07b60c1d13ffc6ea.mp3",
+          "lrc": "",
+          "duration": 160.997868
+        }
+      },
+      {
         "key": "netease:6CEFD03D85F4894331C91DE243DB79C8",
-        "at": 1797169709939,
+        "at": 1797169809750,
         "track": {
           "id": "6CEFD03D85F4894331C91DE243DB79C8",
           "source": "netease",
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612122054%2Fa6043deb66f6492c8c1a371b940dd69e%2Fv3%2F2aa3b9e20cbaab2905a93b53b23647c8%2Fyp%2Ffull%2Fap1005_pi1_s3502171865.mp3",
           "lrc": "",
           "duration": 135.737709
-        }
-      },
-      {
-        "key": "netease:98EB07AD8EAF74BF56DECE55518AD63E",
-        "at": 1797076870442,
-        "track": {
-          "id": "98EB07AD8EAF74BF56DECE55518AD63E",
-          "source": "netease",
-          "name": "Bleeding Love",
-          "artist": "Ni/Co",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160441821685.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612121938%2F35d9b214db02dfbdce58b84207f55eb5%2Fv3%2F98eb07ad8eaf74bf56dece55518ad63e%2Fyp%2Ffull%2Fap1005_pi1_s2367304621.mp3",
-          "lrc": "",
-          "duration": 152.020657
         }
       }
     ],
