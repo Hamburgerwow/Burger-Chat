@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797170266919,
+  "updatedAt": 1797170287768,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2091,
+      "plays": 2092,
       "sources": {
         "netease": 1264,
         "tencent": 7,
         "local": 8,
-        "kugou": 671,
+        "kugou": 672,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,6 +13820,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:8FB72F13C62F0F5FFC2B3673A78AE8AC",
+        "at": 1797170278443,
+        "track": {
+          "id": "8FB72F13C62F0F5FFC2B3673A78AE8AC",
+          "source": "kugou",
+          "name": "Come Around Me",
+          "artist": "Justin Bieber",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241221/20241221080703571999.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261213222257%2F1182991904ffcd573cfc876b1fc0b4a9%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F13398491364%2Faa83%2F58a2%2F8f09%2F81249e2c3cdf473adccdeb413d68c3fd.mp3",
+          "lrc": "",
+          "duration": 200.773333
+        }
+      },
       {
         "key": "kugou:779E97A69D95BE062A7196BA375F85AB",
         "at": 1797170246375,
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261213182134%2F3f9c53000962f975c590f446ccec71bf%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F7731282030%2F90d1%2F1dca%2F1e08%2F0b30be587f1da375350d7f6882ef9365.mp3",
           "lrc": "",
           "duration": 270.949818
-        }
-      },
-      {
-        "key": "kugou:D02E9A483A07E5AC46C27894A952F77F",
-        "at": 1797155750248,
-        "track": {
-          "id": "D02E9A483A07E5AC46C27894A952F77F",
-          "source": "kugou",
-          "name": "One Last Kiss",
-          "artist": "宇多田ヒカル",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250311/20250311105020570162.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213181837%2F034c22e547ae017b4cafe903c8bde035%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58953304214%2F974c%2Fc6a5%2F2858%2F85aced1e34bf6ba9bd1e6dc0ec8dc27a.mp3",
-          "lrc": "",
-          "duration": 252.026666
         }
       }
     ],
