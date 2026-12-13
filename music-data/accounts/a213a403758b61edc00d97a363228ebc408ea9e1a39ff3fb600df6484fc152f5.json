@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797170287768,
+  "updatedAt": 1797170361311,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2092,
+      "plays": 2093,
       "sources": {
         "netease": 1264,
         "tencent": 7,
         "local": 8,
-        "kugou": 672,
+        "kugou": 673,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,6 +13820,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:92F38212D339297260EE1573B7BF0BB6",
+        "at": 1797170346330,
+        "track": {
+          "id": "92F38212D339297260EE1573B7BF0BB6",
+          "source": "kugou",
+          "name": "I need you (Adventure Club Remix)",
+          "artist": "Mechail",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217144203293001.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213222405%2Fc408f5f85ce511d487c70119c9de1e90%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F84306863976%2F4c57%2F9ed2%2Fcd2b%2Ffeb7b3462eb3242955041448a2a234aa.mp3%3Fvuutv%3DrZuK6ZUFu9SDL9K5bW2DuOZScl6Sny1euxs3bEt9M4vMXCTZCrO3YurNNu35yx%2FZTE63pb26Oc%2FW0NCIBzjdZEmXcc2yTWKd30wbzdPFqX4%3D%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 308.735041
+        }
+      },
       {
         "key": "kugou:8FB72F13C62F0F5FFC2B3673A78AE8AC",
         "at": 1797170278443,
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261213182353%2Ff4e877563d31afd1ae131069881df277%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32049121683%2F5c04%2F8432%2F900f%2Fe272332b06e4e8fddde10482c30e5909.mp3",
           "lrc": "",
           "duration": 227.230476
-        }
-      },
-      {
-        "key": "kugou:539F536FCC0BEA512F9D0BBFF6AE1D60",
-        "at": 1797155883232,
-        "track": {
-          "id": "539F536FCC0BEA512F9D0BBFF6AE1D60",
-          "source": "kugou",
-          "name": "Love Birds",
-          "artist": "Ujico*/Snail's house",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210303/20210303125208836899.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261213182134%2F3f9c53000962f975c590f446ccec71bf%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F7731282030%2F90d1%2F1dca%2F1e08%2F0b30be587f1da375350d7f6882ef9365.mp3",
-          "lrc": "",
-          "duration": 270.949818
         }
       }
     ],
