@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797156343954,
+  "updatedAt": 1797156380310,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2032,
+      "plays": 2033,
       "sources": {
         "netease": 1255,
         "tencent": 7,
         "local": 8,
-        "kugou": 621,
+        "kugou": 622,
         "kuwo": 11,
         "migu": 5
       },
@@ -13820,6 +13820,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:68BB833C7005D57B52F60A8BD7ADFC4C",
+        "at": 1797156369137,
+        "track": {
+          "id": "68BB833C7005D57B52F60A8BD7ADFC4C",
+          "source": "kugou",
+          "name": "善恶终有报",
+          "artist": "揽佬SKAI ISYOURGOD / 步步高先生 / 阿牛 / PlayerJ",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251227/20251227014021620914.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612131806%2F2c7eea05381015842f55904ca36706c6%2Fv3%2F68bb833c7005d57b52f60a8bd7adfc4c%2Fyp%2Ffull%2Fap1005_pi1_s1523472603.mp3",
+          "lrc": "",
+          "duration": 192.177913
+        }
+      },
       {
         "key": "kugou:E20287EDCEBDBAFAF9FEC94AE9772AE4",
         "at": 1797156333956,
@@ -14253,21 +14268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261212130918%2Fd762dcebfcc43d58da47478172f396d1%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28261734362%2F7830%2Fae76%2F0093%2Ff36fcda453f3eb5ae9e045c005fe9ff6.mp3",
           "lrc": "",
           "duration": 316.4
-        }
-      },
-      {
-        "key": "netease:28152562",
-        "at": 1797050467277,
-        "track": {
-          "id": "28152562",
-          "source": "netease",
-          "name": "愛言葉Ⅱ",
-          "artist": "DECO*27 / 初音ミク",
-          "album": "",
-          "cover": "https://p1.music.126.net/y3jETqoJPERD3G9Epz6l9g==/5815316999437770.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261212130435%2Fab96f0964bd11aff8b9302e3382c4cdf%2Fymusic%2F893b%2F9033%2F2f75%2F5c9b17b65d4f4943bb612d78f7ec5baf.mp3",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=28152562",
-          "duration": 265.888526
         }
       }
     ],
