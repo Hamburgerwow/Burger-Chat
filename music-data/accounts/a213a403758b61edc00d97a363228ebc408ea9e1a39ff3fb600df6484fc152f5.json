@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797272456320,
+  "updatedAt": 1797272468536,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,10 +13768,10 @@
       }
     ],
     "bm:stats": {
-      "plays": 2274,
+      "plays": 2275,
       "sources": {
         "netease": 1266,
-        "tencent": 7,
+        "tencent": 8,
         "local": 8,
         "kugou": 852,
         "kuwo": 11,
@@ -13804,7 +13804,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 122,
+      "nights": 123,
       "mornings": 68
     },
     "bm:ach": {
@@ -13822,6 +13822,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "tencent:000tEc4B31IhwK",
+        "at": 1797272459268,
+        "track": {
+          "id": "000tEc4B31IhwK",
+          "source": "tencent",
+          "name": "differences (0.8X版)",
+          "artist": "一条淡淡水鱼",
+          "album": "",
+          "cover": "https://api.injahow.cn/meting/?server=tencent&type=pic&id=000tEc4B31IhwK",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.qijieya.cn%2Fmeting%2F%3Fserver%3Dtencent%26type%3Durl%26id%3D000tEc4B31IhwK",
+          "lrc": "https://api.injahow.cn/meting/?server=tencent&type=lrc&id=000tEc4B31IhwK",
+          "duration": 132.466938
+        }
+      },
       {
         "key": "kugou:899C0A15056A8E9720C68B153CC8C56D",
         "at": 1797272443293,
@@ -14255,21 +14270,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612140407%2Ff533b09b7f64df547f7a339209c45794%2Fv3%2F9421b8856bd205c3ce852fc14ea7fa36%2Fyp%2Ffull%2Fap1005_pi1_s1032681143.mp3",
           "lrc": "",
           "duration": 234.30399
-        }
-      },
-      {
-        "key": "kugou:7EBF1BB68F8996ABF1AFEB5CCE6855E4",
-        "at": 1797192443235,
-        "track": {
-          "id": "7EBF1BB68F8996ABF1AFEB5CCE6855E4",
-          "source": "kugou",
-          "name": "Is There Someone Else?",
-          "artist": "The Weeknd",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260802/20260802035151113267.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214030129%2F6868c58a9ae2889019052d9509a96104%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F27286731745%2F8398%2Fbefb%2F1e6f%2F5746d2a81af60a34bfaa1e6d18004c52.mp3",
-          "lrc": "",
-          "duration": 199.111111
         }
       }
     ],
