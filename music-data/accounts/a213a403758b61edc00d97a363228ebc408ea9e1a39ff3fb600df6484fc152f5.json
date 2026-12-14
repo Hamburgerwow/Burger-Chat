@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797281674821,
+  "updatedAt": 1797281693669,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2326,
+      "plays": 2327,
       "sources": {
         "netease": 1269,
         "tencent": 8,
         "local": 8,
-        "kugou": 900,
+        "kugou": 901,
         "kuwo": 11,
         "migu": 5
       },
@@ -13804,7 +13804,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 174,
+      "nights": 175,
       "mornings": 68
     },
     "bm:ach": {
@@ -13822,6 +13822,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:302B24992C2ED2E865B56CD2780FC89F",
+        "at": 1797281670946,
+        "track": {
+          "id": "302B24992C2ED2E865B56CD2780FC89F",
+          "source": "kugou",
+          "name": "Feels Like",
+          "artist": "Kitsune",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210810/20210810064702358569.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.qijieya.cn%2Fmeting%2F%3Fserver%3Dkugou%26type%3Durl%26id%3D302B24992C2ED2E865B56CD2780FC89F",
+          "lrc": "",
+          "duration": 171
+        }
+      },
       {
         "key": "kugou:FE40EB7BA14105E7ED6B73BFA56A4CF9",
         "at": 1797281645877,
@@ -14255,21 +14270,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214191354%2F00856884c8403d9fee1cd05a050105f7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F59578182929%2Fe011%2Facee%2Fe0ed%2F42d20cfde706819087bb63c87abc4644.mp3",
           "lrc": "",
           "duration": 258.82356
-        }
-      },
-      {
-        "key": "kugou:39BCC68C69CF3206E7D3B1C2BA739921",
-        "at": 1797245259792,
-        "track": {
-          "id": "39BCC68C69CF3206E7D3B1C2BA739921",
-          "source": "kugou",
-          "name": "梦色轨迹",
-          "artist": "hanser",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260227/20260227003711372263.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261214190244%2F7748abd0e04f641ea5ca4d2153910f85%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F78225504427%2Fcee4%2Faec5%2F999a%2Fbd179c25a7da71fe7ea9b6df19f7749b.mp3",
-          "lrc": "",
-          "duration": 214.029833
         }
       }
     ],
