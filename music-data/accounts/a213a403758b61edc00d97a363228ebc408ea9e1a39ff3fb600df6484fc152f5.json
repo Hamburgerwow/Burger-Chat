@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797219935046,
+  "updatedAt": 1797220034151,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -15283,12 +15283,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2176,
+      "plays": 2178,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 755,
+        "kugou": 757,
         "kuwo": 11,
         "migu": 5
       },
@@ -15336,6 +15336,36 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:44EA5EF6973BD5B5F8D6172262806EA1",
+        "at": 1797220022243,
+        "track": {
+          "id": "44EA5EF6973BD5B5F8D6172262806EA1",
+          "source": "kugou",
+          "name": "Moon",
+          "artist": "Kirara Magic / Mylk",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220806/20220806144710918364.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612141146%2Fe9d53fae9ea6d023a293aee5ecff9f6d%2Fv3%2F44ea5ef6973bd5b5f8d6172262806ea1%2Fyp%2Ffull%2Fap1005_pi1_s1468733990.mp3",
+          "lrc": "",
+          "duration": 215.624988
+        }
+      },
+      {
+        "key": "kugou:D237CEAE1ACCC9A095CE99866CB3B31D",
+        "at": 1797219934868,
+        "track": {
+          "id": "D237CEAE1ACCC9A095CE99866CB3B31D",
+          "source": "kugou",
+          "name": "梦时",
+          "artist": "贾格JuggShots",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241230/20241230145543810125.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261214121034%2F6effb7026eed3b2294fc55248768dc1e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F57234223945%2F7b1f%2F9519%2F0b8d%2F0555991eb446d9ab1d92233e5a9f58f5.mp3",
+          "lrc": "",
+          "duration": 152
+        }
+      },
       {
         "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
         "at": 1797202120652,
@@ -15742,21 +15772,6 @@
         }
       },
       {
-        "key": "kugou:D237CEAE1ACCC9A095CE99866CB3B31D",
-        "at": 1797156474502,
-        "track": {
-          "id": "D237CEAE1ACCC9A095CE99866CB3B31D",
-          "source": "kugou",
-          "name": "梦时",
-          "artist": "贾格JuggShots",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241230/20241230145543810125.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213183253%2Ff57708286a34bfb5ccbe03ae0166f5a7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F57234223945%2F7b1f%2F9519%2F0b8d%2F0555991eb446d9ab1d92233e5a9f58f5.mp3",
-          "lrc": "",
-          "duration": 152
-        }
-      },
-      {
         "key": "kugou:7A34DF734728D49A309040E14FF22A54",
         "at": 1797156441130,
         "track": {
@@ -15769,21 +15784,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261213183220%2Ff7ed035eb54c0fa9b42cb09d21cc5c80%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F29337084639%2Ff9b0%2F2945%2F9e81%2Ff5ffdb399250de79065072cc962a5115.mp3",
           "lrc": "",
           "duration": 146.76
-        }
-      },
-      {
-        "key": "kugou:A82677C272D3A5C3682981741E42EF7C",
-        "at": 1797156407920,
-        "track": {
-          "id": "A82677C272D3A5C3682981741E42EF7C",
-          "source": "kugou",
-          "name": "成功人士",
-          "artist": "步步高先生 / PlayerJ",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260320/20260320180503275968.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612131806%2F6127aaabc8dc6d6782717978982048df%2Fv3%2Fa82677c272d3a5c3682981741e42ef7c%2Fyp%2Ffull%2Fap1005_pi1_s3127974000.mp3",
-          "lrc": "",
-          "duration": 198.749342
         }
       }
     ],
