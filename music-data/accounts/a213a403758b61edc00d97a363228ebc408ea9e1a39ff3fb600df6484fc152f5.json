@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797277479923,
+  "updatedAt": 1797277904910,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2312,
+      "plays": 2315,
       "sources": {
         "netease": 1266,
         "tencent": 8,
         "local": 8,
-        "kugou": 889,
+        "kugou": 892,
         "kuwo": 11,
         "migu": 5
       },
@@ -13804,7 +13804,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 160,
+      "nights": 163,
       "mornings": 68
     },
     "bm:ach": {
@@ -13822,6 +13822,36 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:2589E11CB9CFE6B75047664531FA4D69",
+        "at": 1797277886972,
+        "track": {
+          "id": "2589E11CB9CFE6B75047664531FA4D69",
+          "source": "kugou",
+          "name": "HYPER SWEET",
+          "artist": "EmoCosine / Synthion",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101191832905651.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612150351%2Fa794ab5904911e29daa02ed1405c579e%2Fv3%2F2589e11cb9cfe6b75047664531fa4d69%2Fyp%2Ffull%2Fap1005_pi1_s1828556693.mp3",
+          "lrc": "",
+          "duration": 225
+        }
+      },
+      {
+        "key": "kugou:44EA5EF6973BD5B5F8D6172262806EA1",
+        "at": 1797277881390,
+        "track": {
+          "id": "44EA5EF6973BD5B5F8D6172262806EA1",
+          "source": "kugou",
+          "name": "Moon",
+          "artist": "Kirara Magic / Mylk",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220806/20220806144710918364.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612150344%2F86dd8ce5f0ce322d6df21f03bcbadc32%2Fv3%2F44ea5ef6973bd5b5f8d6172262806ea1%2Fyp%2Ffull%2Fap1005_pi1_s1468733990.mp3",
+          "lrc": "",
+          "duration": 215.624988
+        }
+      },
       {
         "key": "kugou:DCB1235F9A67D551FCE152BF60545FE6",
         "at": 1797277473620,
@@ -14240,36 +14270,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612141155%2Fda6a7acf96881934065df90f041bddba%2Fv3%2Fa395ebace0b5c77fefa034868c68efd7%2Fyp%2Ffull%2Fap1005_pi1_s1047805260.mp3",
           "lrc": "",
           "duration": 142.612403
-        }
-      },
-      {
-        "key": "kugou:44EA5EF6973BD5B5F8D6172262806EA1",
-        "at": 1797220479229,
-        "track": {
-          "id": "44EA5EF6973BD5B5F8D6172262806EA1",
-          "source": "kugou",
-          "name": "Moon",
-          "artist": "Kirara Magic / Mylk",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220806/20220806144710918364.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612141146%2Fe9d53fae9ea6d023a293aee5ecff9f6d%2Fv3%2F44ea5ef6973bd5b5f8d6172262806ea1%2Fyp%2Ffull%2Fap1005_pi1_s1468733990.mp3",
-          "lrc": "",
-          "duration": 215.624988
-        }
-      },
-      {
-        "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
-        "at": 1797202120652,
-        "track": {
-          "id": "17E5E84C1A210528A998A4C1C5DAFBD3",
-          "source": "kugou",
-          "name": "Always Been You",
-          "artist": "StarlingEDM / 9ethes",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241002/20241002010106894480.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612140537%2F0522b01090bd6421e6fee79062d2ae00%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
-          "lrc": "",
-          "duration": 137.142879
         }
       }
     ],
