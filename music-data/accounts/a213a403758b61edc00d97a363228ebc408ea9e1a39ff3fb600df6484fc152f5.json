@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797246081930,
+  "updatedAt": 1797246274375,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2210,
+      "plays": 2211,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 789,
+        "kugou": 790,
         "kuwo": 11,
         "migu": 5
       },
@@ -13821,6 +13821,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:3FD82E18AB5D834A0F988E6A2CD03C8A",
+        "at": 1797246256469,
+        "track": {
+          "id": "3FD82E18AB5D834A0F988E6A2CD03C8A",
+          "source": "kugou",
+          "name": "NATURAL LOVE",
+          "artist": "MACO",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210513/20210513103305969836.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214192910%2F9c83555dbafae07c391c093c39d43ec4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F7305174202%2Febbf%2Fc675%2Ffc49%2F8d01b00c5712751df4c405df1504b65f.mp3",
+          "lrc": "",
+          "duration": 231.777709
+        }
+      },
       {
         "key": "kugou:390E8508DF4BCE4CE6EB91C00B520E11",
         "at": 1797246064778,
@@ -14254,21 +14269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213221537%2F226a0ae14370e4b5e633c3b508e73960%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19639801712%2F0df0%2F811a%2Fc81f%2F40a55a7fb803b69b07b60c1d13ffc6ea.mp3",
           "lrc": "",
           "duration": 160.997868
-        }
-      },
-      {
-        "key": "netease:6CEFD03D85F4894331C91DE243DB79C8",
-        "at": 1797169809750,
-        "track": {
-          "id": "6CEFD03D85F4894331C91DE243DB79C8",
-          "source": "netease",
-          "name": "测不准的距离",
-          "artist": "Tsuki酱 / 清水_M1saki",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230401/20230401143239791057.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132146%2F62724bab54dc976e3fcd184263d48906%2Fv3%2F6cefd03d85f4894331c91de243db79c8%2Fyp%2Ffull%2Fap1005_pi1_s892870844.mp3",
-          "lrc": "",
-          "duration": 148
         }
       }
     ],
