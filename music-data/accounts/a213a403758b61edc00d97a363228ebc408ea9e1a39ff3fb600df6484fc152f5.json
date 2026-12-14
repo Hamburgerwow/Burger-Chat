@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797235335332,
+  "updatedAt": 1797235959657,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2189,
+      "plays": 2191,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 768,
+        "kugou": 770,
         "kuwo": 11,
         "migu": 5
       },
@@ -13822,8 +13822,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:0F6F31B53F19BB6668C8D2CFE9E815BB",
+        "at": 1797235952415,
+        "track": {
+          "id": "0F6F31B53F19BB6668C8D2CFE9E815BB",
+          "source": "kugou",
+          "name": "星降る海 (Starry Sea)",
+          "artist": "aqu3ra / 早見沙織",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260118/20260118025901925128.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612141612%2Fe3e26702dfdba6f2fbad6d151a650009%2Fv3%2F0f6f31b53f19bb6668c8d2cfe9e815bb%2Fyp%2Ffull%2Fap1005_pi1_s3863666011.mp3",
+          "lrc": "",
+          "duration": 253.441383
+        }
+      },
+      {
         "key": "kugou:52CC74B22B15C037DF6CD97C8B3F62E6",
-        "at": 1797235315275,
+        "at": 1797235455294,
         "track": {
           "id": "52CC74B22B15C037DF6CD97C8B3F62E6",
           "source": "kugou",
@@ -14254,21 +14269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261213210740%2F18e83aacb4aad04bfd4a1f1d15549bf4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F83100901891%2F6d80%2F73fe%2Fbbcb%2F605bec2bde408852d63a801ad851c9ef.mp3",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3439437013",
           "duration": 183.984376
-        }
-      },
-      {
-        "key": "kugou:82B7C4FF83C21D4C0D843EAAD9C4D0A1",
-        "at": 1797165526297,
-        "track": {
-          "id": "82B7C4FF83C21D4C0D843EAAD9C4D0A1",
-          "source": "kugou",
-          "name": "roundabout",
-          "artist": "fcj / Ivoris / RYCE",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220224/20220224092401686209.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132037%2Faa8e6d20cc34699cf2bb41ecca21a5e7%2Fv3%2F82b7c4ff83c21d4c0d843eaad9c4d0a1%2Fyp%2Ffull%2Fap1005_pi1_s676946036.mp3",
-          "lrc": "",
-          "duration": 132.931043
         }
       }
     ],
