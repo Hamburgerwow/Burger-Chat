@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797245516315,
+  "updatedAt": 1797246081930,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2204,
+      "plays": 2210,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 783,
+        "kugou": 789,
         "kuwo": 11,
         "migu": 5
       },
@@ -13822,8 +13822,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:390E8508DF4BCE4CE6EB91C00B520E11",
+        "at": 1797246064778,
+        "track": {
+          "id": "390E8508DF4BCE4CE6EB91C00B520E11",
+          "source": "kugou",
+          "name": "일어났어? (유일무이 로맨스 X 안녕하신가영, 원필(DAY6))",
+          "artist": "Hello Gayoung / 元弼",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260902/20260902143604804719.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214192603%2Fd1a007ec8b8e000319bdf59fbde75d65%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28550504049%2F5aea%2F1ec0%2F8edf%2Fee38a41af41c2d5f39650a61ef51689a.mp3",
+          "lrc": "",
+          "duration": 199.146666
+        }
+      },
+      {
         "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
-        "at": 1797245500181,
+        "at": 1797246009975,
         "track": {
           "id": "172003E0B335817E59EA3A56072EC7AF",
           "source": "kugou",
@@ -14247,21 +14262,6 @@
         "track": {
           "id": "6CEFD03D85F4894331C91DE243DB79C8",
           "source": "netease",
-          "name": "测不准的距离",
-          "artist": "Tsuki酱 / 清水_M1saki",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230401/20230401143239791057.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132146%2F62724bab54dc976e3fcd184263d48906%2Fv3%2F6cefd03d85f4894331c91de243db79c8%2Fyp%2Ffull%2Fap1005_pi1_s892870844.mp3",
-          "lrc": "",
-          "duration": 148
-        }
-      },
-      {
-        "key": "kugou:6CEFD03D85F4894331C91DE243DB79C8",
-        "at": 1797169586297,
-        "track": {
-          "id": "6CEFD03D85F4894331C91DE243DB79C8",
-          "source": "kugou",
           "name": "测不准的距离",
           "artist": "Tsuki酱 / 清水_M1saki",
           "album": "",
