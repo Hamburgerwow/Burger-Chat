@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797274875471,
+  "updatedAt": 1797275197455,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2301,
+      "plays": 2305,
       "sources": {
         "netease": 1266,
         "tencent": 8,
         "local": 8,
-        "kugou": 878,
+        "kugou": 882,
         "kuwo": 11,
         "migu": 5
       },
@@ -13804,7 +13804,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 149,
+      "nights": 153,
       "mornings": 68
     },
     "bm:ach": {
@@ -13823,8 +13823,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:3A08C7B067EC2E9B552AB8664490FCEB",
+        "at": 1797275184320,
+        "track": {
+          "id": "3A08C7B067EC2E9B552AB8664490FCEB",
+          "source": "kugou",
+          "name": "麦恩莉",
+          "artist": "方大同",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240522/20240522103502320007.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215033122%2F4c69f69cff12ddc574261b02c08fabf2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F18747268489%2Fb6a6%2F668e%2Fa953%2F76959252abb60fce6b94b4f6a747e0c6.mp3",
+          "lrc": "",
+          "duration": 288.36
+        }
+      },
+      {
         "key": "kugou:F690843491E65992B48EAAEBC46CE6C3",
-        "at": 1797274854435,
+        "at": 1797275173352,
         "track": {
           "id": "F690843491E65992B48EAAEBC46CE6C3",
           "source": "kugou",
@@ -14255,21 +14270,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214055605%2F58ef62de3897f78dd17be6eae3de3637%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32362608008%2F014c%2F1958%2F7561%2F453bd343af654e83a5dcb175ebb85165.mp3",
           "lrc": "",
           "duration": 195.186938
-        }
-      },
-      {
-        "key": "kugou:A4E85174E01BFD13784371A48A160902",
-        "at": 1797196344844,
-        "track": {
-          "id": "A4E85174E01BFD13784371A48A160902",
-          "source": "kugou",
-          "name": "水中月",
-          "artist": "原来是萝卜丫",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250418/20250418113655866862.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214053720%2F4b00898e66f5626a59c6364d4fe894c3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45107068824%2F42a4%2Fac9c%2F001d%2F725cea0d371c73965b2504d0554c5880.mp3",
-          "lrc": "",
-          "duration": 238.596062
         }
       }
     ],
