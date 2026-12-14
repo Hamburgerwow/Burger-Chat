@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797282616224,
+  "updatedAt": 1797282746689,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2333,
+      "plays": 2334,
       "sources": {
         "netease": 1269,
         "tencent": 8,
         "local": 8,
-        "kugou": 907,
+        "kugou": 908,
         "kuwo": 11,
         "migu": 5
       },
@@ -13805,7 +13805,7 @@
       "quality": 49,
       "lyrics": 347,
       "nights": 175,
-      "mornings": 74
+      "mornings": 75
     },
     "bm:ach": {
       "first": 1795590420882,
@@ -13824,7 +13824,7 @@
     "bm:history": [
       {
         "key": "kugou:3E6D534A58AED5BCDAB1F38C1A0B4496",
-        "at": 1797282569848,
+        "at": 1797282726861,
         "track": {
           "id": "3E6D534A58AED5BCDAB1F38C1A0B4496",
           "source": "kugou",
@@ -13834,7 +13834,7 @@
           "cover": "https://imge.kugou.com/stdmusic/400/20241118/20241118143502768505.jpg",
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215053407%2F142dafd2aab62f53b36d54b93f56c12f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F12895886511%2F32b7%2F6c2e%2F8a10%2F0a40e906725b63b6a21c0d134a7b317d.mp3",
           "lrc": "",
-          "duration": 288.88
+          "duration": 276.083356
         }
       },
       {
