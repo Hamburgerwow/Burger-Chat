@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797266491840,
+  "updatedAt": 1797269714314,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,9 +13768,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2252,
+      "plays": 2253,
       "sources": {
-        "netease": 1265,
+        "netease": 1266,
         "tencent": 7,
         "local": 8,
         "kugou": 831,
@@ -13804,7 +13804,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 100,
+      "nights": 101,
       "mornings": 68
     },
     "bm:ach": {
@@ -13822,6 +13822,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:712203B60B33A7B6C60683C9F1F80C12",
+        "at": 1797269686203,
+        "track": {
+          "id": "712203B60B33A7B6C60683C9F1F80C12",
+          "source": "netease",
+          "name": "你带着我的青春离去",
+          "artist": "JW",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230301/20230301103701889896.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215002342%2F3f9bc1d9ed3383650e514d6361778084%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F25389104166%2Fda41%2Fda6d%2Fd979%2F769466f590a9086da0cb2a72df80d50b.mp3",
+          "lrc": "",
+          "duration": 233.285668
+        }
+      },
       {
         "key": "kugou:390E8508DF4BCE4CE6EB91C00B520E11",
         "at": 1797265570844,
@@ -14255,21 +14270,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132200%2Ffda46c92348493b3d0df4a22d213f32e%2Fv3%2F2e9563113ceb8432a913043c02fccd48%2Fyp%2Ffull%2Fap1005_pi1_s43081324.mp3",
           "lrc": "",
           "duration": 260.79102
-        }
-      },
-      {
-        "key": "kugou:92F38212D339297260EE1573B7BF0BB6",
-        "at": 1797170346330,
-        "track": {
-          "id": "92F38212D339297260EE1573B7BF0BB6",
-          "source": "kugou",
-          "name": "I need you (Adventure Club Remix)",
-          "artist": "Mechail",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217144203293001.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213222405%2Fc408f5f85ce511d487c70119c9de1e90%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F84306863976%2F4c57%2F9ed2%2Fcd2b%2Ffeb7b3462eb3242955041448a2a234aa.mp3%3Fvuutv%3DrZuK6ZUFu9SDL9K5bW2DuOZScl6Sny1euxs3bEt9M4vMXCTZCrO3YurNNu35yx%2FZTE63pb26Oc%2FW0NCIBzjdZEmXcc2yTWKd30wbzdPFqX4%3D%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "",
-          "duration": 308.735041
         }
       }
     ],
