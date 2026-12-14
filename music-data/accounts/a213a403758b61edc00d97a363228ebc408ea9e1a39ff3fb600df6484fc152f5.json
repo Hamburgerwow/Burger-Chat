@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797277078113,
+  "updatedAt": 1797277479923,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2311,
+      "plays": 2312,
       "sources": {
         "netease": 1266,
         "tencent": 8,
         "local": 8,
-        "kugou": 888,
+        "kugou": 889,
         "kuwo": 11,
         "migu": 5
       },
@@ -13804,7 +13804,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 159,
+      "nights": 160,
       "mornings": 68
     },
     "bm:ach": {
@@ -13822,6 +13822,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:DCB1235F9A67D551FCE152BF60545FE6",
+        "at": 1797277473620,
+        "track": {
+          "id": "DCB1235F9A67D551FCE152BF60545FE6",
+          "source": "kugou",
+          "name": "Tip Toe (Sped Up)",
+          "artist": "Automotivo Das Mushab",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240202/20240202173801410237.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612150344%2F6e7eecdba65105a00ae227a37e205346%2Fv3%2Fdcb1235f9a67d551fce152bf60545fe6%2Fyp%2Ffull%2Fap1005_pi1_s367409139.mp3",
+          "lrc": "",
+          "duration": 202.210975
+        }
+      },
       {
         "key": "kugou:9A1FEEEDE3C6B8C17ADB5B65E38B6577",
         "at": 1797277070186,
@@ -14255,21 +14270,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612140537%2F0522b01090bd6421e6fee79062d2ae00%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
           "lrc": "",
           "duration": 137.142879
-        }
-      },
-      {
-        "key": "kugou:C29F4BFF11AA7D0D24837FC6C81D22D0",
-        "at": 1797197859153,
-        "track": {
-          "id": "C29F4BFF11AA7D0D24837FC6C81D22D0",
-          "source": "kugou",
-          "name": "半斤八两",
-          "artist": "许冠杰",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20160907/20160907192520435931.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612140531%2Ff9a233644c4b0cfa2add9093ab065357%2Fv3%2Fc29f4bff11aa7d0d24837fc6c81d22d0%2Fyp%2Ffull%2Fap1005_pi1_s1953746498.mp3",
-          "lrc": "",
-          "duration": 140.068571
         }
       }
     ],
