@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797275197455,
+  "updatedAt": 1797277078113,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2305,
+      "plays": 2311,
       "sources": {
         "netease": 1266,
         "tencent": 8,
         "local": 8,
-        "kugou": 882,
+        "kugou": 888,
         "kuwo": 11,
         "migu": 5
       },
@@ -13804,7 +13804,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 153,
+      "nights": 159,
       "mornings": 68
     },
     "bm:ach": {
@@ -13823,8 +13823,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:9A1FEEEDE3C6B8C17ADB5B65E38B6577",
+        "at": 1797277070186,
+        "track": {
+          "id": "9A1FEEEDE3C6B8C17ADB5B65E38B6577",
+          "source": "kugou",
+          "name": "山楂树の恋",
+          "artist": "程佳佳",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250401/20250401151254525925.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261215040248%2F5d093a84c8553651e0fc30cfcd292a64%2Fymusic%2F5553%2F0108%2F045f%2Fb979961e7f6b0df92d13358133860c8f.mp3",
+          "lrc": "",
+          "duration": 183.485147
+        }
+      },
+      {
         "key": "kugou:3A08C7B067EC2E9B552AB8664490FCEB",
-        "at": 1797275184320,
+        "at": 1797277002475,
         "track": {
           "id": "3A08C7B067EC2E9B552AB8664490FCEB",
           "source": "kugou",
@@ -14255,21 +14270,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612140531%2Ff9a233644c4b0cfa2add9093ab065357%2Fv3%2Fc29f4bff11aa7d0d24837fc6c81d22d0%2Fyp%2Ffull%2Fap1005_pi1_s1953746498.mp3",
           "lrc": "",
           "duration": 140.068571
-        }
-      },
-      {
-        "key": "kugou:61EA154DBDD022EB610F9D58EC1B0FEC",
-        "at": 1797197465881,
-        "track": {
-          "id": "61EA154DBDD022EB610F9D58EC1B0FEC",
-          "source": "kugou",
-          "name": "日本娃娃",
-          "artist": "许冠杰",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101083219735393.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214055605%2F58ef62de3897f78dd17be6eae3de3637%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32362608008%2F014c%2F1958%2F7561%2F453bd343af654e83a5dcb175ebb85165.mp3",
-          "lrc": "",
-          "duration": 195.186938
         }
       }
     ],
