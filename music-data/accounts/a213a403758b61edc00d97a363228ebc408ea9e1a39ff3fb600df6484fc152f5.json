@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797282746689,
+  "updatedAt": 1797282774628,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2334,
+      "plays": 2335,
       "sources": {
         "netease": 1269,
         "tencent": 8,
         "local": 8,
-        "kugou": 908,
+        "kugou": 909,
         "kuwo": 11,
         "migu": 5
       },
@@ -13805,7 +13805,7 @@
       "quality": 49,
       "lyrics": 347,
       "nights": 175,
-      "mornings": 75
+      "mornings": 76
     },
     "bm:ach": {
       "first": 1795590420882,
@@ -13822,6 +13822,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:59BD27D6D8F30512A4BB2B0B1328EF2D",
+        "at": 1797282766065,
+        "track": {
+          "id": "59BD27D6D8F30512A4BB2B0B1328EF2D",
+          "source": "kugou",
+          "name": "乡愁",
+          "artist": "陈亦洺 / 崔博源 / 祥嘞嘞",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260818/20260818195142587587.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215053744%2Fd106ea925ae53991ffeaf1deeeea79f5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F57911739746%2F0bd8%2Ff9a2%2F45c9%2F1b981d7e2dfbbb123a7eff533fa70138.mp3",
+          "lrc": "",
+          "duration": 192.72727
+        }
+      },
       {
         "key": "kugou:3E6D534A58AED5BCDAB1F38C1A0B4496",
         "at": 1797282726861,
@@ -14255,21 +14270,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261215001734%2F8c7d5e6e0ecaf4e80f6e72464efa5435%2Fymusic%2F0359%2F0f09%2F0053%2F430bf1ca6d8c68d57c4079575ffdfa38.mp3",
           "lrc": "",
           "duration": 164.627845
-        }
-      },
-      {
-        "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
-        "at": 1797263468937,
-        "track": {
-          "id": "2886DB04C5D3684F108F04F22A5C0D16",
-          "source": "kugou",
-          "name": "Lunisolar",
-          "artist": "SHAUN",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20170621/20170621081010458930.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612142345%2F636f2fdb8a873a71c6f8e31a3697ef46%2Fv3%2F2886db04c5d3684f108f04f22a5c0d16%2Fyp%2Ffull%2Fap1005_pi1_s744959996.mp3",
-          "lrc": "",
-          "duration": 222.571428
         }
       }
     ],
