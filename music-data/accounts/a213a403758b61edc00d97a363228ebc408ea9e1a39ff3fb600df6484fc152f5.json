@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797278583435,
+  "updatedAt": 1797278597527,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2319,
+      "plays": 2320,
       "sources": {
         "netease": 1267,
         "tencent": 8,
         "local": 8,
-        "kugou": 895,
+        "kugou": 896,
         "kuwo": 11,
         "migu": 5
       },
@@ -13804,7 +13804,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 167,
+      "nights": 168,
       "mornings": 68
     },
     "bm:ach": {
@@ -13822,6 +13822,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:F79A3C1551ED318532DB701FDFE29832",
+        "at": 1797278588262,
+        "track": {
+          "id": "F79A3C1551ED318532DB701FDFE29832",
+          "source": "kugou",
+          "name": "一千零一夜",
+          "artist": "刘美麟",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240621/20240621143402491459.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261215042806%2Fb87741bbafac18a5d400829cfc52b8bb%2Fymusic%2Fecff%2F35ef%2F3fad%2Fbf41c8b0e4dd192648ca182f7f8c6ef6.mp3",
+          "lrc": "",
+          "duration": 182.482789
+        }
+      },
       {
         "key": "kugou:00D75FA648A07C7C79C21C40312C1350",
         "at": 1797278571129,
@@ -14255,21 +14270,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612141601%2Fd779676e5c5473c51602c94a5163308a%2Fv3%2F52cc74b22b15c037df6cd97c8b3f62e6%2Fyp%2Ffull%2Fap1005_pi1_s3437916186.mp3",
           "lrc": "",
           "duration": 169.894671
-        }
-      },
-      {
-        "key": "kugou:1F7E7659B9FFF4FB6F71562A61BBC25F",
-        "at": 1797235297419,
-        "track": {
-          "id": "1F7E7659B9FFF4FB6F71562A61BBC25F",
-          "source": "kugou",
-          "name": "发如雪",
-          "artist": "周杰伦",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250125/20250125121901851911.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214162636%2F2784046abdba10d16b9917bb665244cb%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F35453839354%2Ffb40%2F3548%2F5fb8%2Fa52c1e993c766d8962d08c69dbe7c9dd.mp3",
-          "lrc": "",
-          "duration": 240.048004
         }
       }
     ],
