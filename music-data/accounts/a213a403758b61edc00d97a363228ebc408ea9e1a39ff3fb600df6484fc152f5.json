@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797278490434,
+  "updatedAt": 1797278583435,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2318,
+      "plays": 2319,
       "sources": {
         "netease": 1267,
         "tencent": 8,
         "local": 8,
-        "kugou": 894,
+        "kugou": 895,
         "kuwo": 11,
         "migu": 5
       },
@@ -13804,7 +13804,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 166,
+      "nights": 167,
       "mornings": 68
     },
     "bm:ach": {
@@ -13822,6 +13822,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:00D75FA648A07C7C79C21C40312C1350",
+        "at": 1797278571129,
+        "track": {
+          "id": "00D75FA648A07C7C79C21C40312C1350",
+          "source": "kugou",
+          "name": "Black Magic",
+          "artist": "Jonasu",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228162426416744.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215042749%2Fdf1b80382ace69fa664d902167398764%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19289252578%2Ffb26%2F4f67%2F01d8%2F598ce99809f7e8c9f5a25955347cb5d2.mp3",
+          "lrc": "",
+          "duration": 174.19356
+        }
+      },
       {
         "key": "netease:574921261",
         "at": 1797278477021,
@@ -14255,21 +14270,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214162636%2F2784046abdba10d16b9917bb665244cb%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F35453839354%2Ffb40%2F3548%2F5fb8%2Fa52c1e993c766d8962d08c69dbe7c9dd.mp3",
           "lrc": "",
           "duration": 240.048004
-        }
-      },
-      {
-        "key": "kugou:DA2FC4D4A6518707E487E4A2DBC4F5A1",
-        "at": 1797235191627,
-        "track": {
-          "id": "DA2FC4D4A6518707E487E4A2DBC4F5A1",
-          "source": "kugou",
-          "name": "25 Hours",
-          "artist": "失眠白貉 / 邓亦宇",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260202/20260202181011873223.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214162204%2Fb2c54027c48b3ba63209f629ed920fde%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F78080965265%2F24d8%2F1010%2F87a1%2F9e150ad0f52de13a8916d356b1c62c7c.mp3",
-          "lrc": "",
-          "duration": 145.999958
         }
       }
     ],
