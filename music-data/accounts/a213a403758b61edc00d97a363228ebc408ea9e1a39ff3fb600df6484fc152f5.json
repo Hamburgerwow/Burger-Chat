@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797264227026,
+  "updatedAt": 1797265587987,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2246,
+      "plays": 2252,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 825,
+        "kugou": 831,
         "kuwo": 11,
         "migu": 5
       },
@@ -13804,7 +13804,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 94,
+      "nights": 100,
       "mornings": 68
     },
     "bm:ach": {
@@ -13823,8 +13823,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:390E8508DF4BCE4CE6EB91C00B520E11",
+        "at": 1797265570844,
+        "track": {
+          "id": "390E8508DF4BCE4CE6EB91C00B520E11",
+          "source": "kugou",
+          "name": "일어났어? (유일무이 로맨스 X 안녕하신가영, 원필(DAY6))",
+          "artist": "Hello Gayoung / 元弼",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260902/20260902143604804719.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215005106%2F0a3e62c7f7715c1771f41ab9507f5c5b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28550504049%2F5aea%2F1ec0%2F8edf%2Fee38a41af41c2d5f39650a61ef51689a.mp3",
+          "lrc": "",
+          "duration": 199.146666
+        }
+      },
+      {
         "key": "kugou:712203B60B33A7B6C60683C9F1F80C12",
-        "at": 1797264199760,
+        "at": 1797265516403,
         "track": {
           "id": "712203B60B33A7B6C60683C9F1F80C12",
           "source": "kugou",
@@ -13910,21 +13925,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612142113%2F62ebfcb59b229f7334cf821db91fb476%2Fv3%2Fb4e07b87001ab6130040b8a1440b19fe%2Fyp%2Ffull%2Fap1005_pi1_s286565875.mp3",
           "lrc": "",
           "duration": 207.75
-        }
-      },
-      {
-        "key": "kugou:390E8508DF4BCE4CE6EB91C00B520E11",
-        "at": 1797246285814,
-        "track": {
-          "id": "390E8508DF4BCE4CE6EB91C00B520E11",
-          "source": "kugou",
-          "name": "일어났어? (유일무이 로맨스 X 안녕하신가영, 원필(DAY6))",
-          "artist": "Hello Gayoung / 元弼",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260902/20260902143604804719.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214192603%2Fd1a007ec8b8e000319bdf59fbde75d65%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28550504049%2F5aea%2F1ec0%2F8edf%2Fee38a41af41c2d5f39650a61ef51689a.mp3",
-          "lrc": "",
-          "duration": 199.146666
         }
       },
       {
