@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797263131547,
+  "updatedAt": 1797263576557,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2239,
+      "plays": 2241,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 818,
+        "kugou": 820,
         "kuwo": 11,
         "migu": 5
       },
@@ -13822,8 +13822,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:781C7B03DAC61FDDE29F335B92344D1E",
+        "at": 1797263563867,
+        "track": {
+          "id": "781C7B03DAC61FDDE29F335B92344D1E",
+          "source": "kugou",
+          "name": "One Day",
+          "artist": "Diamond Pistols / Emily Vaughn",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20190507/20190507002302482656.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261215001734%2F8c7d5e6e0ecaf4e80f6e72464efa5435%2Fymusic%2F0359%2F0f09%2F0053%2F430bf1ca6d8c68d57c4079575ffdfa38.mp3",
+          "lrc": "",
+          "duration": 164.627845
+        }
+      },
+      {
         "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
-        "at": 1797263115813,
+        "at": 1797263468937,
         "track": {
           "id": "2886DB04C5D3684F108F04F22A5C0D16",
           "source": "kugou",
@@ -14254,21 +14269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261213222257%2F1182991904ffcd573cfc876b1fc0b4a9%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F13398491364%2Faa83%2F58a2%2F8f09%2F81249e2c3cdf473adccdeb413d68c3fd.mp3",
           "lrc": "",
           "duration": 200.773333
-        }
-      },
-      {
-        "key": "kugou:779E97A69D95BE062A7196BA375F85AB",
-        "at": 1797170246375,
-        "track": {
-          "id": "779E97A69D95BE062A7196BA375F85AB",
-          "source": "kugou",
-          "name": "Sokka",
-          "artist": "YOU / yuya yamaguchi",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20200401/20200401125310506580.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132157%2F089b1cf8af0d73e93a758bb617dc4eb5%2Fv3%2F779e97a69d95be062a7196ba375f85ab%2Fyp%2Ffull%2Fap1005_pi1_s2084515258.mp3",
-          "lrc": "",
-          "duration": 161.5
         }
       }
     ],
