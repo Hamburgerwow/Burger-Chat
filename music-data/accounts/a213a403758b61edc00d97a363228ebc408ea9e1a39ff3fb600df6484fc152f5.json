@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797269714314,
+  "updatedAt": 1797269738271,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2253,
+      "plays": 2254,
       "sources": {
         "netease": 1266,
         "tencent": 7,
         "local": 8,
-        "kugou": 831,
+        "kugou": 832,
         "kuwo": 11,
         "migu": 5
       },
@@ -13804,7 +13804,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 101,
+      "nights": 102,
       "mornings": 68
     },
     "bm:ach": {
@@ -13822,6 +13822,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:7D2731B4BE3D79602E19DF76409099F6",
+        "at": 1797269719382,
+        "track": {
+          "id": "7D2731B4BE3D79602E19DF76409099F6",
+          "source": "kugou",
+          "name": "氹我",
+          "artist": "JW",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250125/20250125121724771447.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215020017%2F3770e6ca31e62266733f4198fc5060c6%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32092095148%2F2a22%2F4e0d%2F11cd%2Feaba9f79bd77bae317080693471b660d.mp3",
+          "lrc": "",
+          "duration": 215.992018
+        }
+      },
       {
         "key": "netease:712203B60B33A7B6C60683C9F1F80C12",
         "at": 1797269686203,
@@ -14255,21 +14270,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261213224144%2Ff499e47cf3278c872e4e8c5a97b05956%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F8664861371%2Fd725%2F8311%2Fde21%2Fcfd16c319185e8507054d83c8f283add.mp3",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1840235144",
           "duration": 262.00619
-        }
-      },
-      {
-        "key": "kugou:2E9563113CEB8432A913043C02FCCD48",
-        "at": 1797170452795,
-        "track": {
-          "id": "2E9563113CEB8432A913043C02FCCD48",
-          "source": "kugou",
-          "name": "心跳23事",
-          "artist": "小野道ono",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260811/20260811010225515320.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132200%2Ffda46c92348493b3d0df4a22d213f32e%2Fv3%2F2e9563113ceb8432a913043c02fccd48%2Fyp%2Ffull%2Fap1005_pi1_s43081324.mp3",
-          "lrc": "",
-          "duration": 260.79102
         }
       }
     ],
