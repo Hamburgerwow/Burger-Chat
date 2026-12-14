@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797272468536,
+  "updatedAt": 1797274875471,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2275,
+      "plays": 2301,
       "sources": {
         "netease": 1266,
         "tencent": 8,
         "local": 8,
-        "kugou": 852,
+        "kugou": 878,
         "kuwo": 11,
         "migu": 5
       },
@@ -13804,7 +13804,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 123,
+      "nights": 149,
       "mornings": 68
     },
     "bm:ach": {
@@ -13823,8 +13823,68 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:F690843491E65992B48EAAEBC46CE6C3",
+        "at": 1797274854435,
+        "track": {
+          "id": "F690843491E65992B48EAAEBC46CE6C3",
+          "source": "kugou",
+          "name": "落下 (いっぱつにゅうこんver.)",
+          "artist": "日向文",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220719/20220719170806222130.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612150300%2F2a1b41e3e8c8f04ba03167011846c1e0%2Fv3%2Ff690843491e65992b48eaaebc46ce6c3%2Fyp%2Ffull%2Fap1005_pi1_s3701534384.mp3",
+          "lrc": "",
+          "duration": 166
+        }
+      },
+      {
+        "key": "kugou:1C8644BED4150B2B719CFFF2A2D3B4C1",
+        "at": 1797274851122,
+        "track": {
+          "id": "1C8644BED4150B2B719CFFF2A2D3B4C1",
+          "source": "kugou",
+          "name": "Wait",
+          "artist": "Martin Jensen / Loote",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101111013987984.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261215032548%2Fc26c3b7e145688fb69b8f587a29fc79d%2Fymusic%2F525e%2F5108%2F0f59%2Fe4d3a1289afb0c2f6f0a83d099c97bbb.mp3",
+          "lrc": "",
+          "duration": 165.083809
+        }
+      },
+      {
+        "key": "kugou:D237CEAE1ACCC9A095CE99866CB3B31D",
+        "at": 1797274841359,
+        "track": {
+          "id": "D237CEAE1ACCC9A095CE99866CB3B31D",
+          "source": "kugou",
+          "name": "梦时",
+          "artist": "贾格JuggShots",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241230/20241230145543810125.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215030537%2Ff5bcebc432822123c8e68f405f8125c3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F57234223945%2F7b1f%2F9519%2F0b8d%2F0555991eb446d9ab1d92233e5a9f58f5.mp3",
+          "lrc": "",
+          "duration": 152
+        }
+      },
+      {
+        "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
+        "at": 1797273614181,
+        "track": {
+          "id": "F90BE042DC7EB01D61B0815D64328769",
+          "source": "kugou",
+          "name": "隐藏结局",
+          "artist": "南瓜造梦局",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612150230%2Fbc18d0775be6178bc85bc1756e31c0af%2Fv3%2Ff90be042dc7eb01d61b0815d64328769%2Fyp%2Ffull%2Fap1005_pi1_s1472862047.mp3",
+          "lrc": "",
+          "duration": 307.014897
+        }
+      },
+      {
         "key": "tencent:000tEc4B31IhwK",
-        "at": 1797272459268,
+        "at": 1797272514923,
         "track": {
           "id": "000tEc4B31IhwK",
           "source": "tencent",
@@ -14153,21 +14213,6 @@
         }
       },
       {
-        "key": "kugou:D237CEAE1ACCC9A095CE99866CB3B31D",
-        "at": 1797219934868,
-        "track": {
-          "id": "D237CEAE1ACCC9A095CE99866CB3B31D",
-          "source": "kugou",
-          "name": "梦时",
-          "artist": "贾格JuggShots",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241230/20241230145543810125.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261214121034%2F6effb7026eed3b2294fc55248768dc1e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F57234223945%2F7b1f%2F9519%2F0b8d%2F0555991eb446d9ab1d92233e5a9f58f5.mp3",
-          "lrc": "",
-          "duration": 152
-        }
-      },
-      {
         "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
         "at": 1797202120652,
         "track": {
@@ -14225,51 +14270,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214053720%2F4b00898e66f5626a59c6364d4fe894c3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45107068824%2F42a4%2Fac9c%2F001d%2F725cea0d371c73965b2504d0554c5880.mp3",
           "lrc": "",
           "duration": 238.596062
-        }
-      },
-      {
-        "key": "kugou:F9B8A2A89BDFB002B721028C8C3FFED4",
-        "at": 1797196308690,
-        "track": {
-          "id": "F9B8A2A89BDFB002B721028C8C3FFED4",
-          "source": "kugou",
-          "name": "Cánh Hoa Héo Tàn (AnhVu Remix)",
-          "artist": "mochiii",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250224/20250224170816997821.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214052534%2Fc583704e368597e9fe35a3a0e66d61b7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58364590379%2F6747%2Fb56e%2F2577%2Fa4e2bd1e7c331957253b64fabfc0e54b.mp3",
-          "lrc": "",
-          "duration": 224.272312
-        }
-      },
-      {
-        "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
-        "at": 1797195498933,
-        "track": {
-          "id": "F90BE042DC7EB01D61B0815D64328769",
-          "source": "kugou",
-          "name": "隐藏结局",
-          "artist": "南瓜造梦局",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612140445%2F4f221d6b496913bbb8f94750f9f421dd%2Fv3%2Ff90be042dc7eb01d61b0815d64328769%2Fyp%2Ffull%2Fap1005_pi1_s1472862047.mp3",
-          "lrc": "",
-          "duration": 307.014897
-        }
-      },
-      {
-        "key": "kugou:9421B8856BD205C3CE852FC14EA7FA36",
-        "at": 1797192456122,
-        "track": {
-          "id": "9421B8856BD205C3CE852FC14EA7FA36",
-          "source": "kugou",
-          "name": "晚安小埋",
-          "artist": "月底没钱君",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251229/20251229110542656134.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612140407%2Ff533b09b7f64df547f7a339209c45794%2Fv3%2F9421b8856bd205c3ce852fc14ea7fa36%2Fyp%2Ffull%2Fap1005_pi1_s1032681143.mp3",
-          "lrc": "",
-          "duration": 234.30399
         }
       }
     ],
