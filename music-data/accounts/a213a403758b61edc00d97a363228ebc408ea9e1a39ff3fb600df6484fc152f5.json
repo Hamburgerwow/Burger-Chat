@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797281646916,
+  "updatedAt": 1797281661339,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2325,
+      "plays": 2326,
       "sources": {
         "netease": 1269,
         "tencent": 8,
         "local": 8,
-        "kugou": 899,
+        "kugou": 900,
         "kuwo": 11,
         "migu": 5
       },
@@ -13804,7 +13804,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 173,
+      "nights": 174,
       "mornings": 68
     },
     "bm:ach": {
@@ -13822,6 +13822,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:FE40EB7BA14105E7ED6B73BFA56A4CF9",
+        "at": 1797281645877,
+        "track": {
+          "id": "FE40EB7BA14105E7ED6B73BFA56A4CF9",
+          "source": "kugou",
+          "name": "Would You Even Know",
+          "artist": "Audien / William Black / Tia Tia",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230505/20230505171104631516.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215051904%2F2973473a02320c9d2786cfff29b667f1%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F27451596890%2Fbdaa%2F6046%2Faa5b%2Fddc71d9a428ffa4a57f14654198d0ab9.mp3",
+          "lrc": "",
+          "duration": 197.59009
+        }
+      },
       {
         "key": "netease:2DB9AD62578A6A6535CFC285ADBE4FE6",
         "at": 1797281640810,
@@ -14255,21 +14270,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261214190244%2F7748abd0e04f641ea5ca4d2153910f85%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F78225504427%2Fcee4%2Faec5%2F999a%2Fbd179c25a7da71fe7ea9b6df19f7749b.mp3",
           "lrc": "",
           "duration": 214.029833
-        }
-      },
-      {
-        "key": "kugou:91EAE3D804197BEF76F0912A8A8DDEF0",
-        "at": 1797244646174,
-        "track": {
-          "id": "91EAE3D804197BEF76F0912A8A8DDEF0",
-          "source": "kugou",
-          "name": "パノプティコン (圆形监狱)",
-          "artist": "r-906 / 初音ミク",
-          "album": "",
-          "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20251028/20251028145050598869.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612141837%2F32f0097b87bfe789eeb97fecc9df2765%2Fv3%2F91eae3d804197bef76f0912a8a8ddef0%2Fyp%2Ffull%2Fap1005_pi1_s2642856117.mp3",
-          "lrc": "",
-          "duration": 255.168
         }
       }
     ],
