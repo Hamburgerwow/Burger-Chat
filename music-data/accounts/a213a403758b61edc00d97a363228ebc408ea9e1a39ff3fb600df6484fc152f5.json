@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797261857096,
+  "updatedAt": 1797263131547,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2234,
+      "plays": 2239,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 813,
+        "kugou": 818,
         "kuwo": 11,
         "migu": 5
       },
@@ -13822,8 +13822,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
+        "at": 1797263115813,
+        "track": {
+          "id": "2886DB04C5D3684F108F04F22A5C0D16",
+          "source": "kugou",
+          "name": "Lunisolar",
+          "artist": "SHAUN",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20170621/20170621081010458930.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612142345%2F636f2fdb8a873a71c6f8e31a3697ef46%2Fv3%2F2886db04c5d3684f108f04f22a5c0d16%2Fyp%2Ffull%2Fap1005_pi1_s744959996.mp3",
+          "lrc": "",
+          "duration": 222.571428
+        }
+      },
+      {
         "key": "kugou:49DA62D5A0C893894E24CA1595BFC9D4",
-        "at": 1797261843927,
+        "at": 1797262756841,
         "track": {
           "id": "49DA62D5A0C893894E24CA1595BFC9D4",
           "source": "kugou",
@@ -14254,21 +14269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132157%2F089b1cf8af0d73e93a758bb617dc4eb5%2Fv3%2F779e97a69d95be062a7196ba375f85ab%2Fyp%2Ffull%2Fap1005_pi1_s2084515258.mp3",
           "lrc": "",
           "duration": 161.5
-        }
-      },
-      {
-        "key": "kugou:D9CE6087685FB2885A590A57FF3790B1",
-        "at": 1797170211978,
-        "track": {
-          "id": "D9CE6087685FB2885A590A57FF3790B1",
-          "source": "kugou",
-          "name": "Catch My Breath",
-          "artist": "Kelly Clarkson",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250207/20250207161139629759.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261213222148%2F93cbbda8ae76bb6b8c005a6f202ae225%2Fjdymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F1555599156%2F180b%2F9912%2F6fc4%2Fb63503e364301ddf1fa4234a66c5ffbc.mp3",
-          "lrc": "",
-          "duration": 250.373333
         }
       }
     ],
