@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797245247958,
+  "updatedAt": 1797245516315,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2203,
+      "plays": 2204,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 782,
+        "kugou": 783,
         "kuwo": 11,
         "migu": 5
       },
@@ -13822,8 +13822,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
+        "at": 1797245500181,
+        "track": {
+          "id": "172003E0B335817E59EA3A56072EC7AF",
+          "source": "kugou",
+          "name": "Living Death",
+          "artist": "Pun",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425084803883033.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214191354%2F00856884c8403d9fee1cd05a050105f7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F59578182929%2Fe011%2Facee%2Fe0ed%2F42d20cfde706819087bb63c87abc4644.mp3",
+          "lrc": "",
+          "duration": 258.82356
+        }
+      },
+      {
         "key": "kugou:39BCC68C69CF3206E7D3B1C2BA739921",
-        "at": 1797245220271,
+        "at": 1797245259792,
         "track": {
           "id": "39BCC68C69CF3206E7D3B1C2BA739921",
           "source": "kugou",
@@ -14254,21 +14269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132146%2F62724bab54dc976e3fcd184263d48906%2Fv3%2F6cefd03d85f4894331c91de243db79c8%2Fyp%2Ffull%2Fap1005_pi1_s892870844.mp3",
           "lrc": "",
           "duration": 148
-        }
-      },
-      {
-        "key": "kugou:6C57B4C89863B825B812D968E7488232",
-        "at": 1797165890720,
-        "track": {
-          "id": "6C57B4C89863B825B812D968E7488232",
-          "source": "kugou",
-          "name": "Billie Jean",
-          "artist": "Michael Jackson",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260604/20260604064103822711.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261213210950%2F4aa807da63fd319e839a9c3854fab9e4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F22259917265%2Fdd1c%2Fc031%2Faf6d%2F2dcbbca7063b110572dbca6940cf892d.mp3",
-          "lrc": "",
-          "duration": 293.506666
         }
       }
     ],
