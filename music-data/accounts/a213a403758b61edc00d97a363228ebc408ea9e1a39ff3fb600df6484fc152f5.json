@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797263576557,
+  "updatedAt": 1797263945367,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2241,
+      "plays": 2244,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 820,
+        "kugou": 823,
         "kuwo": 11,
         "migu": 5
       },
@@ -13822,8 +13822,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:712203B60B33A7B6C60683C9F1F80C12",
+        "at": 1797263923848,
+        "track": {
+          "id": "712203B60B33A7B6C60683C9F1F80C12",
+          "source": "kugou",
+          "name": "你带着我的青春离去",
+          "artist": "JW",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230301/20230301103701889896.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215002342%2F3f9bc1d9ed3383650e514d6361778084%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F25389104166%2Fda41%2Fda6d%2Fd979%2F769466f590a9086da0cb2a72df80d50b.mp3",
+          "lrc": "",
+          "duration": 233.285668
+        }
+      },
+      {
         "key": "kugou:781C7B03DAC61FDDE29F335B92344D1E",
-        "at": 1797263563867,
+        "at": 1797263899996,
         "track": {
           "id": "781C7B03DAC61FDDE29F335B92344D1E",
           "source": "kugou",
@@ -14254,21 +14269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213222405%2Fc408f5f85ce511d487c70119c9de1e90%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F84306863976%2F4c57%2F9ed2%2Fcd2b%2Ffeb7b3462eb3242955041448a2a234aa.mp3%3Fvuutv%3DrZuK6ZUFu9SDL9K5bW2DuOZScl6Sny1euxs3bEt9M4vMXCTZCrO3YurNNu35yx%2FZTE63pb26Oc%2FW0NCIBzjdZEmXcc2yTWKd30wbzdPFqX4%3D%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
           "lrc": "",
           "duration": 308.735041
-        }
-      },
-      {
-        "key": "kugou:8FB72F13C62F0F5FFC2B3673A78AE8AC",
-        "at": 1797170278443,
-        "track": {
-          "id": "8FB72F13C62F0F5FFC2B3673A78AE8AC",
-          "source": "kugou",
-          "name": "Come Around Me",
-          "artist": "Justin Bieber",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241221/20241221080703571999.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261213222257%2F1182991904ffcd573cfc876b1fc0b4a9%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F13398491364%2Faa83%2F58a2%2F8f09%2F81249e2c3cdf473adccdeb413d68c3fd.mp3",
-          "lrc": "",
-          "duration": 200.773333
         }
       }
     ],
