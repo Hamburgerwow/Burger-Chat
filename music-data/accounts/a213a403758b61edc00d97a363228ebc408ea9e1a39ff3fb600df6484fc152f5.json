@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797277904910,
+  "updatedAt": 1797278490434,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2315,
+      "plays": 2318,
       "sources": {
-        "netease": 1266,
+        "netease": 1267,
         "tencent": 8,
         "local": 8,
-        "kugou": 892,
+        "kugou": 894,
         "kuwo": 11,
         "migu": 5
       },
@@ -13804,7 +13804,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 163,
+      "nights": 166,
       "mornings": 68
     },
     "bm:ach": {
@@ -13823,8 +13823,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "netease:574921261",
+        "at": 1797278477021,
+        "track": {
+          "id": "574921261",
+          "source": "netease",
+          "name": "一千零一夜",
+          "artist": "刘美麟",
+          "album": "",
+          "cover": "https://p1.music.126.net/e-ggFOY7g36uBGOqF_U2yQ==/109951172864636589.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261215042614%2F20a2e856abafe15082b95a7660d0c727%2Fymusic%2Fecff%2F35ef%2F3fad%2Fbf41c8b0e4dd192648ca182f7f8c6ef6.mp3",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=574921261",
+          "duration": 182.482789
+        }
+      },
+      {
         "key": "kugou:2589E11CB9CFE6B75047664531FA4D69",
-        "at": 1797277886972,
+        "at": 1797278037255,
         "track": {
           "id": "2589E11CB9CFE6B75047664531FA4D69",
           "source": "kugou",
@@ -14255,21 +14270,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214162204%2Fb2c54027c48b3ba63209f629ed920fde%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F78080965265%2F24d8%2F1010%2F87a1%2F9e150ad0f52de13a8916d356b1c62c7c.mp3",
           "lrc": "",
           "duration": 145.999958
-        }
-      },
-      {
-        "key": "kugou:A395EBACE0B5C77FEFA034868C68EFD7",
-        "at": 1797220502322,
-        "track": {
-          "id": "A395EBACE0B5C77FEFA034868C68EFD7",
-          "source": "kugou",
-          "name": "fake ring…",
-          "artist": "429",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241231/20241231213334638669.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612141155%2Fda6a7acf96881934065df90f041bddba%2Fv3%2Fa395ebace0b5c77fefa034868c68efd7%2Fyp%2Ffull%2Fap1005_pi1_s1047805260.mp3",
-          "lrc": "",
-          "duration": 142.612403
         }
       }
     ],
