@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797287659336,
+  "updatedAt": 1797287690194,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13742,9 +13742,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2336,
+      "plays": 2337,
       "sources": {
-        "netease": 1269,
+        "netease": 1270,
         "tencent": 8,
         "local": 8,
         "kugou": 910,
@@ -13779,7 +13779,7 @@
       "quality": 49,
       "lyrics": 347,
       "nights": 175,
-      "mornings": 77
+      "mornings": 78
     },
     "bm:ach": {
       "first": 1795590420882,
@@ -13796,6 +13796,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:2154219378",
+        "at": 1797287672924,
+        "track": {
+          "id": "2154219378",
+          "source": "netease",
+          "name": "はいよろこんで",
+          "artist": "こっちのけんと",
+          "album": "",
+          "cover": "https://p1.music.126.net/_cqLAaqEBJnR_stKbnuE5g==/109951169575235469.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.qijieya.cn%2Fmeting%2F%3Fserver%3Dnetease%26type%3Durl%26id%3D2154219378",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2154219378",
+          "duration": 162
+        }
+      },
       {
         "key": "kugou:59BD27D6D8F30512A4BB2B0B1328EF2D",
         "at": 1797282906997,
@@ -14229,21 +14244,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215002342%2F3f9bc1d9ed3383650e514d6361778084%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F25389104166%2Fda41%2Fda6d%2Fd979%2F769466f590a9086da0cb2a72df80d50b.mp3",
           "lrc": "",
           "duration": 233.285668
-        }
-      },
-      {
-        "key": "kugou:781C7B03DAC61FDDE29F335B92344D1E",
-        "at": 1797263899996,
-        "track": {
-          "id": "781C7B03DAC61FDDE29F335B92344D1E",
-          "source": "kugou",
-          "name": "One Day",
-          "artist": "Diamond Pistols / Emily Vaughn",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20190507/20190507002302482656.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261215001734%2F8c7d5e6e0ecaf4e80f6e72464efa5435%2Fymusic%2F0359%2F0f09%2F0053%2F430bf1ca6d8c68d57c4079575ffdfa38.mp3",
-          "lrc": "",
-          "duration": 164.627845
         }
       }
     ],
