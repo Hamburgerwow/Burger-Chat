@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797246274375,
+  "updatedAt": 1797254030155,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2211,
+      "plays": 2213,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 790,
+        "kugou": 792,
         "kuwo": 11,
         "migu": 5
       },
@@ -13822,6 +13822,36 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
+        "at": 1797254021831,
+        "track": {
+          "id": "B4E07B87001AB6130040B8A1440B19FE",
+          "source": "kugou",
+          "name": "Lần Hẹn Hò Đầu Tiên (越南甜妹舞)",
+          "artist": "Erceso",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101193012843584.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612142113%2F62ebfcb59b229f7334cf821db91fb476%2Fv3%2Fb4e07b87001ab6130040b8a1440b19fe%2Fyp%2Ffull%2Fap1005_pi1_s286565875.mp3",
+          "lrc": "",
+          "duration": 207.75
+        }
+      },
+      {
+        "key": "kugou:390E8508DF4BCE4CE6EB91C00B520E11",
+        "at": 1797246285814,
+        "track": {
+          "id": "390E8508DF4BCE4CE6EB91C00B520E11",
+          "source": "kugou",
+          "name": "일어났어? (유일무이 로맨스 X 안녕하신가영, 원필(DAY6))",
+          "artist": "Hello Gayoung / 元弼",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260902/20260902143604804719.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214192603%2Fd1a007ec8b8e000319bdf59fbde75d65%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28550504049%2F5aea%2F1ec0%2F8edf%2Fee38a41af41c2d5f39650a61ef51689a.mp3",
+          "lrc": "",
+          "duration": 199.146666
+        }
+      },
+      {
         "key": "kugou:3FD82E18AB5D834A0F988E6A2CD03C8A",
         "at": 1797246256469,
         "track": {
@@ -13834,21 +13864,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214192910%2F9c83555dbafae07c391c093c39d43ec4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F7305174202%2Febbf%2Fc675%2Ffc49%2F8d01b00c5712751df4c405df1504b65f.mp3",
           "lrc": "",
           "duration": 231.777709
-        }
-      },
-      {
-        "key": "kugou:390E8508DF4BCE4CE6EB91C00B520E11",
-        "at": 1797246064778,
-        "track": {
-          "id": "390E8508DF4BCE4CE6EB91C00B520E11",
-          "source": "kugou",
-          "name": "일어났어? (유일무이 로맨스 X 안녕하신가영, 원필(DAY6))",
-          "artist": "Hello Gayoung / 元弼",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260902/20260902143604804719.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214192603%2Fd1a007ec8b8e000319bdf59fbde75d65%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28550504049%2F5aea%2F1ec0%2F8edf%2Fee38a41af41c2d5f39650a61ef51689a.mp3",
-          "lrc": "",
-          "duration": 199.146666
         }
       },
       {
@@ -14254,21 +14269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213221726%2Faac9da8ee24882d1b51e5ec7a803c56f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19289252578%2Ffb26%2F4f67%2F01d8%2F598ce99809f7e8c9f5a25955347cb5d2.mp3",
           "lrc": "",
           "duration": 174.19356
-        }
-      },
-      {
-        "key": "kugou:6D14620B7E33F2E0BCAF65FB10738651",
-        "at": 1797169837526,
-        "track": {
-          "id": "6D14620B7E33F2E0BCAF65FB10738651",
-          "source": "kugou",
-          "name": "Wanted",
-          "artist": "NOTD / Daya",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210826/20210826174634478308.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213221537%2F226a0ae14370e4b5e633c3b508e73960%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19639801712%2F0df0%2F811a%2Fc81f%2F40a55a7fb803b69b07b60c1d13ffc6ea.mp3",
-          "lrc": "",
-          "duration": 160.997868
         }
       }
     ],
