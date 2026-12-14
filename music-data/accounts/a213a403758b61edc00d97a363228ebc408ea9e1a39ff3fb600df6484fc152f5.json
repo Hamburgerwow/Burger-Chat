@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797235959657,
+  "updatedAt": 1797236198016,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2191,
+      "plays": 2193,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 770,
+        "kugou": 772,
         "kuwo": 11,
         "migu": 5
       },
@@ -13822,8 +13822,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:91EAE3D804197BEF76F0912A8A8DDEF0",
+        "at": 1797236187146,
+        "track": {
+          "id": "91EAE3D804197BEF76F0912A8A8DDEF0",
+          "source": "kugou",
+          "name": "パノプティコン (圆形监狱)",
+          "artist": "r-906 / 初音ミク",
+          "album": "",
+          "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20251028/20251028145050598869.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612141616%2Ff6609693c38d7bbf28354302e363ca42%2Fv3%2F91eae3d804197bef76f0912a8a8ddef0%2Fyp%2Ffull%2Fap1005_pi1_s2642856117.mp3",
+          "lrc": "",
+          "duration": 255.168
+        }
+      },
+      {
         "key": "kugou:0F6F31B53F19BB6668C8D2CFE9E815BB",
-        "at": 1797235952415,
+        "at": 1797236174365,
         "track": {
           "id": "0F6F31B53F19BB6668C8D2CFE9E815BB",
           "source": "kugou",
@@ -14254,21 +14269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132043%2Fe0919e72467daebecdbf4f353efecc0e%2Fv3%2F33caf73fd0809d487d3bd9df95d73892%2Fyp%2Ffull%2Fap1005_pi1_s3230276082.mp3",
           "lrc": "",
           "duration": 169
-        }
-      },
-      {
-        "key": "netease:3439437013",
-        "at": 1797165767030,
-        "track": {
-          "id": "3439437013",
-          "source": "netease",
-          "name": "风月吻眉梢 (氛围慢速)",
-          "artist": "礼越 / DJ鹏",
-          "album": "",
-          "cover": "https://p1.music.126.net/HBwqLL-_Q6QjAHoYXA9ZGQ==/109951174200985514.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261213210740%2F18e83aacb4aad04bfd4a1f1d15549bf4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F83100901891%2F6d80%2F73fe%2Fbbcb%2F605bec2bde408852d63a801ad851c9ef.mp3",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3439437013",
-          "duration": 183.984376
         }
       }
     ],
