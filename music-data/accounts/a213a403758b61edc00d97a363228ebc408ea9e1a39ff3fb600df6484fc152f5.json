@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797220034151,
+  "updatedAt": 1797220510992,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -15283,12 +15283,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2178,
+      "plays": 2184,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 757,
+        "kugou": 763,
         "kuwo": 11,
         "migu": 5
       },
@@ -15337,8 +15337,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:A395EBACE0B5C77FEFA034868C68EFD7",
+        "at": 1797220502322,
+        "track": {
+          "id": "A395EBACE0B5C77FEFA034868C68EFD7",
+          "source": "kugou",
+          "name": "fake ring…",
+          "artist": "429",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241231/20241231213334638669.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612141155%2Fda6a7acf96881934065df90f041bddba%2Fv3%2Fa395ebace0b5c77fefa034868c68efd7%2Fyp%2Ffull%2Fap1005_pi1_s1047805260.mp3",
+          "lrc": "",
+          "duration": 142.612403
+        }
+      },
+      {
         "key": "kugou:44EA5EF6973BD5B5F8D6172262806EA1",
-        "at": 1797220022243,
+        "at": 1797220479229,
         "track": {
           "id": "44EA5EF6973BD5B5F8D6172262806EA1",
           "source": "kugou",
@@ -15769,21 +15784,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213183253%2Ff57708286a34bfb5ccbe03ae0166f5a7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F57234223945%2F7b1f%2F9519%2F0b8d%2F0555991eb446d9ab1d92233e5a9f58f5.mp3",
           "lrc": "",
           "duration": 152
-        }
-      },
-      {
-        "key": "kugou:7A34DF734728D49A309040E14FF22A54",
-        "at": 1797156441130,
-        "track": {
-          "id": "7A34DF734728D49A309040E14FF22A54",
-          "source": "kugou",
-          "name": "PHONE CALL",
-          "artist": "PlayerJ / 阿牛",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250321/20250321051505182082.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261213183220%2Ff7ed035eb54c0fa9b42cb09d21cc5c80%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F29337084639%2Ff9b0%2F2945%2F9e81%2Ff5ffdb399250de79065072cc962a5115.mp3",
-          "lrc": "",
-          "duration": 146.76
         }
       }
     ],
