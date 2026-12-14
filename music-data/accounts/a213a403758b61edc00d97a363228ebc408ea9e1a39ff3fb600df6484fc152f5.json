@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797282575793,
+  "updatedAt": 1797282616224,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2332,
+      "plays": 2333,
       "sources": {
         "netease": 1269,
         "tencent": 8,
         "local": 8,
-        "kugou": 906,
+        "kugou": 907,
         "kuwo": 11,
         "migu": 5
       },
@@ -13805,7 +13805,7 @@
       "quality": 49,
       "lyrics": 347,
       "nights": 175,
-      "mornings": 73
+      "mornings": 74
     },
     "bm:ach": {
       "first": 1795590420882,
@@ -13822,6 +13822,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:3E6D534A58AED5BCDAB1F38C1A0B4496",
+        "at": 1797282569848,
+        "track": {
+          "id": "3E6D534A58AED5BCDAB1F38C1A0B4496",
+          "source": "kugou",
+          "name": "爱就一个字",
+          "artist": "张信哲",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241118/20241118143502768505.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215053407%2F142dafd2aab62f53b36d54b93f56c12f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F12895886511%2F32b7%2F6c2e%2F8a10%2F0a40e906725b63b6a21c0d134a7b317d.mp3",
+          "lrc": "",
+          "duration": 288.88
+        }
+      },
       {
         "key": "kugou:50CCC854085DF076C0C3573AAF5DE2A8",
         "at": 1797282541210,
@@ -14255,21 +14270,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612142345%2F636f2fdb8a873a71c6f8e31a3697ef46%2Fv3%2F2886db04c5d3684f108f04f22a5c0d16%2Fyp%2Ffull%2Fap1005_pi1_s744959996.mp3",
           "lrc": "",
           "duration": 222.571428
-        }
-      },
-      {
-        "key": "kugou:49DA62D5A0C893894E24CA1595BFC9D4",
-        "at": 1797262756841,
-        "track": {
-          "id": "49DA62D5A0C893894E24CA1595BFC9D4",
-          "source": "kugou",
-          "name": "Bloom",
-          "artist": "Dabin / Dia Frampton",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20231009/20231009181704181928.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612142324%2Fe2d160914a16d7cb556cb98f0c5e8139%2Fv3%2F49da62d5a0c893894e24ca1595bfc9d4%2Fyp%2Ffull%2Fap1005_pi1_s2391165395.mp3",
-          "lrc": "",
-          "duration": 240.014126
         }
       }
     ],
