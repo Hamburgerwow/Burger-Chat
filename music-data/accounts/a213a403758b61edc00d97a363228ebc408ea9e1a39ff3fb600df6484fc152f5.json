@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797235310312,
+  "updatedAt": 1797235335332,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2188,
+      "plays": 2189,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 767,
+        "kugou": 768,
         "kuwo": 11,
         "migu": 5
       },
@@ -13821,6 +13821,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:52CC74B22B15C037DF6CD97C8B3F62E6",
+        "at": 1797235315275,
+        "track": {
+          "id": "52CC74B22B15C037DF6CD97C8B3F62E6",
+          "source": "kugou",
+          "name": "白日梦The Daydream (Feat.初音ミク,重音テト,音街ウナ)",
+          "artist": "PoppoOVO / 初音ミク / 重音テト / 音街ウナ",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251017/20251017152022265845.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612141601%2Fd779676e5c5473c51602c94a5163308a%2Fv3%2F52cc74b22b15c037df6cd97c8b3f62e6%2Fyp%2Ffull%2Fap1005_pi1_s3437916186.mp3",
+          "lrc": "",
+          "duration": 169.894671
+        }
+      },
       {
         "key": "kugou:1F7E7659B9FFF4FB6F71562A61BBC25F",
         "at": 1797235297419,
@@ -14254,21 +14269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132037%2Faa8e6d20cc34699cf2bb41ecca21a5e7%2Fv3%2F82b7c4ff83c21d4c0d843eaad9c4d0a1%2Fyp%2Ffull%2Fap1005_pi1_s676946036.mp3",
           "lrc": "",
           "duration": 132.931043
-        }
-      },
-      {
-        "key": "netease:2648028095",
-        "at": 1797165423139,
-        "track": {
-          "id": "2648028095",
-          "source": "netease",
-          "name": "normal no more",
-          "artist": "Hoàng Đức Quang",
-          "album": "",
-          "cover": "https://p1.music.126.net/B264W4eMKy7z0hJHs-dNhw==/109951170167748463.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213205957%2F71c15040eea8f7118d7672041a9c9a1c%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F56584480499%2Fccb1%2Fd2ed%2F6ff8%2Fd2b51696a730efe25d7dd9f6e688194c.mp3",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2648028095",
-          "duration": 199.875623
         }
       }
     ],
