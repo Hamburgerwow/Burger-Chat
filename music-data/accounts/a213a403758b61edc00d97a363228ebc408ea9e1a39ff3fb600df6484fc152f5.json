@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797236198016,
+  "updatedAt": 1797244674548,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2193,
+      "plays": 2199,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 772,
+        "kugou": 778,
         "kuwo": 11,
         "migu": 5
       },
@@ -13822,8 +13822,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:39BCC68C69CF3206E7D3B1C2BA739921",
+        "at": 1797244665295,
+        "track": {
+          "id": "39BCC68C69CF3206E7D3B1C2BA739921",
+          "source": "kugou",
+          "name": "梦色轨迹",
+          "artist": "hanser",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260227/20260227003711372263.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261214190244%2F7748abd0e04f641ea5ca4d2153910f85%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F78225504427%2Fcee4%2Faec5%2F999a%2Fbd179c25a7da71fe7ea9b6df19f7749b.mp3",
+          "lrc": "",
+          "duration": 214.029833
+        }
+      },
+      {
         "key": "kugou:91EAE3D804197BEF76F0912A8A8DDEF0",
-        "at": 1797236187146,
+        "at": 1797244646174,
         "track": {
           "id": "91EAE3D804197BEF76F0912A8A8DDEF0",
           "source": "kugou",
@@ -13831,7 +13846,7 @@
           "artist": "r-906 / 初音ミク",
           "album": "",
           "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20251028/20251028145050598869.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612141616%2Ff6609693c38d7bbf28354302e363ca42%2Fv3%2F91eae3d804197bef76f0912a8a8ddef0%2Fyp%2Ffull%2Fap1005_pi1_s2642856117.mp3",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612141837%2F32f0097b87bfe789eeb97fecc9df2765%2Fv3%2F91eae3d804197bef76f0912a8a8ddef0%2Fyp%2Ffull%2Fap1005_pi1_s2642856117.mp3",
           "lrc": "",
           "duration": 255.168
         }
@@ -14254,21 +14269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261213210950%2F4aa807da63fd319e839a9c3854fab9e4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F22259917265%2Fdd1c%2Fc031%2Faf6d%2F2dcbbca7063b110572dbca6940cf892d.mp3",
           "lrc": "",
           "duration": 293.506666
-        }
-      },
-      {
-        "key": "kugou:33CAF73FD0809D487D3BD9DF95D73892",
-        "at": 1797165792081,
-        "track": {
-          "id": "33CAF73FD0809D487D3BD9DF95D73892",
-          "source": "kugou",
-          "name": "うそつきマカロン (feat. 重音テト)",
-          "artist": "暴飲暴食P / 重音テト",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114093631773334.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612132043%2Fe0919e72467daebecdbf4f353efecc0e%2Fv3%2F33caf73fd0809d487d3bd9df95d73892%2Fyp%2Ffull%2Fap1005_pi1_s3230276082.mp3",
-          "lrc": "",
-          "duration": 169
         }
       }
     ],
