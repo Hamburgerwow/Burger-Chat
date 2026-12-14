@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797235247433,
+  "updatedAt": 1797235310312,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2187,
+      "plays": 2188,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 766,
+        "kugou": 767,
         "kuwo": 11,
         "migu": 5
       },
@@ -13821,6 +13821,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:1F7E7659B9FFF4FB6F71562A61BBC25F",
+        "at": 1797235297419,
+        "track": {
+          "id": "1F7E7659B9FFF4FB6F71562A61BBC25F",
+          "source": "kugou",
+          "name": "发如雪",
+          "artist": "周杰伦",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250125/20250125121901851911.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214162636%2F2784046abdba10d16b9917bb665244cb%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F35453839354%2Ffb40%2F3548%2F5fb8%2Fa52c1e993c766d8962d08c69dbe7c9dd.mp3",
+          "lrc": "",
+          "duration": 240.048004
+        }
+      },
       {
         "key": "kugou:DA2FC4D4A6518707E487E4A2DBC4F5A1",
         "at": 1797235191627,
@@ -14254,21 +14269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213205957%2F71c15040eea8f7118d7672041a9c9a1c%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F56584480499%2Fccb1%2Fd2ed%2F6ff8%2Fd2b51696a730efe25d7dd9f6e688194c.mp3",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2648028095",
           "duration": 199.875623
-        }
-      },
-      {
-        "key": "kugou:61495D418C85023C967EDC8CC8D27767",
-        "at": 1797165272192,
-        "track": {
-          "id": "61495D418C85023C967EDC8CC8D27767",
-          "source": "kugou",
-          "name": "流光记",
-          "artist": "银临",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20181120/20181120143724619572.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612131932%2F7272674d512955bf86e5b80787f0717f%2Fv3%2F61495d418c85023c967edc8cc8d27767%2Fyp%2Ffull%2Fap1005_pi1_s191788902.mp3",
-          "lrc": "",
-          "duration": 285
         }
       }
     ],
