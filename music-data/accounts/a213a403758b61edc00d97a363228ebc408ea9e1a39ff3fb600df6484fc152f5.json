@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797282946891,
+  "updatedAt": 1797282971843,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13596,60 +13596,34 @@
     ],
     "bm:lx-sources": [
       {
+        "id": "0",
         "name": "lx-玉宁熙-Pro",
-        "description": "不出意外的话 最后一版 有缘再见",
-        "version": "v1.2.2",
-        "author": "ynx(2363768762)",
-        "homepage": "",
-        "url": "https://raw.githubusercontent.com/Macrohard0001/lx-ikun-music-sources/main/V260809/推荐/lx-玉宁熙_v1.2.2.js",
-        "platforms": [
-          "kw",
-          "kg",
-          "tx",
-          "wy",
-          "mg"
-        ],
-        "qualities": [
-          "lossless",
-          "standard",
-          "low"
-        ],
-        "available": true,
-        "paid": false,
-        "buyUrl": "",
-        "enabled": true,
-        "importedAt": 1796202682710,
-        "type": "online",
-        "storeId": "found-j53qbz",
-        "updatedAt": 1796723426011
+        "repo": "",
+        "home": "",
+        "download": "",
+        "ver": "",
+        "update": "",
+        "updated": 0,
+        "at": 1797282964154,
+        "dirName": "浏览器下载目录",
+        "file": "",
+        "size": 0,
+        "mode": "browser"
       },
       {
+        "id": "1",
         "name": "全豆要[聚合音源]",
-        "description": "迭代4.1版本，聚合 星海/溯音/念心/长青/歌一刀专属汽水音乐，多链路自动回退",
-        "version": "v4.1",
-        "author": "全豆要 and Gemini优化 Toskysun去混淆 TZB679兼容性处理，修复部分平台播放无法获取链接语音问题",
-        "homepage": "",
-        "url": "https://raw.githubusercontent.com/hwxlikemi/lxs/main/全豆要-聚合音源-V4.1.js",
-        "platforms": [
-          "kw",
-          "kg",
-          "tx",
-          "wy",
-          "mg"
-        ],
-        "qualities": [
-          "lossless",
-          "standard",
-          "low"
-        ],
-        "available": true,
-        "paid": false,
-        "buyUrl": "",
-        "enabled": true,
-        "importedAt": 1796202682336,
-        "type": "online",
-        "storeId": "found-rrxwdv",
-        "updatedAt": 1796723426342
+        "repo": "",
+        "home": "",
+        "download": "",
+        "ver": "",
+        "update": "",
+        "updated": 0,
+        "at": 1797282970180,
+        "dirName": "浏览器下载目录",
+        "file": "",
+        "size": 0,
+        "mode": "browser"
       },
       {
         "name": "星海音乐源",
