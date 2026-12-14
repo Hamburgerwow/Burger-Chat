@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797254030155,
+  "updatedAt": 1797257490606,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2213,
+      "plays": 2222,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 792,
+        "kugou": 801,
         "kuwo": 11,
         "migu": 5
       },
@@ -13822,8 +13822,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
+        "at": 1797257476612,
+        "track": {
+          "id": "19E768B898576294A0BC4001C6B4C38B",
+          "source": "kugou",
+          "name": "Demons",
+          "artist": "Felix Snow / ROZES",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214223615%2F6bdda36ddaab9bbc7ee244813b8ace8f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17237897813%2Ff125%2Fe408%2F0168%2F3a5772ae97ddb63b9bdd87976d51b542.mp3",
+          "lrc": "",
+          "duration": 198.888888
+        }
+      },
+      {
         "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
-        "at": 1797254021831,
+        "at": 1797257445459,
         "track": {
           "id": "B4E07B87001AB6130040B8A1440B19FE",
           "source": "kugou",
@@ -14254,21 +14269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213221857%2F9928a76e12510e8587b1bcaef51a76e5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F7747412734%2F5341%2F0485%2F1ab6%2F1add7559ba5a6501ea83ad8b05ad8098.mp3",
           "lrc": "",
           "duration": 181.238616
-        }
-      },
-      {
-        "key": "kugou:00D75FA648A07C7C79C21C40312C1350",
-        "at": 1797169952238,
-        "track": {
-          "id": "00D75FA648A07C7C79C21C40312C1350",
-          "source": "kugou",
-          "name": "Black Magic",
-          "artist": "Jonasu",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228162426416744.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213221726%2Faac9da8ee24882d1b51e5ec7a803c56f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19289252578%2Ffb26%2F4f67%2F01d8%2F598ce99809f7e8c9f5a25955347cb5d2.mp3",
-          "lrc": "",
-          "duration": 174.19356
         }
       }
     ],
