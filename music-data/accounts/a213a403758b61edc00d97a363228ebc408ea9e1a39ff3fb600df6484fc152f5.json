@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797278597527,
+  "updatedAt": 1797279468481,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2320,
+      "plays": 2323,
       "sources": {
         "netease": 1267,
         "tencent": 8,
         "local": 8,
-        "kugou": 896,
+        "kugou": 899,
         "kuwo": 11,
         "migu": 5
       },
@@ -13804,7 +13804,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 168,
+      "nights": 171,
       "mornings": 68
     },
     "bm:ach": {
@@ -13823,8 +13823,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:2DB9AD62578A6A6535CFC285ADBE4FE6",
+        "at": 1797279448216,
+        "track": {
+          "id": "2DB9AD62578A6A6535CFC285ADBE4FE6",
+          "source": "kugou",
+          "name": "总会",
+          "artist": "刘惜君",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230922/20230922220902349588.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215044226%2F58ccb8db6f9ace088245f2e8a803f5f2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32103553686%2Fc41f%2F82a1%2F9f18%2Fecc285b9ee2ef8486118294d61b320ac.mp3",
+          "lrc": "",
+          "duration": 281.17043
+        }
+      },
+      {
         "key": "kugou:F79A3C1551ED318532DB701FDFE29832",
-        "at": 1797278588262,
+        "at": 1797279004770,
         "track": {
           "id": "F79A3C1551ED318532DB701FDFE29832",
           "source": "kugou",
@@ -14255,21 +14270,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612141612%2Fe3e26702dfdba6f2fbad6d151a650009%2Fv3%2F0f6f31b53f19bb6668c8d2cfe9e815bb%2Fyp%2Ffull%2Fap1005_pi1_s3863666011.mp3",
           "lrc": "",
           "duration": 253.441383
-        }
-      },
-      {
-        "key": "kugou:52CC74B22B15C037DF6CD97C8B3F62E6",
-        "at": 1797235455294,
-        "track": {
-          "id": "52CC74B22B15C037DF6CD97C8B3F62E6",
-          "source": "kugou",
-          "name": "白日梦The Daydream (Feat.初音ミク,重音テト,音街ウナ)",
-          "artist": "PoppoOVO / 初音ミク / 重音テト / 音街ウナ",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251017/20251017152022265845.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612141601%2Fd779676e5c5473c51602c94a5163308a%2Fv3%2F52cc74b22b15c037df6cd97c8b3f62e6%2Fyp%2Ffull%2Fap1005_pi1_s3437916186.mp3",
-          "lrc": "",
-          "duration": 169.894671
         }
       }
     ],
