@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797220510992,
+  "updatedAt": 1797235034413,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -15283,12 +15283,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2184,
+      "plays": 2185,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 763,
+        "kugou": 764,
         "kuwo": 11,
         "migu": 5
       },
@@ -15336,6 +15336,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:DA2FC4D4A6518707E487E4A2DBC4F5A1",
+        "at": 1797235024719,
+        "track": {
+          "id": "DA2FC4D4A6518707E487E4A2DBC4F5A1",
+          "source": "kugou",
+          "name": "25 Hours",
+          "artist": "失眠白貉 / 邓亦宇",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260202/20260202181011873223.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214162204%2Fb2c54027c48b3ba63209f629ed920fde%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F78080965265%2F24d8%2F1010%2F87a1%2F9e150ad0f52de13a8916d356b1c62c7c.mp3",
+          "lrc": "",
+          "duration": 145.999958
+        }
+      },
       {
         "key": "kugou:A395EBACE0B5C77FEFA034868C68EFD7",
         "at": 1797220502322,
@@ -15769,21 +15784,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612131932%2F7272674d512955bf86e5b80787f0717f%2Fv3%2F61495d418c85023c967edc8cc8d27767%2Fyp%2Ffull%2Fap1005_pi1_s191788902.mp3",
           "lrc": "",
           "duration": 285
-        }
-      },
-      {
-        "key": "netease:D237CEAE1ACCC9A095CE99866CB3B31D",
-        "at": 1797157814233,
-        "track": {
-          "id": "D237CEAE1ACCC9A095CE99866CB3B31D",
-          "source": "netease",
-          "name": "梦时",
-          "artist": "贾格JuggShots",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241230/20241230145543810125.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213183253%2Ff57708286a34bfb5ccbe03ae0166f5a7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F57234223945%2F7b1f%2F9519%2F0b8d%2F0555991eb446d9ab1d92233e5a9f58f5.mp3",
-          "lrc": "",
-          "duration": 152
         }
       }
     ],
