@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797257490606,
+  "updatedAt": 1797261857096,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13768,12 +13768,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2222,
+      "plays": 2234,
       "sources": {
         "netease": 1265,
         "tencent": 7,
         "local": 8,
-        "kugou": 801,
+        "kugou": 813,
         "kuwo": 11,
         "migu": 5
       },
@@ -13822,8 +13822,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:49DA62D5A0C893894E24CA1595BFC9D4",
+        "at": 1797261843927,
+        "track": {
+          "id": "49DA62D5A0C893894E24CA1595BFC9D4",
+          "source": "kugou",
+          "name": "Bloom",
+          "artist": "Dabin / Dia Frampton",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20231009/20231009181704181928.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612142324%2Fe2d160914a16d7cb556cb98f0c5e8139%2Fv3%2F49da62d5a0c893894e24ca1595bfc9d4%2Fyp%2Ffull%2Fap1005_pi1_s2391165395.mp3",
+          "lrc": "",
+          "duration": 240.014126
+        }
+      },
+      {
         "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
-        "at": 1797257476612,
+        "at": 1797261796893,
         "track": {
           "id": "19E768B898576294A0BC4001C6B4C38B",
           "source": "kugou",
@@ -13831,7 +13846,7 @@
           "artist": "Felix Snow / ROZES",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214223615%2F6bdda36ddaab9bbc7ee244813b8ace8f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17237897813%2Ff125%2Fe408%2F0168%2F3a5772ae97ddb63b9bdd87976d51b542.mp3",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261214224955%2F9f7dc043dda84b728db3339fb59495ef%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17237897813%2Ff125%2Fe408%2F0168%2F3a5772ae97ddb63b9bdd87976d51b542.mp3",
           "lrc": "",
           "duration": 198.888888
         }
@@ -14254,21 +14269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261213222148%2F93cbbda8ae76bb6b8c005a6f202ae225%2Fjdymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F1555599156%2F180b%2F9912%2F6fc4%2Fb63503e364301ddf1fa4234a66c5ffbc.mp3",
           "lrc": "",
           "duration": 250.373333
-        }
-      },
-      {
-        "key": "kugou:953539B9367C8C500CC8E41F0C03BA13",
-        "at": 1797170037473,
-        "track": {
-          "id": "953539B9367C8C500CC8E41F0C03BA13",
-          "source": "kugou",
-          "name": "大喜",
-          "artist": "泠鸢yousa / 音阙诗听",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261016/20261016134613317431.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261213221857%2F9928a76e12510e8587b1bcaef51a76e5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F7747412734%2F5341%2F0485%2F1ab6%2F1add7559ba5a6501ea83ad8b05ad8098.mp3",
-          "lrc": "",
-          "duration": 181.238616
         }
       }
     ],
