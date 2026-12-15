@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797352273512,
+  "updatedAt": 1797352320440,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2397,
+      "plays": 2398,
       "sources": {
         "netease": 1291,
         "tencent": 8,
         "local": 8,
-        "kugou": 949,
+        "kugou": 950,
         "kuwo": 11,
         "migu": 5
       },
@@ -13739,7 +13739,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 185,
+      "nights": 186,
       "mornings": 79
     },
     "bm:ach": {
@@ -13757,6 +13757,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
+        "at": 1797352275679,
+        "track": {
+          "id": "19E768B898576294A0BC4001C6B4C38B",
+          "source": "kugou",
+          "name": "Demons",
+          "artist": "Felix Snow / ROZES",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216005615%2F9dac2c0338aac15da738f524bd679a4b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17237897813%2Ff125%2Fe408%2F0168%2F3a5772ae97ddb63b9bdd87976d51b542.mp3",
+          "lrc": "",
+          "duration": 198.888888
+        }
+      },
       {
         "key": "kugou:712203B60B33A7B6C60683C9F1F80C12",
         "at": 1797352252955,
@@ -14190,21 +14205,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261215040248%2F5d093a84c8553651e0fc30cfcd292a64%2Fymusic%2F5553%2F0108%2F045f%2Fb979961e7f6b0df92d13358133860c8f.mp3",
           "lrc": "",
           "duration": 183.485147
-        }
-      },
-      {
-        "key": "kugou:F690843491E65992B48EAAEBC46CE6C3",
-        "at": 1797275173352,
-        "track": {
-          "id": "F690843491E65992B48EAAEBC46CE6C3",
-          "source": "kugou",
-          "name": "落下 (いっぱつにゅうこんver.)",
-          "artist": "日向文",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220719/20220719170806222130.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612150300%2F2a1b41e3e8c8f04ba03167011846c1e0%2Fv3%2Ff690843491e65992b48eaaebc46ce6c3%2Fyp%2Ffull%2Fap1005_pi1_s3701534384.mp3",
-          "lrc": "",
-          "duration": 166
         }
       }
     ],
