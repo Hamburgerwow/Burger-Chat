@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797326784151,
+  "updatedAt": 1797326954508,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13604,7 +13604,7 @@
         "ver": "",
         "update": "",
         "updated": 0,
-        "at": 1797282964154,
+        "at": 1797326894795,
         "dirName": "浏览器下载目录",
         "file": "",
         "size": 0,
@@ -13742,12 +13742,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2347,
+      "plays": 2348,
       "sources": {
         "netease": 1275,
         "tencent": 8,
         "local": 8,
-        "kugou": 915,
+        "kugou": 916,
         "kuwo": 11,
         "migu": 5
       },
@@ -13798,7 +13798,7 @@
     "bm:history": [
       {
         "key": "kugou:8D3D7F6B06001DF81E8F033F0DA7929A",
-        "at": 1797326776847,
+        "at": 1797326861625,
         "track": {
           "id": "8D3D7F6B06001DF81E8F033F0DA7929A",
           "source": "kugou",
