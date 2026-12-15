@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797328781637,
+  "updatedAt": 1797328802481,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2354,
+      "plays": 2355,
       "sources": {
         "netease": 1275,
         "tencent": 8,
         "local": 8,
-        "kugou": 922,
+        "kugou": 923,
         "kuwo": 11,
         "migu": 5
       },
@@ -13756,6 +13756,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:DCB1235F9A67D551FCE152BF60545FE6",
+        "at": 1797328779685,
+        "track": {
+          "id": "DCB1235F9A67D551FCE152BF60545FE6",
+          "source": "kugou",
+          "name": "Tip Toe (Sped Up)",
+          "artist": "Automotivo Das Mushab",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240202/20240202173801410237.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612151759%2F376b4a269de9e58123841f280f716f28%2Fv3%2Fdcb1235f9a67d551fce152bf60545fe6%2Fyp%2Ffull%2Fap1005_pi1_s367409139.mp3",
+          "lrc": "",
+          "duration": 202.210975
+        }
+      },
       {
         "key": "kugou:1EE5F6B65FAD7471D117595316305D73",
         "at": 1797328758343,
@@ -14054,21 +14069,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612150344%2F86dd8ce5f0ce322d6df21f03bcbadc32%2Fv3%2F44ea5ef6973bd5b5f8d6172262806ea1%2Fyp%2Ffull%2Fap1005_pi1_s1468733990.mp3",
           "lrc": "",
           "duration": 215.624988
-        }
-      },
-      {
-        "key": "kugou:DCB1235F9A67D551FCE152BF60545FE6",
-        "at": 1797277473620,
-        "track": {
-          "id": "DCB1235F9A67D551FCE152BF60545FE6",
-          "source": "kugou",
-          "name": "Tip Toe (Sped Up)",
-          "artist": "Automotivo Das Mushab",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240202/20240202173801410237.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612150344%2F6e7eecdba65105a00ae227a37e205346%2Fv3%2Fdcb1235f9a67d551fce152bf60545fe6%2Fyp%2Ffull%2Fap1005_pi1_s367409139.mp3",
-          "lrc": "",
-          "duration": 202.210975
         }
       },
       {
