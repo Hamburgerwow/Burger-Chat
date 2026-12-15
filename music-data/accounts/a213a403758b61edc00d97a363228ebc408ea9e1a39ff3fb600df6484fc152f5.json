@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797353672787,
+  "updatedAt": 1797353685240,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2417,
+      "plays": 2418,
       "sources": {
         "netease": 1292,
         "tencent": 8,
         "local": 8,
-        "kugou": 968,
+        "kugou": 969,
         "kuwo": 11,
         "migu": 5
       },
@@ -13739,7 +13739,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 205,
+      "nights": 206,
       "mornings": 79
     },
     "bm:ach": {
@@ -13757,6 +13757,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:A395EBACE0B5C77FEFA034868C68EFD7",
+        "at": 1797353682007,
+        "track": {
+          "id": "A395EBACE0B5C77FEFA034868C68EFD7",
+          "source": "kugou",
+          "name": "fake ring…",
+          "artist": "429",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241231/20241231213334638669.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612160054%2Fa6017bd7a490965cca38ef23f6458da5%2Fv3%2Fa395ebace0b5c77fefa034868c68efd7%2Fyp%2Ffull%2Fap1005_pi1_s1047805260.mp3",
+          "lrc": "",
+          "duration": 142.612403
+        }
+      },
       {
         "key": "kugou:3B2442F938DEB7466523D12D94F322CD",
         "at": 1797353665371,
@@ -14183,21 +14198,6 @@
         "track": {
           "id": "2DB9AD62578A6A6535CFC285ADBE4FE6",
           "source": "netease",
-          "name": "总会",
-          "artist": "刘惜君",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230922/20230922220902349588.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215044226%2F58ccb8db6f9ace088245f2e8a803f5f2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32103553686%2Fc41f%2F82a1%2F9f18%2Fecc285b9ee2ef8486118294d61b320ac.mp3",
-          "lrc": "",
-          "duration": 281.17043
-        }
-      },
-      {
-        "key": "kugou:2DB9AD62578A6A6535CFC285ADBE4FE6",
-        "at": 1797279470016,
-        "track": {
-          "id": "2DB9AD62578A6A6535CFC285ADBE4FE6",
-          "source": "kugou",
           "name": "总会",
           "artist": "刘惜君",
           "album": "",
