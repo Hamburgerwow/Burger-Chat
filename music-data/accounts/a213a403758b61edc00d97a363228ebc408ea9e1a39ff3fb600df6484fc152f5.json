@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797325894317,
+  "updatedAt": 1797325906874,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13742,9 +13742,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2340,
+      "plays": 2341,
       "sources": {
-        "netease": 1273,
+        "netease": 1274,
         "tencent": 8,
         "local": 8,
         "kugou": 910,
@@ -13796,6 +13796,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:3393821269",
+        "at": 1797325892116,
+        "track": {
+          "id": "3393821269",
+          "source": "netease",
+          "name": "古德寺的夏天没有蝉鸣",
+          "artist": "岁屿屿",
+          "album": "",
+          "cover": "https://p1.music.126.net/52SiVtHCPweDJenQW37cAg==/109951173386678846.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.injahow.cn%2Fmeting%2F%3Fserver%3Dnetease%26type%3Durl%26id%3D3393821269",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3393821269",
+          "duration": 193.239
+        }
+      },
       {
         "key": "netease:3470384316",
         "at": 1797325684535,
@@ -14229,21 +14244,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215002342%2F3f9bc1d9ed3383650e514d6361778084%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F25389104166%2Fda41%2Fda6d%2Fd979%2F769466f590a9086da0cb2a72df80d50b.mp3",
           "lrc": "",
           "duration": 233.285668
-        }
-      },
-      {
-        "key": "kugou:390E8508DF4BCE4CE6EB91C00B520E11",
-        "at": 1797265570844,
-        "track": {
-          "id": "390E8508DF4BCE4CE6EB91C00B520E11",
-          "source": "kugou",
-          "name": "일어났어? (유일무이 로맨스 X 안녕하신가영, 원필(DAY6))",
-          "artist": "Hello Gayoung / 元弼",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260902/20260902143604804719.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215005106%2F0a3e62c7f7715c1771f41ab9507f5c5b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28550504049%2F5aea%2F1ec0%2F8edf%2Fee38a41af41c2d5f39650a61ef51689a.mp3",
-          "lrc": "",
-          "duration": 199.146666
         }
       }
     ],
