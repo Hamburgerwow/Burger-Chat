@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797329080795,
+  "updatedAt": 1797329102620,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2356,
+      "plays": 2357,
       "sources": {
         "netease": 1275,
         "tencent": 8,
         "local": 8,
-        "kugou": 924,
+        "kugou": 925,
         "kuwo": 11,
         "migu": 5
       },
@@ -13756,6 +13756,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:B623ACD8D82C2BF396C75FB50E1F0686",
+        "at": 1797329090266,
+        "track": {
+          "id": "B623ACD8D82C2BF396C75FB50E1F0686",
+          "source": "kugou",
+          "name": "もうどくちゅうい (猛毒注意)",
+          "artist": "有绪",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230716/20230716105337626579.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612151804%2Fe56800cc54021df71b7868aebc51f672%2Fv3%2Fb623acd8d82c2bf396c75fb50e1f0686%2Fyp%2Ffull%2Fap1005_pi1_s4122495817.mp3",
+          "lrc": "",
+          "duration": 167.209795
+        }
+      },
       {
         "key": "kugou:DCB1235F9A67D551FCE152BF60545FE6",
         "at": 1797329044090,
@@ -14189,21 +14204,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215024018%2F275d4421deb2d954847e7e7d063f7a54%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17237897813%2Ff125%2Fe408%2F0168%2F3a5772ae97ddb63b9bdd87976d51b542.mp3",
           "lrc": "",
           "duration": 198.888888
-        }
-      },
-      {
-        "key": "kugou:978530B0F642F63E028EFAC0CF55EEDA",
-        "at": 1797272111174,
-        "track": {
-          "id": "978530B0F642F63E028EFAC0CF55EEDA",
-          "source": "kugou",
-          "name": "明知做戏",
-          "artist": "吴雨霏",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260617/20260617032506120239.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215024009%2F966a3721860e41a6b2cec05d71b66023%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17321997847%2F5485%2Fa92a%2F24f4%2F1ada97b5871900d77d7238a317312462.mp3",
-          "lrc": "",
-          "duration": 269.026394
         }
       }
     ],
