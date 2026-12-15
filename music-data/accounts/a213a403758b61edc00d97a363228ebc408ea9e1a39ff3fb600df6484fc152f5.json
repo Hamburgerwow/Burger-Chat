@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797360853376,
+  "updatedAt": 1797360936797,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2451,
+      "plays": 2452,
       "sources": {
         "netease": 1317,
         "tencent": 8,
         "local": 8,
-        "kugou": 977,
+        "kugou": 978,
         "kuwo": 11,
         "migu": 5
       },
@@ -13739,7 +13739,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 239,
+      "nights": 240,
       "mornings": 79
     },
     "bm:ach": {
@@ -13757,6 +13757,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:B623ACD8D82C2BF396C75FB50E1F0686",
+        "at": 1797360932062,
+        "track": {
+          "id": "B623ACD8D82C2BF396C75FB50E1F0686",
+          "source": "kugou",
+          "name": "もうどくちゅうい (猛毒注意)",
+          "artist": "有绪",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230716/20230716105337626579.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612160255%2F6d23a70507f926b77c1f7b8ed4ec7f1e%2Fv3%2Fb623acd8d82c2bf396c75fb50e1f0686%2Fyp%2Ffull%2Fap1005_pi1_s4122495817.mp3",
+          "lrc": "",
+          "duration": 167.209795
+        }
+      },
       {
         "key": "netease:0EE14C2FBF2831D8D218577CB54A6899",
         "at": 1797360680511,
@@ -13995,21 +14010,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261215213459%2Fe38a1993612553b3fac78eae578a6cae%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F14053849567%2Feec3%2Fce8f%2F4cae%2F8b808e3aa64465ae6cd458ae4471dbfc.mp3",
           "lrc": "",
           "duration": 216.814833
-        }
-      },
-      {
-        "key": "kugou:B623ACD8D82C2BF396C75FB50E1F0686",
-        "at": 1797340193284,
-        "track": {
-          "id": "B623ACD8D82C2BF396C75FB50E1F0686",
-          "source": "kugou",
-          "name": "もうどくちゅうい (猛毒注意)",
-          "artist": "有绪",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230716/20230716105337626579.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612151809%2F6b669285579e34d3c42526aec825f16d%2Fv3%2Fb623acd8d82c2bf396c75fb50e1f0686%2Fyp%2Ffull%2Fap1005_pi1_s4122495817.mp3",
-          "lrc": "",
-          "duration": 167.209795
         }
       },
       {
