@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797354868099,
+  "updatedAt": 1797354957083,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,9 +13702,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2427,
+      "plays": 2428,
       "sources": {
-        "netease": 1293,
+        "netease": 1294,
         "tencent": 8,
         "local": 8,
         "kugou": 977,
@@ -13739,7 +13739,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 215,
+      "nights": 216,
       "mornings": 79
     },
     "bm:ach": {
@@ -13757,6 +13757,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:0EE14C2FBF2831D8D218577CB54A6899",
+        "at": 1797354938125,
+        "track": {
+          "id": "0EE14C2FBF2831D8D218577CB54A6899",
+          "source": "netease",
+          "name": "Dreams",
+          "artist": "Alex Ross / Dakota / T-Pain",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260113/20260113162711742432.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216013920%2Fc47499ca3e974305180930542237fceb%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32091779974%2F344c%2F8d68%2F01b6%2Fdc2827f7968124cfe81ffdd9372fed30.mp3",
+          "lrc": "",
+          "duration": 198.437732
+        }
+      },
       {
         "key": "kugou:0EE14C2FBF2831D8D218577CB54A6899",
         "at": 1797354861625,
@@ -14190,21 +14205,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215053016%2Fc5396f95ecfef45621492add199db8c8%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F57193538026%2F9ed8%2F8ce6%2Fb87e%2F99b4d4b01ac553800ca98d8e67b4c375.mp3",
           "lrc": "",
           "duration": 152.666666
-        }
-      },
-      {
-        "key": "kugou:302B24992C2ED2E865B56CD2780FC89F",
-        "at": 1797282300258,
-        "track": {
-          "id": "302B24992C2ED2E865B56CD2780FC89F",
-          "source": "kugou",
-          "name": "Feels Like",
-          "artist": "Kitsune",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210810/20210810064702358569.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.qijieya.cn%2Fmeting%2F%3Fserver%3Dkugou%26type%3Durl%26id%3D302B24992C2ED2E865B56CD2780FC89F",
-          "lrc": "",
-          "duration": 171
         }
       }
     ],
