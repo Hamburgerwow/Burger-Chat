@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797326685169,
+  "updatedAt": 1797326784151,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13742,12 +13742,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2346,
+      "plays": 2347,
       "sources": {
         "netease": 1275,
         "tencent": 8,
         "local": 8,
-        "kugou": 914,
+        "kugou": 915,
         "kuwo": 11,
         "migu": 5
       },
@@ -13796,6 +13796,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:8D3D7F6B06001DF81E8F033F0DA7929A",
+        "at": 1797326776847,
+        "track": {
+          "id": "8D3D7F6B06001DF81E8F033F0DA7929A",
+          "source": "kugou",
+          "name": "慢性失眠 (官方版1.3x)",
+          "artist": "贾格JuggShots",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250307/20250307163531149309.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215175115%2Fc1af092a8978c2696e317a416a7ddf92%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58591196473%2F1670%2F11c5%2F3344%2Fd7aab4d36cbf94f06d7c33ca123a0e62.mp3",
+          "lrc": "",
+          "duration": 142
+        }
+      },
       {
         "key": "kugou:3A08C7B067EC2E9B552AB8664490FCEB",
         "at": 1797326660616,
@@ -14229,21 +14244,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215020017%2F3770e6ca31e62266733f4198fc5060c6%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32092095148%2F2a22%2F4e0d%2F11cd%2Feaba9f79bd77bae317080693471b660d.mp3",
           "lrc": "",
           "duration": 215.992018
-        }
-      },
-      {
-        "key": "netease:712203B60B33A7B6C60683C9F1F80C12",
-        "at": 1797269686203,
-        "track": {
-          "id": "712203B60B33A7B6C60683C9F1F80C12",
-          "source": "netease",
-          "name": "你带着我的青春离去",
-          "artist": "JW",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230301/20230301103701889896.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215002342%2F3f9bc1d9ed3383650e514d6361778084%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F25389104166%2Fda41%2Fda6d%2Fd979%2F769466f590a9086da0cb2a72df80d50b.mp3",
-          "lrc": "",
-          "duration": 233.285668
         }
       }
     ],
