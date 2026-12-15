@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797326469255,
+  "updatedAt": 1797326495733,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13742,12 +13742,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2344,
+      "plays": 2345,
       "sources": {
         "netease": 1275,
         "tencent": 8,
         "local": 8,
-        "kugou": 912,
+        "kugou": 913,
         "kuwo": 11,
         "migu": 5
       },
@@ -13796,6 +13796,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:3A08C7B067EC2E9B552AB8664490FCEB",
+        "at": 1797326484864,
+        "track": {
+          "id": "3A08C7B067EC2E9B552AB8664490FCEB",
+          "source": "kugou",
+          "name": "麦恩莉",
+          "artist": "方大同",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240522/20240522103502320007.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215174623%2Fbe905ba57c2cc7d2df1959b350224b0b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F18747268489%2Fb6a6%2F668e%2Fa953%2F76959252abb60fce6b94b4f6a747e0c6.mp3",
+          "lrc": "",
+          "duration": 288.36
+        }
+      },
       {
         "key": "kugou:F79A3C1551ED318532DB701FDFE29832",
         "at": 1797326463464,
@@ -14079,21 +14094,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261215040248%2F5d093a84c8553651e0fc30cfcd292a64%2Fymusic%2F5553%2F0108%2F045f%2Fb979961e7f6b0df92d13358133860c8f.mp3",
           "lrc": "",
           "duration": 183.485147
-        }
-      },
-      {
-        "key": "kugou:3A08C7B067EC2E9B552AB8664490FCEB",
-        "at": 1797277002475,
-        "track": {
-          "id": "3A08C7B067EC2E9B552AB8664490FCEB",
-          "source": "kugou",
-          "name": "麦恩莉",
-          "artist": "方大同",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240522/20240522103502320007.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215033122%2F4c69f69cff12ddc574261b02c08fabf2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F18747268489%2Fb6a6%2F668e%2Fa953%2F76959252abb60fce6b94b4f6a747e0c6.mp3",
-          "lrc": "",
-          "duration": 288.36
         }
       },
       {
