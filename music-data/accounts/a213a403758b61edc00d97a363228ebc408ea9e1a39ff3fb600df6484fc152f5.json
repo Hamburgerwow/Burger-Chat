@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797353758716,
+  "updatedAt": 1797353908909,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2418,
+      "plays": 2420,
       "sources": {
-        "netease": 1292,
+        "netease": 1293,
         "tencent": 8,
         "local": 8,
-        "kugou": 969,
+        "kugou": 970,
         "kuwo": 11,
         "migu": 5
       },
@@ -13739,7 +13739,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 206,
+      "nights": 208,
       "mornings": 79
     },
     "bm:ach": {
@@ -13759,10 +13759,25 @@
     "bm:history": [
       {
         "key": "kugou:A395EBACE0B5C77FEFA034868C68EFD7",
-        "at": 1797353743969,
+        "at": 1797353902622,
         "track": {
           "id": "A395EBACE0B5C77FEFA034868C68EFD7",
           "source": "kugou",
+          "name": "fake ring…",
+          "artist": "429",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241231/20241231213334638669.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612160058%2Ffd9f1d1e6726e61fd58371678b1b13b6%2Fv3%2Fa395ebace0b5c77fefa034868c68efd7%2Fyp%2Ffull%2Fap1005_pi1_s1047805260.mp3",
+          "lrc": "",
+          "duration": 142.612403
+        }
+      },
+      {
+        "key": "netease:A395EBACE0B5C77FEFA034868C68EFD7",
+        "at": 1797353893824,
+        "track": {
+          "id": "A395EBACE0B5C77FEFA034868C68EFD7",
+          "source": "netease",
           "name": "กอดอุ่น (温暖的拥抱)",
           "artist": "429",
           "album": "",
@@ -14190,21 +14205,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215051904%2F2973473a02320c9d2786cfff29b667f1%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F27451596890%2Fbdaa%2F6046%2Faa5b%2Fddc71d9a428ffa4a57f14654198d0ab9.mp3",
           "lrc": "",
           "duration": 197.59009
-        }
-      },
-      {
-        "key": "netease:2DB9AD62578A6A6535CFC285ADBE4FE6",
-        "at": 1797281640810,
-        "track": {
-          "id": "2DB9AD62578A6A6535CFC285ADBE4FE6",
-          "source": "netease",
-          "name": "总会",
-          "artist": "刘惜君",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230922/20230922220902349588.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215044226%2F58ccb8db6f9ace088245f2e8a803f5f2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32103553686%2Fc41f%2F82a1%2F9f18%2Fecc285b9ee2ef8486118294d61b320ac.mp3",
-          "lrc": "",
-          "duration": 281.17043
         }
       }
     ],
