@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797353085982,
+  "updatedAt": 1797353428376,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2410,
+      "plays": 2413,
       "sources": {
         "netease": 1292,
         "tencent": 8,
         "local": 8,
-        "kugou": 961,
+        "kugou": 964,
         "kuwo": 11,
         "migu": 5
       },
@@ -13739,7 +13739,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 198,
+      "nights": 201,
       "mornings": 79
     },
     "bm:ach": {
@@ -13759,17 +13759,17 @@
     "bm:history": [
       {
         "key": "kugou:DA493C4BF2FA75F9A51820A8E378B861",
-        "at": 1797353078495,
+        "at": 1797353422707,
         "track": {
           "id": "DA493C4BF2FA75F9A51820A8E378B861",
           "source": "kugou",
-          "name": "水中月",
+          "name": "Left Alone - Slowed",
           "artist": "MIKS",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20260827/20260827231204911801.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.qijieya.cn%2Fmeting%2F%3Fserver%3Dkugou%26type%3Durl%26id%3DDA493C4BF2FA75F9A51820A8E378B861",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612160044%2F424174089772162ca05235f482d047fe%2Fv3%2Fda493c4bf2fa75f9a51820a8e378b861%2Fyp%2Ffull%2Fap1005_pi1_s2764305509.mp3",
           "lrc": "",
-          "duration": 171
+          "duration": 171.130453
         }
       },
       {
