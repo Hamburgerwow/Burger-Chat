@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797352320440,
+  "updatedAt": 1797352371068,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,9 +13702,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2398,
+      "plays": 2399,
       "sources": {
-        "netease": 1291,
+        "netease": 1292,
         "tencent": 8,
         "local": 8,
         "kugou": 950,
@@ -13739,7 +13739,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 186,
+      "nights": 187,
       "mornings": 79
     },
     "bm:ach": {
@@ -13757,6 +13757,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:19E768B898576294A0BC4001C6B4C38B",
+        "at": 1797352356668,
+        "track": {
+          "id": "19E768B898576294A0BC4001C6B4C38B",
+          "source": "netease",
+          "name": "Demons",
+          "artist": "Felix Snow / ROZES",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216005615%2F9dac2c0338aac15da738f524bd679a4b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17237897813%2Ff125%2Fe408%2F0168%2F3a5772ae97ddb63b9bdd87976d51b542.mp3",
+          "lrc": "",
+          "duration": 198.888888
+        }
+      },
       {
         "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
         "at": 1797352275679,
@@ -14190,21 +14205,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612150344%2F86dd8ce5f0ce322d6df21f03bcbadc32%2Fv3%2F44ea5ef6973bd5b5f8d6172262806ea1%2Fyp%2Ffull%2Fap1005_pi1_s1468733990.mp3",
           "lrc": "",
           "duration": 215.624988
-        }
-      },
-      {
-        "key": "kugou:9A1FEEEDE3C6B8C17ADB5B65E38B6577",
-        "at": 1797277070186,
-        "track": {
-          "id": "9A1FEEEDE3C6B8C17ADB5B65E38B6577",
-          "source": "kugou",
-          "name": "山楂树の恋",
-          "artist": "程佳佳",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250401/20250401151254525925.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261215040248%2F5d093a84c8553651e0fc30cfcd292a64%2Fymusic%2F5553%2F0108%2F045f%2Fb979961e7f6b0df92d13358133860c8f.mp3",
-          "lrc": "",
-          "duration": 183.485147
         }
       }
     ],
