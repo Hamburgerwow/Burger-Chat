@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797353591110,
+  "updatedAt": 1797353600721,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2415,
+      "plays": 2416,
       "sources": {
         "netease": 1292,
         "tencent": 8,
         "local": 8,
-        "kugou": 966,
+        "kugou": 967,
         "kuwo": 11,
         "migu": 5
       },
@@ -13739,7 +13739,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 203,
+      "nights": 204,
       "mornings": 79
     },
     "bm:ach": {
@@ -13757,6 +13757,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:3B2442F938DEB7466523D12D94F322CD",
+        "at": 1797353587457,
+        "track": {
+          "id": "3B2442F938DEB7466523D12D94F322CD",
+          "source": "kugou",
+          "name": "กอดอุ่น (温暖的拥抱)",
+          "artist": "Butterbear",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250314/20250314181602265699.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.qijieya.cn%2Fmeting%2F%3Fserver%3Dkugou%26type%3Durl%26id%3D3B2442F938DEB7466523D12D94F322CD",
+          "lrc": "",
+          "duration": 190
+        }
+      },
       {
         "key": "kugou:DA493C4BF2FA75F9A51820A8E378B861",
         "at": 1797353565192,
@@ -14190,21 +14205,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215044226%2F58ccb8db6f9ace088245f2e8a803f5f2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32103553686%2Fc41f%2F82a1%2F9f18%2Fecc285b9ee2ef8486118294d61b320ac.mp3",
           "lrc": "",
           "duration": 281.17043
-        }
-      },
-      {
-        "key": "kugou:00D75FA648A07C7C79C21C40312C1350",
-        "at": 1797278571129,
-        "track": {
-          "id": "00D75FA648A07C7C79C21C40312C1350",
-          "source": "kugou",
-          "name": "Black Magic",
-          "artist": "Jonasu",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228162426416744.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215042749%2Fdf1b80382ace69fa664d902167398764%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19289252578%2Ffb26%2F4f67%2F01d8%2F598ce99809f7e8c9f5a25955347cb5d2.mp3",
-          "lrc": "",
-          "duration": 174.19356
         }
       }
     ],
