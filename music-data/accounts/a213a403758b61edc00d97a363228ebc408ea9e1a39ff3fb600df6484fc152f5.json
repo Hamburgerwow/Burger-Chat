@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797328431636,
+  "updatedAt": 1797328449619,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13626,60 +13626,34 @@
         "mode": "browser"
       },
       {
+        "id": "2",
         "name": "星海音乐源",
-        "description": "主API：GDAPI（动态稳定源） | 备用API：聚合接口",
-        "version": "v2.3.0",
-        "author": "万去了了 & 适配",
-        "homepage": "https://zrcdy.dpdns.org/",
-        "url": "https://raw.githubusercontent.com/hwxlikemi/lxs/main/xinghai-music-source2.3.0.js",
-        "platforms": [
-          "kw",
-          "kg",
-          "tx",
-          "wy",
-          "mg"
-        ],
-        "qualities": [
-          "lossless",
-          "standard",
-          "low"
-        ],
-        "available": true,
-        "paid": false,
-        "buyUrl": "",
-        "enabled": true,
-        "importedAt": 1796202681968,
-        "type": "online",
-        "storeId": "found-tpwxwd",
-        "updatedAt": 1796723426700
+        "repo": "",
+        "home": "",
+        "download": "",
+        "ver": "",
+        "update": "",
+        "updated": 0,
+        "at": 1797328424401,
+        "dirName": "浏览器下载目录",
+        "file": "",
+        "size": 0,
+        "mode": "browser"
       },
       {
+        "id": "3",
         "name": "星澜聚合音源 (StellarWave)",
-        "description": "星澜 v4.0.2 与墨澜 v2.3.6 融合版：落月 QQ 主线路 + 云记（海堂）/HYWmusic/星海/念心等备用后端，支持母带/全景声/汽水音乐",
-        "version": "v4.0.2",
-        "author": "星澜团队",
-        "homepage": "https://github.com/your-repo/StellarWave",
-        "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/xinglan/latest.js",
-        "platforms": [
-          "kw",
-          "kg",
-          "tx",
-          "wy",
-          "mg"
-        ],
-        "qualities": [
-          "lossless",
-          "standard",
-          "low"
-        ],
-        "available": true,
-        "paid": false,
-        "buyUrl": "",
-        "enabled": true,
-        "importedAt": 1796121377411,
-        "type": "online",
-        "storeId": "found-c2vjk8",
-        "updatedAt": 1796723426875
+        "repo": "",
+        "home": "",
+        "download": "",
+        "ver": "",
+        "update": "",
+        "updated": 0,
+        "at": 1797328425726,
+        "dirName": "浏览器下载目录",
+        "file": "",
+        "size": 0,
+        "mode": "browser"
       },
       {
         "id": "4",
