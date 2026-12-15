@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797340200183,
+  "updatedAt": 1797340209513,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2364,
+      "plays": 2365,
       "sources": {
         "netease": 1275,
         "tencent": 8,
         "local": 8,
-        "kugou": 932,
+        "kugou": 933,
         "kuwo": 11,
         "migu": 5
       },
@@ -13756,6 +13756,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:E74828FB7F852F12FFF9998C7886D17F",
+        "at": 1797340202070,
+        "track": {
+          "id": "E74828FB7F852F12FFF9998C7886D17F",
+          "source": "kugou",
+          "name": "小桥夜雨",
+          "artist": "锦零",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20200115/20200115163807431119.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261215213459%2Fe38a1993612553b3fac78eae578a6cae%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F14053849567%2Feec3%2Fce8f%2F4cae%2F8b808e3aa64465ae6cd458ae4471dbfc.mp3",
+          "lrc": "",
+          "duration": 216.814833
+        }
+      },
       {
         "key": "kugou:B623ACD8D82C2BF396C75FB50E1F0686",
         "at": 1797340193284,
@@ -14189,21 +14204,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612150220%2F0164a8f1a735a1b7e4fff2d5dbf6f814%2Fv3%2F899c0a15056a8e9720c68b153cc8c56d%2Fyp%2Ffull%2Fap1005_pi1_s3945367714.mp3",
           "lrc": "",
           "duration": 76.97356
-        }
-      },
-      {
-        "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
-        "at": 1797272383916,
-        "track": {
-          "id": "19E768B898576294A0BC4001C6B4C38B",
-          "source": "kugou",
-          "name": "Demons",
-          "artist": "Felix Snow / ROZES",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215024018%2F275d4421deb2d954847e7e7d063f7a54%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17237897813%2Ff125%2Fe408%2F0168%2F3a5772ae97ddb63b9bdd87976d51b542.mp3",
-          "lrc": "",
-          "duration": 198.888888
         }
       }
     ],
