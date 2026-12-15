@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797327294224,
+  "updatedAt": 1797327311009,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13742,12 +13742,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2350,
+      "plays": 2351,
       "sources": {
         "netease": 1275,
         "tencent": 8,
         "local": 8,
-        "kugou": 918,
+        "kugou": 919,
         "kuwo": 11,
         "migu": 5
       },
@@ -13796,6 +13796,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:1EE5F6B65FAD7471D117595316305D73",
+        "at": 1797327289442,
+        "track": {
+          "id": "1EE5F6B65FAD7471D117595316305D73",
+          "source": "kugou",
+          "name": "致爱 Your Song",
+          "artist": "鹿晗",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217144305245982.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215175947%2Ff46f5f990601e05aa9e8ec9e065cb798%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11845067232%2Fb8ea%2F3fb1%2Fcca3%2F2855ee83cca4478e6eeee6efabf735d2.mp3",
+          "lrc": "",
+          "duration": 191.381519
+        }
+      },
       {
         "key": "kugou:8D3D7F6B06001DF81E8F033F0DA7929A",
         "at": 1797327169809,
@@ -14229,21 +14244,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215024009%2F966a3721860e41a6b2cec05d71b66023%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17321997847%2F5485%2Fa92a%2F24f4%2F1ada97b5871900d77d7238a317312462.mp3",
           "lrc": "",
           "duration": 269.026394
-        }
-      },
-      {
-        "key": "kugou:7D2731B4BE3D79602E19DF76409099F6",
-        "at": 1797271976329,
-        "track": {
-          "id": "7D2731B4BE3D79602E19DF76409099F6",
-          "source": "kugou",
-          "name": "氹我",
-          "artist": "JW",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250125/20250125121724771447.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215020017%2F3770e6ca31e62266733f4198fc5060c6%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32092095148%2F2a22%2F4e0d%2F11cd%2Feaba9f79bd77bae317080693471b660d.mp3",
-          "lrc": "",
-          "duration": 215.992018
         }
       }
     ],
