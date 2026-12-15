@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797326229658,
+  "updatedAt": 1797326264762,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13742,12 +13742,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2342,
+      "plays": 2343,
       "sources": {
         "netease": 1275,
         "tencent": 8,
         "local": 8,
-        "kugou": 910,
+        "kugou": 911,
         "kuwo": 11,
         "migu": 5
       },
@@ -13796,6 +13796,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:F79A3C1551ED318532DB701FDFE29832",
+        "at": 1797326229358,
+        "track": {
+          "id": "F79A3C1551ED318532DB701FDFE29832",
+          "source": "kugou",
+          "name": "一千零一夜",
+          "artist": "刘美麟",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240621/20240621143402491459.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261215174200%2F6cc60ef7db287065e8b3a2686831a54e%2Fymusic%2Fecff%2F35ef%2F3fad%2Fbf41c8b0e4dd192648ca182f7f8c6ef6.mp3",
+          "lrc": "",
+          "duration": 182.482789
+        }
+      },
       {
         "key": "netease:2154219378",
         "at": 1797326133350,
@@ -13974,21 +13989,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215044226%2F58ccb8db6f9ace088245f2e8a803f5f2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32103553686%2Fc41f%2F82a1%2F9f18%2Fecc285b9ee2ef8486118294d61b320ac.mp3",
           "lrc": "",
           "duration": 281.17043
-        }
-      },
-      {
-        "key": "kugou:F79A3C1551ED318532DB701FDFE29832",
-        "at": 1797279004770,
-        "track": {
-          "id": "F79A3C1551ED318532DB701FDFE29832",
-          "source": "kugou",
-          "name": "一千零一夜",
-          "artist": "刘美麟",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240621/20240621143402491459.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261215042806%2Fb87741bbafac18a5d400829cfc52b8bb%2Fymusic%2Fecff%2F35ef%2F3fad%2Fbf41c8b0e4dd192648ca182f7f8c6ef6.mp3",
-          "lrc": "",
-          "duration": 182.482789
         }
       },
       {
