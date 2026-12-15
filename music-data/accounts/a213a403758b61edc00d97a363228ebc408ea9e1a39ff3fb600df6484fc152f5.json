@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797326138358,
+  "updatedAt": 1797326160452,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13742,9 +13742,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2341,
+      "plays": 2342,
       "sources": {
-        "netease": 1274,
+        "netease": 1275,
         "tencent": 8,
         "local": 8,
         "kugou": 910,
@@ -13797,6 +13797,21 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "netease:2154219378",
+        "at": 1797326133350,
+        "track": {
+          "id": "2154219378",
+          "source": "netease",
+          "name": "はいよろこんで",
+          "artist": "こっちのけんと",
+          "album": "",
+          "cover": "https://p1.music.126.net/_cqLAaqEBJnR_stKbnuE5g==/109951169575235469.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.injahow.cn%2Fmeting%2F%3Fserver%3Dnetease%26type%3Durl%26id%3D2154219378",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2154219378",
+          "duration": 162
+        }
+      },
+      {
         "key": "netease:3393821269",
         "at": 1797325892116,
         "track": {
@@ -13824,21 +13839,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.qijieya.cn%2Fmeting%2F%3Fserver%3Dnetease%26type%3Durl%26id%3D3470384316",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3470384316",
           "duration": 204.826
-        }
-      },
-      {
-        "key": "netease:2154219378",
-        "at": 1797325557076,
-        "track": {
-          "id": "2154219378",
-          "source": "netease",
-          "name": "はいよろこんで",
-          "artist": "こっちのけんと",
-          "album": "",
-          "cover": "https://p1.music.126.net/_cqLAaqEBJnR_stKbnuE5g==/109951169575235469.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.qijieya.cn%2Fmeting%2F%3Fserver%3Dnetease%26type%3Durl%26id%3D2154219378",
-          "lrc": "",
-          "duration": 162
         }
       },
       {
