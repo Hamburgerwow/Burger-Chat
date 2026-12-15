@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797354219544,
+  "updatedAt": 1797354837798,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2422,
+      "plays": 2425,
       "sources": {
         "netease": 1293,
         "tencent": 8,
         "local": 8,
-        "kugou": 972,
+        "kugou": 975,
         "kuwo": 11,
         "migu": 5
       },
@@ -13739,7 +13739,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 210,
+      "nights": 213,
       "mornings": 79
     },
     "bm:ach": {
@@ -13759,7 +13759,7 @@
     "bm:history": [
       {
         "key": "kugou:A395EBACE0B5C77FEFA034868C68EFD7",
-        "at": 1797354210705,
+        "at": 1797354831089,
         "track": {
           "id": "A395EBACE0B5C77FEFA034868C68EFD7",
           "source": "kugou",
@@ -13767,7 +13767,7 @@
           "artist": "429",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20241231/20241231213334638669.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612160058%2Ffd9f1d1e6726e61fd58371678b1b13b6%2Fv3%2Fa395ebace0b5c77fefa034868c68efd7%2Fyp%2Ffull%2Fap1005_pi1_s1047805260.mp3",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612160103%2F97be7e0ac95465315e4fb1090be5f69f%2Fv3%2Fa395ebace0b5c77fefa034868c68efd7%2Fyp%2Ffull%2Fap1005_pi1_s1047805260.mp3",
           "lrc": "",
           "duration": 142.612403
         }
