@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797328402171,
+  "updatedAt": 1797328431636,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13604,7 +13604,7 @@
         "ver": "",
         "update": "",
         "updated": 0,
-        "at": 1797326894795,
+        "at": 1797328423602,
         "dirName": "浏览器下载目录",
         "file": "",
         "size": 0,
@@ -13619,7 +13619,7 @@
         "ver": "",
         "update": "",
         "updated": 0,
-        "at": 1797282970180,
+        "at": 1797328423945,
         "dirName": "浏览器下载目录",
         "file": "",
         "size": 0,
@@ -13682,72 +13682,58 @@
         "updatedAt": 1796723426875
       },
       {
+        "id": "4",
         "name": "lx-玉宁熙-Pro",
-        "description": "不出意外的话 最后一版 有缘再见",
-        "version": "v1.2.2",
-        "author": "ynx(2363768762)",
-        "homepage": "",
-        "url": "https://raw.githubusercontent.com/Macrohard0001/lx-ikun-music-sources/main/V260810/推荐/lx-玉宁熙V1.2.2.js",
-        "platforms": [
-          "kw",
-          "kg",
-          "tx",
-          "wy",
-          "mg"
-        ],
-        "qualities": [
-          "lossless",
-          "standard",
-          "low"
-        ],
-        "available": true,
-        "paid": false,
-        "buyUrl": "",
-        "enabled": true,
-        "importedAt": 1796121264595,
-        "type": "online",
-        "storeId": "found-vq2ck",
-        "updatedAt": 1796723427279
+        "repo": "",
+        "home": "",
+        "download": "",
+        "ver": "",
+        "update": "",
+        "updated": 0,
+        "at": 1797328421178,
+        "dirName": "浏览器下载目录",
+        "file": "",
+        "size": 0,
+        "mode": "browser"
       },
       {
+        "id": "5",
         "name": "溯音音源",
-        "description": "集成QQ、网易、酷我、咪咕音乐平台 ，QQ群1078955749",
-        "version": "v1",
-        "author": "竹佀",
-        "homepage": "",
-        "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/suyin/latest.js",
-        "platforms": [
-          "kw",
-          "tx",
-          "wy",
-          "mg"
-        ],
-        "enabled": true,
-        "importedAt": 1796119532453,
-        "type": "online",
-        "storeId": "found-1ibbln9",
-        "updatedAt": 1796723427457
+        "repo": "",
+        "home": "",
+        "download": "",
+        "ver": "",
+        "update": "",
+        "updated": 0,
+        "at": 1797328415290,
+        "dirName": "浏览器下载目录",
+        "file": "",
+        "size": 0,
+        "mode": "browser"
       },
       {
+        "id": "6",
         "name": "青听音源",
-        "description": "关注微信公众号: 元力菌",
-        "version": "1.1",
-        "author": "微信公众号: 元力菌",
-        "homepage": "微信公众号: 元力菌",
-        "url": "https://13413.kstore.vip/QingMusic/music.json",
-        "platforms": [],
-        "enabled": true,
-        "importedAt": 1795638326966,
-        "updatedAt": 1796723427636
+        "repo": "",
+        "home": "",
+        "download": "",
+        "ver": "",
+        "update": "",
+        "updated": 0,
+        "at": 1797328420004,
+        "dirName": "浏览器下载目录",
+        "file": "",
+        "size": 0,
+        "mode": "browser"
       }
     ],
     "bm:stats": {
-      "plays": 2352,
+      "plays": 2353,
       "sources": {
         "netease": 1275,
         "tencent": 8,
         "local": 8,
-        "kugou": 920,
+        "kugou": 921,
         "kuwo": 11,
         "migu": 5
       },
@@ -13798,7 +13784,7 @@
     "bm:history": [
       {
         "key": "kugou:1EE5F6B65FAD7471D117595316305D73",
-        "at": 1797327365834,
+        "at": 1797328418788,
         "track": {
           "id": "1EE5F6B65FAD7471D117595316305D73",
           "source": "kugou",
