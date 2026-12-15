@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797353428376,
+  "updatedAt": 1797353456029,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2413,
+      "plays": 2414,
       "sources": {
         "netease": 1292,
         "tencent": 8,
         "local": 8,
-        "kugou": 964,
+        "kugou": 965,
         "kuwo": 11,
         "migu": 5
       },
@@ -13739,7 +13739,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 201,
+      "nights": 202,
       "mornings": 79
     },
     "bm:ach": {
@@ -13759,11 +13759,11 @@
     "bm:history": [
       {
         "key": "kugou:DA493C4BF2FA75F9A51820A8E378B861",
-        "at": 1797353422707,
+        "at": 1797353426738,
         "track": {
           "id": "DA493C4BF2FA75F9A51820A8E378B861",
           "source": "kugou",
-          "name": "Left Alone - Slowed",
+          "name": "水中月",
           "artist": "MIKS",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20260827/20260827231204911801.jpg",
