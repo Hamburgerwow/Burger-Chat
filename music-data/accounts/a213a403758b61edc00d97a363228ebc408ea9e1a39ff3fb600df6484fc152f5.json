@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797351270751,
+  "updatedAt": 1797351284417,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2389,
+      "plays": 2390,
       "sources": {
         "netease": 1291,
         "tencent": 8,
         "local": 8,
-        "kugou": 941,
+        "kugou": 942,
         "kuwo": 11,
         "migu": 5
       },
@@ -13739,7 +13739,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 177,
+      "nights": 178,
       "mornings": 79
     },
     "bm:ach": {
@@ -13757,6 +13757,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:712203B60B33A7B6C60683C9F1F80C12",
+        "at": 1797351274277,
+        "track": {
+          "id": "712203B60B33A7B6C60683C9F1F80C12",
+          "source": "kugou",
+          "name": "你带着我的青春离去",
+          "artist": "JW",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230301/20230301103701889896.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216003933%2F2e49ff39f6a66ac2c17a78f9eb0a39e6%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F25389104166%2Fda41%2Fda6d%2Fd979%2F769466f590a9086da0cb2a72df80d50b.mp3",
+          "lrc": "",
+          "duration": 233.285668
+        }
+      },
       {
         "key": "netease:F90BE042DC7EB01D61B0815D64328769",
         "at": 1797351244381,
@@ -14190,21 +14205,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612150300%2F2a1b41e3e8c8f04ba03167011846c1e0%2Fv3%2Ff690843491e65992b48eaaebc46ce6c3%2Fyp%2Ffull%2Fap1005_pi1_s3701534384.mp3",
           "lrc": "",
           "duration": 166
-        }
-      },
-      {
-        "key": "kugou:1C8644BED4150B2B719CFFF2A2D3B4C1",
-        "at": 1797274851122,
-        "track": {
-          "id": "1C8644BED4150B2B719CFFF2A2D3B4C1",
-          "source": "kugou",
-          "name": "Wait",
-          "artist": "Martin Jensen / Loote",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101111013987984.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261215032548%2Fc26c3b7e145688fb69b8f587a29fc79d%2Fymusic%2F525e%2F5108%2F0f59%2Fe4d3a1289afb0c2f6f0a83d099c97bbb.mp3",
-          "lrc": "",
-          "duration": 165.083809
         }
       }
     ],
