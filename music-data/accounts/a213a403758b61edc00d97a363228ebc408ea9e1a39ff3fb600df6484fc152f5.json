@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797348770864,
+  "updatedAt": 1797348930574,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,9 +13702,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2377,
+      "plays": 2378,
       "sources": {
-        "netease": 1279,
+        "netease": 1280,
         "tencent": 8,
         "local": 8,
         "kugou": 941,
@@ -13756,6 +13756,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:F90BE042DC7EB01D61B0815D64328769",
+        "at": 1797348921034,
+        "track": {
+          "id": "F90BE042DC7EB01D61B0815D64328769",
+          "source": "netease",
+          "name": "隐藏结局",
+          "artist": "南瓜造梦局",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612152332%2F287c01101e65374563c476bc6e7b7389%2Fv3%2Ff90be042dc7eb01d61b0815d64328769%2Fyp%2Ffull%2Fap1005_pi1_s1472862047.mp3",
+          "lrc": "",
+          "duration": 307.014897
+        }
+      },
       {
         "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
         "at": 1797348765998,
@@ -14189,21 +14204,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261215032548%2Fc26c3b7e145688fb69b8f587a29fc79d%2Fymusic%2F525e%2F5108%2F0f59%2Fe4d3a1289afb0c2f6f0a83d099c97bbb.mp3",
           "lrc": "",
           "duration": 165.083809
-        }
-      },
-      {
-        "key": "kugou:D237CEAE1ACCC9A095CE99866CB3B31D",
-        "at": 1797274841359,
-        "track": {
-          "id": "D237CEAE1ACCC9A095CE99866CB3B31D",
-          "source": "kugou",
-          "name": "梦时",
-          "artist": "贾格JuggShots",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241230/20241230145543810125.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215030537%2Ff5bcebc432822123c8e68f405f8125c3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F57234223945%2F7b1f%2F9519%2F0b8d%2F0555991eb446d9ab1d92233e5a9f58f5.mp3",
-          "lrc": "",
-          "duration": 152
         }
       }
     ],
