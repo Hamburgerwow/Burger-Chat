@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797352702137,
+  "updatedAt": 1797352821482,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2404,
+      "plays": 2407,
       "sources": {
         "netease": 1292,
         "tencent": 8,
         "local": 8,
-        "kugou": 955,
+        "kugou": 958,
         "kuwo": 11,
         "migu": 5
       },
@@ -13739,7 +13739,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 192,
+      "nights": 195,
       "mornings": 79
     },
     "bm:ach": {
@@ -13758,8 +13758,38 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:DA493C4BF2FA75F9A51820A8E378B861",
+        "at": 1797352807238,
+        "track": {
+          "id": "DA493C4BF2FA75F9A51820A8E378B861",
+          "source": "kugou",
+          "name": "Left Alone - Slowed",
+          "artist": "MIKS",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260827/20260827231204911801.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.qijieya.cn%2Fmeting%2F%3Fserver%3Dkugou%26type%3Durl%26id%3DDA493C4BF2FA75F9A51820A8E378B861",
+          "lrc": "",
+          "duration": 171
+        }
+      },
+      {
+        "key": "kugou:A4E85174E01BFD13784371A48A160902",
+        "at": 1797352733105,
+        "track": {
+          "id": "A4E85174E01BFD13784371A48A160902",
+          "source": "kugou",
+          "name": "水中月",
+          "artist": "原来是萝卜丫",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250418/20250418113655866862.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216010352%2Fb438183f0691591dc7a3decef6e8820e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45107068824%2F42a4%2Fac9c%2F001d%2F725cea0d371c73965b2504d0554c5880.mp3",
+          "lrc": "",
+          "duration": 238.596062
+        }
+      },
+      {
         "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
-        "at": 1797352694320,
+        "at": 1797352710266,
         "track": {
           "id": "172003E0B335817E59EA3A56072EC7AF",
           "source": "kugou",
@@ -14175,36 +14205,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215042749%2Fdf1b80382ace69fa664d902167398764%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19289252578%2Ffb26%2F4f67%2F01d8%2F598ce99809f7e8c9f5a25955347cb5d2.mp3",
           "lrc": "",
           "duration": 174.19356
-        }
-      },
-      {
-        "key": "netease:574921261",
-        "at": 1797278477021,
-        "track": {
-          "id": "574921261",
-          "source": "netease",
-          "name": "一千零一夜",
-          "artist": "刘美麟",
-          "album": "",
-          "cover": "https://p1.music.126.net/e-ggFOY7g36uBGOqF_U2yQ==/109951172864636589.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261215042614%2F20a2e856abafe15082b95a7660d0c727%2Fymusic%2Fecff%2F35ef%2F3fad%2Fbf41c8b0e4dd192648ca182f7f8c6ef6.mp3",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=574921261",
-          "duration": 182.482789
-        }
-      },
-      {
-        "key": "kugou:2589E11CB9CFE6B75047664531FA4D69",
-        "at": 1797278037255,
-        "track": {
-          "id": "2589E11CB9CFE6B75047664531FA4D69",
-          "source": "kugou",
-          "name": "HYPER SWEET",
-          "artist": "EmoCosine / Synthion",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101191832905651.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612150351%2Fa794ab5904911e29daa02ed1405c579e%2Fv3%2F2589e11cb9cfe6b75047664531fa4d69%2Fyp%2Ffull%2Fap1005_pi1_s1828556693.mp3",
-          "lrc": "",
-          "duration": 225
         }
       }
     ],
