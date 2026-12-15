@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797325570142,
+  "updatedAt": 1797325691184,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13742,9 +13742,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2339,
+      "plays": 2340,
       "sources": {
-        "netease": 1272,
+        "netease": 1273,
         "tencent": 8,
         "local": 8,
         "kugou": 910,
@@ -13796,6 +13796,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:3470384316",
+        "at": 1797325684535,
+        "track": {
+          "id": "3470384316",
+          "source": "netease",
+          "name": "春が灯り - When Spring Glows",
+          "artist": "米津玄師",
+          "album": "",
+          "cover": "https://p2.music.126.net/QwCLwobGq3GtQ63G0pDzQQ==/109951174418599132.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.qijieya.cn%2Fmeting%2F%3Fserver%3Dnetease%26type%3Durl%26id%3D3470384316",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3470384316",
+          "duration": 204.826
+        }
+      },
       {
         "key": "netease:2154219378",
         "at": 1797325557076,
@@ -14229,21 +14244,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215005106%2F0a3e62c7f7715c1771f41ab9507f5c5b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28550504049%2F5aea%2F1ec0%2F8edf%2Fee38a41af41c2d5f39650a61ef51689a.mp3",
           "lrc": "",
           "duration": 199.146666
-        }
-      },
-      {
-        "key": "kugou:712203B60B33A7B6C60683C9F1F80C12",
-        "at": 1797265516403,
-        "track": {
-          "id": "712203B60B33A7B6C60683C9F1F80C12",
-          "source": "kugou",
-          "name": "你带着我的青春离去",
-          "artist": "JW",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230301/20230301103701889896.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215002342%2F3f9bc1d9ed3383650e514d6361778084%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F25389104166%2Fda41%2Fda6d%2Fd979%2F769466f590a9086da0cb2a72df80d50b.mp3",
-          "lrc": "",
-          "duration": 233.285668
         }
       }
     ],
