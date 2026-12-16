@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797444295725,
+  "updatedAt": 1797444573198,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,9 +175,7 @@
             "album": "",
             "pub": 0
           }
-        ],
-        "coverSrc": "platform",
-        "coverAt": 1797443169310
+        ]
       },
       {
         "key": "imp-kugou-user-16",
@@ -13874,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2663,
+      "plays": 2666,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1181,
+        "kugou": 1184,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13910,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 300,
+      "nights": 303,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,6 +13928,51 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:102F36C4DD899CA8AEB93089F685959B",
+        "at": 1797444545993,
+        "track": {
+          "id": "102F36C4DD899CA8AEB93089F685959B",
+          "source": "kugou",
+          "name": "大好きなスキが大好き!!",
+          "artist": "ぽて",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260507/20260507150012743289.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217023403%2Fc3ac74aaeefd6ed75356e1c3a1c17755%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58434530380%2F9077%2F3249%2F121f%2F83dc1a942b2287c23348a105c3c1d3a7.flac",
+          "lrc": "",
+          "duration": 163.69941
+        }
+      },
+      {
+        "key": "kugou:BF958C68627CEBED448D113D7129BD24",
+        "at": 1797444415679,
+        "track": {
+          "id": "BF958C68627CEBED448D113D7129BD24",
+          "source": "kugou",
+          "name": "飞花不是花",
+          "artist": "王唯旖",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250826/20250826184241801063.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217023154%2F8db30ddb6e1e2e88e3d66ef1d555e1a5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F60550354766%2F5758%2F49cc%2F458f%2F00f721a2326a15df956041e6fb9e5100.flac",
+          "lrc": "",
+          "duration": 195.161291
+        }
+      },
+      {
+        "key": "kugou:3CAA331C1F90CD132E015D5F5B60B8D9",
+        "at": 1797444315322,
+        "track": {
+          "id": "3CAA331C1F90CD132E015D5F5B60B8D9",
+          "source": "kugou",
+          "name": "Hand in Hand",
+          "artist": "livetune / 初音ミク",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20170831/20170831170021140537.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170205%2F39234fd9c6341cf7ed1f855d275876dd%2Fv3%2F3caa331c1f90cd132e015d5f5b60b8d9%2Fyp%2Ffull%2Fap1005_pi1_s1637189218.mp3",
+          "lrc": "",
+          "duration": 312
+        }
+      },
       {
         "key": "kugou:33CAF73FD0809D487D3BD9DF95D73892",
         "at": 1797444200430,
@@ -14123,21 +14166,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217021235%2F378824eaf437a6936ca358fe75985808%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17243790468%2Fd5f7%2F9347%2Febef%2Fc245ebfd0fdf508fcf7d47046bab3f39.flac",
           "lrc": "",
           "duration": 220.8
-        }
-      },
-      {
-        "key": "kugou:3CAA331C1F90CD132E015D5F5B60B8D9",
-        "at": 1797443183653,
-        "track": {
-          "id": "3CAA331C1F90CD132E015D5F5B60B8D9",
-          "source": "kugou",
-          "name": "Hand in Hand",
-          "artist": "livetune / 初音ミク",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20170831/20170831170021140537.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261217021120%2F3901fcf066d056e23d62c68cbdbb490c%2Fymusic%2Fc9ae%2Fd612%2Fa398%2F8e125cf0ac05ebeef68ce5752331cf10.flac",
-          "lrc": "",
-          "duration": 311.546666
         }
       },
       {
@@ -14348,36 +14376,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170046%2F96359660a9d21b21528418dcf7566d55%2Fv3%2Fdcb1235f9a67d551fce152bf60545fe6%2Fyp%2Ffull%2Fap1005_pi1_s367409139.mp3",
           "lrc": "",
           "duration": 202.210975
-        }
-      },
-      {
-        "key": "kugou:21AEA044C49E0A806037F6339D5BF0A3",
-        "at": 1797439461576,
-        "track": {
-          "id": "21AEA044C49E0A806037F6339D5BF0A3",
-          "source": "kugou",
-          "name": "Fantasy",
-          "artist": "ALisa",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20200630/20200630164912847980.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217010920%2Fac13373953487d77cc7187571ff208fc%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F84468792278%2F2ce8%2Fa4a0%2Fb181%2F244736507c9363aa189f56cdc7d170b3.mp3%3Fvuutv%3DcRtlh44o1JE%2BaWgYFAc4EsFICzt1tz2y7Ar7tVDGEPEEo12QasGtmYCXhVUnS77kgtqICVyjrRbms9YUMAfytAT5wD9jtdS3nE4GvATxlM821QeZ7yE%2Bxb19VqVUbX7i%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "",
-          "duration": 213.337958
-        }
-      },
-      {
-        "key": "kugou:944163B244D0F221AAD9A4647C1F5641",
-        "at": 1797439254002,
-        "track": {
-          "id": "944163B244D0F221AAD9A4647C1F5641",
-          "source": "kugou",
-          "name": "风月",
-          "artist": "林景云NuNew (Chawarin Perdpiriyawong)",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250324/20250324120805316450.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217005603%2Ffa63bf0f3012fdc190d9586b9f03250a%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58088527442%2F3e66%2F064b%2F40a2%2Fa5b866c243843755613d7bac87cf173d.flac",
-          "lrc": "",
-          "duration": 215.322583
         }
       }
     ],
