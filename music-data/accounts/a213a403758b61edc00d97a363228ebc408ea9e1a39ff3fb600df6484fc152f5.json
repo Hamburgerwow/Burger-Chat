@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797447005395,
+  "updatedAt": 1797447032445,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2676,
+      "plays": 2678,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1194,
+        "kugou": 1196,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 313,
+      "nights": 315,
       "mornings": 79
     },
     "bm:ach": {
@@ -13932,7 +13932,7 @@
     "bm:history": [
       {
         "key": "kugou:204CCA9CD3C7DA9C43BAA5FEBC44F9C4",
-        "at": 1797447003308,
+        "at": 1797447015206,
         "track": {
           "id": "204CCA9CD3C7DA9C43BAA5FEBC44F9C4",
           "source": "kugou",
@@ -13943,6 +13943,21 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217031243%2Ffde5f1e26a150a9155b228dc39c8c608%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F24207877293%2Fdad5%2F92d2%2Fb405%2F194e9aa014170eed2ca38a28fca39fbd.flac",
           "lrc": "",
           "duration": 195.01009
+        }
+      },
+      {
+        "key": "kugou:C29F4BFF11AA7D0D24837FC6C81D22D0",
+        "at": 1797447013485,
+        "track": {
+          "id": "C29F4BFF11AA7D0D24837FC6C81D22D0",
+          "source": "kugou",
+          "name": "半斤八两",
+          "artist": "许冠杰",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20160907/20160907192520435931.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217031511%2Fdcdf0d6be3a6d5aae2bad8d034ece83e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F62807769019%2F80c6%2F9401%2F15d8%2F59650af14c0a4422523add5ca531bc4c.flac",
+          "lrc": "",
+          "duration": 141.866666
         }
       },
       {
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217012000%2Fc149fcda48cc6bdbdeb1261efa2f679f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F14096606749%2Fdacd%2F48a1%2Fe077%2F75688841f436cb3fcb96a6f097e86161.flac",
           "lrc": "",
           "duration": 262.840725
-        }
-      },
-      {
-        "key": "kugou:DCB1235F9A67D551FCE152BF60545FE6",
-        "at": 1797439591247,
-        "track": {
-          "id": "DCB1235F9A67D551FCE152BF60545FE6",
-          "source": "kugou",
-          "name": "Tip Toe (Sped Up)",
-          "artist": "Automotivo Das Mushab",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240202/20240202173801410237.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170046%2F96359660a9d21b21528418dcf7566d55%2Fv3%2Fdcb1235f9a67d551fce152bf60545fe6%2Fyp%2Ffull%2Fap1005_pi1_s367409139.mp3",
-          "lrc": "",
-          "duration": 202.210975
         }
       }
     ],
