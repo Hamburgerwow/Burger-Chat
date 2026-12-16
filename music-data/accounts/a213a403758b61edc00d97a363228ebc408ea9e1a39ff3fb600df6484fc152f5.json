@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797428923534,
+  "updatedAt": 1797428945190,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2585,
+      "plays": 2586,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1103,
+        "kugou": 1104,
         "kuwo": 11,
         "migu": 5
       },
@@ -13929,6 +13929,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:C23D46BC7F30D1A03E0F3D781D2659CD",
+        "at": 1797428932879,
+        "track": {
+          "id": "C23D46BC7F30D1A03E0F3D781D2659CD",
+          "source": "kugou",
+          "name": "和你一样",
+          "artist": "李宇春",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241118/20241118143914775763.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216221344%2F4ac438908eca7a0ad159c0d0681b4def%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F10744418033%2Fa4aa%2Ffd24%2F38b7%2Fe97592f1ad0c9077a494829ab20c4385.mp3",
+          "lrc": "",
+          "duration": 307.853061
+        }
+      },
       {
         "key": "kugou:F1AF8D6933623B7C06A25914E7DD49BE",
         "at": 1797428600018,
@@ -14362,21 +14377,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216170800%2F7317f1579205fbbc17c6650dfe2d9552%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F8706315627%2Fed82%2Fcf57%2F3b59%2Fab3f85e46b836f79096d202185a3dc98.mp3",
           "lrc": "",
           "duration": 254.976734
-        }
-      },
-      {
-        "key": "kugou:D237CEAE1ACCC9A095CE99866CB3B31D",
-        "at": 1797410218371,
-        "track": {
-          "id": "D237CEAE1ACCC9A095CE99866CB3B31D",
-          "source": "kugou",
-          "name": "梦时",
-          "artist": "贾格JuggShots",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241230/20241230145543810125.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216164319%2F229f0ae7f3e2b99071f3d27365b158c4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F57234223945%2F7b1f%2F9519%2F0b8d%2F0555991eb446d9ab1d92233e5a9f58f5.mp3",
-          "lrc": "",
-          "duration": 152
         }
       }
     ],
