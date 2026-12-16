@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797443857581,
+  "updatedAt": 1797443873258,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13932,7 +13932,7 @@
     "bm:history": [
       {
         "key": "kugou:E9EC9F87759751AE4D297ADD69AA55B0",
-        "at": 1797443833369,
+        "at": 1797443869263,
         "track": {
           "id": "E9EC9F87759751AE4D297ADD69AA55B0",
           "source": "kugou",
@@ -13940,7 +13940,7 @@
           "artist": "庄心妍",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20250320/20250320204019558322.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217022131%2F43841438295ed08b67f9c9e0ce38066d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F82943604550%2F24b8%2F8a1a%2Ff26b%2Fc2e8e8ab1243233ced05914d8d1b4174.mp3",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217022223%2Fd403aa026ca9c652f1493061f9c774bf%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F82943604550%2F24b8%2F8a1a%2Ff26b%2Fc2e8e8ab1243233ced05914d8d1b4174.mp3",
           "lrc": "",
           "duration": 145.48941
         }
