@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797443343634,
+  "updatedAt": 1797443456348,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2644,
+      "plays": 2645,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1162,
+        "kugou": 1163,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 281,
+      "nights": 282,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:E24906D8F85DBDEF6F73006F03B89FC8",
+        "at": 1797443449189,
+        "track": {
+          "id": "E24906D8F85DBDEF6F73006F03B89FC8",
+          "source": "kugou",
+          "name": "别等",
+          "artist": "吴子健REmi",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220809/20220809161041198514.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217021538%2F8953fff513a4d4c788fe16d4424c4d0d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17019428933%2F3b12%2Fcba9%2F8eac%2F4cfdd115805759c6c150c5205952c8bc.flac",
+          "lrc": "",
+          "duration": 162.402104
+        }
+      },
       {
         "key": "kugou:2EF432903433E07824CD8E4AFC606004",
         "at": 1797443294825,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612162221%2Ff2b1533b71ccc2f65a2d874bdae5f42f%2Fv3%2F61250097365446ff90e2f959c3d0351e%2Fyp%2Ffull%2Fap1005_pi1_s2547301213.mp3",
           "lrc": "",
           "duration": 185.624988
-        }
-      },
-      {
-        "key": "kugou:9AA24A9387DCAA71AC2864D4D821E10D",
-        "at": 1797430814978,
-        "track": {
-          "id": "9AA24A9387DCAA71AC2864D4D821E10D",
-          "source": "kugou",
-          "name": "SAYONARAベイベー (再见了宝贝)",
-          "artist": "加藤ミリヤ",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20150718/20150718081546245966.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216221817%2F3e0ef60bfeff1ea5b4295f9042dafa07%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32282431266%2F61b6%2F6755%2F2911%2F7f7a694c3fb1d0beb5a0d5f3e7e729e1.mp3",
-          "lrc": "",
-          "duration": 269.444353
         }
       }
     ],
