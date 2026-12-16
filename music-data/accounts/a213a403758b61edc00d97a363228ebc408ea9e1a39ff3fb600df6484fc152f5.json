@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797420147648,
+  "updatedAt": 1797420156549,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2561,
+      "plays": 2562,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1079,
+        "kugou": 1080,
         "kuwo": 11,
         "migu": 5
       },
@@ -13929,6 +13929,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:05BD02ADCBC10C3D69B322518A29C61A",
+        "at": 1797420150951,
+        "track": {
+          "id": "05BD02ADCBC10C3D69B322518A29C61A",
+          "source": "kugou",
+          "name": "神のまにまに (神的随波逐流)",
+          "artist": "初音ミク / 天馬司 / 鳳えむ / 草薙寧々 / 神代類",
+          "album": "",
+          "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20241213/20241213193615809346.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161922%2F2a03ffbc2969f4138c19aa32ece83f9c%2Fv3%2F05bd02adcbc10c3d69b322518a29c61a%2Fyp%2Ffull%2Fap1005_pi1_s208798775.mp3",
+          "lrc": "",
+          "duration": 132.937142
+        }
+      },
       {
         "key": "kugou:3247F0AAFAFBC6971E5943AAD6CE1B35",
         "at": 1797420132425,
@@ -14362,21 +14377,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161508%2Fb28ee64427311098c9313dd563ee41dc%2Fv3%2Fb623acd8d82c2bf396c75fb50e1f0686%2Fyp%2Ffull%2Fap1005_pi1_s4122495817.mp3",
           "lrc": "",
           "duration": 167.209795
-        }
-      },
-      {
-        "key": "netease:2673175226",
-        "at": 1797404885189,
-        "track": {
-          "id": "2673175226",
-          "source": "netease",
-          "name": "零距离的思念",
-          "artist": "TINY7",
-          "album": "",
-          "cover": "https://p1.music.126.net/XNqTec6E48ITyNJwf_Mv4w==/109951174324596777.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.qijieya.cn%2Fmeting%2F%3Fserver%3Dnetease%26type%3Durl%26id%3D2673175226",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2673175226",
-          "duration": 186
         }
       }
     ],
