@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797428972599,
+  "updatedAt": 1797428991224,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2586,
+      "plays": 2587,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1104,
+        "kugou": 1105,
         "kuwo": 11,
         "migu": 5
       },
@@ -13929,6 +13929,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:18E6319655C678FD2930A850757B086E",
+        "at": 1797428982050,
+        "track": {
+          "id": "18E6319655C678FD2930A850757B086E",
+          "source": "kugou",
+          "name": "Honeypie",
+          "artist": "JAWNY",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228162413729294.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216221440%2F047542b290b101b35537f37ef41c4aa1%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F59942065643%2F35df%2F6168%2F2752%2Fdecc5d239559385ae0c1c9c303aa390b.mp3",
+          "lrc": "",
+          "duration": 135.581315
+        }
+      },
       {
         "key": "kugou:C23D46BC7F30D1A03E0F3D781D2659CD",
         "at": 1797428959167,
@@ -14362,21 +14377,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216171924%2F9cab932816419137f73247ace66d3c05%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28550504049%2F5aea%2F1ec0%2F8edf%2Fee38a41af41c2d5f39650a61ef51689a.mp3",
           "lrc": "",
           "duration": 199.146666
-        }
-      },
-      {
-        "key": "kugou:86AFF895456085F766C5EC427A3055CB",
-        "at": 1797410581908,
-        "track": {
-          "id": "86AFF895456085F766C5EC427A3055CB",
-          "source": "kugou",
-          "name": "Escape",
-          "artist": "Megan Nicole",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20150720/20150720145510131750.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216170800%2F7317f1579205fbbc17c6650dfe2d9552%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F8706315627%2Fed82%2Fcf57%2F3b59%2Fab3f85e46b836f79096d202185a3dc98.mp3",
-          "lrc": "",
-          "duration": 254.976734
         }
       }
     ],
