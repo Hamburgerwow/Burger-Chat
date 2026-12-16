@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797410340400,
+  "updatedAt": 1797410588750,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2483,
+      "plays": 2484,
       "sources": {
         "netease": 1322,
         "tencent": 8,
         "local": 8,
-        "kugou": 1004,
+        "kugou": 1005,
         "kuwo": 11,
         "migu": 5
       },
@@ -13757,6 +13757,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:86AFF895456085F766C5EC427A3055CB",
+        "at": 1797410581908,
+        "track": {
+          "id": "86AFF895456085F766C5EC427A3055CB",
+          "source": "kugou",
+          "name": "Escape",
+          "artist": "Megan Nicole",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20150720/20150720145510131750.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216170800%2F7317f1579205fbbc17c6650dfe2d9552%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F8706315627%2Fed82%2Fcf57%2F3b59%2Fab3f85e46b836f79096d202185a3dc98.mp3",
+          "lrc": "",
+          "duration": 254.976734
+        }
+      },
       {
         "key": "kugou:D237CEAE1ACCC9A095CE99866CB3B31D",
         "at": 1797410218371,
@@ -14190,21 +14205,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215174623%2Fbe905ba57c2cc7d2df1959b350224b0b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F18747268489%2Fb6a6%2F668e%2Fa953%2F76959252abb60fce6b94b4f6a747e0c6.mp3",
           "lrc": "",
           "duration": 288.36
-        }
-      },
-      {
-        "key": "kugou:F79A3C1551ED318532DB701FDFE29832",
-        "at": 1797326463464,
-        "track": {
-          "id": "F79A3C1551ED318532DB701FDFE29832",
-          "source": "kugou",
-          "name": "一千零一夜",
-          "artist": "刘美麟",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240621/20240621143402491459.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261215174200%2F6cc60ef7db287065e8b3a2686831a54e%2Fymusic%2Fecff%2F35ef%2F3fad%2Fbf41c8b0e4dd192648ca182f7f8c6ef6.mp3",
-          "lrc": "",
-          "duration": 182.482789
         }
       }
     ],
