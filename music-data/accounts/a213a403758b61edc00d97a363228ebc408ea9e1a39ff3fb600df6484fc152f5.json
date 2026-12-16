@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797404446270,
+  "updatedAt": 1797404580109,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,9 +13702,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2464,
+      "plays": 2465,
       "sources": {
-        "netease": 1317,
+        "netease": 1318,
         "tencent": 8,
         "local": 8,
         "kugou": 990,
@@ -13757,6 +13757,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:1CA8E8934C5404BC8639F488B365947F",
+        "at": 1797404540930,
+        "track": {
+          "id": "1CA8E8934C5404BC8639F488B365947F",
+          "source": "netease",
+          "name": "空白",
+          "artist": "Pank / 罗凯元（SUPER KY）",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251219/20251219110351733733.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216152047%2F920380b577d9f1b5d3ac5cc2bcc8cd01%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61849418606%2F9931%2F7aba%2F7b3d%2Fded3a8598efe13d6f96f8960b3680386.mp3",
+          "lrc": "",
+          "duration": 174.805291
+        }
+      },
       {
         "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
         "at": 1797404438424,
@@ -14190,21 +14205,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215053349%2Fdfca5ceb1d63271959c5d428c8c605b9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F34284826911%2Fa2c4%2F5750%2Fc02d%2F2c70a6cbc79ca60fdb0dc7f609a1117c.mp3",
           "lrc": "",
           "duration": 207.748934
-        }
-      },
-      {
-        "key": "kugou:C5B7A3CBE3088BFEBC551D5A3CFF13D4",
-        "at": 1797282532374,
-        "track": {
-          "id": "C5B7A3CBE3088BFEBC551D5A3CFF13D4",
-          "source": "kugou",
-          "name": "ざぁこ (小杂鱼)",
-          "artist": "歌愛ユキ",
-          "album": "",
-          "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20251022/20251022143202481858.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.qijieya.cn%2Fmeting%2F%3Fserver%3Dkugou%26type%3Durl%26id%3DC5B7A3CBE3088BFEBC551D5A3CFF13D4",
-          "lrc": "",
-          "duration": 208
         }
       }
     ],
