@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797414308145,
+  "updatedAt": 1797414325318,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2501,
+      "plays": 2502,
       "sources": {
         "netease": 1322,
         "tencent": 8,
         "local": 8,
-        "kugou": 1022,
+        "kugou": 1023,
         "kuwo": 11,
         "migu": 5
       },
@@ -13757,6 +13757,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:E7B336B635930F9F9F0255B5487CAE12",
+        "at": 1797414315578,
+        "track": {
+          "id": "E7B336B635930F9F9F0255B5487CAE12",
+          "source": "kugou",
+          "name": "DINOSAUR",
+          "artist": "AKMU",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210112/20210112205735668433.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216181014%2F7aee6fdab67d74d4b9471b89e33daf0d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F16395695189%2Fc4d7%2Faaa8%2F8ce8%2F5e6ff0927224e76a8d4ba55b7db13077.mp3",
+          "lrc": "",
+          "duration": 240.571655
+        }
+      },
       {
         "key": "kugou:F1AF8D6933623B7C06A25914E7DD49BE",
         "at": 1797414303432,
@@ -14190,21 +14205,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261215213459%2Fe38a1993612553b3fac78eae578a6cae%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F14053849567%2Feec3%2Fce8f%2F4cae%2F8b808e3aa64465ae6cd458ae4471dbfc.mp3",
           "lrc": "",
           "duration": 216.814833
-        }
-      },
-      {
-        "key": "kugou:1EE5F6B65FAD7471D117595316305D73",
-        "at": 1797328758343,
-        "track": {
-          "id": "1EE5F6B65FAD7471D117595316305D73",
-          "source": "kugou",
-          "name": "致爱 Your Song",
-          "artist": "鹿晗",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217144305245982.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215175947%2Ff46f5f990601e05aa9e8ec9e065cb798%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11845067232%2Fb8ea%2F3fb1%2Fcca3%2F2855ee83cca4478e6eeee6efabf735d2.mp3",
-          "lrc": "",
-          "duration": 191.381519
         }
       }
     ],
