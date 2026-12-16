@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797421855020,
+  "updatedAt": 1797422345465,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,9 +175,7 @@
             "album": "",
             "pub": 0
           }
-        ],
-        "coverSrc": "platform",
-        "coverAt": 1797421571269
+        ]
       },
       {
         "key": "imp-kugou-user-16",
@@ -13874,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2578,
+      "plays": 2582,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1096,
+        "kugou": 1100,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,8 +13928,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:F1AF8D6933623B7C06A25914E7DD49BE",
+        "at": 1797422316625,
+        "track": {
+          "id": "F1AF8D6933623B7C06A25914E7DD49BE",
+          "source": "kugou",
+          "name": "Blue Canvas",
+          "artist": "ClariS",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101190303499870.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216202236%2F10e90626099b654341b0b64c064479e9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32049121683%2F5c04%2F8432%2F900f%2Fe272332b06e4e8fddde10482c30e5909.mp3",
+          "lrc": "",
+          "duration": 227.230476
+        }
+      },
+      {
         "key": "kugou:E46E16B5C83E70A9046355BB72C24684",
-        "at": 1797421843166,
+        "at": 1797422135511,
         "track": {
           "id": "E46E16B5C83E70A9046355BB72C24684",
           "source": "kugou",
@@ -13942,21 +13955,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161948%2F72f7361f92dd2bc02e141621b5444fd1%2Fv3%2Fe46e16b5c83e70a9046355bb72c24684%2Fyp%2Ffull%2Fap1005_pi1_s1335643567.mp3",
           "lrc": "",
           "duration": 169.293333
-        }
-      },
-      {
-        "key": "kugou:F1AF8D6933623B7C06A25914E7DD49BE",
-        "at": 1797421655174,
-        "track": {
-          "id": "F1AF8D6933623B7C06A25914E7DD49BE",
-          "source": "kugou",
-          "name": "Blue Canvas",
-          "artist": "ClariS",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101190303499870.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216200545%2Ff675524de2728db080ad28ccf90897d2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32049121683%2F5c04%2F8432%2F900f%2Fe272332b06e4e8fddde10482c30e5909.mp3",
-          "lrc": "",
-          "duration": 227.230476
         }
       },
       {
