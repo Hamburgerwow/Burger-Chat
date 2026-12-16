@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797438551527,
+  "updatedAt": 1797438659125,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,9 +175,7 @@
             "album": "",
             "pub": 0
           }
-        ],
-        "coverSrc": "platform",
-        "coverAt": 1797438299556
+        ]
       },
       {
         "key": "imp-kugou-user-16",
@@ -13874,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2609,
+      "plays": 2611,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1127,
+        "kugou": 1129,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13910,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 246,
+      "nights": 248,
       "mornings": 79
     },
     "bm:ach": {
@@ -13931,8 +13929,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
+        "at": 1797438645689,
+        "track": {
+          "id": "D67AA91AB9CA87594FA824B44997C717",
+          "source": "kugou",
+          "name": "Eh!",
+          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20231213/20231213190509476582.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217005541%2F3340ce91d7fac64e24983fdd3792d2af%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32097800670%2Facb9%2F47b8%2F199f%2F3a20ae1c8da7a544ece026c658db5b19.flac",
+          "lrc": "",
+          "duration": 200.443562
+        }
+      },
+      {
         "key": "kugou:944163B244D0F221AAD9A4647C1F5641",
-        "at": 1797438545483,
+        "at": 1797438564076,
         "track": {
           "id": "944163B244D0F221AAD9A4647C1F5641",
           "source": "kugou",
@@ -13940,7 +13953,7 @@
           "artist": "林景云NuNew (Chawarin Perdpiriyawong)",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20250324/20250324120805316450.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217005009%2F696066c235782c24558ced167b82ac33%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58088528356%2F17cf%2F91dd%2Fdcf9%2Fd647723bf37acf13adf8d94d2a46b7c2.mp3",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217005419%2Ff3d853b7256b84c2b71f7912b80bb8d5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58088527442%2F3e66%2F064b%2F40a2%2Fa5b866c243843755613d7bac87cf173d.flac",
           "lrc": "",
           "duration": 215.322583
         }
@@ -14363,21 +14376,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216184930%2F3418f93a366b7872fdcaf46536888bca%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11845067232%2Fb8ea%2F3fb1%2Fcca3%2F2855ee83cca4478e6eeee6efabf735d2.mp3",
           "lrc": "",
           "duration": 191.381519
-        }
-      },
-      {
-        "key": "kugou:2592FFA57A2D8B1A16F18D991B7098CD",
-        "at": 1797416647433,
-        "track": {
-          "id": "2592FFA57A2D8B1A16F18D991B7098CD",
-          "source": "kugou",
-          "name": "雨爱",
-          "artist": "杨丞琳",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250716/20250716140851912935.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216184900%2Fb38937a56fcdfe5f8fa6555465fb1b2f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F14096607845%2F1948%2F5626%2Fec9b%2F171c98d59af296b5c8ae7e09dcf2ba12.mp3",
-          "lrc": "",
-          "duration": 260.480226
         }
       }
     ],
