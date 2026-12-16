@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797441081118,
+  "updatedAt": 1797441105706,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2621,
+      "plays": 2622,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1139,
+        "kugou": 1140,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 258,
+      "nights": 259,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:92068E12F8FBEF39AF45A753D6579334",
+        "at": 1797441087914,
+        "track": {
+          "id": "92068E12F8FBEF39AF45A753D6579334",
+          "source": "kugou",
+          "name": "ナナイロライト (七色光)",
+          "artist": "ここなつ",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240306/20240306005202483524.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170111%2F344bba96a7fce71f08d05d9c28e66a7d%2Fv3%2F92068e12f8fbef39af45a753d6579334%2Fyp%2Ffull%2Fap1005_pi1_s1705732095.mp3",
+          "lrc": "",
+          "duration": 243.506666
+        }
+      },
       {
         "key": "kugou:DC5518F5165AD88B450ACA6E157814AA",
         "at": 1797441067725,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216194711%2Fab39f7b4958ed661ea5a4a7c1e4704ba%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F33089319418%2F65c4%2F1f5d%2F65ba%2F69cc83c03591622837f2e979557dd4b4.mp3",
           "lrc": "",
           "duration": 195.318616
-        }
-      },
-      {
-        "key": "kugou:516765E932939EE0E76296773D70CF86",
-        "at": 1797420111965,
-        "track": {
-          "id": "516765E932939EE0E76296773D70CF86",
-          "source": "kugou",
-          "name": "Moshi Moshi (feat. 百足)",
-          "artist": "Nozomi Kitay / Gal D / 百足",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250221/20250221142501754591.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161915%2F4de21993dc049760dd2e20061d270ee1%2Fv3%2F516765e932939ee0e76296773d70cf86%2Fyp%2Ffull%2Fap1005_pi1_s3147311394.mp3",
-          "lrc": "",
-          "duration": 176.951995
         }
       }
     ],
