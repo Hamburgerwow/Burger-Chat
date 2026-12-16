@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797432501477,
+  "updatedAt": 1797432519575,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2592,
+      "plays": 2593,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1110,
+        "kugou": 1111,
         "kuwo": 11,
         "migu": 5
       },
@@ -13929,6 +13929,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:3CAA331C1F90CD132E015D5F5B60B8D9",
+        "at": 1797432511649,
+        "track": {
+          "id": "3CAA331C1F90CD132E015D5F5B60B8D9",
+          "source": "kugou",
+          "name": "Hand in Hand",
+          "artist": "livetune / 初音ミク",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20170831/20170831170021140537.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612162248%2F42fad6119eb2ef93fd6f5d4dad5927aa%2Fv3%2F3caa331c1f90cd132e015d5f5b60b8d9%2Fyp%2Ffull%2Fap1005_pi1_s1637189218.mp3",
+          "lrc": "",
+          "duration": 312
+        }
+      },
       {
         "key": "kugou:61250097365446FF90E2F959C3D0351E",
         "at": 1797430870562,
@@ -14355,21 +14370,6 @@
         "track": {
           "id": "8FB72F13C62F0F5FFC2B3673A78AE8AC",
           "source": "netease",
-          "name": "Come Around Me",
-          "artist": "Justin Bieber",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241221/20241221080703571999.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261216181755%2F2b9b96a739d4b51aa27bad9cc10a3360%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F13398491364%2Faa83%2F58a2%2F8f09%2F81249e2c3cdf473adccdeb413d68c3fd.mp3",
-          "lrc": "",
-          "duration": 200.773333
-        }
-      },
-      {
-        "key": "kugou:8FB72F13C62F0F5FFC2B3673A78AE8AC",
-        "at": 1797414918759,
-        "track": {
-          "id": "8FB72F13C62F0F5FFC2B3673A78AE8AC",
-          "source": "kugou",
           "name": "Come Around Me",
           "artist": "Justin Bieber",
           "album": "",
