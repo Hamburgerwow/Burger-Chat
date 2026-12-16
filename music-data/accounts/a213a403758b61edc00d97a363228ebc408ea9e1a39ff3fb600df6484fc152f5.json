@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797443947842,
+  "updatedAt": 1797443983497,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13776,7 +13776,7 @@
         "ver": "",
         "update": "",
         "updated": 0,
-        "at": 1797340225619,
+        "at": 1797443968935,
         "dirName": "浏览器下载目录",
         "file": "",
         "size": 0,
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2657,
+      "plays": 2658,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1175,
+        "kugou": 1176,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 294,
+      "nights": 295,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:414FAF22FCF4DB9BD405C63B0030D729",
+        "at": 1797443977928,
+        "track": {
+          "id": "414FAF22FCF4DB9BD405C63B0030D729",
+          "source": "kugou",
+          "name": "Good Bye Boogie Dance",
+          "artist": "杏里",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101144232471773.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261217022348%2F349c5cbc45fd72ea40804dcfd002c6ad%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F2518012925%2F9cc4%2Fb7bf%2Fee6e%2Fba42abbce2a8dd3ca65b2383850cd251.flac",
+          "lrc": "",
+          "duration": 272.093333
+        }
+      },
       {
         "key": "kugou:E9EC9F87759751AE4D297ADD69AA55B0",
         "at": 1797443904088,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216235000%2Fff9a65783051df4d317f1946071da793%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F31109228836%2F7bcf%2Fc200%2Fed34%2F78196ec99859fdd767f6772349c81263.flac",
           "lrc": "",
           "duration": 236.133333
-        }
-      },
-      {
-        "key": "kugou:2EE43161F2B34E602EC708009D8E81A9",
-        "at": 1797434332460,
-        "track": {
-          "id": "2EE43161F2B34E602EC708009D8E81A9",
-          "source": "kugou",
-          "name": "我ら！ゴミ分別団 (我们就是！垃圾分类队)(feat. 重音テト & ずんだもん)",
-          "artist": "かてらざわ",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260204/20260204171918790896.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612162317%2F75b77fdc598c5683cb616558b027d6c6%2Fv3%2F2ee43161f2b34e602ec708009d8e81a9%2Fyp%2Ffull%2Fap1005_pi1_s1738922878.mp3",
-          "lrc": "",
-          "duration": 137.620861
         }
       }
     ],
