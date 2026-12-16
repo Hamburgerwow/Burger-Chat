@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797404668884,
+  "updatedAt": 1797404688227,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2466,
+      "plays": 2467,
       "sources": {
         "netease": 1318,
         "tencent": 8,
         "local": 8,
-        "kugou": 991,
+        "kugou": 992,
         "kuwo": 11,
         "migu": 5
       },
@@ -13757,6 +13757,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:390E8508DF4BCE4CE6EB91C00B520E11",
+        "at": 1797404677944,
+        "track": {
+          "id": "390E8508DF4BCE4CE6EB91C00B520E11",
+          "source": "kugou",
+          "name": "일어났어? (유일무이 로맨스 X 안녕하신가영, 원필(DAY6))",
+          "artist": "Hello Gayoung / 元弼",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260902/20260902143604804719.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216152931%2Ff45c59b627932cda4c3079dce95120cd%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28550504049%2F5aea%2F1ec0%2F8edf%2Fee38a41af41c2d5f39650a61ef51689a.mp3",
+          "lrc": "",
+          "duration": 199.146666
+        }
+      },
       {
         "key": "kugou:FA7EA1545B8460DA6B796B7EA145B1C5",
         "at": 1797404656539,
@@ -14190,21 +14205,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215053744%2Fd106ea925ae53991ffeaf1deeeea79f5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F57911739746%2F0bd8%2Ff9a2%2F45c9%2F1b981d7e2dfbbb123a7eff533fa70138.mp3",
           "lrc": "",
           "duration": 192.72727
-        }
-      },
-      {
-        "key": "kugou:3E6D534A58AED5BCDAB1F38C1A0B4496",
-        "at": 1797282726861,
-        "track": {
-          "id": "3E6D534A58AED5BCDAB1F38C1A0B4496",
-          "source": "kugou",
-          "name": "爱就一个字",
-          "artist": "张信哲",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241118/20241118143502768505.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215053407%2F142dafd2aab62f53b36d54b93f56c12f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F12895886511%2F32b7%2F6c2e%2F8a10%2F0a40e906725b63b6a21c0d134a7b317d.mp3",
-          "lrc": "",
-          "duration": 276.083356
         }
       }
     ],
