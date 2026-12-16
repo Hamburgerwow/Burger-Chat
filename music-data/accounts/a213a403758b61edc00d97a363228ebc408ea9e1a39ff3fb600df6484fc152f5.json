@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797421699415,
+  "updatedAt": 1797421719244,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2576,
+      "plays": 2577,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1094,
+        "kugou": 1095,
         "kuwo": 11,
         "migu": 5
       },
@@ -13929,6 +13929,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:E46E16B5C83E70A9046355BB72C24684",
+        "at": 1797421697303,
+        "track": {
+          "id": "E46E16B5C83E70A9046355BB72C24684",
+          "source": "kugou",
+          "name": "Blessing",
+          "artist": "初音ミク / 鏡音リン / 鏡音レン / 巡音ルカ / KAITO / MEIKO",
+          "album": "",
+          "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20241213/20241213193615809346.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161948%2F72f7361f92dd2bc02e141621b5444fd1%2Fv3%2Fe46e16b5c83e70a9046355bb72c24684%2Fyp%2Ffull%2Fap1005_pi1_s1335643567.mp3",
+          "lrc": "",
+          "duration": 169.293333
+        }
+      },
       {
         "key": "kugou:F1AF8D6933623B7C06A25914E7DD49BE",
         "at": 1797421655174,
@@ -14362,21 +14377,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216164319%2F229f0ae7f3e2b99071f3d27365b158c4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F57234223945%2F7b1f%2F9519%2F0b8d%2F0555991eb446d9ab1d92233e5a9f58f5.mp3",
           "lrc": "",
           "duration": 152
-        }
-      },
-      {
-        "key": "netease:3347329502",
-        "at": 1797409066643,
-        "track": {
-          "id": "3347329502",
-          "source": "netease",
-          "name": "寂寞的人伤心的歌-龙梅子独唱版",
-          "artist": "龙梅子",
-          "album": "",
-          "cover": "https://p1.music.126.net/HzMXyk079ipYEnOLt9m_Dg==/109951172703919836.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.injahow.cn%2Fmeting%2F%3Fserver%3Dnetease%26type%3Durl%26id%3D3347329502",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3347329502",
-          "duration": 211
         }
       }
     ],
