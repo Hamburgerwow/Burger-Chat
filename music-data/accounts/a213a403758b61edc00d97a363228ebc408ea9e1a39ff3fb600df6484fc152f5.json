@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797441834193,
+  "updatedAt": 1797441845023,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2627,
+      "plays": 2628,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1145,
+        "kugou": 1146,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 264,
+      "nights": 265,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:33B07462D71FB1A1C9AADD7954A13205",
+        "at": 1797441832688,
+        "track": {
+          "id": "33B07462D71FB1A1C9AADD7954A13205",
+          "source": "kugou",
+          "name": "月上弦",
+          "artist": "纳豆nado",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101161326657302.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217014848%2F83aa263116a6ab15d76ce9acff41f583%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28555190878%2Fa6ea%2F0f29%2Fd73a%2F695d61d64ba06e0722a9916722e89f2c.flac",
+          "lrc": "",
+          "duration": 187.485979
+        }
+      },
       {
         "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
         "at": 1797441627792,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216200008%2Fe23547fe8f074069b8eb98fe396b0a3e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32047786479%2F79e9%2F22c7%2F0f67%2Fca89de4e75675ee793ab76aba613dbbf.mp3",
           "lrc": "",
           "duration": 199.50585
-        }
-      },
-      {
-        "key": "kugou:E7B336B635930F9F9F0255B5487CAE12",
-        "at": 1797420911249,
-        "track": {
-          "id": "E7B336B635930F9F9F0255B5487CAE12",
-          "source": "kugou",
-          "name": "DINOSAUR",
-          "artist": "AKMU",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210112/20210112205735668433.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216200009%2Ff4d0101b322035d06e5ac556877c6e8c%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F16395695189%2Fc4d7%2Faaa8%2F8ce8%2F5e6ff0927224e76a8d4ba55b7db13077.mp3",
-          "lrc": "",
-          "duration": 240.571655
         }
       }
     ],
