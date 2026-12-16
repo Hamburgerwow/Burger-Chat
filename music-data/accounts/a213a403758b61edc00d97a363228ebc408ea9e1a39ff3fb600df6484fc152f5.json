@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797446856537,
+  "updatedAt": 1797446878851,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2674,
+      "plays": 2675,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1192,
+        "kugou": 1193,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 311,
+      "nights": 312,
       "mornings": 79
     },
     "bm:ach": {
@@ -13931,8 +13931,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:204CCA9CD3C7DA9C43BAA5FEBC44F9C4",
+        "at": 1797446866547,
+        "track": {
+          "id": "204CCA9CD3C7DA9C43BAA5FEBC44F9C4",
+          "source": "kugou",
+          "name": "Blissful",
+          "artist": "Ehrling",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101133751189688.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217031243%2Ffde5f1e26a150a9155b228dc39c8c608%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F24207877293%2Fdad5%2F92d2%2Fb405%2F194e9aa014170eed2ca38a28fca39fbd.flac",
+          "lrc": "",
+          "duration": 195.01009
+        }
+      },
+      {
         "key": "kugou:33CAF73FD0809D487D3BD9DF95D73892",
-        "at": 1797446831274,
+        "at": 1797446854853,
         "track": {
           "id": "33CAF73FD0809D487D3BD9DF95D73892",
           "source": "kugou",
@@ -14348,21 +14363,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217012000%2Fc149fcda48cc6bdbdeb1261efa2f679f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F14096606749%2Fdacd%2F48a1%2Fe077%2F75688841f436cb3fcb96a6f097e86161.flac",
           "lrc": "",
           "duration": 262.840725
-        }
-      },
-      {
-        "key": "kugou:204CCA9CD3C7DA9C43BAA5FEBC44F9C4",
-        "at": 1797439758432,
-        "track": {
-          "id": "204CCA9CD3C7DA9C43BAA5FEBC44F9C4",
-          "source": "kugou",
-          "name": "Blissful",
-          "artist": "Ehrling",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101133751189688.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217011408%2Ff4c074ca176f558d6ffe581df9942575%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F24207877293%2Fdad5%2F92d2%2Fb405%2F194e9aa014170eed2ca38a28fca39fbd.flac",
-          "lrc": "",
-          "duration": 246.333333
         }
       },
       {
