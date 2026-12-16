@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797415582543,
+  "updatedAt": 1797415591998,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13896,12 +13896,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2523,
+      "plays": 2524,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1041,
+        "kugou": 1042,
         "kuwo": 11,
         "migu": 5
       },
@@ -13951,6 +13951,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:464C607C5BAEF1831267DB77A06EFEAA",
+        "at": 1797415581302,
+        "track": {
+          "id": "464C607C5BAEF1831267DB77A06EFEAA",
+          "source": "kugou",
+          "name": "Secret",
+          "artist": "茶太",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101074627273338.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161806%2F519700fa1bec5de47601a69679175526%2Fv3%2F464c607c5baef1831267db77a06efeaa%2Fyp%2Ffull%2Fap1005_pi1_s4013036519.mp3",
+          "lrc": "",
+          "duration": 275.971678
+        }
+      },
       {
         "key": "kugou:A0A0E3F6CE92BA570993D4B7720DCD7B",
         "at": 1797415572535,
@@ -14114,21 +14129,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216171924%2F9cab932816419137f73247ace66d3c05%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28550504049%2F5aea%2F1ec0%2F8edf%2Fee38a41af41c2d5f39650a61ef51689a.mp3",
           "lrc": "",
           "duration": 199.146666
-        }
-      },
-      {
-        "key": "kugou:464C607C5BAEF1831267DB77A06EFEAA",
-        "at": 1797411230621,
-        "track": {
-          "id": "464C607C5BAEF1831267DB77A06EFEAA",
-          "source": "kugou",
-          "name": "Secret",
-          "artist": "茶太",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101074627273338.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161643%2Fbb6a911a0cec1aa830aa463fd4647d80%2Fv3%2F464c607c5baef1831267db77a06efeaa%2Fyp%2Ffull%2Fap1005_pi1_s4013036519.mp3",
-          "lrc": "",
-          "duration": 275.971678
         }
       },
       {
