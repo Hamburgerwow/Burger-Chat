@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797443589744,
+  "updatedAt": 1797443695504,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2646,
+      "plays": 2649,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1164,
+        "kugou": 1167,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 283,
+      "nights": 286,
       "mornings": 79
     },
     "bm:ach": {
@@ -13931,8 +13931,38 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:007E39455B6EE02BB2E99DD3E143EF5F",
+        "at": 1797443688119,
+        "track": {
+          "id": "007E39455B6EE02BB2E99DD3E143EF5F",
+          "source": "kugou",
+          "name": "落空",
+          "artist": "印子月",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250313/20250313161702672952.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170154%2F00651dd8585e0c391946f8a462761503%2Fv3%2F007e39455b6ee02bb2e99dd3e143ef5f%2Fyp%2Ffull%2Fap1005_pi1_s3940192144.mp3",
+          "lrc": "",
+          "duration": 233.322222
+        }
+      },
+      {
+        "key": "kugou:59866B326BD7E8B21551FEE8207C65A8",
+        "at": 1797443686987,
+        "track": {
+          "id": "59866B326BD7E8B21551FEE8207C65A8",
+          "source": "kugou",
+          "name": "チェリーポップ",
+          "artist": "DECO*27",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260826/20260826083239941287.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170154%2F5c6598db5471228ad3f3a28d7e4e57a8%2Fv3%2F59866b326bd7e8b21551fee8207c65a8%2Fyp%2Ffull%2Fap1005_pi1_s1218384688.mp3",
+          "lrc": "",
+          "duration": 138.973333
+        }
+      },
+      {
         "key": "kugou:6D14620B7E33F2E0BCAF65FB10738651",
-        "at": 1797443569369,
+        "at": 1797443678682,
         "track": {
           "id": "6D14620B7E33F2E0BCAF65FB10738651",
           "source": "kugou",
@@ -14348,36 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216233227%2Fc8607ff0fc2c174416b5b2975ba709da%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F59942064717%2Fb6e0%2F63ea%2F56ff%2F949b5b1c1b107b8423c99c1e2be00c58.flac",
           "lrc": "",
           "duration": 135.581315
-        }
-      },
-      {
-        "key": "kugou:41FEF78217B2CADFF3D8EF6BFB5E7DB8",
-        "at": 1797433632124,
-        "track": {
-          "id": "41FEF78217B2CADFF3D8EF6BFB5E7DB8",
-          "source": "kugou",
-          "name": "唱山",
-          "artist": "洛天依",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260528/20260528143612429108.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612162255%2Fc6c8d2ec5254e74df5cf06c104aaaebe%2Fv3%2F41fef78217b2cadff3d8ef6bfb5e7db8%2Fyp%2Ffull%2Fap1005_pi1_s1246999730.mp3",
-          "lrc": "",
-          "duration": 257.088616
-        }
-      },
-      {
-        "key": "kugou:61250097365446FF90E2F959C3D0351E",
-        "at": 1797430870562,
-        "track": {
-          "id": "61250097365446FF90E2F959C3D0351E",
-          "source": "kugou",
-          "name": "フローリア (Floria)",
-          "artist": "ヒバナ",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101183954626736.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612162221%2Ff2b1533b71ccc2f65a2d874bdae5f42f%2Fv3%2F61250097365446ff90e2f959c3d0351e%2Fyp%2Ffull%2Fap1005_pi1_s2547301213.mp3",
-          "lrc": "",
-          "duration": 185.624988
         }
       }
     ],
