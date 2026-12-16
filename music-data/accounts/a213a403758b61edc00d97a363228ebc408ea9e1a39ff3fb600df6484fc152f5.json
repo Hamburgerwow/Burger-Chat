@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797448308362,
+  "updatedAt": 1797448425528,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13872,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2698,
+      "plays": 2699,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1216,
+        "kugou": 1217,
         "kuwo": 11,
         "migu": 5
       },
@@ -13910,7 +13910,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 335,
+      "nights": 336,
       "mornings": 79
     },
     "bm:ach": {
@@ -13928,6 +13928,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:33B07462D71FB1A1C9AADD7954A13205",
+        "at": 1797448322419,
+        "track": {
+          "id": "33B07462D71FB1A1C9AADD7954A13205",
+          "source": "kugou",
+          "name": "月上弦",
+          "artist": "纳豆nado",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101161326657302.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217033653%2F6d4f363ffd7e3af458a6e9559e3faf07%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28555190878%2Fa6ea%2F0f29%2Fd73a%2F695d61d64ba06e0722a9916722e89f2c.flac",
+          "lrc": "",
+          "duration": 187.485979
+        }
+      },
       {
         "key": "kugou:ED2CEB8E477E57D5F4373ED10108F9B3",
         "at": 1797448290059,
@@ -14361,21 +14376,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217021733%2F68d83228f1bd2b6103269b972bfeed40%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19639804146%2F82db%2F00c7%2Fc2f9%2F0a0ef9aff51de3880fc4cc583859447d.flac",
           "lrc": "",
           "duration": 160.997868
-        }
-      },
-      {
-        "key": "kugou:193EF1DBAC5DCAB62A02612CAC31DB04",
-        "at": 1797443260875,
-        "track": {
-          "id": "193EF1DBAC5DCAB62A02612CAC31DB04",
-          "source": "kugou",
-          "name": "I Won't Let You Down (feat. Bekuh Boom)",
-          "artist": "Christopher / Bekuh Boom",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250619/20250619042451616018.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217021235%2F378824eaf437a6936ca358fe75985808%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17243790468%2Fd5f7%2F9347%2Febef%2Fc245ebfd0fdf508fcf7d47046bab3f39.flac",
-          "lrc": "",
-          "duration": 220.8
         }
       }
     ],
