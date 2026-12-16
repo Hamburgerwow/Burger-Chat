@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797443248049,
+  "updatedAt": 1797443266168,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2641,
+      "plays": 2643,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1159,
+        "kugou": 1161,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 278,
+      "nights": 280,
       "mornings": 79
     },
     "bm:ach": {
@@ -13931,6 +13931,36 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:193EF1DBAC5DCAB62A02612CAC31DB04",
+        "at": 1797443260875,
+        "track": {
+          "id": "193EF1DBAC5DCAB62A02612CAC31DB04",
+          "source": "kugou",
+          "name": "I Won't Let You Down (feat. Bekuh Boom)",
+          "artist": "Christopher / Bekuh Boom",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250619/20250619042451616018.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217021235%2F378824eaf437a6936ca358fe75985808%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17243790468%2Fd5f7%2F9347%2Febef%2Fc245ebfd0fdf508fcf7d47046bab3f39.flac",
+          "lrc": "",
+          "duration": 220.8
+        }
+      },
+      {
+        "key": "kugou:2EF432903433E07824CD8E4AFC606004",
+        "at": 1797443253526,
+        "track": {
+          "id": "2EF432903433E07824CD8E4AFC606004",
+          "source": "kugou",
+          "name": "ที่เดิม",
+          "artist": "Pun",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101064534598214.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217021232%2F4570a1e8f3bcd13a7623e9e0da827ced%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F46018784831%2F7dc0%2F8cd6%2Feb3a%2Fe573fb80c8634ff60118144fe8c734e4.mp3",
+          "lrc": "",
+          "duration": 236.062494
+        }
+      },
+      {
         "key": "kugou:3CAA331C1F90CD132E015D5F5B60B8D9",
         "at": 1797443183653,
         "track": {
@@ -13943,21 +13973,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261217021120%2F3901fcf066d056e23d62c68cbdbb490c%2Fymusic%2Fc9ae%2Fd612%2Fa398%2F8e125cf0ac05ebeef68ce5752331cf10.flac",
           "lrc": "",
           "duration": 311.546666
-        }
-      },
-      {
-        "key": "kugou:2EF432903433E07824CD8E4AFC606004",
-        "at": 1797443174930,
-        "track": {
-          "id": "2EF432903433E07824CD8E4AFC606004",
-          "source": "kugou",
-          "name": "ที่เดิม",
-          "artist": "Pun",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101064534598214.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217021113%2F0c7daab21492b0ef0cd9baef6a313a06%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F46018784831%2F7dc0%2F8cd6%2Feb3a%2Fe573fb80c8634ff60118144fe8c734e4.mp3",
-          "lrc": "",
-          "duration": 236.062494
         }
       },
       {
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216221817%2F3e0ef60bfeff1ea5b4295f9042dafa07%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32282431266%2F61b6%2F6755%2F2911%2F7f7a694c3fb1d0beb5a0d5f3e7e729e1.mp3",
           "lrc": "",
           "duration": 269.444353
-        }
-      },
-      {
-        "key": "kugou:E24906D8F85DBDEF6F73006F03B89FC8",
-        "at": 1797429003767,
-        "track": {
-          "id": "E24906D8F85DBDEF6F73006F03B89FC8",
-          "source": "kugou",
-          "name": "别等",
-          "artist": "吴子健REmi",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220809/20220809161041198514.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216221501%2F59b64cbbb4383136a72892c4e262d25f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17019426069%2F36b5%2F4155%2F32b3%2F57910ccdef3ff36b2a76c82e37822c06.mp3",
-          "lrc": "",
-          "duration": 162.402104
         }
       }
     ],
