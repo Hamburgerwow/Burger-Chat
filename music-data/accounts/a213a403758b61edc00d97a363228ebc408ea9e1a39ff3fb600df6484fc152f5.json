@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797448097562,
+  "updatedAt": 1797448113396,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,7 +175,9 @@
             "album": "",
             "pub": 0
           }
-        ]
+        ],
+        "coverSrc": "platform",
+        "coverAt": 1797448099763
       },
       {
         "key": "imp-kugou-user-16",
