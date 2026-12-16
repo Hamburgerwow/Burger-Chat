@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797416848469,
+  "updatedAt": 1797416863138,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13896,12 +13896,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2536,
+      "plays": 2537,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1054,
+        "kugou": 1055,
         "kuwo": 11,
         "migu": 5
       },
@@ -13951,6 +13951,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:4371164B3E8F3AD8EC93B654B75EB36A",
+        "at": 1797416857889,
+        "track": {
+          "id": "4371164B3E8F3AD8EC93B654B75EB36A",
+          "source": "kugou",
+          "name": "デュアルメモリ",
+          "artist": "ここなつ",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240306/20240306005202483524.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161827%2F40d93dbe00e4a97f6b0a74b936c50f22%2Fv3%2F4371164b3e8f3ad8ec93b654b75eb36a%2Fyp%2Ffull%2Fap1005_pi1_s1774528467.mp3",
+          "lrc": "",
+          "duration": 250.226666
+        }
+      },
       {
         "key": "kugou:1EE5F6B65FAD7471D117595316305D73",
         "at": 1797416683179,
@@ -14382,21 +14397,6 @@
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20241231/20241231213334638669.jpg",
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612160103%2F97be7e0ac95465315e4fb1090be5f69f%2Fv3%2Fa395ebace0b5c77fefa034868c68efd7%2Fyp%2Ffull%2Fap1005_pi1_s1047805260.mp3",
-          "lrc": "",
-          "duration": 142.612403
-        }
-      },
-      {
-        "key": "netease:A395EBACE0B5C77FEFA034868C68EFD7",
-        "at": 1797353893824,
-        "track": {
-          "id": "A395EBACE0B5C77FEFA034868C68EFD7",
-          "source": "netease",
-          "name": "กอดอุ่น (温暖的拥抱)",
-          "artist": "429",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241231/20241231213334638669.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612160054%2Fa6017bd7a490965cca38ef23f6458da5%2Fv3%2Fa395ebace0b5c77fefa034868c68efd7%2Fyp%2Ffull%2Fap1005_pi1_s1047805260.mp3",
           "lrc": "",
           "duration": 142.612403
         }
