@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797443163643,
+  "updatedAt": 1797443248049,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,7 +175,9 @@
             "album": "",
             "pub": 0
           }
-        ]
+        ],
+        "coverSrc": "platform",
+        "coverAt": 1797443169310
       },
       {
         "key": "imp-kugou-user-16",
@@ -13872,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2639,
+      "plays": 2641,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1157,
+        "kugou": 1159,
         "kuwo": 11,
         "migu": 5
       },
@@ -13910,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 276,
+      "nights": 278,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,7 +13932,7 @@
     "bm:history": [
       {
         "key": "kugou:3CAA331C1F90CD132E015D5F5B60B8D9",
-        "at": 1797443013006,
+        "at": 1797443183653,
         "track": {
           "id": "3CAA331C1F90CD132E015D5F5B60B8D9",
           "source": "kugou",
@@ -13938,9 +13940,24 @@
           "artist": "livetune / 初音ミク",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20170831/20170831170021140537.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261217020828%2Fe806329b897c0aa106502531ed944d53%2Fymusic%2Fc9ae%2Fd612%2Fa398%2F8e125cf0ac05ebeef68ce5752331cf10.flac",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261217021120%2F3901fcf066d056e23d62c68cbdbb490c%2Fymusic%2Fc9ae%2Fd612%2Fa398%2F8e125cf0ac05ebeef68ce5752331cf10.flac",
           "lrc": "",
           "duration": 311.546666
+        }
+      },
+      {
+        "key": "kugou:2EF432903433E07824CD8E4AFC606004",
+        "at": 1797443174930,
+        "track": {
+          "id": "2EF432903433E07824CD8E4AFC606004",
+          "source": "kugou",
+          "name": "ที่เดิม",
+          "artist": "Pun",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101064534598214.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217021113%2F0c7daab21492b0ef0cd9baef6a313a06%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F46018784831%2F7dc0%2F8cd6%2Feb3a%2Fe573fb80c8634ff60118144fe8c734e4.mp3",
+          "lrc": "",
+          "duration": 236.062494
         }
       },
       {
@@ -13986,21 +14003,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217020352%2F5f290b07b6e2d2b1d53fc57166017fc1%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28558811768%2F9e74%2F810d%2F7ce3%2F70904512fb1a1147fbe35bb3a136794f.flac",
           "lrc": "",
           "duration": 231.046208
-        }
-      },
-      {
-        "key": "kugou:2EF432903433E07824CD8E4AFC606004",
-        "at": 1797442709831,
-        "track": {
-          "id": "2EF432903433E07824CD8E4AFC606004",
-          "source": "kugou",
-          "name": "ที่เดิม",
-          "artist": "Pun",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101064534598214.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217020327%2F3276f44d0cff73e71cebe0cdf0a20e9a%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F46018784831%2F7dc0%2F8cd6%2Feb3a%2Fe573fb80c8634ff60118144fe8c734e4.mp3",
-          "lrc": "",
-          "duration": 236.062494
         }
       },
       {
