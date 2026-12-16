@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797447032445,
+  "updatedAt": 1797447041385,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2678,
+      "plays": 2679,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1196,
+        "kugou": 1197,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 315,
+      "nights": 316,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:0FA87EDB247F98E2163AFA7570515EA9",
+        "at": 1797447028894,
+        "track": {
+          "id": "0FA87EDB247F98E2163AFA7570515EA9",
+          "source": "kugou",
+          "name": "Koino Uta (Short Version)",
+          "artist": "鬼頭明里 / Yunomi",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20201113/20201113190205458104.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170250%2F63a48f555e95cfcbbc079f2e75d23551%2Fv3%2F0fa87edb247f98e2163afa7570515ea9%2Fyp%2Ffull%2Fap1005_pi1_s1939472725.mp3",
+          "lrc": "",
+          "duration": 91.5
+        }
+      },
       {
         "key": "kugou:204CCA9CD3C7DA9C43BAA5FEBC44F9C4",
         "at": 1797447015206,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217012212%2F6ea1a35e4cd2edb7e7b4d4298ed88932%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58364590379%2F6747%2Fb56e%2F2577%2Fa4e2bd1e7c331957253b64fabfc0e54b.mp3",
           "lrc": "",
           "duration": 224.272312
-        }
-      },
-      {
-        "key": "kugou:F9CE6B13B4C90B01B3C129FF11B11C87",
-        "at": 1797440208005,
-        "track": {
-          "id": "F9CE6B13B4C90B01B3C129FF11B11C87",
-          "source": "kugou",
-          "name": "匿名的好友",
-          "artist": "杨丞琳",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250716/20250716140851912935.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217012000%2Fc149fcda48cc6bdbdeb1261efa2f679f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F14096606749%2Fdacd%2F48a1%2Fe077%2F75688841f436cb3fcb96a6f097e86161.flac",
-          "lrc": "",
-          "duration": 262.840725
         }
       }
     ],
