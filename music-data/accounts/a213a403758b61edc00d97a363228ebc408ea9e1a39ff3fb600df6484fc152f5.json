@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797441845023,
+  "updatedAt": 1797441859387,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2628,
+      "plays": 2629,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1146,
+        "kugou": 1147,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 265,
+      "nights": 266,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:603DC192911733D818CD1B8F5D275F91",
+        "at": 1797441846372,
+        "track": {
+          "id": "603DC192911733D818CD1B8F5D275F91",
+          "source": "kugou",
+          "name": "Say So (Japanese Version)",
+          "artist": "Rainych",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220628/20220628120805148209.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217014904%2F71c95b3d23e92c5ac4f8143652ea536f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F60670542841%2Fd374%2F51b7%2F6736%2F640136590ddcf88c4a01657afe67a3a7.mp3",
+          "lrc": "",
+          "duration": 242.393106
+        }
+      },
       {
         "key": "kugou:33B07462D71FB1A1C9AADD7954A13205",
         "at": 1797441832688,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161935%2Feb1797dbed68443f7e6d0f9be547110c%2Fv3%2F206fb73d81e142783dc0707e3362ad76%2Fyp%2Ffull%2Fap1005_pi1_s41396190.mp3",
           "lrc": "",
           "duration": 421.12
-        }
-      },
-      {
-        "key": "kugou:02079228650999775C1AD585D8B320EE",
-        "at": 1797420911764,
-        "track": {
-          "id": "02079228650999775C1AD585D8B320EE",
-          "source": "kugou",
-          "name": "恋爱频率",
-          "artist": "Sasablue",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250311/20250311104903591336.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216200008%2Fe23547fe8f074069b8eb98fe396b0a3e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32047786479%2F79e9%2F22c7%2F0f67%2Fca89de4e75675ee793ab76aba613dbbf.mp3",
-          "lrc": "",
-          "duration": 199.50585
         }
       }
     ],
