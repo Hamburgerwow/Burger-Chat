@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797434386277,
+  "updatedAt": 1797434709057,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,7 +175,9 @@
             "album": "",
             "pub": 0
           }
-        ]
+        ],
+        "coverSrc": "platform",
+        "coverAt": 1797434695360
       },
       {
         "key": "imp-kugou-user-16",
@@ -13872,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2602,
+      "plays": 2603,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1120,
+        "kugou": 1121,
         "kuwo": 11,
         "migu": 5
       },
@@ -13927,6 +13929,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:B02E490AD60E33AC978B614AFD7EA8C8",
+        "at": 1797434704907,
+        "track": {
+          "id": "B02E490AD60E33AC978B614AFD7EA8C8",
+          "source": "kugou",
+          "name": "Love Me Harder",
+          "artist": "Ariana Grande / The Weeknd",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240828/20240828053603588050.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216235000%2Fff9a65783051df4d317f1946071da793%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F31109228836%2F7bcf%2Fc200%2Fed34%2F78196ec99859fdd767f6772349c81263.flac",
+          "lrc": "",
+          "duration": 236.133333
+        }
+      },
       {
         "key": "kugou:2EE43161F2B34E602EC708009D8E81A9",
         "at": 1797434332460,
@@ -14360,21 +14377,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161806%2F519700fa1bec5de47601a69679175526%2Fv3%2F464c607c5baef1831267db77a06efeaa%2Fyp%2Ffull%2Fap1005_pi1_s4013036519.mp3",
           "lrc": "",
           "duration": 275.971678
-        }
-      },
-      {
-        "key": "kugou:A0A0E3F6CE92BA570993D4B7720DCD7B",
-        "at": 1797415572535,
-        "track": {
-          "id": "A0A0E3F6CE92BA570993D4B7720DCD7B",
-          "source": "kugou",
-          "name": "超来輪",
-          "artist": "Perfume",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220910/20220910091310111478.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216183111%2Faac5ce976a556ac9f5aefa5d04046e24%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19451340867%2F70aa%2F04c3%2F2713%2F106a083aa4240c3556753e18eb68ec29.mp3",
-          "lrc": "",
-          "duration": 194.72
         }
       }
     ],
