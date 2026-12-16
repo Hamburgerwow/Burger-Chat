@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797419702918,
+  "updatedAt": 1797419822237,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,9 +175,7 @@
             "album": "",
             "pub": 0
           }
-        ],
-        "coverSrc": "platform",
-        "coverAt": 1797419535820
+        ]
       },
       {
         "key": "imp-kugou-user-16",
@@ -13874,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2552,
+      "plays": 2555,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1070,
+        "kugou": 1073,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,8 +13928,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:516765E932939EE0E76296773D70CF86",
+        "at": 1797419816660,
+        "track": {
+          "id": "516765E932939EE0E76296773D70CF86",
+          "source": "kugou",
+          "name": "Moshi Moshi (feat. 百足)",
+          "artist": "Nozomi Kitay / Gal D / 百足",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250221/20250221142501754591.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161915%2F4de21993dc049760dd2e20061d270ee1%2Fv3%2F516765e932939ee0e76296773d70cf86%2Fyp%2Ffull%2Fap1005_pi1_s3147311394.mp3",
+          "lrc": "",
+          "duration": 176.951995
+        }
+      },
+      {
         "key": "kugou:4602122861EA949A8578E1DAAACA740E",
-        "at": 1797419695725,
+        "at": 1797419703553,
         "track": {
           "id": "4602122861EA949A8578E1DAAACA740E",
           "source": "kugou",
@@ -14362,21 +14375,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216152908%2F5503cc2f6d8b45f0bc51da0a4179a5f9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32402365399%2Fdc87%2F0428%2Fee40%2F6c8048a48cb79420fcd24a431cc1ea6a.mp3",
           "lrc": "",
           "duration": 181.920022
-        }
-      },
-      {
-        "key": "netease:1CA8E8934C5404BC8639F488B365947F",
-        "at": 1797404589470,
-        "track": {
-          "id": "1CA8E8934C5404BC8639F488B365947F",
-          "source": "netease",
-          "name": "空白",
-          "artist": "Pank / 罗凯元（SUPER KY）",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251219/20251219110351733733.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216152047%2F920380b577d9f1b5d3ac5cc2bcc8cd01%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61849418606%2F9931%2F7aba%2F7b3d%2Fded3a8598efe13d6f96f8960b3680386.mp3",
-          "lrc": "",
-          "duration": 174.805291
         }
       }
     ],
