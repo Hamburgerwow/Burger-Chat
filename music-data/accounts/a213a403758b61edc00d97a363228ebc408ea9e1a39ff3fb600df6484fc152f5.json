@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797447378982,
+  "updatedAt": 1797448097562,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,9 +175,7 @@
             "album": "",
             "pub": 0
           }
-        ],
-        "coverSrc": "platform",
-        "coverAt": 1797446655088
+        ]
       },
       {
         "key": "imp-kugou-user-16",
@@ -13874,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2682,
+      "plays": 2694,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1200,
+        "kugou": 1212,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13910,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 319,
+      "nights": 331,
       "mornings": 79
     },
     "bm:ach": {
@@ -13931,8 +13929,98 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:603DC192911733D818CD1B8F5D275F91",
+        "at": 1797448083029,
+        "track": {
+          "id": "603DC192911733D818CD1B8F5D275F91",
+          "source": "kugou",
+          "name": "Say So (Japanese Version)",
+          "artist": "Rainych",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220628/20220628120805148209.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217032705%2F47bd8fc55f0aac1d0e062195bc20e799%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F60670541704%2F4657%2Fb629%2F6186%2F9bd9f0109e7ae12a4aa78d8f6013ced8.flac",
+          "lrc": "",
+          "duration": 242.393106
+        }
+      },
+      {
+        "key": "kugou:979385C4709EA91445F7DC1EFDAB29B8",
+        "at": 1797447707240,
+        "track": {
+          "id": "979385C4709EA91445F7DC1EFDAB29B8",
+          "source": "kugou",
+          "name": "青春粉闹师",
+          "artist": "Hamburger",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260525/20260525044911733047.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170301%2F9948392d20399fd25872aac0eb2b6285%2Fv3%2F979385c4709ea91445f7dc1efdab29b8%2Fyp%2Ffull%2Fap1005_pi1_s3719857003.mp3",
+          "lrc": "",
+          "duration": 181.28
+        }
+      },
+      {
+        "key": "kugou:410EC96CA32A99FAC002517B2999683A",
+        "at": 1797447651834,
+        "track": {
+          "id": "410EC96CA32A99FAC002517B2999683A",
+          "source": "kugou",
+          "name": "I love you so.",
+          "artist": "白雾.YM / 弗兰 / 洛天依",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260427/20260427191540119821.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217032110%2Fe0bfbd05a5310a52015f2a030b8a620a%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F79845458912%2F5cde%2F2c30%2Fe5ff%2Fa1848d2df830b316f96c3fd62acb8cc9.mp3%3Fvuutv%3Dh2rjz5Yi0ni94gEsALz%2FF6W6ay8wKSKZeADx7B4nWsWw3NOrAqVquoBrp3zEPzou2DE7PbBsur64s7SI2cJzB9fgykysfEY5VCXvTSbcCBg0SB8vI70OCxDLil5fHj4j%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 168.975963
+        }
+      },
+      {
+        "key": "kugou:29F9302AF82EB1B09A285DDCF3593CE1",
+        "at": 1797447576507,
+        "track": {
+          "id": "29F9302AF82EB1B09A285DDCF3593CE1",
+          "source": "kugou",
+          "name": "The Carol of the Old Ones",
+          "artist": "H. P. Lovecraft Historical Society",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20200909/20200909111039657959.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217032424%2F39f4a6274e04bcfed742e7be0dd4e34a%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58662472146%2Fe3f7%2F3f95%2Fe267%2Fe01e181300da57d6381910b940cdb24e.flac",
+          "lrc": "",
+          "duration": 78.629637
+        }
+      },
+      {
+        "key": "kugou:EFB2D74D5884D26F00DEFFDC2EF6EFBA",
+        "at": 1797447568160,
+        "track": {
+          "id": "EFB2D74D5884D26F00DEFFDC2EF6EFBA",
+          "source": "kugou",
+          "name": "いますぐ輪廻",
+          "artist": "なきそ",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260606/20260606234611308620.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217032425%2Ff1e659d4982316f25813fa3042ab8805%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61493814416%2Fc0b6%2Fe08e%2Fe07c%2Facd2cac56abebdfffe1a73cb2e12b0d9.flac",
+          "lrc": "",
+          "duration": 122.482766
+        }
+      },
+      {
+        "key": "kugou:AC28F0C68FB09ABCBCD170A857357AD8",
+        "at": 1797447559594,
+        "track": {
+          "id": "AC28F0C68FB09ABCBCD170A857357AD8",
+          "source": "kugou",
+          "name": "海屿你 (疯狂对你执着)",
+          "artist": "王村长",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260727/20260727170526388270.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217032409%2F10b033ac00e403485e7a745d7b2c7311%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81936981441%2F83d0%2F0962%2F7620%2Fc79ed358309cd59d7140deffad303475.mp3",
+          "lrc": "",
+          "duration": 434.0778
+        }
+      },
+      {
         "key": "kugou:E4D1E1BD810BFC964E95C7371B6584F3",
-        "at": 1797447248663,
+        "at": 1797447480756,
         "track": {
           "id": "E4D1E1BD810BFC964E95C7371B6584F3",
           "source": "kugou",
@@ -13940,7 +14028,7 @@
           "artist": "蔚蓝档案 / 橘光 (江雨轩) / 橘望 (名前桑)",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20260727/20260727150302559603.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170253%2F31128c5e3abe9a9edd1b88eba0d2f31e%2Fv3%2Fe4d1e1bd810bfc964e95c7371b6584f3%2Fyp%2Ffull%2Fap1005_pi1_s2503423259.mp3",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170257%2Fdbb72a68e4fce96ed9bbd56123d8701b%2Fv3%2Fe4d1e1bd810bfc964e95c7371b6584f3%2Fyp%2Ffull%2Fap1005_pi1_s2503423259.mp3",
           "lrc": "",
           "duration": 183.233877
         }
@@ -14288,96 +14376,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170126%2F3821b30f76d2096ce2ba92052d739022%2Fv3%2Fc4125bc4456133b33d7363114d550447%2Fyp%2Ffull%2Fap1005_pi1_s232105967.mp3",
           "lrc": "",
           "duration": 186
-        }
-      },
-      {
-        "key": "kugou:1270D4D693AFD5662239D0C183036206",
-        "at": 1797441955681,
-        "track": {
-          "id": "1270D4D693AFD5662239D0C183036206",
-          "source": "kugou",
-          "name": "八方来财",
-          "artist": "揽佬SKAI ISYOURGOD",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251227/20251227014021620914.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217015053%2Fded1260fdcc251eadae2f4c0a2a04026%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45350745325%2Fa6e9%2Fbe20%2F15c4%2F993414299517deaa69d72145ae0c0a56.flac",
-          "lrc": "",
-          "duration": 173.037392
-        }
-      },
-      {
-        "key": "kugou:603DC192911733D818CD1B8F5D275F91",
-        "at": 1797441846372,
-        "track": {
-          "id": "603DC192911733D818CD1B8F5D275F91",
-          "source": "kugou",
-          "name": "Say So (Japanese Version)",
-          "artist": "Rainych",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220628/20220628120805148209.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217014904%2F71c95b3d23e92c5ac4f8143652ea536f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F60670542841%2Fd374%2F51b7%2F6736%2F640136590ddcf88c4a01657afe67a3a7.mp3",
-          "lrc": "",
-          "duration": 242.393106
-        }
-      },
-      {
-        "key": "kugou:33B07462D71FB1A1C9AADD7954A13205",
-        "at": 1797441832688,
-        "track": {
-          "id": "33B07462D71FB1A1C9AADD7954A13205",
-          "source": "kugou",
-          "name": "月上弦",
-          "artist": "纳豆nado",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101161326657302.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217014848%2F83aa263116a6ab15d76ce9acff41f583%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28555190878%2Fa6ea%2F0f29%2Fd73a%2F695d61d64ba06e0722a9916722e89f2c.flac",
-          "lrc": "",
-          "duration": 187.485979
-        }
-      },
-      {
-        "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
-        "at": 1797441627792,
-        "track": {
-          "id": "F90BE042DC7EB01D61B0815D64328769",
-          "source": "kugou",
-          "name": "隐藏结局",
-          "artist": "南瓜造梦局",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170120%2F8f3f96799ca0638ae5b4f7462d034b0a%2Fv3%2Ff90be042dc7eb01d61b0815d64328769%2Fyp%2Ffull%2Fap1005_pi1_s1472862047.mp3",
-          "lrc": "",
-          "duration": 307.014897
-        }
-      },
-      {
-        "key": "kugou:92068E12F8FBEF39AF45A753D6579334",
-        "at": 1797441352237,
-        "track": {
-          "id": "92068E12F8FBEF39AF45A753D6579334",
-          "source": "kugou",
-          "name": "ナナイロライト (七色光)",
-          "artist": "ここなつ",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240306/20240306005202483524.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170111%2F344bba96a7fce71f08d05d9c28e66a7d%2Fv3%2F92068e12f8fbef39af45a753d6579334%2Fyp%2Ffull%2Fap1005_pi1_s1705732095.mp3",
-          "lrc": "",
-          "duration": 243.506666
-        }
-      },
-      {
-        "key": "kugou:B5A97AF4BC70A3962CFDB3C534DB8ED6",
-        "at": 1797441214091,
-        "track": {
-          "id": "B5A97AF4BC70A3962CFDB3C534DB8ED6",
-          "source": "kugou",
-          "name": "愛♡スクリ～ム! (我更喜欢你)",
-          "artist": "AiScReam",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241218/20241218142002471826.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170111%2F831f5f0757b43643aef2040aec545872%2Fv3%2Fb5a97af4bc70a3962cfdb3c534db8ed6%2Fyp%2Ffull%2Fap1005_pi1_s3856856450.mp3",
-          "lrc": "",
-          "duration": 262.106666
         }
       }
     ],
