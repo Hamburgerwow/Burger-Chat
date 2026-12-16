@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797430856167,
+  "updatedAt": 1797430875884,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2591,
+      "plays": 2592,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1109,
+        "kugou": 1110,
         "kuwo": 11,
         "migu": 5
       },
@@ -13929,6 +13929,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:61250097365446FF90E2F959C3D0351E",
+        "at": 1797430870562,
+        "track": {
+          "id": "61250097365446FF90E2F959C3D0351E",
+          "source": "kugou",
+          "name": "フローリア (Floria)",
+          "artist": "ヒバナ",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101183954626736.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612162221%2Ff2b1533b71ccc2f65a2d874bdae5f42f%2Fv3%2F61250097365446ff90e2f959c3d0351e%2Fyp%2Ffull%2Fap1005_pi1_s2547301213.mp3",
+          "lrc": "",
+          "duration": 185.624988
+        }
+      },
       {
         "key": "kugou:9AA24A9387DCAA71AC2864D4D821E10D",
         "at": 1797430814978,
@@ -14362,21 +14377,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261216181755%2F2b9b96a739d4b51aa27bad9cc10a3360%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F13398491364%2Faa83%2F58a2%2F8f09%2F81249e2c3cdf473adccdeb413d68c3fd.mp3",
           "lrc": "",
           "duration": 200.773333
-        }
-      },
-      {
-        "key": "kugou:658F4A18AFB82B7E5A4773802AFE4F24",
-        "at": 1797414741026,
-        "track": {
-          "id": "658F4A18AFB82B7E5A4773802AFE4F24",
-          "source": "kugou",
-          "name": "桃花笑",
-          "artist": "汪睿",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210113/20210113052845827202.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261216181719%2F4c80d9a4ba816e0fb1a2eec498d45f7e%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F14055268119%2F4179%2F0639%2F2c3f%2F2d49585a4b2cf3463a36d27af7d7e402.mp3",
-          "lrc": "",
-          "duration": 200.256
         }
       }
     ],
