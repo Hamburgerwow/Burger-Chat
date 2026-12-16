@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797438659125,
+  "updatedAt": 1797438678210,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,7 +175,9 @@
             "album": "",
             "pub": 0
           }
-        ]
+        ],
+        "coverSrc": "platform",
+        "coverAt": 1797438660758
       },
       {
         "key": "imp-kugou-user-16",
@@ -13872,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2611,
+      "plays": 2612,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1129,
+        "kugou": 1130,
         "kuwo": 11,
         "migu": 5
       },
@@ -13910,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 248,
+      "nights": 249,
       "mornings": 79
     },
     "bm:ach": {
@@ -13929,6 +13931,21 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:944163B244D0F221AAD9A4647C1F5641",
+        "at": 1797438668506,
+        "track": {
+          "id": "944163B244D0F221AAD9A4647C1F5641",
+          "source": "kugou",
+          "name": "风月",
+          "artist": "林景云NuNew (Chawarin Perdpiriyawong)",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250324/20250324120805316450.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217005603%2Ffa63bf0f3012fdc190d9586b9f03250a%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58088527442%2F3e66%2F064b%2F40a2%2Fa5b866c243843755613d7bac87cf173d.flac",
+          "lrc": "",
+          "duration": 215.322583
+        }
+      },
+      {
         "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
         "at": 1797438645689,
         "track": {
@@ -13941,21 +13958,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217005541%2F3340ce91d7fac64e24983fdd3792d2af%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32097800670%2Facb9%2F47b8%2F199f%2F3a20ae1c8da7a544ece026c658db5b19.flac",
           "lrc": "",
           "duration": 200.443562
-        }
-      },
-      {
-        "key": "kugou:944163B244D0F221AAD9A4647C1F5641",
-        "at": 1797438564076,
-        "track": {
-          "id": "944163B244D0F221AAD9A4647C1F5641",
-          "source": "kugou",
-          "name": "风月",
-          "artist": "林景云NuNew (Chawarin Perdpiriyawong)",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250324/20250324120805316450.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217005419%2Ff3d853b7256b84c2b71f7912b80bb8d5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58088527442%2F3e66%2F064b%2F40a2%2Fa5b866c243843755613d7bac87cf173d.flac",
-          "lrc": "",
-          "duration": 215.322583
         }
       },
       {
