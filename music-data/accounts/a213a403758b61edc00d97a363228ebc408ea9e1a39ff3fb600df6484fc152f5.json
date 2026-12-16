@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797415531999,
+  "updatedAt": 1797415547102,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13896,12 +13896,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2521,
+      "plays": 2522,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1039,
+        "kugou": 1040,
         "kuwo": 11,
         "migu": 5
       },
@@ -13951,6 +13951,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:AC8E800C362D917159118FEE893C6147",
+        "at": 1797415535070,
+        "track": {
+          "id": "AC8E800C362D917159118FEE893C6147",
+          "source": "kugou",
+          "name": "Cheating on You",
+          "artist": "Charlie Puth",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160403195710.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216183031%2Fb5b1be3d67f39fa674082614f3a3a06f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17091382677%2F2fa4%2F6c1e%2F56bb%2F4533f404f39fe7e8a455c149a2a9e890.mp3",
+          "lrc": "",
+          "duration": 196.606802
+        }
+      },
       {
         "key": "kugou:F199FD4D6EDA91177BB227EB64C850F0",
         "at": 1797415505576,
@@ -14384,21 +14399,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216005755%2Fda4dac7b77a080e5376cc26bbaefe88c%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F59578182929%2Fe011%2Facee%2Fe0ed%2F42d20cfde706819087bb63c87abc4644.mp3",
           "lrc": "",
           "duration": 258.82356
-        }
-      },
-      {
-        "key": "netease:19E768B898576294A0BC4001C6B4C38B",
-        "at": 1797352356668,
-        "track": {
-          "id": "19E768B898576294A0BC4001C6B4C38B",
-          "source": "netease",
-          "name": "Demons",
-          "artist": "Felix Snow / ROZES",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216005615%2F9dac2c0338aac15da738f524bd679a4b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17237897813%2Ff125%2Fe408%2F0168%2F3a5772ae97ddb63b9bdd87976d51b542.mp3",
-          "lrc": "",
-          "duration": 198.888888
         }
       }
     ],
