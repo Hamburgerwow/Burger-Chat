@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797447041385,
+  "updatedAt": 1797447151939,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2679,
+      "plays": 2680,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1197,
+        "kugou": 1198,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 316,
+      "nights": 317,
       "mornings": 79
     },
     "bm:ach": {
@@ -13931,8 +13931,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:FF25E7E5373C31661D0C4EFCFAC79BDA",
+        "at": 1797447141997,
+        "track": {
+          "id": "FF25E7E5373C31661D0C4EFCFAC79BDA",
+          "source": "kugou",
+          "name": "少女進行日記",
+          "artist": "朱彦安 / 夏野Natsuno",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20221001/20221001152511206347.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217031709%2F8a780708b07acc7f4df4e2ea9035a356%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19729610303%2F2fdc%2F53d1%2F76c0%2F7f475d814515c4343a5c1a60b0b543e4.flac",
+          "lrc": "",
+          "duration": 232.8
+        }
+      },
+      {
         "key": "kugou:0FA87EDB247F98E2163AFA7570515EA9",
-        "at": 1797447028894,
+        "at": 1797447084673,
         "track": {
           "id": "0FA87EDB247F98E2163AFA7570515EA9",
           "source": "kugou",
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217013602%2F835cd7c226719c9e171ac5b2cd2bf8f7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28266023701%2F21be%2Ffe5a%2F18f4%2F61dbfa3b444b2c96488d324e023424e6.flac",
           "lrc": "",
           "duration": 241.562291
-        }
-      },
-      {
-        "key": "kugou:F9B8A2A89BDFB002B721028C8C3FFED4",
-        "at": 1797440239527,
-        "track": {
-          "id": "F9B8A2A89BDFB002B721028C8C3FFED4",
-          "source": "kugou",
-          "name": "Cánh Hoa Héo Tàn (AnhVu Remix)",
-          "artist": "mochiii",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250224/20250224170816997821.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217012212%2F6ea1a35e4cd2edb7e7b4d4298ed88932%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58364590379%2F6747%2Fb56e%2F2577%2Fa4e2bd1e7c331957253b64fabfc0e54b.mp3",
-          "lrc": "",
-          "duration": 224.272312
         }
       }
     ],
