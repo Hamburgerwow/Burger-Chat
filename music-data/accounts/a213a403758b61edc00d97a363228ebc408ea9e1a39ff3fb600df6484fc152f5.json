@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797416671812,
+  "updatedAt": 1797416682342,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13896,12 +13896,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2535,
+      "plays": 2536,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1053,
+        "kugou": 1054,
         "kuwo": 11,
         "migu": 5
       },
@@ -13951,6 +13951,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:1EE5F6B65FAD7471D117595316305D73",
+        "at": 1797416677689,
+        "track": {
+          "id": "1EE5F6B65FAD7471D117595316305D73",
+          "source": "kugou",
+          "name": "致爱 Your Song",
+          "artist": "鹿晗",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217144305245982.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216184930%2F3418f93a366b7872fdcaf46536888bca%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11845067232%2Fb8ea%2F3fb1%2Fcca3%2F2855ee83cca4478e6eeee6efabf735d2.mp3",
+          "lrc": "",
+          "duration": 191.381519
+        }
+      },
       {
         "key": "kugou:2592FFA57A2D8B1A16F18D991B7098CD",
         "at": 1797416647433,
@@ -14384,21 +14399,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612160054%2Fa6017bd7a490965cca38ef23f6458da5%2Fv3%2Fa395ebace0b5c77fefa034868c68efd7%2Fyp%2Ffull%2Fap1005_pi1_s1047805260.mp3",
           "lrc": "",
           "duration": 142.612403
-        }
-      },
-      {
-        "key": "kugou:3B2442F938DEB7466523D12D94F322CD",
-        "at": 1797353665371,
-        "track": {
-          "id": "3B2442F938DEB7466523D12D94F322CD",
-          "source": "kugou",
-          "name": "กอดอุ่น (温暖的拥抱)",
-          "artist": "Butterbear",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250314/20250314181602265699.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.qijieya.cn%2Fmeting%2F%3Fserver%3Dkugou%26type%3Durl%26id%3D3B2442F938DEB7466523D12D94F322CD",
-          "lrc": "",
-          "duration": 190
         }
       }
     ],
