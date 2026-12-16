@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797439450765,
+  "updatedAt": 1797439816740,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13872,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2614,
+      "plays": 2617,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1132,
+        "kugou": 1135,
         "kuwo": 11,
         "migu": 5
       },
@@ -13910,7 +13910,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 251,
+      "nights": 254,
       "mornings": 79
     },
     "bm:ach": {
@@ -13928,6 +13928,51 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:204CCA9CD3C7DA9C43BAA5FEBC44F9C4",
+        "at": 1797439758432,
+        "track": {
+          "id": "204CCA9CD3C7DA9C43BAA5FEBC44F9C4",
+          "source": "kugou",
+          "name": "Blissful",
+          "artist": "Ehrling",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101133751189688.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217011408%2Ff4c074ca176f558d6ffe581df9942575%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F24207877293%2Fdad5%2F92d2%2Fb405%2F194e9aa014170eed2ca38a28fca39fbd.flac",
+          "lrc": "",
+          "duration": 246.333333
+        }
+      },
+      {
+        "key": "kugou:DCB1235F9A67D551FCE152BF60545FE6",
+        "at": 1797439591247,
+        "track": {
+          "id": "DCB1235F9A67D551FCE152BF60545FE6",
+          "source": "kugou",
+          "name": "Tip Toe (Sped Up)",
+          "artist": "Automotivo Das Mushab",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240202/20240202173801410237.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170046%2F96359660a9d21b21528418dcf7566d55%2Fv3%2Fdcb1235f9a67d551fce152bf60545fe6%2Fyp%2Ffull%2Fap1005_pi1_s367409139.mp3",
+          "lrc": "",
+          "duration": 202.210975
+        }
+      },
+      {
+        "key": "kugou:21AEA044C49E0A806037F6339D5BF0A3",
+        "at": 1797439461576,
+        "track": {
+          "id": "21AEA044C49E0A806037F6339D5BF0A3",
+          "source": "kugou",
+          "name": "Fantasy",
+          "artist": "ALisa",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20200630/20200630164912847980.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217010920%2Fac13373953487d77cc7187571ff208fc%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F84468792278%2F2ce8%2Fa4a0%2Fb181%2F244736507c9363aa189f56cdc7d170b3.mp3%3Fvuutv%3DcRtlh44o1JE%2BaWgYFAc4EsFICzt1tz2y7Ar7tVDGEPEEo12QasGtmYCXhVUnS77kgtqICVyjrRbms9YUMAfytAT5wD9jtdS3nE4GvATxlM821QeZ7yE%2Bxb19VqVUbX7i%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 213.337958
+        }
+      },
       {
         "key": "kugou:6D14620B7E33F2E0BCAF65FB10738651",
         "at": 1797439276456,
@@ -14331,51 +14376,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161832%2F468de1fcfaf74ce806094262176f190b%2Fv3%2Fb4e07b87001ab6130040b8a1440b19fe%2Fyp%2Ffull%2Fap1005_pi1_s286565875.mp3",
           "lrc": "",
           "duration": 207.75
-        }
-      },
-      {
-        "key": "kugou:16E82D03CCFFCA7062944859A0CB51C1",
-        "at": 1797417138498,
-        "track": {
-          "id": "16E82D03CCFFCA7062944859A0CB51C1",
-          "source": "kugou",
-          "name": "Burst My Bubble",
-          "artist": "Bao The Whale",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240906/20240906083302456403.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161828%2F3a9a599ec3d796e4b03c762c4ef27be6%2Fv3%2F16e82d03ccffca7062944859a0cb51c1%2Fyp%2Ffull%2Fap1005_pi1_s4048407097.mp3",
-          "lrc": "",
-          "duration": 200.571428
-        }
-      },
-      {
-        "key": "kugou:10374F97C0C89FD425674EDB5B9CB3A4",
-        "at": 1797416872085,
-        "track": {
-          "id": "10374F97C0C89FD425674EDB5B9CB3A4",
-          "source": "kugou",
-          "name": "走れメロンパン (奔跑吧蜜瓜包)(ここなつedition)",
-          "artist": "ここなつ",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240306/20240306005202483524.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161827%2Fbd2ed5873460c61b1c6276be96b76b89%2Fv3%2F10374f97c0c89fd425674edb5b9cb3a4%2Fyp%2Ffull%2Fap1005_pi1_s1069162507.mp3",
-          "lrc": "",
-          "duration": 264.026666
-        }
-      },
-      {
-        "key": "kugou:4371164B3E8F3AD8EC93B654B75EB36A",
-        "at": 1797416857889,
-        "track": {
-          "id": "4371164B3E8F3AD8EC93B654B75EB36A",
-          "source": "kugou",
-          "name": "デュアルメモリ",
-          "artist": "ここなつ",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240306/20240306005202483524.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161827%2F40d93dbe00e4a97f6b0a74b936c50f22%2Fv3%2F4371164b3e8f3ad8ec93b654b75eb36a%2Fyp%2Ffull%2Fap1005_pi1_s1774528467.mp3",
-          "lrc": "",
-          "duration": 250.226666
         }
       }
     ],
