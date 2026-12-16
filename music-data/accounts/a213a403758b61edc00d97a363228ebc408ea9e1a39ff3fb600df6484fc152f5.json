@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797415220638,
+  "updatedAt": 1797415229790,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13896,12 +13896,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2515,
+      "plays": 2518,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1033,
+        "kugou": 1036,
         "kuwo": 11,
         "migu": 5
       },
@@ -13951,6 +13951,36 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:F199FD4D6EDA91177BB227EB64C850F0",
+        "at": 1797415222836,
+        "track": {
+          "id": "F199FD4D6EDA91177BB227EB64C850F0",
+          "source": "kugou",
+          "name": "Thinkin Bout You",
+          "artist": "Martin Fritzon / Um41k",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101123554493416.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216182414%2Fa40e96337c8f7dba3ea07c436e1f8177%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11851243817%2Fed02%2Fc54c%2Ffca6%2Fec3e4322ddda36b006bf1351bd16e951.mp3",
+          "lrc": "",
+          "duration": 198.444875
+        }
+      },
+      {
+        "key": "kugou:4477E30030D7A2A861810B22FB09E8B6",
+        "at": 1797415212445,
+        "track": {
+          "id": "4477E30030D7A2A861810B22FB09E8B6",
+          "source": "kugou",
+          "name": "Moon Halo",
+          "artist": "茶理理理子 / TetraCalyx / hanser",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250311/20250311105029702212.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161800%2Fa074555c9b6e64dd6b2ee74478290571%2Fv3%2F4477e30030d7a2a861810b22fb09e8b6%2Fyp%2Ffull%2Fap1005_pi1_s1876841178.mp3",
+          "lrc": "",
+          "duration": 204.05399
+        }
+      },
       {
         "key": "netease:8FB72F13C62F0F5FFC2B3673A78AE8AC",
         "at": 1797415111240,
@@ -14369,36 +14399,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216005615%2F9dac2c0338aac15da738f524bd679a4b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17237897813%2Ff125%2Fe408%2F0168%2F3a5772ae97ddb63b9bdd87976d51b542.mp3",
           "lrc": "",
           "duration": 198.888888
-        }
-      },
-      {
-        "key": "kugou:19E768B898576294A0BC4001C6B4C38B",
-        "at": 1797352275679,
-        "track": {
-          "id": "19E768B898576294A0BC4001C6B4C38B",
-          "source": "kugou",
-          "name": "Demons",
-          "artist": "Felix Snow / ROZES",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114053912415848.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216005615%2F9dac2c0338aac15da738f524bd679a4b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17237897813%2Ff125%2Fe408%2F0168%2F3a5772ae97ddb63b9bdd87976d51b542.mp3",
-          "lrc": "",
-          "duration": 198.888888
-        }
-      },
-      {
-        "key": "kugou:712203B60B33A7B6C60683C9F1F80C12",
-        "at": 1797352252955,
-        "track": {
-          "id": "712203B60B33A7B6C60683C9F1F80C12",
-          "source": "kugou",
-          "name": "你带着我的青春离去",
-          "artist": "JW",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230301/20230301103701889896.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216003933%2F2e49ff39f6a66ac2c17a78f9eb0a39e6%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F25389104166%2Fda41%2Fda6d%2Fd979%2F769466f590a9086da0cb2a72df80d50b.mp3",
-          "lrc": "",
-          "duration": 233.285668
         }
       }
     ],
