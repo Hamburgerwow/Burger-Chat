@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797411675773,
+  "updatedAt": 1797411691628,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2492,
+      "plays": 2493,
       "sources": {
         "netease": 1322,
         "tencent": 8,
         "local": 8,
-        "kugou": 1013,
+        "kugou": 1014,
         "kuwo": 11,
         "migu": 5
       },
@@ -13757,6 +13757,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:F1AF8D6933623B7C06A25914E7DD49BE",
+        "at": 1797411679748,
+        "track": {
+          "id": "F1AF8D6933623B7C06A25914E7DD49BE",
+          "source": "kugou",
+          "name": "Blue Canvas",
+          "artist": "ClariS",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101190303499870.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216172618%2F944e111f756c2c8d85043bd5314260f4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32049121683%2F5c04%2F8432%2F900f%2Fe272332b06e4e8fddde10482c30e5909.mp3",
+          "lrc": "",
+          "duration": 227.230476
+        }
+      },
       {
         "key": "kugou:390E8508DF4BCE4CE6EB91C00B520E11",
         "at": 1797411652917,
@@ -14190,21 +14205,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215175947%2Ff46f5f990601e05aa9e8ec9e065cb798%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11845067232%2Fb8ea%2F3fb1%2Fcca3%2F2855ee83cca4478e6eeee6efabf735d2.mp3",
           "lrc": "",
           "duration": 191.381519
-        }
-      },
-      {
-        "key": "kugou:8D3D7F6B06001DF81E8F033F0DA7929A",
-        "at": 1797327169809,
-        "track": {
-          "id": "8D3D7F6B06001DF81E8F033F0DA7929A",
-          "source": "kugou",
-          "name": "慢性失眠 (官方版1.3x)",
-          "artist": "贾格JuggShots",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250307/20250307163531149309.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215175115%2Fc1af092a8978c2696e317a416a7ddf92%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58591196473%2F1670%2F11c5%2F3344%2Fd7aab4d36cbf94f06d7c33ca123a0e62.mp3",
-          "lrc": "",
-          "duration": 142
         }
       }
     ],
