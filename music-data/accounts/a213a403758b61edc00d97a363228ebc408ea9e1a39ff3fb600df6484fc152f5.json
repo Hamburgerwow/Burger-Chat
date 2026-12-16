@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797442045069,
+  "updatedAt": 1797442070598,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,7 +175,9 @@
             "album": "",
             "pub": 0
           }
-        ]
+        ],
+        "coverSrc": "platform",
+        "coverAt": 1797442046585
       },
       {
         "key": "imp-kugou-user-16",
@@ -13872,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2631,
+      "plays": 2632,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1149,
+        "kugou": 1150,
         "kuwo": 11,
         "migu": 5
       },
@@ -13910,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 268,
+      "nights": 269,
       "mornings": 79
     },
     "bm:ach": {
@@ -13928,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:3CAA331C1F90CD132E015D5F5B60B8D9",
+        "at": 1797442053979,
+        "track": {
+          "id": "3CAA331C1F90CD132E015D5F5B60B8D9",
+          "source": "kugou",
+          "name": "Hand in Hand",
+          "artist": "livetune / 初音ミク",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20170831/20170831170021140537.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170127%2F0757c6e6f743aa408340c0761e243a04%2Fv3%2F3caa331c1f90cd132e015d5f5b60b8d9%2Fyp%2Ffull%2Fap1005_pi1_s1637189218.mp3",
+          "lrc": "",
+          "duration": 312
+        }
+      },
       {
         "key": "kugou:C4125BC4456133B33D7363114D550447",
         "at": 1797442002942,
@@ -14271,21 +14288,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612162255%2Fc6c8d2ec5254e74df5cf06c104aaaebe%2Fv3%2F41fef78217b2cadff3d8ef6bfb5e7db8%2Fyp%2Ffull%2Fap1005_pi1_s1246999730.mp3",
           "lrc": "",
           "duration": 257.088616
-        }
-      },
-      {
-        "key": "kugou:3CAA331C1F90CD132E015D5F5B60B8D9",
-        "at": 1797432925656,
-        "track": {
-          "id": "3CAA331C1F90CD132E015D5F5B60B8D9",
-          "source": "kugou",
-          "name": "Hand in Hand",
-          "artist": "livetune / 初音ミク",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20170831/20170831170021140537.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612162249%2F01dae58e3e91857bddd9895a67a7740e%2Fv3%2F3caa331c1f90cd132e015d5f5b60b8d9%2Fyp%2Ffull%2Fap1005_pi1_s1637189218.mp3",
-          "lrc": "",
-          "duration": 312
         }
       },
       {
