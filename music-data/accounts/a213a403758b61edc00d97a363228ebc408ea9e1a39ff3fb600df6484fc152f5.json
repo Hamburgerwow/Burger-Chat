@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797414557124,
+  "updatedAt": 1797414927393,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2507,
+      "plays": 2512,
       "sources": {
         "netease": 1322,
         "tencent": 8,
         "local": 8,
-        "kugou": 1028,
+        "kugou": 1033,
         "kuwo": 11,
         "migu": 5
       },
@@ -13758,8 +13758,53 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:8FB72F13C62F0F5FFC2B3673A78AE8AC",
+        "at": 1797414918759,
+        "track": {
+          "id": "8FB72F13C62F0F5FFC2B3673A78AE8AC",
+          "source": "kugou",
+          "name": "Come Around Me",
+          "artist": "Justin Bieber",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241221/20241221080703571999.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261216181755%2F2b9b96a739d4b51aa27bad9cc10a3360%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F13398491364%2Faa83%2F58a2%2F8f09%2F81249e2c3cdf473adccdeb413d68c3fd.mp3",
+          "lrc": "",
+          "duration": 200.773333
+        }
+      },
+      {
+        "key": "kugou:658F4A18AFB82B7E5A4773802AFE4F24",
+        "at": 1797414741026,
+        "track": {
+          "id": "658F4A18AFB82B7E5A4773802AFE4F24",
+          "source": "kugou",
+          "name": "桃花笑",
+          "artist": "汪睿",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210113/20210113052845827202.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261216181719%2F4c80d9a4ba816e0fb1a2eec498d45f7e%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F14055268119%2F4179%2F0639%2F2c3f%2F2d49585a4b2cf3463a36d27af7d7e402.mp3",
+          "lrc": "",
+          "duration": 200.256
+        }
+      },
+      {
+        "key": "kugou:ACD6FFEDA3DE5EC4305620B1712C7695",
+        "at": 1797414736553,
+        "track": {
+          "id": "ACD6FFEDA3DE5EC4305620B1712C7695",
+          "source": "kugou",
+          "name": "China-X",
+          "artist": "徐梦圆",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241205/20241205144503799483.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261216181714%2F21b95f5d47399782be4efa18d562cfcd%2Fymusic%2Fb77b%2F7b85%2F3622%2Fef86a5ae20f16e4e60979d13154e15aa.mp3",
+          "lrc": "",
+          "duration": 226.025555
+        }
+      },
+      {
         "key": "kugou:E7B336B635930F9F9F0255B5487CAE12",
-        "at": 1797414535530,
+        "at": 1797414699160,
         "track": {
           "id": "E7B336B635930F9F9F0255B5487CAE12",
           "source": "kugou",
@@ -14160,51 +14205,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612152332%2F287c01101e65374563c476bc6e7b7389%2Fv3%2Ff90be042dc7eb01d61b0815d64328769%2Fyp%2Ffull%2Fap1005_pi1_s1472862047.mp3",
           "lrc": "",
           "duration": 307.014897
-        }
-      },
-      {
-        "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
-        "at": 1797348765998,
-        "track": {
-          "id": "F90BE042DC7EB01D61B0815D64328769",
-          "source": "kugou",
-          "name": "隐藏结局",
-          "artist": "南瓜造梦局",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612152332%2F287c01101e65374563c476bc6e7b7389%2Fv3%2Ff90be042dc7eb01d61b0815d64328769%2Fyp%2Ffull%2Fap1005_pi1_s1472862047.mp3",
-          "lrc": "",
-          "duration": 307.014897
-        }
-      },
-      {
-        "key": "netease:1EE5F6B65FAD7471D117595316305D73",
-        "at": 1797348730314,
-        "track": {
-          "id": "1EE5F6B65FAD7471D117595316305D73",
-          "source": "netease",
-          "name": "致爱 Your Song",
-          "artist": "鹿晗",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217144305245982.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261215235043%2F9369792d45f1a45e1c8b03aab0418a5b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11845067232%2Fb8ea%2F3fb1%2Fcca3%2F2855ee83cca4478e6eeee6efabf735d2.mp3",
-          "lrc": "",
-          "duration": 191.381519
-        }
-      },
-      {
-        "key": "kugou:E74828FB7F852F12FFF9998C7886D17F",
-        "at": 1797345138374,
-        "track": {
-          "id": "E74828FB7F852F12FFF9998C7886D17F",
-          "source": "kugou",
-          "name": "小橋夜雨",
-          "artist": "锦零",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20200115/20200115163807431119.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261215213459%2Fe38a1993612553b3fac78eae578a6cae%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F14053849567%2Feec3%2Fce8f%2F4cae%2F8b808e3aa64465ae6cd458ae4471dbfc.mp3",
-          "lrc": "",
-          "duration": 216.814833
         }
       }
     ],
