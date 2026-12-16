@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797439266258,
+  "updatedAt": 1797439450765,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,9 +175,7 @@
             "album": "",
             "pub": 0
           }
-        ],
-        "coverSrc": "platform",
-        "coverAt": 1797438660758
+        ]
       },
       {
         "key": "imp-kugou-user-16",
@@ -13874,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2613,
+      "plays": 2614,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1131,
+        "kugou": 1132,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13910,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 250,
+      "nights": 251,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,6 +13928,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:6D14620B7E33F2E0BCAF65FB10738651",
+        "at": 1797439276456,
+        "track": {
+          "id": "6D14620B7E33F2E0BCAF65FB10738651",
+          "source": "kugou",
+          "name": "Wanted",
+          "artist": "NOTD / Daya",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210826/20210826174634478308.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217010610%2F541cbbb73e53a49a6aee2849d160c55b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19639804146%2F82db%2F00c7%2Fc2f9%2F0a0ef9aff51de3880fc4cc583859447d.flac",
+          "lrc": "",
+          "duration": 160.997868
+        }
+      },
       {
         "key": "kugou:944163B244D0F221AAD9A4647C1F5641",
         "at": 1797439254002,
@@ -14363,21 +14376,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161827%2F40d93dbe00e4a97f6b0a74b936c50f22%2Fv3%2F4371164b3e8f3ad8ec93b654b75eb36a%2Fyp%2Ffull%2Fap1005_pi1_s1774528467.mp3",
           "lrc": "",
           "duration": 250.226666
-        }
-      },
-      {
-        "key": "kugou:1EE5F6B65FAD7471D117595316305D73",
-        "at": 1797416683179,
-        "track": {
-          "id": "1EE5F6B65FAD7471D117595316305D73",
-          "source": "kugou",
-          "name": "致爱 Your Song",
-          "artist": "鹿晗",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217144305245982.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216184930%2F3418f93a366b7872fdcaf46536888bca%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11845067232%2Fb8ea%2F3fb1%2Fcca3%2F2855ee83cca4478e6eeee6efabf735d2.mp3",
-          "lrc": "",
-          "duration": 191.381519
         }
       }
     ],
