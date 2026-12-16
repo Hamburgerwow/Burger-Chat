@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797439816740,
+  "updatedAt": 1797440120896,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,7 +175,9 @@
             "album": "",
             "pub": 0
           }
-        ]
+        ],
+        "coverSrc": "platform",
+        "coverAt": 1797440097795
       },
       {
         "key": "imp-kugou-user-16",
@@ -13872,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2617,
+      "plays": 2618,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1135,
+        "kugou": 1136,
         "kuwo": 11,
         "migu": 5
       },
@@ -13910,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 254,
+      "nights": 255,
       "mornings": 79
     },
     "bm:ach": {
@@ -13928,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:F9CE6B13B4C90B01B3C129FF11B11C87",
+        "at": 1797440109145,
+        "track": {
+          "id": "F9CE6B13B4C90B01B3C129FF11B11C87",
+          "source": "kugou",
+          "name": "匿名的好友",
+          "artist": "杨丞琳",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250716/20250716140851912935.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217012000%2Fc149fcda48cc6bdbdeb1261efa2f679f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F14096606749%2Fdacd%2F48a1%2Fe077%2F75688841f436cb3fcb96a6f097e86161.flac",
+          "lrc": "",
+          "duration": 262.840725
+        }
+      },
       {
         "key": "kugou:204CCA9CD3C7DA9C43BAA5FEBC44F9C4",
         "at": 1797439758432,
@@ -14361,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161900%2Fe14781f131e5dbb6b3cb527e37c563fe%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
           "lrc": "",
           "duration": 307.014897
-        }
-      },
-      {
-        "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
-        "at": 1797417284894,
-        "track": {
-          "id": "B4E07B87001AB6130040B8A1440B19FE",
-          "source": "kugou",
-          "name": "Lần Hẹn Hò Đầu Tiên (越南甜妹舞)",
-          "artist": "Erceso",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101193012843584.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161832%2F468de1fcfaf74ce806094262176f190b%2Fv3%2Fb4e07b87001ab6130040b8a1440b19fe%2Fyp%2Ffull%2Fap1005_pi1_s286565875.mp3",
-          "lrc": "",
-          "duration": 207.75
         }
       }
     ],
