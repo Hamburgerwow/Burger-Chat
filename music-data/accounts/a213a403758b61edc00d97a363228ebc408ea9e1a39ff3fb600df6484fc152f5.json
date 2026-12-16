@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797450329997,
+  "updatedAt": 1797450702202,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,9 +175,7 @@
             "album": "",
             "pub": 0
           }
-        ],
-        "coverSrc": "platform",
-        "coverAt": 1797448868716
+        ]
       },
       {
         "key": "imp-kugou-user-16",
@@ -13763,8 +13761,7 @@
             "album": "ENCORE",
             "pub": 0
           }
-        ],
-        "trackCoverAt": 1797448865043
+        ]
       }
     ],
     "bm:lx-sources": [
@@ -13875,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2706,
+      "plays": 2708,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1224,
+        "kugou": 1226,
         "kuwo": 11,
         "migu": 5
       },
@@ -13913,7 +13910,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 343,
+      "nights": 345,
       "mornings": 79
     },
     "bm:ach": {
@@ -13931,6 +13928,36 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:464C607C5BAEF1831267DB77A06EFEAA",
+        "at": 1797450447852,
+        "track": {
+          "id": "464C607C5BAEF1831267DB77A06EFEAA",
+          "source": "kugou",
+          "name": "Secret",
+          "artist": "茶太",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101074627273338.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170347%2F31e3929a233fd06c97c1800d09f0dc4d%2Fv3%2F464c607c5baef1831267db77a06efeaa%2Fyp%2Ffull%2Fap1005_pi1_s4013036519.mp3",
+          "lrc": "",
+          "duration": 275.971678
+        }
+      },
+      {
+        "key": "kugou:EEB54F784B0C611298AD1C50884DD0EF",
+        "at": 1797450348316,
+        "track": {
+          "id": "EEB54F784B0C611298AD1C50884DD0EF",
+          "source": "kugou",
+          "name": "Moves Like Jagger (Radio Edit)",
+          "artist": "Maroon 5 / Christina Aguilera",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250417/20250417180310103308.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217041040%2Fd8d6219e4a9f77ec8fb7387d573204c0%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F62737230895%2Fe310%2Fe82b%2Fdc65%2F1fbe77121ced7596e6e37b0836975561.mp3",
+          "lrc": "",
+          "duration": 201.45
+        }
+      },
       {
         "key": "kugou:3537969D986FC8C9B94464942D98E80A",
         "at": 1797450015724,
@@ -14349,36 +14376,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217022256%2F9e3e6480070d6d828a10e827650871e2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F82943604550%2F24b8%2F8a1a%2Ff26b%2Fc2e8e8ab1243233ced05914d8d1b4174.mp3",
           "lrc": "",
           "duration": 145.48941
-        }
-      },
-      {
-        "key": "kugou:58E081BFEC3513B365EE25DEAC4B636A",
-        "at": 1797443773481,
-        "track": {
-          "id": "58E081BFEC3513B365EE25DEAC4B636A",
-          "source": "kugou",
-          "name": "春を告げる (宣告春天)",
-          "artist": "yama",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250221/20250221114628660401.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170154%2F2c16221f1fdce5c6b745895007b3aaeb%2Fv3%2F58e081bfec3513b365ee25deac4b636a%2Fyp%2Ffull%2Fap1005_pi1_s1264264764.mp3",
-          "lrc": "",
-          "duration": 196.497346
-        }
-      },
-      {
-        "key": "kugou:007E39455B6EE02BB2E99DD3E143EF5F",
-        "at": 1797443766401,
-        "track": {
-          "id": "007E39455B6EE02BB2E99DD3E143EF5F",
-          "source": "kugou",
-          "name": "落空",
-          "artist": "印子月",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250313/20250313161702672952.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217022031%2F189b0486d4f18174e588b24ef130aa32%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28558819051%2F296a%2F4348%2F7863%2F44db19b0e48071999b99c47920987f68.flac",
-          "lrc": "",
-          "duration": 233.322222
         }
       }
     ],
