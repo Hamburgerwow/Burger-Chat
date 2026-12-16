@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797432941576,
+  "updatedAt": 1797434043855,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,9 +175,7 @@
             "album": "",
             "pub": 0
           }
-        ],
-        "coverSrc": "platform",
-        "coverAt": 1797432420538
+        ]
       },
       {
         "key": "imp-kugou-user-16",
@@ -13874,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2594,
+      "plays": 2599,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1112,
+        "kugou": 1117,
         "kuwo": 11,
         "migu": 5
       },
@@ -13929,6 +13927,51 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:933617CF83C267A08411541198818878",
+        "at": 1797433657325,
+        "track": {
+          "id": "933617CF83C267A08411541198818878",
+          "source": "kugou",
+          "name": "やっぱり雨は降るんだね (果然还是下雨了)",
+          "artist": "ツユ",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20200704/20200704034313722975.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612162307%2Fbfb9b4c0404395a85df3f1d4b96fc0b9%2Fv3%2F933617cf83c267a08411541198818878%2Fyp%2Ffull%2Fap1005_pi1_s1784667181.mp3",
+          "lrc": "",
+          "duration": 244.716689
+        }
+      },
+      {
+        "key": "kugou:18E6319655C678FD2930A850757B086E",
+        "at": 1797433652035,
+        "track": {
+          "id": "18E6319655C678FD2930A850757B086E",
+          "source": "kugou",
+          "name": "Honeypie",
+          "artist": "JAWNY",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228162413729294.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216233227%2Fc8607ff0fc2c174416b5b2975ba709da%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F59942064717%2Fb6e0%2F63ea%2F56ff%2F949b5b1c1b107b8423c99c1e2be00c58.flac",
+          "lrc": "",
+          "duration": 135.581315
+        }
+      },
+      {
+        "key": "kugou:41FEF78217B2CADFF3D8EF6BFB5E7DB8",
+        "at": 1797433632124,
+        "track": {
+          "id": "41FEF78217B2CADFF3D8EF6BFB5E7DB8",
+          "source": "kugou",
+          "name": "唱山",
+          "artist": "洛天依",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260528/20260528143612429108.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612162255%2Fc6c8d2ec5254e74df5cf06c104aaaebe%2Fv3%2F41fef78217b2cadff3d8ef6bfb5e7db8%2Fyp%2Ffull%2Fap1005_pi1_s1246999730.mp3",
+          "lrc": "",
+          "duration": 257.088616
+        }
+      },
       {
         "key": "kugou:3CAA331C1F90CD132E015D5F5B60B8D9",
         "at": 1797432925656,
@@ -13987,21 +14030,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216221501%2F59b64cbbb4383136a72892c4e262d25f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17019426069%2F36b5%2F4155%2F32b3%2F57910ccdef3ff36b2a76c82e37822c06.mp3",
           "lrc": "",
           "duration": 162.402104
-        }
-      },
-      {
-        "key": "kugou:18E6319655C678FD2930A850757B086E",
-        "at": 1797428982050,
-        "track": {
-          "id": "18E6319655C678FD2930A850757B086E",
-          "source": "kugou",
-          "name": "Honeypie",
-          "artist": "JAWNY",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228162413729294.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216221440%2F047542b290b101b35537f37ef41c4aa1%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F59942065643%2F35df%2F6168%2F2752%2Fdecc5d239559385ae0c1c9c303aa390b.mp3",
-          "lrc": "",
-          "duration": 135.581315
         }
       },
       {
@@ -14347,36 +14375,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216182414%2Fa40e96337c8f7dba3ea07c436e1f8177%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11851243817%2Fed02%2Fc54c%2Ffca6%2Fec3e4322ddda36b006bf1351bd16e951.mp3",
           "lrc": "",
           "duration": 198.444875
-        }
-      },
-      {
-        "key": "kugou:4477E30030D7A2A861810B22FB09E8B6",
-        "at": 1797415212445,
-        "track": {
-          "id": "4477E30030D7A2A861810B22FB09E8B6",
-          "source": "kugou",
-          "name": "Moon Halo",
-          "artist": "茶理理理子 / TetraCalyx / hanser",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250311/20250311105029702212.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161800%2Fa074555c9b6e64dd6b2ee74478290571%2Fv3%2F4477e30030d7a2a861810b22fb09e8b6%2Fyp%2Ffull%2Fap1005_pi1_s1876841178.mp3",
-          "lrc": "",
-          "duration": 204.05399
-        }
-      },
-      {
-        "key": "netease:8FB72F13C62F0F5FFC2B3673A78AE8AC",
-        "at": 1797415111240,
-        "track": {
-          "id": "8FB72F13C62F0F5FFC2B3673A78AE8AC",
-          "source": "netease",
-          "name": "Come Around Me",
-          "artist": "Justin Bieber",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241221/20241221080703571999.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261216181755%2F2b9b96a739d4b51aa27bad9cc10a3360%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F13398491364%2Faa83%2F58a2%2F8f09%2F81249e2c3cdf473adccdeb413d68c3fd.mp3",
-          "lrc": "",
-          "duration": 200.773333
         }
       }
     ],
