@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797444188552,
+  "updatedAt": 1797444202092,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2661,
+      "plays": 2662,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1179,
+        "kugou": 1180,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 298,
+      "nights": 299,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:7D045028D0FF7420FE6D3984635717A3",
+        "at": 1797444184256,
+        "track": {
+          "id": "7D045028D0FF7420FE6D3984635717A3",
+          "source": "kugou",
+          "name": "テルテルユー",
+          "artist": "鎖那",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240523/20240523144004161866.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217022758%2F3f506059b8785ec02cfb5132650115cb%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F36165181821%2F599e%2F2b2b%2F5757%2Fd347dce33f92d4e554b2795ae8034ed1.mp3",
+          "lrc": "",
+          "duration": 186.285691
+        }
+      },
       {
         "key": "kugou:CBA4EA61EC25BB57A20C2ED1086D2061",
         "at": 1797444158904,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217005541%2F3340ce91d7fac64e24983fdd3792d2af%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32097800670%2Facb9%2F47b8%2F199f%2F3a20ae1c8da7a544ece026c658db5b19.flac",
           "lrc": "",
           "duration": 200.443562
-        }
-      },
-      {
-        "key": "kugou:2A480F248FC8652270EC1D2B540AC8BB",
-        "at": 1797434933385,
-        "track": {
-          "id": "2A480F248FC8652270EC1D2B540AC8BB",
-          "source": "kugou",
-          "name": "The King",
-          "artist": "Paperman",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250801/20250801153758421911.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216235350%2Fc707205c11104b21a54cf9a485753b6d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F62391408645%2F5d18%2F57c6%2Fbb72%2F419277ad463c981d935573c950deb23b.flac",
-          "lrc": "",
-          "duration": 166.153854
         }
       }
     ],
