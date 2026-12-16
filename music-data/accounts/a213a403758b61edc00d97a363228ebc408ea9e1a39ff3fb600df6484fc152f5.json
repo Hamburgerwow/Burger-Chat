@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797441220555,
+  "updatedAt": 1797441232247,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2624,
+      "plays": 2625,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1142,
+        "kugou": 1143,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 261,
+      "nights": 262,
       "mornings": 79
     },
     "bm:ach": {
@@ -13931,6 +13931,21 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:92068E12F8FBEF39AF45A753D6579334",
+        "at": 1797441221020,
+        "track": {
+          "id": "92068E12F8FBEF39AF45A753D6579334",
+          "source": "kugou",
+          "name": "ナナイロライト (七色光)",
+          "artist": "ここなつ",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240306/20240306005202483524.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170111%2F344bba96a7fce71f08d05d9c28e66a7d%2Fv3%2F92068e12f8fbef39af45a753d6579334%2Fyp%2Ffull%2Fap1005_pi1_s1705732095.mp3",
+          "lrc": "",
+          "duration": 243.506666
+        }
+      },
+      {
         "key": "kugou:B5A97AF4BC70A3962CFDB3C534DB8ED6",
         "at": 1797441214091,
         "track": {
@@ -13943,21 +13958,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170111%2F831f5f0757b43643aef2040aec545872%2Fv3%2Fb5a97af4bc70a3962cfdb3c534db8ed6%2Fyp%2Ffull%2Fap1005_pi1_s3856856450.mp3",
           "lrc": "",
           "duration": 262.106666
-        }
-      },
-      {
-        "key": "kugou:92068E12F8FBEF39AF45A753D6579334",
-        "at": 1797441087914,
-        "track": {
-          "id": "92068E12F8FBEF39AF45A753D6579334",
-          "source": "kugou",
-          "name": "ナナイロライト (七色光)",
-          "artist": "ここなつ",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240306/20240306005202483524.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170111%2F344bba96a7fce71f08d05d9c28e66a7d%2Fv3%2F92068e12f8fbef39af45a753d6579334%2Fyp%2Ffull%2Fap1005_pi1_s1705732095.mp3",
-          "lrc": "",
-          "duration": 243.506666
         }
       },
       {
