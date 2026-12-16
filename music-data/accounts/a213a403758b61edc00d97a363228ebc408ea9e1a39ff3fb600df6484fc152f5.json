@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797416607824,
+  "updatedAt": 1797416659803,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13896,12 +13896,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2534,
+      "plays": 2535,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1052,
+        "kugou": 1053,
         "kuwo": 11,
         "migu": 5
       },
@@ -13951,6 +13951,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:2592FFA57A2D8B1A16F18D991B7098CD",
+        "at": 1797416647433,
+        "track": {
+          "id": "2592FFA57A2D8B1A16F18D991B7098CD",
+          "source": "kugou",
+          "name": "雨爱",
+          "artist": "杨丞琳",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250716/20250716140851912935.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216184900%2Fb38937a56fcdfe5f8fa6555465fb1b2f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F14096607845%2F1948%2F5626%2Fec9b%2F171c98d59af296b5c8ae7e09dcf2ba12.mp3",
+          "lrc": "",
+          "duration": 260.480226
+        }
+      },
       {
         "key": "kugou:A31D1EFEBEFFF8ED10EA8F9FF9D71189",
         "at": 1797416603586,
@@ -14384,21 +14399,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.qijieya.cn%2Fmeting%2F%3Fserver%3Dkugou%26type%3Durl%26id%3D3B2442F938DEB7466523D12D94F322CD",
           "lrc": "",
           "duration": 190
-        }
-      },
-      {
-        "key": "kugou:DA493C4BF2FA75F9A51820A8E378B861",
-        "at": 1797353565192,
-        "track": {
-          "id": "DA493C4BF2FA75F9A51820A8E378B861",
-          "source": "kugou",
-          "name": "水中月",
-          "artist": "MIKS",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260827/20260827231204911801.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612160044%2F424174089772162ca05235f482d047fe%2Fv3%2Fda493c4bf2fa75f9a51820a8e378b861%2Fyp%2Ffull%2Fap1005_pi1_s2764305509.mp3",
-          "lrc": "",
-          "duration": 171.130453
         }
       }
     ],
