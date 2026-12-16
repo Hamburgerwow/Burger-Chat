@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797448866141,
+  "updatedAt": 1797448890104,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,7 +175,9 @@
             "album": "",
             "pub": 0
           }
-        ]
+        ],
+        "coverSrc": "platform",
+        "coverAt": 1797448868716
       },
       {
         "key": "imp-kugou-user-16",
@@ -13761,7 +13763,8 @@
             "album": "ENCORE",
             "pub": 0
           }
-        ]
+        ],
+        "trackCoverAt": 1797448865043
       }
     ],
     "bm:lx-sources": [
@@ -13872,12 +13875,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2699,
+      "plays": 2701,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1217,
+        "kugou": 1219,
         "kuwo": 11,
         "migu": 5
       },
@@ -13910,7 +13913,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 336,
+      "nights": 338,
       "mornings": 79
     },
     "bm:ach": {
@@ -13928,6 +13931,36 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:FDCE75F4195C7650681D5BE6ADF5973F",
+        "at": 1797448884997,
+        "track": {
+          "id": "FDCE75F4195C7650681D5BE6ADF5973F",
+          "source": "kugou",
+          "name": "目及皆是你",
+          "artist": "小蓝背心",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210527/20210527130848988735.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217034620%2Fad69610588598fcee7e08edde83dda77%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28558811768%2F9e74%2F810d%2F7ce3%2F70904512fb1a1147fbe35bb3a136794f.flac",
+          "lrc": "",
+          "duration": 231.046208
+        }
+      },
+      {
+        "key": "kugou:1270D4D693AFD5662239D0C183036206",
+        "at": 1797448878123,
+        "track": {
+          "id": "1270D4D693AFD5662239D0C183036206",
+          "source": "kugou",
+          "name": "八方来财",
+          "artist": "揽佬SKAI ISYOURGOD",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251227/20251227014021620914.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217034614%2Fddfe27937ba8f5853eb2947d6e5ff560%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45350745325%2Fa6e9%2Fbe20%2F15c4%2F993414299517deaa69d72145ae0c0a56.flac",
+          "lrc": "",
+          "duration": 173.037392
+        }
+      },
       {
         "key": "kugou:33B07462D71FB1A1C9AADD7954A13205",
         "at": 1797448322419,
@@ -14199,21 +14232,6 @@
         }
       },
       {
-        "key": "kugou:FDCE75F4195C7650681D5BE6ADF5973F",
-        "at": 1797445469982,
-        "track": {
-          "id": "FDCE75F4195C7650681D5BE6ADF5973F",
-          "source": "kugou",
-          "name": "目及皆是你",
-          "artist": "小蓝背心",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210527/20210527130848988735.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217024926%2F8905f1c1a0c55a5235bc559f67e10513%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28558811768%2F9e74%2F810d%2F7ce3%2F70904512fb1a1147fbe35bb3a136794f.flac",
-          "lrc": "",
-          "duration": 231.046208
-        }
-      },
-      {
         "key": "kugou:102F36C4DD899CA8AEB93089F685959B",
         "at": 1797444811672,
         "track": {
@@ -14361,21 +14379,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170155%2Fd27c2fc64b069f11661e773a268b7d4a%2Fv3%2Fd5ca61a5b766bd234a702cb2b8b08af9%2Fyp%2Ffull%2Fap1005_pi1_s1802957132.mp3",
           "lrc": "",
           "duration": 265.96678
-        }
-      },
-      {
-        "key": "kugou:6D14620B7E33F2E0BCAF65FB10738651",
-        "at": 1797443678682,
-        "track": {
-          "id": "6D14620B7E33F2E0BCAF65FB10738651",
-          "source": "kugou",
-          "name": "Wanted",
-          "artist": "NOTD / Daya",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210826/20210826174634478308.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217021733%2F68d83228f1bd2b6103269b972bfeed40%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19639804146%2F82db%2F00c7%2Fc2f9%2F0a0ef9aff51de3880fc4cc583859447d.flac",
-          "lrc": "",
-          "duration": 160.997868
         }
       }
     ],
