@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797449952565,
+  "updatedAt": 1797449969439,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13875,12 +13875,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2703,
+      "plays": 2704,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1221,
+        "kugou": 1222,
         "kuwo": 11,
         "migu": 5
       },
@@ -13913,7 +13913,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 340,
+      "nights": 341,
       "mornings": 79
     },
     "bm:ach": {
@@ -13931,6 +13931,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:410EC96CA32A99FAC002517B2999683A",
+        "at": 1797449962010,
+        "track": {
+          "id": "410EC96CA32A99FAC002517B2999683A",
+          "source": "kugou",
+          "name": "I love you so.",
+          "artist": "白雾.YM / 弗兰 / 洛天依",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260427/20260427191540119821.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217040421%2Ffa71c2eafe21cf875ae1bb67f3238408%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F79845458912%2F5cde%2F2c30%2Fe5ff%2Fa1848d2df830b316f96c3fd62acb8cc9.mp3%3Fvuutv%3DNdaEZxc4jTdWW6SQpYaPsN1%2BWqpWC%2FrO1oZ8UA3rsf0rbp%2FaAXdJCxzqoozgOu88v0tc2sTme7gtnZQknpyKRo%2F11cAxp8K0ZoS4Fp8lIZIatX%2FC2hHQsk4AKNDXdlV9%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 168.975963
+        }
+      },
       {
         "key": "kugou:2EF432903433E07824CD8E4AFC606004",
         "at": 1797449255666,
@@ -14064,21 +14079,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170301%2F9948392d20399fd25872aac0eb2b6285%2Fv3%2F979385c4709ea91445f7dc1efdab29b8%2Fyp%2Ffull%2Fap1005_pi1_s3719857003.mp3",
           "lrc": "",
           "duration": 181.28
-        }
-      },
-      {
-        "key": "kugou:410EC96CA32A99FAC002517B2999683A",
-        "at": 1797447651834,
-        "track": {
-          "id": "410EC96CA32A99FAC002517B2999683A",
-          "source": "kugou",
-          "name": "I love you so.",
-          "artist": "白雾.YM / 弗兰 / 洛天依",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260427/20260427191540119821.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217032110%2Fe0bfbd05a5310a52015f2a030b8a620a%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F79845458912%2F5cde%2F2c30%2Fe5ff%2Fa1848d2df830b316f96c3fd62acb8cc9.mp3%3Fvuutv%3Dh2rjz5Yi0ni94gEsALz%2FF6W6ay8wKSKZeADx7B4nWsWw3NOrAqVquoBrp3zEPzou2DE7PbBsur64s7SI2cJzB9fgykysfEY5VCXvTSbcCBg0SB8vI70OCxDLil5fHj4j%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "",
-          "duration": 168.975963
         }
       },
       {
