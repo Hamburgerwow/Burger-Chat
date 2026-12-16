@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797440226076,
+  "updatedAt": 1797440251509,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2619,
+      "plays": 2620,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1137,
+        "kugou": 1138,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 256,
+      "nights": 257,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:F9B8A2A89BDFB002B721028C8C3FFED4",
+        "at": 1797440239527,
+        "track": {
+          "id": "F9B8A2A89BDFB002B721028C8C3FFED4",
+          "source": "kugou",
+          "name": "Cánh Hoa Héo Tàn (AnhVu Remix)",
+          "artist": "mochiii",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250224/20250224170816997821.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217012212%2F6ea1a35e4cd2edb7e7b4d4298ed88932%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58364590379%2F6747%2Fb56e%2F2577%2Fa4e2bd1e7c331957253b64fabfc0e54b.mp3",
+          "lrc": "",
+          "duration": 224.272312
+        }
+      },
       {
         "key": "kugou:F9CE6B13B4C90B01B3C129FF11B11C87",
         "at": 1797440208005,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161900%2F68d7d32a6d29c3ba5bbf9e5ffffb5d1b%2Fv3%2F4602122861ea949a8578e1daaaca740e%2Fyp%2Ffull%2Fap1005_pi1_s615931643.mp3",
           "lrc": "",
           "duration": 250.858684
-        }
-      },
-      {
-        "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
-        "at": 1797418806131,
-        "track": {
-          "id": "17E5E84C1A210528A998A4C1C5DAFBD3",
-          "source": "kugou",
-          "name": "Always Been You",
-          "artist": "StarlingEDM / 9ethes",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241002/20241002010106894480.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161900%2Fe14781f131e5dbb6b3cb527e37c563fe%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
-          "lrc": "",
-          "duration": 307.014897
         }
       }
     ],
