@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797418818544,
+  "updatedAt": 1797418832130,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13896,12 +13896,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2547,
+      "plays": 2548,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1065,
+        "kugou": 1066,
         "kuwo": 11,
         "migu": 5
       },
@@ -13951,6 +13951,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:4602122861EA949A8578E1DAAACA740E",
+        "at": 1797418818591,
+        "track": {
+          "id": "4602122861EA949A8578E1DAAACA740E",
+          "source": "kugou",
+          "name": "Citrus Love",
+          "artist": "Bao The Whale / Overspace",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220906/20220906230601821082.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161900%2F68d7d32a6d29c3ba5bbf9e5ffffb5d1b%2Fv3%2F4602122861ea949a8578e1daaaca740e%2Fyp%2Ffull%2Fap1005_pi1_s615931643.mp3",
+          "lrc": "",
+          "duration": 250.858684
+        }
+      },
       {
         "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
         "at": 1797418806131,
@@ -14377,21 +14392,6 @@
         "track": {
           "id": "1CA8E8934C5404BC8639F488B365947F",
           "source": "netease",
-          "name": "空白",
-          "artist": "Pank / 罗凯元（SUPER KY）",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251219/20251219110351733733.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216152047%2F920380b577d9f1b5d3ac5cc2bcc8cd01%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61849418606%2F9931%2F7aba%2F7b3d%2Fded3a8598efe13d6f96f8960b3680386.mp3",
-          "lrc": "",
-          "duration": 174.805291
-        }
-      },
-      {
-        "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
-        "at": 1797404438424,
-        "track": {
-          "id": "1CA8E8934C5404BC8639F488B365947F",
-          "source": "kugou",
           "name": "空白",
           "artist": "Pank / 罗凯元（SUPER KY）",
           "album": "",
