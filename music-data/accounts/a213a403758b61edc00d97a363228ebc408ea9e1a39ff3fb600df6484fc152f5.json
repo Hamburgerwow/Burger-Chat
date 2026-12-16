@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797403963856,
+  "updatedAt": 1797403999530,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2458,
+      "plays": 2459,
       "sources": {
         "netease": 1317,
         "tencent": 8,
         "local": 8,
-        "kugou": 984,
+        "kugou": 985,
         "kuwo": 11,
         "migu": 5
       },
@@ -13757,6 +13757,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
+        "at": 1797403991817,
+        "track": {
+          "id": "B4E07B87001AB6130040B8A1440B19FE",
+          "source": "kugou",
+          "name": "Lần Hẹn Hò Đầu Tiên (越南甜妹舞)",
+          "artist": "Erceso",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101193012843584.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161453%2Ffd7bfc045ea8fcd4e48383f35b0ba023%2Fv3%2Fb4e07b87001ab6130040b8a1440b19fe%2Fyp%2Ffull%2Fap1005_pi1_s286565875.mp3",
+          "lrc": "",
+          "duration": 207.75
+        }
+      },
       {
         "key": "kugou:B623ACD8D82C2BF396C75FB50E1F0686",
         "at": 1797403824494,
@@ -14190,21 +14205,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.qijieya.cn%2Fmeting%2F%3Fserver%3Dkugou%26type%3Durl%26id%3DC5B7A3CBE3088BFEBC551D5A3CFF13D4",
           "lrc": "",
           "duration": 208
-        }
-      },
-      {
-        "key": "kugou:D40D93FA0B0E08E89279BC7398ECF566",
-        "at": 1797282520659,
-        "track": {
-          "id": "D40D93FA0B0E08E89279BC7398ECF566",
-          "source": "kugou",
-          "name": "LEMON MELON COOKIE",
-          "artist": "TAK",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241221/20241221085717969357.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215053016%2Fc5396f95ecfef45621492add199db8c8%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F57193538026%2F9ed8%2F8ce6%2Fb87e%2F99b4d4b01ac553800ca98d8e67b4c375.mp3",
-          "lrc": "",
-          "duration": 152.666666
         }
       }
     ],
