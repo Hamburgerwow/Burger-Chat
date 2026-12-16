@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797443757128,
+  "updatedAt": 1797443783870,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2653,
+      "plays": 2654,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1171,
+        "kugou": 1172,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 290,
+      "nights": 291,
       "mornings": 79
     },
     "bm:ach": {
@@ -13931,8 +13931,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:58E081BFEC3513B365EE25DEAC4B636A",
+        "at": 1797443773481,
+        "track": {
+          "id": "58E081BFEC3513B365EE25DEAC4B636A",
+          "source": "kugou",
+          "name": "春を告げる (宣告春天)",
+          "artist": "yama",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250221/20250221114628660401.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170154%2F2c16221f1fdce5c6b745895007b3aaeb%2Fv3%2F58e081bfec3513b365ee25deac4b636a%2Fyp%2Ffull%2Fap1005_pi1_s1264264764.mp3",
+          "lrc": "",
+          "duration": 196.497346
+        }
+      },
+      {
         "key": "kugou:007E39455B6EE02BB2E99DD3E143EF5F",
-        "at": 1797443747102,
+        "at": 1797443766401,
         "track": {
           "id": "007E39455B6EE02BB2E99DD3E143EF5F",
           "source": "kugou",
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612162314%2F75f8d647ce31dd43e580835d88a252ef%2Fv3%2F4d4a2a4e307aa9a296b099b71a6c0355%2Fyp%2Ffull%2Fap1005_pi1_s2351025193.mp3",
           "lrc": "",
           "duration": 193.549092
-        }
-      },
-      {
-        "key": "kugou:933617CF83C267A08411541198818878",
-        "at": 1797433657325,
-        "track": {
-          "id": "933617CF83C267A08411541198818878",
-          "source": "kugou",
-          "name": "やっぱり雨は降るんだね (果然还是下雨了)",
-          "artist": "ツユ",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20200704/20200704034313722975.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612162307%2Fbfb9b4c0404395a85df3f1d4b96fc0b9%2Fv3%2F933617cf83c267a08411541198818878%2Fyp%2Ffull%2Fap1005_pi1_s1784667181.mp3",
-          "lrc": "",
-          "duration": 244.716689
         }
       }
     ],
