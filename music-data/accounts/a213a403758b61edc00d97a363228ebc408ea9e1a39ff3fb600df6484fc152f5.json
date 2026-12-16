@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797429024243,
+  "updatedAt": 1797429207480,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2588,
+      "plays": 2589,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1106,
+        "kugou": 1107,
         "kuwo": 11,
         "migu": 5
       },
@@ -13929,6 +13929,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:9AA24A9387DCAA71AC2864D4D821E10D",
+        "at": 1797429199025,
+        "track": {
+          "id": "9AA24A9387DCAA71AC2864D4D821E10D",
+          "source": "kugou",
+          "name": "SAYONARAベイベー (再见了宝贝)",
+          "artist": "加藤ミリヤ",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20150718/20150718081546245966.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216221817%2F3e0ef60bfeff1ea5b4295f9042dafa07%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32282431266%2F61b6%2F6755%2F2911%2F7f7a694c3fb1d0beb5a0d5f3e7e729e1.mp3",
+          "lrc": "",
+          "duration": 269.444353
+        }
+      },
       {
         "key": "kugou:E24906D8F85DBDEF6F73006F03B89FC8",
         "at": 1797429003767,
@@ -14362,21 +14377,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261216181719%2F4c80d9a4ba816e0fb1a2eec498d45f7e%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F14055268119%2F4179%2F0639%2F2c3f%2F2d49585a4b2cf3463a36d27af7d7e402.mp3",
           "lrc": "",
           "duration": 200.256
-        }
-      },
-      {
-        "key": "kugou:ACD6FFEDA3DE5EC4305620B1712C7695",
-        "at": 1797414736553,
-        "track": {
-          "id": "ACD6FFEDA3DE5EC4305620B1712C7695",
-          "source": "kugou",
-          "name": "China-X",
-          "artist": "徐梦圆",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241205/20241205144503799483.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261216181714%2F21b95f5d47399782be4efa18d562cfcd%2Fymusic%2Fb77b%2F7b85%2F3622%2Fef86a5ae20f16e4e60979d13154e15aa.mp3",
-          "lrc": "",
-          "duration": 226.025555
         }
       }
     ],
