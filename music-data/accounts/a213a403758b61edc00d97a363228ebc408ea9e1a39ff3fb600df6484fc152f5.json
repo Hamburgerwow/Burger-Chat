@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797417292452,
+  "updatedAt": 1797417316062,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13896,12 +13896,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2541,
+      "plays": 2542,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1059,
+        "kugou": 1060,
         "kuwo": 11,
         "migu": 5
       },
@@ -13951,6 +13951,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
+        "at": 1797417308273,
+        "track": {
+          "id": "17E5E84C1A210528A998A4C1C5DAFBD3",
+          "source": "kugou",
+          "name": "Always Been You",
+          "artist": "StarlingEDM / 9ethes",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241002/20241002010106894480.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161835%2F7dbc0f7ebd23bf3771984b7d7b45b1e5%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
+          "lrc": "",
+          "duration": 137.142879
+        }
+      },
       {
         "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
         "at": 1797417284894,
@@ -14384,21 +14399,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216152047%2F920380b577d9f1b5d3ac5cc2bcc8cd01%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61849418606%2F9931%2F7aba%2F7b3d%2Fded3a8598efe13d6f96f8960b3680386.mp3",
           "lrc": "",
           "duration": 174.805291
-        }
-      },
-      {
-        "key": "netease:0EE14C2FBF2831D8D218577CB54A6899",
-        "at": 1797360680511,
-        "track": {
-          "id": "0EE14C2FBF2831D8D218577CB54A6899",
-          "source": "netease",
-          "name": "Dreams",
-          "artist": "Alex Ross / Dakota / T-Pain",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260113/20260113162711742432.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216013920%2Fc47499ca3e974305180930542237fceb%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32091779974%2F344c%2F8d68%2F01b6%2Fdc2827f7968124cfe81ffdd9372fed30.mp3",
-          "lrc": "",
-          "duration": 198.437732
         }
       }
     ],
