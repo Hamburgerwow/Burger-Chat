@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797448236175,
+  "updatedAt": 1797448308362,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,9 +175,7 @@
             "album": "",
             "pub": 0
           }
-        ],
-        "coverSrc": "platform",
-        "coverAt": 1797448099763
+        ]
       },
       {
         "key": "imp-kugou-user-16",
@@ -13874,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2695,
+      "plays": 2698,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1213,
+        "kugou": 1216,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13910,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 332,
+      "nights": 335,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,6 +13928,51 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:ED2CEB8E477E57D5F4373ED10108F9B3",
+        "at": 1797448290059,
+        "track": {
+          "id": "ED2CEB8E477E57D5F4373ED10108F9B3",
+          "source": "kugou",
+          "name": "Give It 2 U",
+          "artist": "GLAM",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240222/20240222005703753792.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217033628%2Fa80bd9281a844ac10dec4e0f4fe92e09%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F44073086682%2F0c3d%2Febae%2F1589%2Fc56d84767b6eb62535f399208ec270c4.mp3",
+          "lrc": "",
+          "duration": 229.666666
+        }
+      },
+      {
+        "key": "kugou:2EF432903433E07824CD8E4AFC606004",
+        "at": 1797448285271,
+        "track": {
+          "id": "2EF432903433E07824CD8E4AFC606004",
+          "source": "kugou",
+          "name": "ที่เดิม",
+          "artist": "Pun",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101064534598214.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217033623%2Fcbf1762b4cb313f5b89c0f16d84aac4b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F46018784831%2F7dc0%2F8cd6%2Feb3a%2Fe573fb80c8634ff60118144fe8c734e4.mp3",
+          "lrc": "",
+          "duration": 236.062494
+        }
+      },
+      {
+        "key": "kugou:E24906D8F85DBDEF6F73006F03B89FC8",
+        "at": 1797448277883,
+        "track": {
+          "id": "E24906D8F85DBDEF6F73006F03B89FC8",
+          "source": "kugou",
+          "name": "别等",
+          "artist": "吴子健REmi",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220809/20220809161041198514.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217033615%2F81751365def7baac9f84d73de3adb59d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17019428933%2F3b12%2Fcba9%2F8eac%2F4cfdd115805759c6c150c5205952c8bc.flac",
+          "lrc": "",
+          "duration": 162.402104
+        }
+      },
       {
         "key": "kugou:A20049302E24ABB23322C74B4E7AA394",
         "at": 1797448117070,
@@ -14141,21 +14184,6 @@
         }
       },
       {
-        "key": "kugou:2EF432903433E07824CD8E4AFC606004",
-        "at": 1797445603451,
-        "track": {
-          "id": "2EF432903433E07824CD8E4AFC606004",
-          "source": "kugou",
-          "name": "ที่เดิม",
-          "artist": "Pun",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101064534598214.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217024927%2Fb26c1ef8a1fb70312c5b326a15f47132%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F46018784831%2F7dc0%2F8cd6%2Feb3a%2Fe573fb80c8634ff60118144fe8c734e4.mp3",
-          "lrc": "",
-          "duration": 236.062494
-        }
-      },
-      {
         "key": "kugou:FDCE75F4195C7650681D5BE6ADF5973F",
         "at": 1797445469982,
         "track": {
@@ -14336,21 +14364,6 @@
         }
       },
       {
-        "key": "kugou:E24906D8F85DBDEF6F73006F03B89FC8",
-        "at": 1797443449189,
-        "track": {
-          "id": "E24906D8F85DBDEF6F73006F03B89FC8",
-          "source": "kugou",
-          "name": "别等",
-          "artist": "吴子健REmi",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220809/20220809161041198514.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217021538%2F8953fff513a4d4c788fe16d4424c4d0d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17019428933%2F3b12%2Fcba9%2F8eac%2F4cfdd115805759c6c150c5205952c8bc.flac",
-          "lrc": "",
-          "duration": 162.402104
-        }
-      },
-      {
         "key": "kugou:193EF1DBAC5DCAB62A02612CAC31DB04",
         "at": 1797443260875,
         "track": {
@@ -14363,21 +14376,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217021235%2F378824eaf437a6936ca358fe75985808%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17243790468%2Fd5f7%2F9347%2Febef%2Fc245ebfd0fdf508fcf7d47046bab3f39.flac",
           "lrc": "",
           "duration": 220.8
-        }
-      },
-      {
-        "key": "kugou:C7671B54799F62E0D51F67FA4EADAE55",
-        "at": 1797443008242,
-        "track": {
-          "id": "C7671B54799F62E0D51F67FA4EADAE55",
-          "source": "kugou",
-          "name": "Star Unkind (Lanfranchi & Farina Remix)",
-          "artist": "2Someone",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260804/20260804103402777098.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217020825%2F875ae7b4aa9cf813c09562c91ebdce3d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F12600256779%2Fab37%2F70d0%2Fbe18%2F0a9afe9d637e6223fc33ae552044a489.flac",
-          "lrc": "",
-          "duration": 372.27102
         }
       }
     ],
