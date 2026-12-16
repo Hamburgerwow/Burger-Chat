@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797428991224,
+  "updatedAt": 1797429015284,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2587,
+      "plays": 2588,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1105,
+        "kugou": 1106,
         "kuwo": 11,
         "migu": 5
       },
@@ -13929,6 +13929,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:E24906D8F85DBDEF6F73006F03B89FC8",
+        "at": 1797429003767,
+        "track": {
+          "id": "E24906D8F85DBDEF6F73006F03B89FC8",
+          "source": "kugou",
+          "name": "别等",
+          "artist": "吴子健REmi",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220809/20220809161041198514.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216221501%2F59b64cbbb4383136a72892c4e262d25f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17019426069%2F36b5%2F4155%2F32b3%2F57910ccdef3ff36b2a76c82e37822c06.mp3",
+          "lrc": "",
+          "duration": 162.402104
+        }
+      },
       {
         "key": "kugou:18E6319655C678FD2930A850757B086E",
         "at": 1797428982050,
@@ -14362,21 +14377,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261216181714%2F21b95f5d47399782be4efa18d562cfcd%2Fymusic%2Fb77b%2F7b85%2F3622%2Fef86a5ae20f16e4e60979d13154e15aa.mp3",
           "lrc": "",
           "duration": 226.025555
-        }
-      },
-      {
-        "key": "kugou:390E8508DF4BCE4CE6EB91C00B520E11",
-        "at": 1797411652917,
-        "track": {
-          "id": "390E8508DF4BCE4CE6EB91C00B520E11",
-          "source": "kugou",
-          "name": "일어났어? (유일무이 로맨스 X 안녕하신가영, 원필(DAY6))",
-          "artist": "Hello Gayoung / 元弼",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260902/20260902143604804719.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216171924%2F9cab932816419137f73247ace66d3c05%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28550504049%2F5aea%2F1ec0%2F8edf%2Fee38a41af41c2d5f39650a61ef51689a.mp3",
-          "lrc": "",
-          "duration": 199.146666
         }
       }
     ],
