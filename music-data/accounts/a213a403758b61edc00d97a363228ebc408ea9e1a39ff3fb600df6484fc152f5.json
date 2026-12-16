@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797434043855,
+  "updatedAt": 1797434386277,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13872,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2599,
+      "plays": 2602,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1117,
+        "kugou": 1120,
         "kuwo": 11,
         "migu": 5
       },
@@ -13927,6 +13927,36 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:2EE43161F2B34E602EC708009D8E81A9",
+        "at": 1797434332460,
+        "track": {
+          "id": "2EE43161F2B34E602EC708009D8E81A9",
+          "source": "kugou",
+          "name": "我ら！ゴミ分別団 (我们就是！垃圾分类队)(feat. 重音テト & ずんだもん)",
+          "artist": "かてらざわ",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260204/20260204171918790896.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612162317%2F75b77fdc598c5683cb616558b027d6c6%2Fv3%2F2ee43161f2b34e602ec708009d8e81a9%2Fyp%2Ffull%2Fap1005_pi1_s1738922878.mp3",
+          "lrc": "",
+          "duration": 137.620861
+        }
+      },
+      {
+        "key": "kugou:4D4A2A4E307AA9A296B099B71A6C0355",
+        "at": 1797434065569,
+        "track": {
+          "id": "4D4A2A4E307AA9A296B099B71A6C0355",
+          "source": "kugou",
+          "name": "那斯也有春天 (JumpStyle版)",
+          "artist": "陆小九 / DJ缪斯",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260415/20260415112140474020.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612162314%2F75f8d647ce31dd43e580835d88a252ef%2Fv3%2F4d4a2a4e307aa9a296b099b71a6c0355%2Fyp%2Ffull%2Fap1005_pi1_s2351025193.mp3",
+          "lrc": "",
+          "duration": 193.549092
+        }
+      },
       {
         "key": "kugou:933617CF83C267A08411541198818878",
         "at": 1797433657325,
@@ -14345,36 +14375,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216183111%2Faac5ce976a556ac9f5aefa5d04046e24%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19451340867%2F70aa%2F04c3%2F2713%2F106a083aa4240c3556753e18eb68ec29.mp3",
           "lrc": "",
           "duration": 194.72
-        }
-      },
-      {
-        "key": "kugou:AC8E800C362D917159118FEE893C6147",
-        "at": 1797415535070,
-        "track": {
-          "id": "AC8E800C362D917159118FEE893C6147",
-          "source": "kugou",
-          "name": "Cheating on You",
-          "artist": "Charlie Puth",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160403195710.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216183031%2Fb5b1be3d67f39fa674082614f3a3a06f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17091382677%2F2fa4%2F6c1e%2F56bb%2F4533f404f39fe7e8a455c149a2a9e890.mp3",
-          "lrc": "",
-          "duration": 196.606802
-        }
-      },
-      {
-        "key": "kugou:F199FD4D6EDA91177BB227EB64C850F0",
-        "at": 1797415505576,
-        "track": {
-          "id": "F199FD4D6EDA91177BB227EB64C850F0",
-          "source": "kugou",
-          "name": "Thinkin Bout You",
-          "artist": "Martin Fritzon / Um41k",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101123554493416.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216182414%2Fa40e96337c8f7dba3ea07c436e1f8177%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11851243817%2Fed02%2Fc54c%2Ffca6%2Fec3e4322ddda36b006bf1351bd16e951.mp3",
-          "lrc": "",
-          "duration": 198.444875
         }
       }
     ],
