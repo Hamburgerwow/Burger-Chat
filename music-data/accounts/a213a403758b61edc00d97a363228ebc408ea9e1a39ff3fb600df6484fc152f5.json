@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797416883846,
+  "updatedAt": 1797416895739,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13896,12 +13896,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2538,
+      "plays": 2539,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1056,
+        "kugou": 1057,
         "kuwo": 11,
         "migu": 5
       },
@@ -13951,6 +13951,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:16E82D03CCFFCA7062944859A0CB51C1",
+        "at": 1797416885551,
+        "track": {
+          "id": "16E82D03CCFFCA7062944859A0CB51C1",
+          "source": "kugou",
+          "name": "Burst My Bubble",
+          "artist": "Bao The Whale",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240906/20240906083302456403.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161828%2F3a9a599ec3d796e4b03c762c4ef27be6%2Fv3%2F16e82d03ccffca7062944859a0cb51c1%2Fyp%2Ffull%2Fap1005_pi1_s4048407097.mp3",
+          "lrc": "",
+          "duration": 200.571428
+        }
+      },
       {
         "key": "kugou:10374F97C0C89FD425674EDB5B9CB3A4",
         "at": 1797416872085,
@@ -14377,21 +14392,6 @@
         "track": {
           "id": "0EE14C2FBF2831D8D218577CB54A6899",
           "source": "netease",
-          "name": "Dreams",
-          "artist": "Alex Ross / Dakota / T-Pain",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260113/20260113162711742432.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216013920%2Fc47499ca3e974305180930542237fceb%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32091779974%2F344c%2F8d68%2F01b6%2Fdc2827f7968124cfe81ffdd9372fed30.mp3",
-          "lrc": "",
-          "duration": 198.437732
-        }
-      },
-      {
-        "key": "kugou:0EE14C2FBF2831D8D218577CB54A6899",
-        "at": 1797354861625,
-        "track": {
-          "id": "0EE14C2FBF2831D8D218577CB54A6899",
-          "source": "kugou",
           "name": "Dreams",
           "artist": "Alex Ross / Dakota / T-Pain",
           "album": "",
