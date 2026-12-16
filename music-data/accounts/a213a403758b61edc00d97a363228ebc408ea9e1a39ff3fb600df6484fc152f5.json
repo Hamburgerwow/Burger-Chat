@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797416863138,
+  "updatedAt": 1797416883846,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13896,12 +13896,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2537,
+      "plays": 2538,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1055,
+        "kugou": 1056,
         "kuwo": 11,
         "migu": 5
       },
@@ -13951,6 +13951,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:10374F97C0C89FD425674EDB5B9CB3A4",
+        "at": 1797416872085,
+        "track": {
+          "id": "10374F97C0C89FD425674EDB5B9CB3A4",
+          "source": "kugou",
+          "name": "走れメロンパン (奔跑吧蜜瓜包)(ここなつedition)",
+          "artist": "ここなつ",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240306/20240306005202483524.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161827%2Fbd2ed5873460c61b1c6276be96b76b89%2Fv3%2F10374f97c0c89fd425674edb5b9cb3a4%2Fyp%2Ffull%2Fap1005_pi1_s1069162507.mp3",
+          "lrc": "",
+          "duration": 264.026666
+        }
+      },
       {
         "key": "kugou:4371164B3E8F3AD8EC93B654B75EB36A",
         "at": 1797416857889,
@@ -14384,21 +14399,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216013920%2Fc47499ca3e974305180930542237fceb%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32091779974%2F344c%2F8d68%2F01b6%2Fdc2827f7968124cfe81ffdd9372fed30.mp3",
           "lrc": "",
           "duration": 198.437732
-        }
-      },
-      {
-        "key": "kugou:A395EBACE0B5C77FEFA034868C68EFD7",
-        "at": 1797354836431,
-        "track": {
-          "id": "A395EBACE0B5C77FEFA034868C68EFD7",
-          "source": "kugou",
-          "name": "กอดอุ่น (温暖的拥抱)",
-          "artist": "429",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241231/20241231213334638669.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612160103%2F97be7e0ac95465315e4fb1090be5f69f%2Fv3%2Fa395ebace0b5c77fefa034868c68efd7%2Fyp%2Ffull%2Fap1005_pi1_s1047805260.mp3",
-          "lrc": "",
-          "duration": 142.612403
         }
       }
     ],
