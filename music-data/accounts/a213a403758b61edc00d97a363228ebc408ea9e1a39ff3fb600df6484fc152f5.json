@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797441105706,
+  "updatedAt": 1797441130302,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2622,
+      "plays": 2623,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1140,
+        "kugou": 1141,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 259,
+      "nights": 260,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:B5A97AF4BC70A3962CFDB3C534DB8ED6",
+        "at": 1797441119354,
+        "track": {
+          "id": "B5A97AF4BC70A3962CFDB3C534DB8ED6",
+          "source": "kugou",
+          "name": "愛♡スクリ～ム! (我更喜欢你)",
+          "artist": "AiScReam",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241218/20241218142002471826.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170111%2F831f5f0757b43643aef2040aec545872%2Fv3%2Fb5a97af4bc70a3962cfdb3c534db8ed6%2Fyp%2Ffull%2Fap1005_pi1_s3856856450.mp3",
+          "lrc": "",
+          "duration": 262.106666
+        }
+      },
       {
         "key": "kugou:92068E12F8FBEF39AF45A753D6579334",
         "at": 1797441087914,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161922%2F2a03ffbc2969f4138c19aa32ece83f9c%2Fv3%2F05bd02adcbc10c3d69b322518a29c61a%2Fyp%2Ffull%2Fap1005_pi1_s208798775.mp3",
           "lrc": "",
           "duration": 132.937142
-        }
-      },
-      {
-        "key": "kugou:3247F0AAFAFBC6971E5943AAD6CE1B35",
-        "at": 1797420132425,
-        "track": {
-          "id": "3247F0AAFAFBC6971E5943AAD6CE1B35",
-          "source": "kugou",
-          "name": "She is S-Class",
-          "artist": "Lehvi",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240126/20240126064902571187.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216194711%2Fab39f7b4958ed661ea5a4a7c1e4704ba%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F33089319418%2F65c4%2F1f5d%2F65ba%2F69cc83c03591622837f2e979557dd4b4.mp3",
-          "lrc": "",
-          "duration": 195.318616
         }
       }
     ],
