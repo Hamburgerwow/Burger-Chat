@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797447255560,
+  "updatedAt": 1797447281952,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2681,
+      "plays": 2682,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1199,
+        "kugou": 1200,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 318,
+      "nights": 319,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:E4D1E1BD810BFC964E95C7371B6584F3",
+        "at": 1797447248663,
+        "track": {
+          "id": "E4D1E1BD810BFC964E95C7371B6584F3",
+          "source": "kugou",
+          "name": "全速向光",
+          "artist": "蔚蓝档案 / 橘光 (江雨轩) / 橘望 (名前桑)",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260727/20260727150302559603.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170253%2F31128c5e3abe9a9edd1b88eba0d2f31e%2Fv3%2Fe4d1e1bd810bfc964e95c7371b6584f3%2Fyp%2Ffull%2Fap1005_pi1_s2503423259.mp3",
+          "lrc": "",
+          "duration": 183.233877
+        }
+      },
       {
         "key": "kugou:FF25E7E5373C31661D0C4EFCFAC79BDA",
         "at": 1797447212145,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170111%2F831f5f0757b43643aef2040aec545872%2Fv3%2Fb5a97af4bc70a3962cfdb3c534db8ed6%2Fyp%2Ffull%2Fap1005_pi1_s3856856450.mp3",
           "lrc": "",
           "duration": 262.106666
-        }
-      },
-      {
-        "key": "kugou:DC5518F5165AD88B450ACA6E157814AA",
-        "at": 1797441067725,
-        "track": {
-          "id": "DC5518F5165AD88B450ACA6E157814AA",
-          "source": "kugou",
-          "name": "All I Want For Christmas Is You",
-          "artist": "Mariah Carey",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101081740315386.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217013602%2F835cd7c226719c9e171ac5b2cd2bf8f7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28266023701%2F21be%2Ffe5a%2F18f4%2F61dbfa3b444b2c96488d324e023424e6.flac",
-          "lrc": "",
-          "duration": 241.562291
         }
       }
     ],
