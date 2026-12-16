@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797407555677,
+  "updatedAt": 1797407582447,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2474,
+      "plays": 2475,
       "sources": {
         "netease": 1321,
         "tencent": 8,
         "local": 8,
-        "kugou": 996,
+        "kugou": 997,
         "kuwo": 11,
         "migu": 5
       },
@@ -13757,6 +13757,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:DCB1235F9A67D551FCE152BF60545FE6",
+        "at": 1797407576315,
+        "track": {
+          "id": "DCB1235F9A67D551FCE152BF60545FE6",
+          "source": "kugou",
+          "name": "Tip Toe (Sped Up)",
+          "artist": "Automotivo Das Mushab",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240202/20240202173801410237.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161552%2F8c824eee1e1cbc8682a0167dd4fdb000%2Fv3%2Fdcb1235f9a67d551fce152bf60545fe6%2Fyp%2Ffull%2Fap1005_pi1_s367409139.mp3",
+          "lrc": "",
+          "duration": 202.210975
+        }
+      },
       {
         "key": "kugou:B623ACD8D82C2BF396C75FB50E1F0686",
         "at": 1797407539527,
@@ -14085,21 +14100,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261215213459%2Fe38a1993612553b3fac78eae578a6cae%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F14053849567%2Feec3%2Fce8f%2F4cae%2F8b808e3aa64465ae6cd458ae4471dbfc.mp3",
           "lrc": "",
           "duration": 216.814833
-        }
-      },
-      {
-        "key": "kugou:DCB1235F9A67D551FCE152BF60545FE6",
-        "at": 1797329044090,
-        "track": {
-          "id": "DCB1235F9A67D551FCE152BF60545FE6",
-          "source": "kugou",
-          "name": "Tip Toe (Sped Up)",
-          "artist": "Automotivo Das Mushab",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240202/20240202173801410237.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612151759%2F376b4a269de9e58123841f280f716f28%2Fv3%2Fdcb1235f9a67d551fce152bf60545fe6%2Fyp%2Ffull%2Fap1005_pi1_s367409139.mp3",
-          "lrc": "",
-          "duration": 202.210975
         }
       },
       {
