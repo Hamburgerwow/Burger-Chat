@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797441388412,
+  "updatedAt": 1797441643841,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2626,
+      "plays": 2627,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1144,
+        "kugou": 1145,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 263,
+      "nights": 264,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
+        "at": 1797441627792,
+        "track": {
+          "id": "F90BE042DC7EB01D61B0815D64328769",
+          "source": "kugou",
+          "name": "隐藏结局",
+          "artist": "南瓜造梦局",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170120%2F8f3f96799ca0638ae5b4f7462d034b0a%2Fv3%2Ff90be042dc7eb01d61b0815d64328769%2Fyp%2Ffull%2Fap1005_pi1_s1472862047.mp3",
+          "lrc": "",
+          "duration": 307.014897
+        }
+      },
       {
         "key": "kugou:92068E12F8FBEF39AF45A753D6579334",
         "at": 1797441352237,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216200009%2Ff4d0101b322035d06e5ac556877c6e8c%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F16395695189%2Fc4d7%2Faaa8%2F8ce8%2F5e6ff0927224e76a8d4ba55b7db13077.mp3",
           "lrc": "",
           "duration": 240.571655
-        }
-      },
-      {
-        "key": "kugou:05BD02ADCBC10C3D69B322518A29C61A",
-        "at": 1797420432621,
-        "track": {
-          "id": "05BD02ADCBC10C3D69B322518A29C61A",
-          "source": "kugou",
-          "name": "神のまにまに (神的随波逐流)",
-          "artist": "初音ミク / 天馬司 / 鳳えむ / 草薙寧々 / 神代類",
-          "album": "",
-          "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20241213/20241213193615809346.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161922%2F2a03ffbc2969f4138c19aa32ece83f9c%2Fv3%2F05bd02adcbc10c3d69b322518a29c61a%2Fyp%2Ffull%2Fap1005_pi1_s208798775.mp3",
-          "lrc": "",
-          "duration": 132.937142
         }
       }
     ],
