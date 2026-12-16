@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797443983497,
+  "updatedAt": 1797444012020,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2658,
+      "plays": 2659,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1176,
+        "kugou": 1177,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 295,
+      "nights": 296,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:CBA4EA61EC25BB57A20C2ED1086D2061",
+        "at": 1797443995891,
+        "track": {
+          "id": "CBA4EA61EC25BB57A20C2ED1086D2061",
+          "source": "kugou",
+          "name": "Let Me Be With You",
+          "artist": "ラウンド・テーブル",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20150718/20150718114103416375.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170159%2Fc6665752404a78fb62818426afa032f9%2Fv3%2Fcba4ea61ec25bb57a20c2ed1086d2061%2Fyp%2Ffull%2Fap1005_pi1_s107434609.mp3",
+          "lrc": "",
+          "duration": 270.706666
+        }
+      },
       {
         "key": "kugou:414FAF22FCF4DB9BD405C63B0030D729",
         "at": 1797443977928,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216235350%2Fc707205c11104b21a54cf9a485753b6d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F62391408645%2F5d18%2F57c6%2Fbb72%2F419277ad463c981d935573c950deb23b.flac",
           "lrc": "",
           "duration": 166.153854
-        }
-      },
-      {
-        "key": "kugou:B02E490AD60E33AC978B614AFD7EA8C8",
-        "at": 1797434704907,
-        "track": {
-          "id": "B02E490AD60E33AC978B614AFD7EA8C8",
-          "source": "kugou",
-          "name": "Love Me Harder",
-          "artist": "Ariana Grande / The Weeknd",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240828/20240828053603588050.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216235000%2Fff9a65783051df4d317f1946071da793%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F31109228836%2F7bcf%2Fc200%2Fed34%2F78196ec99859fdd767f6772349c81263.flac",
-          "lrc": "",
-          "duration": 236.133333
         }
       }
     ],
