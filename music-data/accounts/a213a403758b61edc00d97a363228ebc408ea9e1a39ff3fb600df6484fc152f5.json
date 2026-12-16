@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797438309935,
+  "updatedAt": 1797438325079,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2607,
+      "plays": 2608,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1125,
+        "kugou": 1126,
         "kuwo": 11,
         "migu": 5
       },
@@ -13905,13 +13905,14 @@
         "2026-12-13",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "searches": 53,
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 244,
+      "nights": 245,
       "mornings": 79
     },
     "bm:ach": {
@@ -13931,7 +13932,7 @@
     "bm:history": [
       {
         "key": "kugou:944163B244D0F221AAD9A4647C1F5641",
-        "at": 1797435431464,
+        "at": 1797438311496,
         "track": {
           "id": "944163B244D0F221AAD9A4647C1F5641",
           "source": "kugou",
@@ -13939,7 +13940,7 @@
           "artist": "林景云NuNew (Chawarin Perdpiriyawong)",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20250324/20250324120805316450.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216235458%2Fd91c0b94d4a7495c9fb2afa52ca99779%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58088527442%2F3e66%2F064b%2F40a2%2Fa5b866c243843755613d7bac87cf173d.flac",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217005009%2F696066c235782c24558ced167b82ac33%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58088528356%2F17cf%2F91dd%2Fdcf9%2Fd647723bf37acf13adf8d94d2a46b7c2.mp3",
           "lrc": "",
           "duration": 215.322583
         }
