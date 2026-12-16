@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797450017927,
+  "updatedAt": 1797450031713,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13875,12 +13875,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2705,
+      "plays": 2706,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1223,
+        "kugou": 1224,
         "kuwo": 11,
         "migu": 5
       },
@@ -13913,7 +13913,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 342,
+      "nights": 343,
       "mornings": 79
     },
     "bm:ach": {
@@ -13931,6 +13931,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:3537969D986FC8C9B94464942D98E80A",
+        "at": 1797450015724,
+        "track": {
+          "id": "3537969D986FC8C9B94464942D98E80A",
+          "source": "kugou",
+          "name": "Floating Star",
+          "artist": "Kirara Magic / Shion Lee",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210317/20210317163706150023.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217040511%2F0937248d9f8db3d18e5d7a29af1e2787%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F7938042679%2F0f7c%2F480e%2F47c1%2F1875c2dc618e20e0e029e4adfd3a8a96.flac",
+          "lrc": "",
+          "duration": 248.571428
+        }
+      },
       {
         "key": "kugou:E0BC063819937ADCC195158777FD9A85",
         "at": 1797449996307,
@@ -14364,21 +14379,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217022031%2F189b0486d4f18174e588b24ef130aa32%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28558819051%2F296a%2F4348%2F7863%2F44db19b0e48071999b99c47920987f68.flac",
           "lrc": "",
           "duration": 233.322222
-        }
-      },
-      {
-        "key": "kugou:59866B326BD7E8B21551FEE8207C65A8",
-        "at": 1797443720579,
-        "track": {
-          "id": "59866B326BD7E8B21551FEE8207C65A8",
-          "source": "kugou",
-          "name": "チェリーポップ",
-          "artist": "DECO*27",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260826/20260826083239941287.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170154%2F5c6598db5471228ad3f3a28d7e4e57a8%2Fv3%2F59866b326bd7e8b21551fee8207c65a8%2Fyp%2Ffull%2Fap1005_pi1_s1218384688.mp3",
-          "lrc": "",
-          "duration": 138.973333
         }
       }
     ],
