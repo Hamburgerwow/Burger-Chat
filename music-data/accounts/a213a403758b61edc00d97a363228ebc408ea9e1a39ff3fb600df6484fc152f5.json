@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797441945611,
+  "updatedAt": 1797442045069,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,9 +175,7 @@
             "album": "",
             "pub": 0
           }
-        ],
-        "coverSrc": "platform",
-        "coverAt": 1797440747024
+        ]
       },
       {
         "key": "imp-kugou-user-16",
@@ -13874,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2629,
+      "plays": 2631,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1147,
+        "kugou": 1149,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13910,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 266,
+      "nights": 268,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,6 +13928,36 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:C4125BC4456133B33D7363114D550447",
+        "at": 1797442002942,
+        "track": {
+          "id": "C4125BC4456133B33D7363114D550447",
+          "source": "kugou",
+          "name": "Huu",
+          "artist": "Aioz / 王梓琪 / 马云泽C-Lope",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220530/20220530112003678137.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170126%2F3821b30f76d2096ce2ba92052d739022%2Fv3%2Fc4125bc4456133b33d7363114d550447%2Fyp%2Ffull%2Fap1005_pi1_s232105967.mp3",
+          "lrc": "",
+          "duration": 186
+        }
+      },
+      {
+        "key": "kugou:1270D4D693AFD5662239D0C183036206",
+        "at": 1797441955681,
+        "track": {
+          "id": "1270D4D693AFD5662239D0C183036206",
+          "source": "kugou",
+          "name": "八方来财",
+          "artist": "揽佬SKAI ISYOURGOD",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251227/20251227014021620914.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217015053%2Fded1260fdcc251eadae2f4c0a2a04026%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45350745325%2Fa6e9%2Fbe20%2F15c4%2F993414299517deaa69d72145ae0c0a56.flac",
+          "lrc": "",
+          "duration": 173.037392
+        }
+      },
       {
         "key": "kugou:603DC192911733D818CD1B8F5D275F91",
         "at": 1797441846372,
@@ -14348,36 +14376,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161948%2F72f7361f92dd2bc02e141621b5444fd1%2Fv3%2Fe46e16b5c83e70a9046355bb72c24684%2Fyp%2Ffull%2Fap1005_pi1_s1335643567.mp3",
           "lrc": "",
           "duration": 169.293333
-        }
-      },
-      {
-        "key": "kugou:09C11F2B08C790711361333283934DD2",
-        "at": 1797421001749,
-        "track": {
-          "id": "09C11F2B08C790711361333283934DD2",
-          "source": "kugou",
-          "name": "我乘着风飞过来",
-          "artist": "洪辰 / 宁桓宇",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217144235422217.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161936%2F903b22388130277af0aaceaf974662f1%2Fv3%2F09c11f2b08c790711361333283934dd2%2Fyp%2Ffull%2Fap1005_pi1_s3363732591.mp3",
-          "lrc": "",
-          "duration": 232.26873
-        }
-      },
-      {
-        "key": "kugou:206FB73D81E142783DC0707E3362AD76",
-        "at": 1797420936290,
-        "track": {
-          "id": "206FB73D81E142783DC0707E3362AD76",
-          "source": "kugou",
-          "name": "相亲相爱",
-          "artist": "陈慧琳 / 张惠妹 / 孙楠 / 古淖文",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20201029/20201029040336308120.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161935%2Feb1797dbed68443f7e6d0f9be547110c%2Fv3%2F206fb73d81e142783dc0707e3362ad76%2Fyp%2Ffull%2Fap1005_pi1_s41396190.mp3",
-          "lrc": "",
-          "duration": 421.12
         }
       }
     ],
