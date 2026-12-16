@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797404592163,
+  "updatedAt": 1797404668884,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2465,
+      "plays": 2466,
       "sources": {
         "netease": 1318,
         "tencent": 8,
         "local": 8,
-        "kugou": 990,
+        "kugou": 991,
         "kuwo": 11,
         "migu": 5
       },
@@ -13757,6 +13757,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:FA7EA1545B8460DA6B796B7EA145B1C5",
+        "at": 1797404656539,
+        "track": {
+          "id": "FA7EA1545B8460DA6B796B7EA145B1C5",
+          "source": "kugou",
+          "name": "19",
+          "artist": "Lazy Weekends",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20190619/20190619193804217725.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216152908%2F5503cc2f6d8b45f0bc51da0a4179a5f9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32402365399%2Fdc87%2F0428%2Fee40%2F6c8048a48cb79420fcd24a431cc1ea6a.mp3",
+          "lrc": "",
+          "duration": 181.920022
+        }
+      },
       {
         "key": "netease:1CA8E8934C5404BC8639F488B365947F",
         "at": 1797404589470,
@@ -14190,21 +14205,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215053407%2F142dafd2aab62f53b36d54b93f56c12f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F12895886511%2F32b7%2F6c2e%2F8a10%2F0a40e906725b63b6a21c0d134a7b317d.mp3",
           "lrc": "",
           "duration": 276.083356
-        }
-      },
-      {
-        "key": "kugou:50CCC854085DF076C0C3573AAF5DE2A8",
-        "at": 1797282541210,
-        "track": {
-          "id": "50CCC854085DF076C0C3573AAF5DE2A8",
-          "source": "kugou",
-          "name": "Alive (Cash Cash & Kalkutta Remix)",
-          "artist": "Krewella",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101080922869425.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261215053349%2Fdfca5ceb1d63271959c5d428c8c605b9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F34284826911%2Fa2c4%2F5750%2Fc02d%2F2c70a6cbc79ca60fdb0dc7f609a1117c.mp3",
-          "lrc": "",
-          "duration": 207.748934
         }
       }
     ],
