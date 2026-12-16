@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797414927393,
+  "updatedAt": 1797414969246,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,9 +13702,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2512,
+      "plays": 2513,
       "sources": {
-        "netease": 1322,
+        "netease": 1323,
         "tencent": 8,
         "local": 8,
         "kugou": 1033,
@@ -13757,6 +13757,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:8FB72F13C62F0F5FFC2B3673A78AE8AC",
+        "at": 1797414954141,
+        "track": {
+          "id": "8FB72F13C62F0F5FFC2B3673A78AE8AC",
+          "source": "netease",
+          "name": "Come Around Me",
+          "artist": "Justin Bieber",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241221/20241221080703571999.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261216181755%2F2b9b96a739d4b51aa27bad9cc10a3360%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F13398491364%2Faa83%2F58a2%2F8f09%2F81249e2c3cdf473adccdeb413d68c3fd.mp3",
+          "lrc": "",
+          "duration": 200.773333
+        }
+      },
       {
         "key": "kugou:8FB72F13C62F0F5FFC2B3673A78AE8AC",
         "at": 1797414918759,
@@ -14190,21 +14205,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216003933%2F2e49ff39f6a66ac2c17a78f9eb0a39e6%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F25389104166%2Fda41%2Fda6d%2Fd979%2F769466f590a9086da0cb2a72df80d50b.mp3",
           "lrc": "",
           "duration": 233.285668
-        }
-      },
-      {
-        "key": "netease:F90BE042DC7EB01D61B0815D64328769",
-        "at": 1797351244381,
-        "track": {
-          "id": "F90BE042DC7EB01D61B0815D64328769",
-          "source": "netease",
-          "name": "隐藏结局",
-          "artist": "南瓜造梦局",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612152332%2F287c01101e65374563c476bc6e7b7389%2Fv3%2Ff90be042dc7eb01d61b0815d64328769%2Fyp%2Ffull%2Fap1005_pi1_s1472862047.mp3",
-          "lrc": "",
-          "duration": 307.014897
         }
       }
     ],
