@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797408353202,
+  "updatedAt": 1797408598725,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2476,
+      "plays": 2477,
       "sources": {
         "netease": 1321,
         "tencent": 8,
         "local": 8,
-        "kugou": 998,
+        "kugou": 999,
         "kuwo": 11,
         "migu": 5
       },
@@ -13757,6 +13757,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:2589E11CB9CFE6B75047664531FA4D69",
+        "at": 1797408588088,
+        "track": {
+          "id": "2589E11CB9CFE6B75047664531FA4D69",
+          "source": "kugou",
+          "name": "HYPER SWEET",
+          "artist": "EmoCosine / Synthion",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101191832905651.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161601%2Ffcb410d5dd4fe224e5fcba5480a906a4%2Fv3%2F2589e11cb9cfe6b75047664531fa4d69%2Fyp%2Ffull%2Fap1005_pi1_s1828556693.mp3",
+          "lrc": "",
+          "duration": 225
+        }
+      },
       {
         "key": "kugou:DCB1235F9A67D551FCE152BF60545FE6",
         "at": 1797407866104,
@@ -14190,21 +14205,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.injahow.cn%2Fmeting%2F%3Fserver%3Dnetease%26type%3Durl%26id%3D3393821269",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3393821269",
           "duration": 193.239
-        }
-      },
-      {
-        "key": "netease:3470384316",
-        "at": 1797325684535,
-        "track": {
-          "id": "3470384316",
-          "source": "netease",
-          "name": "春が灯り - When Spring Glows",
-          "artist": "米津玄師",
-          "album": "",
-          "cover": "https://p2.music.126.net/QwCLwobGq3GtQ63G0pDzQQ==/109951174418599132.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.qijieya.cn%2Fmeting%2F%3Fserver%3Dnetease%26type%3Durl%26id%3D3470384316",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3470384316",
-          "duration": 204.826
         }
       }
     ],
