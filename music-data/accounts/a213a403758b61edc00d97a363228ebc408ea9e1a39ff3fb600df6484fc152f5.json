@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797443716186,
+  "updatedAt": 1797443742780,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2652,
+      "plays": 2653,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1170,
+        "kugou": 1171,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 289,
+      "nights": 290,
       "mornings": 79
     },
     "bm:ach": {
@@ -13931,8 +13931,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:007E39455B6EE02BB2E99DD3E143EF5F",
+        "at": 1797443733899,
+        "track": {
+          "id": "007E39455B6EE02BB2E99DD3E143EF5F",
+          "source": "kugou",
+          "name": "落空",
+          "artist": "印子月",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250313/20250313161702672952.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217022031%2F189b0486d4f18174e588b24ef130aa32%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28558819051%2F296a%2F4348%2F7863%2F44db19b0e48071999b99c47920987f68.flac",
+          "lrc": "",
+          "duration": 233.322222
+        }
+      },
+      {
         "key": "kugou:59866B326BD7E8B21551FEE8207C65A8",
-        "at": 1797443709786,
+        "at": 1797443720579,
         "track": {
           "id": "59866B326BD7E8B21551FEE8207C65A8",
           "source": "kugou",
@@ -13958,21 +13973,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170155%2Fd27c2fc64b069f11661e773a268b7d4a%2Fv3%2Fd5ca61a5b766bd234a702cb2b8b08af9%2Fyp%2Ffull%2Fap1005_pi1_s1802957132.mp3",
           "lrc": "",
           "duration": 265.96678
-        }
-      },
-      {
-        "key": "kugou:007E39455B6EE02BB2E99DD3E143EF5F",
-        "at": 1797443688119,
-        "track": {
-          "id": "007E39455B6EE02BB2E99DD3E143EF5F",
-          "source": "kugou",
-          "name": "落空",
-          "artist": "印子月",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250313/20250313161702672952.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170154%2F00651dd8585e0c391946f8a462761503%2Fv3%2F007e39455b6ee02bb2e99dd3e143ef5f%2Fyp%2Ffull%2Fap1005_pi1_s3940192144.mp3",
-          "lrc": "",
-          "duration": 233.322222
         }
       },
       {
