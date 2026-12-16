@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797442693914,
+  "updatedAt": 1797443163643,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,9 +175,7 @@
             "album": "",
             "pub": 0
           }
-        ],
-        "coverSrc": "platform",
-        "coverAt": 1797442046585
+        ]
       },
       {
         "key": "imp-kugou-user-16",
@@ -13874,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2633,
+      "plays": 2639,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1151,
+        "kugou": 1157,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13910,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 270,
+      "nights": 276,
       "mornings": 79
     },
     "bm:ach": {
@@ -13932,7 +13930,7 @@
     "bm:history": [
       {
         "key": "kugou:3CAA331C1F90CD132E015D5F5B60B8D9",
-        "at": 1797442269141,
+        "at": 1797443013006,
         "track": {
           "id": "3CAA331C1F90CD132E015D5F5B60B8D9",
           "source": "kugou",
@@ -13940,9 +13938,69 @@
           "artist": "livetune / 初音ミク",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20170831/20170831170021140537.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170127%2F0757c6e6f743aa408340c0761e243a04%2Fv3%2F3caa331c1f90cd132e015d5f5b60b8d9%2Fyp%2Ffull%2Fap1005_pi1_s1637189218.mp3",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261217020828%2Fe806329b897c0aa106502531ed944d53%2Fymusic%2Fc9ae%2Fd612%2Fa398%2F8e125cf0ac05ebeef68ce5752331cf10.flac",
           "lrc": "",
-          "duration": 312
+          "duration": 311.546666
+        }
+      },
+      {
+        "key": "kugou:C7671B54799F62E0D51F67FA4EADAE55",
+        "at": 1797443008242,
+        "track": {
+          "id": "C7671B54799F62E0D51F67FA4EADAE55",
+          "source": "kugou",
+          "name": "Star Unkind (Lanfranchi & Farina Remix)",
+          "artist": "2Someone",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260804/20260804103402777098.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217020825%2F875ae7b4aa9cf813c09562c91ebdce3d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F12600256779%2Fab37%2F70d0%2Fbe18%2F0a9afe9d637e6223fc33ae552044a489.flac",
+          "lrc": "",
+          "duration": 372.27102
+        }
+      },
+      {
+        "key": "kugou:6D14620B7E33F2E0BCAF65FB10738651",
+        "at": 1797442780160,
+        "track": {
+          "id": "6D14620B7E33F2E0BCAF65FB10738651",
+          "source": "kugou",
+          "name": "Wanted",
+          "artist": "NOTD / Daya",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210826/20210826174634478308.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217020348%2Ff337f94bfabf93af01a62e20af746b3b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19639804146%2F82db%2F00c7%2Fc2f9%2F0a0ef9aff51de3880fc4cc583859447d.flac",
+          "lrc": "",
+          "duration": 160.997868
+        }
+      },
+      {
+        "key": "kugou:FDCE75F4195C7650681D5BE6ADF5973F",
+        "at": 1797442736161,
+        "track": {
+          "id": "FDCE75F4195C7650681D5BE6ADF5973F",
+          "source": "kugou",
+          "name": "目及皆是你",
+          "artist": "小蓝背心",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210527/20210527130848988735.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217020352%2F5f290b07b6e2d2b1d53fc57166017fc1%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28558811768%2F9e74%2F810d%2F7ce3%2F70904512fb1a1147fbe35bb3a136794f.flac",
+          "lrc": "",
+          "duration": 231.046208
+        }
+      },
+      {
+        "key": "kugou:2EF432903433E07824CD8E4AFC606004",
+        "at": 1797442709831,
+        "track": {
+          "id": "2EF432903433E07824CD8E4AFC606004",
+          "source": "kugou",
+          "name": "ที่เดิม",
+          "artist": "Pun",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101064534598214.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217020327%2F3276f44d0cff73e71cebe0cdf0a20e9a%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F46018784831%2F7dc0%2F8cd6%2Feb3a%2Fe573fb80c8634ff60118144fe8c734e4.mp3",
+          "lrc": "",
+          "duration": 236.062494
         }
       },
       {
@@ -14141,21 +14199,6 @@
         }
       },
       {
-        "key": "kugou:6D14620B7E33F2E0BCAF65FB10738651",
-        "at": 1797439276456,
-        "track": {
-          "id": "6D14620B7E33F2E0BCAF65FB10738651",
-          "source": "kugou",
-          "name": "Wanted",
-          "artist": "NOTD / Daya",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210826/20210826174634478308.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217010610%2F541cbbb73e53a49a6aee2849d160c55b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19639804146%2F82db%2F00c7%2Fc2f9%2F0a0ef9aff51de3880fc4cc583859447d.flac",
-          "lrc": "",
-          "duration": 160.997868
-        }
-      },
-      {
         "key": "kugou:944163B244D0F221AAD9A4647C1F5641",
         "at": 1797439254002,
         "track": {
@@ -14333,51 +14376,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216221501%2F59b64cbbb4383136a72892c4e262d25f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17019426069%2F36b5%2F4155%2F32b3%2F57910ccdef3ff36b2a76c82e37822c06.mp3",
           "lrc": "",
           "duration": 162.402104
-        }
-      },
-      {
-        "key": "kugou:C23D46BC7F30D1A03E0F3D781D2659CD",
-        "at": 1797428959167,
-        "track": {
-          "id": "C23D46BC7F30D1A03E0F3D781D2659CD",
-          "source": "kugou",
-          "name": "和你一样",
-          "artist": "李宇春",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241118/20241118143914775763.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216221344%2F4ac438908eca7a0ad159c0d0681b4def%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F10744418033%2Fa4aa%2Ffd24%2F38b7%2Fe97592f1ad0c9077a494829ab20c4385.mp3",
-          "lrc": "",
-          "duration": 307.853061
-        }
-      },
-      {
-        "key": "kugou:F1AF8D6933623B7C06A25914E7DD49BE",
-        "at": 1797428600018,
-        "track": {
-          "id": "F1AF8D6933623B7C06A25914E7DD49BE",
-          "source": "kugou",
-          "name": "Blue Canvas",
-          "artist": "ClariS",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101190303499870.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216202236%2F10e90626099b654341b0b64c064479e9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32049121683%2F5c04%2F8432%2F900f%2Fe272332b06e4e8fddde10482c30e5909.mp3",
-          "lrc": "",
-          "duration": 227.230476
-        }
-      },
-      {
-        "key": "kugou:E46E16B5C83E70A9046355BB72C24684",
-        "at": 1797422135511,
-        "track": {
-          "id": "E46E16B5C83E70A9046355BB72C24684",
-          "source": "kugou",
-          "name": "Blessing",
-          "artist": "初音ミク / 鏡音リン / 鏡音レン / 巡音ルカ / KAITO / MEIKO",
-          "album": "",
-          "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20241213/20241213193615809346.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612161948%2F72f7361f92dd2bc02e141621b5444fd1%2Fv3%2Fe46e16b5c83e70a9046355bb72c24684%2Fyp%2Ffull%2Fap1005_pi1_s1335643567.mp3",
-          "lrc": "",
-          "duration": 169.293333
         }
       }
     ],
