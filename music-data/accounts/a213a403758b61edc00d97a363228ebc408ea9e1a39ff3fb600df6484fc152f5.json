@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797420133451,
+  "updatedAt": 1797420147648,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2560,
+      "plays": 2561,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1078,
+        "kugou": 1079,
         "kuwo": 11,
         "migu": 5
       },
@@ -13929,6 +13929,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:3247F0AAFAFBC6971E5943AAD6CE1B35",
+        "at": 1797420132425,
+        "track": {
+          "id": "3247F0AAFAFBC6971E5943AAD6CE1B35",
+          "source": "kugou",
+          "name": "She is S-Class",
+          "artist": "Lehvi",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240126/20240126064902571187.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261216194711%2Fab39f7b4958ed661ea5a4a7c1e4704ba%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F33089319418%2F65c4%2F1f5d%2F65ba%2F69cc83c03591622837f2e979557dd4b4.mp3",
+          "lrc": "",
+          "duration": 195.318616
+        }
+      },
       {
         "key": "kugou:516765E932939EE0E76296773D70CF86",
         "at": 1797420111965,
@@ -14362,21 +14377,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.qijieya.cn%2Fmeting%2F%3Fserver%3Dnetease%26type%3Durl%26id%3D2673175226",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2673175226",
           "duration": 186
-        }
-      },
-      {
-        "key": "kugou:FA7EA1545B8460DA6B796B7EA145B1C5",
-        "at": 1797404656539,
-        "track": {
-          "id": "FA7EA1545B8460DA6B796B7EA145B1C5",
-          "source": "kugou",
-          "name": "19",
-          "artist": "Lazy Weekends",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20190619/20190619193804217725.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261216152908%2F5503cc2f6d8b45f0bc51da0a4179a5f9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32402365399%2Fdc87%2F0428%2Fee40%2F6c8048a48cb79420fcd24a431cc1ea6a.mp3",
-          "lrc": "",
-          "duration": 181.920022
         }
       }
     ],
