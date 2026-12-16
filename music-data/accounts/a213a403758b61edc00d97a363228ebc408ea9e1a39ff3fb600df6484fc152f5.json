@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797444202092,
+  "updatedAt": 1797444222523,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2662,
+      "plays": 2663,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1180,
+        "kugou": 1181,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 299,
+      "nights": 300,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:33CAF73FD0809D487D3BD9DF95D73892",
+        "at": 1797444200430,
+        "track": {
+          "id": "33CAF73FD0809D487D3BD9DF95D73892",
+          "source": "kugou",
+          "name": "うそつきマカロン (feat. 重音テト)",
+          "artist": "暴飲暴食P / 重音テト",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114093631773334.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170203%2F9985aead1bd78c2b714bda3f0d6b0b43%2Fv3%2F33caf73fd0809d487d3bd9df95d73892%2Fyp%2Ffull%2Fap1005_pi1_s3230276082.mp3",
+          "lrc": "",
+          "duration": 169
+        }
+      },
       {
         "key": "kugou:7D045028D0FF7420FE6D3984635717A3",
         "at": 1797444184256,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217005603%2Ffa63bf0f3012fdc190d9586b9f03250a%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58088527442%2F3e66%2F064b%2F40a2%2Fa5b866c243843755613d7bac87cf173d.flac",
           "lrc": "",
           "duration": 215.322583
-        }
-      },
-      {
-        "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
-        "at": 1797438645689,
-        "track": {
-          "id": "D67AA91AB9CA87594FA824B44997C717",
-          "source": "kugou",
-          "name": "Eh!",
-          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20231213/20231213190509476582.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217005541%2F3340ce91d7fac64e24983fdd3792d2af%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32097800670%2Facb9%2F47b8%2F199f%2F3a20ae1c8da7a544ece026c658db5b19.flac",
-          "lrc": "",
-          "duration": 200.443562
         }
       }
     ],
