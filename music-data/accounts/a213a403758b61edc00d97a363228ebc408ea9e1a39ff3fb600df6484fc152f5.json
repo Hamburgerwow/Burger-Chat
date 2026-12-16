@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797444871199,
+  "updatedAt": 1797445454432,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13872,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2668,
+      "plays": 2669,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1186,
+        "kugou": 1187,
         "kuwo": 11,
         "migu": 5
       },
@@ -13910,7 +13910,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 305,
+      "nights": 306,
       "mornings": 79
     },
     "bm:ach": {
@@ -13928,6 +13928,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:7D045028D0FF7420FE6D3984635717A3",
+        "at": 1797444989438,
+        "track": {
+          "id": "7D045028D0FF7420FE6D3984635717A3",
+          "source": "kugou",
+          "name": "テルテルユー",
+          "artist": "鎖那",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240523/20240523144004161866.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217024127%2Fb88f8b2b19a151127d28748c00cf42ce%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F36165181821%2F599e%2F2b2b%2F5757%2Fd347dce33f92d4e554b2795ae8034ed1.mp3",
+          "lrc": "",
+          "duration": 186.285691
+        }
+      },
       {
         "key": "kugou:102F36C4DD899CA8AEB93089F685959B",
         "at": 1797444811672,
@@ -13986,21 +14001,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170203%2F9985aead1bd78c2b714bda3f0d6b0b43%2Fv3%2F33caf73fd0809d487d3bd9df95d73892%2Fyp%2Ffull%2Fap1005_pi1_s3230276082.mp3",
           "lrc": "",
           "duration": 169
-        }
-      },
-      {
-        "key": "kugou:7D045028D0FF7420FE6D3984635717A3",
-        "at": 1797444184256,
-        "track": {
-          "id": "7D045028D0FF7420FE6D3984635717A3",
-          "source": "kugou",
-          "name": "テルテルユー",
-          "artist": "鎖那",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240523/20240523144004161866.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217022758%2F3f506059b8785ec02cfb5132650115cb%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F36165181821%2F599e%2F2b2b%2F5757%2Fd347dce33f92d4e554b2795ae8034ed1.mp3",
-          "lrc": "",
-          "duration": 186.285691
         }
       },
       {
