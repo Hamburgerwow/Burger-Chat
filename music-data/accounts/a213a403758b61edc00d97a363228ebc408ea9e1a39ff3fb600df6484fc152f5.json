@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797448113396,
+  "updatedAt": 1797448129676,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2694,
+      "plays": 2695,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1212,
+        "kugou": 1213,
         "kuwo": 11,
         "migu": 5
       },
@@ -13912,7 +13912,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 331,
+      "nights": 332,
       "mornings": 79
     },
     "bm:ach": {
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:A20049302E24ABB23322C74B4E7AA394",
+        "at": 1797448117070,
+        "track": {
+          "id": "A20049302E24ABB23322C74B4E7AA394",
+          "source": "kugou",
+          "name": "Call of Silence",
+          "artist": "澤野弘之",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20200414/20200414214211536673.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217033333%2Fac9fe8df4237887b72fed024dc1293c3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28481783330%2Fe7d2%2F7f54%2Fd7f5%2F5f66ebff3e582ca8b850f58fe642568c.flac",
+          "lrc": "",
+          "duration": 178.213333
+        }
+      },
       {
         "key": "kugou:603DC192911733D818CD1B8F5D275F91",
         "at": 1797448083029,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217020825%2F875ae7b4aa9cf813c09562c91ebdce3d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F12600256779%2Fab37%2F70d0%2Fbe18%2F0a9afe9d637e6223fc33ae552044a489.flac",
           "lrc": "",
           "duration": 372.27102
-        }
-      },
-      {
-        "key": "kugou:C4125BC4456133B33D7363114D550447",
-        "at": 1797442002942,
-        "track": {
-          "id": "C4125BC4456133B33D7363114D550447",
-          "source": "kugou",
-          "name": "Huu",
-          "artist": "Aioz / 王梓琪 / 马云泽C-Lope",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220530/20220530112003678137.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170126%2F3821b30f76d2096ce2ba92052d739022%2Fv3%2Fc4125bc4456133b33d7363114d550447%2Fyp%2Ffull%2Fap1005_pi1_s232105967.mp3",
-          "lrc": "",
-          "duration": 186
         }
       }
     ],
