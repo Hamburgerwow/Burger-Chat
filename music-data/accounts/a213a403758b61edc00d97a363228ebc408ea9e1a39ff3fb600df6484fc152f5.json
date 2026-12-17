@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797510274157,
+  "updatedAt": 1797510289033,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2800,
+      "plays": 2801,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1316,
+        "kugou": 1317,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:D2CAC573B53AE8A360C8C32263B9482A",
+        "at": 1797510273692,
+        "track": {
+          "id": "D2CAC573B53AE8A360C8C32263B9482A",
+          "source": "kugou",
+          "name": "Love Me Like You Do",
+          "artist": "Ellie Goulding",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250207/20250207161227687229.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217204930%2F9d3e761abc6294f8b1ec23104788d938%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32370029021%2Fcee7%2F7117%2Fd215%2Fda79e1087d6bd54f7f1d97d037c22138.mp3",
+          "lrc": "",
+          "duration": 250.334331
+        }
+      },
       {
         "key": "kugou:204CCA9CD3C7DA9C43BAA5FEBC44F9C4",
         "at": 1797507791417,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217175521%2Fbd7c4332f3de93128833a129bc482118%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61758448946%2Ffaa6%2F2cf0%2Fefe8%2Fca4d07da95eea59679b244267773e625.flac",
           "lrc": "",
           "duration": 170.411247
-        }
-      },
-      {
-        "key": "kugou:44A38F09BAD68E7866218FDF262EA94B",
-        "at": 1797499626698,
-        "track": {
-          "id": "44A38F09BAD68E7866218FDF262EA94B",
-          "source": "kugou",
-          "name": "萤火之森",
-          "artist": "CMJ",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230115/20230115114115359278.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217175153%2F821e2f6c9e331f03c5c2f3dd961a6411%2Fjdymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F1779046748%2F4fae%2F7748%2Fa6c5%2Fb662a4a5a297254493d0f4b04c86ed86.flac",
-          "lrc": "",
-          "duration": 152.5625
         }
       }
     ],
