@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797504103439,
+  "updatedAt": 1797504268135,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,9 +175,7 @@
             "album": "",
             "pub": 0
           }
-        ],
-        "coverSrc": "platform",
-        "coverAt": 1797503248267
+        ]
       },
       {
         "key": "imp-kugou-user-16",
@@ -13874,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2783,
+      "plays": 2784,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1299,
+        "kugou": 1300,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13928,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:2A480F248FC8652270EC1D2B540AC8BB",
+        "at": 1797504112868,
+        "track": {
+          "id": "2A480F248FC8652270EC1D2B540AC8BB",
+          "source": "kugou",
+          "name": "The King",
+          "artist": "Paperman",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250801/20250801153758421911.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217190652%2F8e461dc7eb5279327acc0d8b8f63d850%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F62391411418%2Fa570%2F0d00%2Fc355%2F215838a335ccee322b07798fb70fed71.mp3%3Fvuutv%3DgvlTCPKziCYecjqKdYRfXMqT0CbtPEiMsFbHOgZllglTlwLA8zqUH5hOJlF00YOYNEJnS9E8te5H%2F0IX%2BlWj%2BmaVf2st6zAsZTWefqafv4WQS%2FHnR2bICroBSsn1cPzJ%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 166.153854
+        }
+      },
       {
         "key": "kugou:6750732BB573CB232D3697DABB72DEFA",
         "at": 1797503357590,
@@ -14363,21 +14376,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217172501%2F0d3df627a107b4f75f138fd6bf5ea966%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F46018784831%2F7dc0%2F8cd6%2Feb3a%2Fe573fb80c8634ff60118144fe8c734e4.mp3",
           "lrc": "",
           "duration": 236.062494
-        }
-      },
-      {
-        "key": "kugou:4455839DE0F525EFDB8EE0B0B1DAF329",
-        "at": 1797497985430,
-        "track": {
-          "id": "4455839DE0F525EFDB8EE0B0B1DAF329",
-          "source": "kugou",
-          "name": "อาหมวยหาย (Chinese Girl)",
-          "artist": "The Toys",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220111/20220111004406557790.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217171554%2Fe08d4909b13c875f12afadb73ed244a2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F57904684239%2Fb37d%2Fc4d5%2F917b%2F41c6300f392eed3811c4a454b93f3369.flac",
-          "lrc": "",
-          "duration": 193.659729
         }
       }
     ],
