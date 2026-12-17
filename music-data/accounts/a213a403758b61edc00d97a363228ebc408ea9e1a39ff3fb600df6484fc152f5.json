@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797521863595,
+  "updatedAt": 1797521889164,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2832,
+      "plays": 2833,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1348,
+        "kugou": 1349,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:EFB2D74D5884D26F00DEFFDC2EF6EFBA",
+        "at": 1797521878042,
+        "track": {
+          "id": "EFB2D74D5884D26F00DEFFDC2EF6EFBA",
+          "source": "kugou",
+          "name": "いますぐ輪廻",
+          "artist": "なきそ",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260606/20260606234611308620.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218000255%2F0f24a0c2b9b2589fa488e70ad1461890%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61493814416%2Fc0b6%2Fe08e%2Fe07c%2Facd2cac56abebdfffe1a73cb2e12b0d9.flac",
+          "lrc": "",
+          "duration": 122.482766
+        }
+      },
       {
         "key": "kugou:98EB07AD8EAF74BF56DECE55518AD63E",
         "at": 1797521854223,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171754%2F9c15367258a4df4006920252bf298384%2Fv3%2F835a1579aab672eef37f77d7018e364c%2Fyp%2Ffull%2Fap1005_pi1_s2368285058.mp3",
           "lrc": "",
           "duration": 208.115374
-        }
-      },
-      {
-        "key": "kugou:A0EEC43E856726D28BC1D6942116224C",
-        "at": 1797501343695,
-        "track": {
-          "id": "A0EEC43E856726D28BC1D6942116224C",
-          "source": "kugou",
-          "name": "你像风一样出现",
-          "artist": "玉芬",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260408/20260408184003709478.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217182009%2F1d09474d4a2370c06e8aab67390228b1%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F79632533517%2Fa0d0%2Fcc3e%2F3aa7%2Fbcc9a3017953b8773672ddd8d96bac64.mp3%3Fvuutv%3DZwkkx1ynS9KovJdHQZViHqnzxb4fPxP6fcMqdmc2b6mnk74yoUpe8Drfgn6vAsyile5yZEnSGxPjTJM2Xp0Im8W0MIAAtjTUjSqYu5xBfLg%3D%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "",
-          "duration": 213.88002
         }
       }
     ],
