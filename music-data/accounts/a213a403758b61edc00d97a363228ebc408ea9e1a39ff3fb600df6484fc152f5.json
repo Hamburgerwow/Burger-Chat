@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797532394837,
+  "updatedAt": 1797533050979,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,9 +175,7 @@
             "album": "",
             "pub": 0
           }
-        ],
-        "coverSrc": "platform",
-        "coverAt": 1797532376777
+        ]
       },
       {
         "key": "imp-kugou-user-16",
@@ -13874,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2871,
+      "plays": 2877,
       "sources": {
         "netease": 1326,
         "tencent": 9,
         "local": 8,
-        "kugou": 1386,
+        "kugou": 1392,
         "kuwo": 11,
         "migu": 5
       },
@@ -13913,7 +13911,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 376,
+      "nights": 382,
       "mornings": 79
     },
     "bm:ach": {
@@ -13932,8 +13930,53 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:325DB5E98D0B98FFC465F8F573C332F4",
+        "at": 1797533039793,
+        "track": {
+          "id": "325DB5E98D0B98FFC465F8F573C332F4",
+          "source": "kugou",
+          "name": "敢爱敢做",
+          "artist": "林子祥",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260406/20260406181911735360.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218030854%2F79619818af3e8fbafb23dfeb718e20d7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11768047447%2F5850%2F88be%2Fff27%2Fb5459089f300893e468db15ba7fbfeb6.flac",
+          "lrc": "",
+          "duration": 296.573333
+        }
+      },
+      {
+        "key": "kugou:33CAF73FD0809D487D3BD9DF95D73892",
+        "at": 1797533015108,
+        "track": {
+          "id": "33CAF73FD0809D487D3BD9DF95D73892",
+          "source": "kugou",
+          "name": "うそつきマカロン (feat. 重音テト)",
+          "artist": "暴飲暴食P / 重音テト",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114093631773334.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218030337%2Fa4a98cb9cc45adf8760aa0f5b2ef70bf%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F77767458367%2Fb5cc%2F2df1%2F4f22%2Fd8fbb81b84ef0732b803cc1c41557e24.flac",
+          "lrc": "",
+          "duration": 169
+        }
+      },
+      {
+        "key": "kugou:DE0F5DD5FF96D4F4FB62B132AFD4658A",
+        "at": 1797532725845,
+        "track": {
+          "id": "DE0F5DD5FF96D4F4FB62B132AFD4658A",
+          "source": "kugou",
+          "name": "Wild Heart",
+          "artist": "Deep Chills / Devinity / RAIKO",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230714/20230714113702832136.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612180238%2F88d0d4fa934ebf641e9130071d4f51b4%2Fv3%2Fde0f5dd5ff96d4f4fb62b132afd4658a%2Fyp%2Ffull%2Fap1005_pi1_s3743884390.mp3",
+          "lrc": "",
+          "duration": 149.602335
+        }
+      },
+      {
         "key": "kugou:9C4FD81784448782786935A9BD5E651A",
-        "at": 1797532378551,
+        "at": 1797532538437,
         "track": {
           "id": "9C4FD81784448782786935A9BD5E651A",
           "source": "kugou",
@@ -14019,21 +14062,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218003812%2F4e96eafcdf5185f2622d584116dc7633%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F35836010669%2F8c62%2Fc8f6%2F24c7%2F1516d2883e1308de6952e9d90d9379b5.flac",
           "lrc": "",
           "duration": 228.08
-        }
-      },
-      {
-        "key": "kugou:325DB5E98D0B98FFC465F8F573C332F4",
-        "at": 1797523060282,
-        "track": {
-          "id": "325DB5E98D0B98FFC465F8F573C332F4",
-          "source": "kugou",
-          "name": "敢爱敢做",
-          "artist": "林子祥",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260406/20260406181911735360.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218001446%2F3e1636937be3d9d76ae8ef8f5df32560%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11768047447%2F5850%2F88be%2Fff27%2Fb5459089f300893e468db15ba7fbfeb6.flac",
-          "lrc": "",
-          "duration": 296.573333
         }
       },
       {
@@ -14139,21 +14167,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612172214%2Fb077c5233feb02e18dfe0b4d240cae22%2Fv3%2F8bb9cf8a30de26708999d73a3642931f%2Fyp%2Ffull%2Fap1005_pi1_s1756138985.mp3",
           "lrc": "",
           "duration": 170.454557
-        }
-      },
-      {
-        "key": "kugou:33CAF73FD0809D487D3BD9DF95D73892",
-        "at": 1797516763239,
-        "track": {
-          "id": "33CAF73FD0809D487D3BD9DF95D73892",
-          "source": "kugou",
-          "name": "うそつきマカロン (feat. 重音テト)",
-          "artist": "暴飲暴食P / 重音テト",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114093631773334.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217220237%2F95f49f1d1280b7699ff20aa79a27bf17%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F77767458367%2Fb5cc%2F2df1%2F4f22%2Fd8fbb81b84ef0732b803cc1c41557e24.flac",
-          "lrc": "",
-          "duration": 169
         }
       },
       {
@@ -14364,21 +14377,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217185339%2F31e08a0617809c39cdfde4f79a215054%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F7275726832%2Fe0ee%2Fad12%2F9a79%2Fd014879a6cdbe04533d82eb2f4dc5a4a.mp3",
           "lrc": "",
           "duration": 207.272743
-        }
-      },
-      {
-        "key": "kugou:9657C365E8670D00BAB2EE7907BD1F56",
-        "at": 1797503303581,
-        "track": {
-          "id": "9657C365E8670D00BAB2EE7907BD1F56",
-          "source": "kugou",
-          "name": "Just Friends (Explicit)",
-          "artist": "Hayden James / Boy Matthews",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160413894318.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217185318%2F9f6cfbc6b241b2343b2a57e10eb6d327%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45890386896%2F2a44%2Fadbf%2Fb3c7%2Fb57c8181bd7415d8871147f1ed213e0d.mp3",
-          "lrc": "",
-          "duration": 98.714
         }
       }
     ],
