@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797503304639,
+  "updatedAt": 1797503330173,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2781,
+      "plays": 2782,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1297,
+        "kugou": 1298,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:9657C365E8670D00BAB2EE7907BD1F56",
+        "at": 1797503303581,
+        "track": {
+          "id": "9657C365E8670D00BAB2EE7907BD1F56",
+          "source": "kugou",
+          "name": "Just Friends (Explicit)",
+          "artist": "Hayden James / Boy Matthews",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160413894318.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217185318%2F9f6cfbc6b241b2343b2a57e10eb6d327%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45890386896%2F2a44%2Fadbf%2Fb3c7%2Fb57c8181bd7415d8871147f1ed213e0d.mp3",
+          "lrc": "",
+          "duration": 98.714
+        }
+      },
       {
         "key": "kugou:0D9B33974674DE3A191054FAD098393D",
         "at": 1797503240938,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217171547%2Fe55e16ebc3f7ded851b4d3ca96cb72ae%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F34460014317%2F2d1c%2Ff630%2Fae07%2F604576649fe22e2a6fda3a2eccd3fbf9.flac",
           "lrc": "",
           "duration": 187.083333
-        }
-      },
-      {
-        "key": "kugou:33CAF73FD0809D487D3BD9DF95D73892",
-        "at": 1797497088684,
-        "track": {
-          "id": "33CAF73FD0809D487D3BD9DF95D73892",
-          "source": "kugou",
-          "name": "うそつきマカロン (feat. 重音テト)",
-          "artist": "暴飲暴食P / 重音テト",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114093631773334.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217170943%2Fb82bcb1a93b54506c6240f4befb140f2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F77767458367%2Fb5cc%2F2df1%2F4f22%2Fd8fbb81b84ef0732b803cc1c41557e24.flac",
-          "lrc": "",
-          "duration": 169
         }
       }
     ],
