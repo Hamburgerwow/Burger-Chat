@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797498030123,
+  "updatedAt": 1797498392040,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2734,
+      "plays": 2735,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1252,
+        "kugou": 1253,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:A193614EBC328CA3D8B504E8D3E34AE6",
+        "at": 1797498376967,
+        "track": {
+          "id": "A193614EBC328CA3D8B504E8D3E34AE6",
+          "source": "kugou",
+          "name": "ปักใจ (Still)(Ost. ภพเธอ Love Upon a Time Series)",
+          "artist": "林景云NuNew (Chawarin Perdpiriyawong)",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260520/20260520100651666173.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217173115%2F726210091642a348b2facbe5e0c54c3c%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F80327838203%2F41fe%2F75b5%2F1582%2F347ea162a3a59da6d18983f490797113.flac",
+          "lrc": "",
+          "duration": 211.428562
+        }
+      },
       {
         "key": "kugou:2EF432903433E07824CD8E4AFC606004",
         "at": 1797498002306,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217032409%2F10b033ac00e403485e7a745d7b2c7311%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81936981441%2F83d0%2F0962%2F7620%2Fc79ed358309cd59d7140deffad303475.mp3",
           "lrc": "",
           "duration": 434.0778
-        }
-      },
-      {
-        "key": "kugou:E4D1E1BD810BFC964E95C7371B6584F3",
-        "at": 1797447480756,
-        "track": {
-          "id": "E4D1E1BD810BFC964E95C7371B6584F3",
-          "source": "kugou",
-          "name": "全速向光",
-          "artist": "蔚蓝档案 / 橘光 (江雨轩) / 橘望 (名前桑)",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260727/20260727150302559603.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170257%2Fdbb72a68e4fce96ed9bbd56123d8701b%2Fv3%2Fe4d1e1bd810bfc964e95c7371b6584f3%2Fyp%2Ffull%2Fap1005_pi1_s2503423259.mp3",
-          "lrc": "",
-          "duration": 183.233877
         }
       }
     ],
