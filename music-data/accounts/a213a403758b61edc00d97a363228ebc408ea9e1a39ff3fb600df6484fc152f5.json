@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797501525101,
+  "updatedAt": 1797501543800,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2771,
+      "plays": 2772,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1288,
+        "kugou": 1289,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:AC8E800C362D917159118FEE893C6147",
+        "at": 1797501527241,
+        "track": {
+          "id": "AC8E800C362D917159118FEE893C6147",
+          "source": "kugou",
+          "name": "Cheating on You",
+          "artist": "Charlie Puth",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160403195710.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217182344%2F73733caa73a0bdc37b9089d12f1fbfd2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17091382677%2F2fa4%2F6c1e%2F56bb%2F4533f404f39fe7e8a455c149a2a9e890.mp3",
+          "lrc": "",
+          "duration": 196.606802
+        }
+      },
       {
         "key": "kugou:835A1579AAB672EEF37F77D7018E364C",
         "at": 1797501499111,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171542%2F607dfc7c910bf33c1ff1670a1b505f10%2Fv3%2F5b9834202642933a7e4f226b806bddff%2Fyp%2Ffull%2Fap1005_pi1_s2055073696.mp3",
           "lrc": "",
           "duration": 220.506303
-        }
-      },
-      {
-        "key": "kugou:DE0F5DD5FF96D4F4FB62B132AFD4658A",
-        "at": 1797493298844,
-        "track": {
-          "id": "DE0F5DD5FF96D4F4FB62B132AFD4658A",
-          "source": "kugou",
-          "name": "Wild Heart",
-          "artist": "Deep Chills / Devinity / RAIKO",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230714/20230714113702832136.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217160637%2F96619d2cd22f80ac8b4379fc3f980cbc%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F29218401728%2Fded3%2F166f%2F7f9a%2F5efac59bf5642b5f548b758abd3fd3ef.flac",
-          "lrc": "",
-          "duration": 149.602335
         }
       }
     ],
