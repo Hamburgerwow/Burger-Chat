@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797499116520,
+  "updatedAt": 1797499142261,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2739,
+      "plays": 2740,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1256,
+        "kugou": 1257,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:E46E16B5C83E70A9046355BB72C24684",
+        "at": 1797499131392,
+        "track": {
+          "id": "E46E16B5C83E70A9046355BB72C24684",
+          "source": "kugou",
+          "name": "Blessing",
+          "artist": "初音ミク / 鏡音リン / 鏡音レン / 巡音ルカ / KAITO / MEIKO",
+          "album": "",
+          "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20241213/20241213193615809346.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171718%2Fa936a79f06d449775412b6b5b66c29c5%2Fv3%2Fe46e16b5c83e70a9046355bb72c24684%2Fyp%2Ffull%2Fap1005_pi1_s1335643567.mp3",
+          "lrc": "",
+          "duration": 279.1978
+        }
+      },
       {
         "key": "kugou:F1AF8D6933623B7C06A25914E7DD49BE",
         "at": 1797499110191,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217032705%2F47bd8fc55f0aac1d0e062195bc20e799%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F60670541704%2F4657%2Fb629%2F6186%2F9bd9f0109e7ae12a4aa78d8f6013ced8.flac",
           "lrc": "",
           "duration": 242.393106
-        }
-      },
-      {
-        "key": "kugou:979385C4709EA91445F7DC1EFDAB29B8",
-        "at": 1797447707240,
-        "track": {
-          "id": "979385C4709EA91445F7DC1EFDAB29B8",
-          "source": "kugou",
-          "name": "青春粉闹师",
-          "artist": "Hamburger",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260525/20260525044911733047.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170301%2F9948392d20399fd25872aac0eb2b6285%2Fv3%2F979385c4709ea91445f7dc1efdab29b8%2Fyp%2Ffull%2Fap1005_pi1_s3719857003.mp3",
-          "lrc": "",
-          "duration": 181.28
         }
       }
     ],
