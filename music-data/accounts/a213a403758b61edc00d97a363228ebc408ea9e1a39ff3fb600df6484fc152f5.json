@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797495326519,
+  "updatedAt": 1797495813164,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,9 +175,7 @@
             "album": "",
             "pub": 0
           }
-        ],
-        "coverSrc": "platform",
-        "coverAt": 1797492885351
+        ]
       },
       {
         "key": "imp-kugou-user-16",
@@ -13874,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2721,
+      "plays": 2723,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1239,
+        "kugou": 1241,
         "kuwo": 11,
         "migu": 5
       },
@@ -13931,6 +13929,36 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:E24906D8F85DBDEF6F73006F03B89FC8",
+        "at": 1797495390766,
+        "track": {
+          "id": "E24906D8F85DBDEF6F73006F03B89FC8",
+          "source": "kugou",
+          "name": "别等",
+          "artist": "吴子健REmi",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220809/20220809161041198514.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217164123%2Fad51e361963bf91d7806a5e8a8075040%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17019428933%2F3b12%2Fcba9%2F8eac%2F4cfdd115805759c6c150c5205952c8bc.flac",
+          "lrc": "",
+          "duration": 162.402104
+        }
+      },
+      {
+        "key": "kugou:1270D4D693AFD5662239D0C183036206",
+        "at": 1797495333829,
+        "track": {
+          "id": "1270D4D693AFD5662239D0C183036206",
+          "source": "kugou",
+          "name": "八方来财",
+          "artist": "揽佬SKAI ISYOURGOD",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251227/20251227014021620914.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217164028%2Ffe126c414d9c29f67d58ec7b95f21e6c%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45350745325%2Fa6e9%2Fbe20%2F15c4%2F993414299517deaa69d72145ae0c0a56.flac",
+          "lrc": "",
+          "duration": 173.037392
+        }
+      },
+      {
         "key": "kugou:F8A1751EED0D233583D333CE5069E575",
         "at": 1797495284321,
         "track": {
@@ -13958,21 +13986,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171542%2F607dfc7c910bf33c1ff1670a1b505f10%2Fv3%2F5b9834202642933a7e4f226b806bddff%2Fyp%2Ffull%2Fap1005_pi1_s2055073696.mp3",
           "lrc": "",
           "duration": 220.506303
-        }
-      },
-      {
-        "key": "kugou:E24906D8F85DBDEF6F73006F03B89FC8",
-        "at": 1797493355640,
-        "track": {
-          "id": "E24906D8F85DBDEF6F73006F03B89FC8",
-          "source": "kugou",
-          "name": "别等",
-          "artist": "吴子健REmi",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220809/20220809161041198514.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217160732%2F419946bb7c03878023b10bbc194982ee%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17019428933%2F3b12%2Fcba9%2F8eac%2F4cfdd115805759c6c150c5205952c8bc.flac",
-          "lrc": "",
-          "duration": 162.402104
         }
       },
       {
@@ -14168,21 +14181,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217034620%2Fad69610588598fcee7e08edde83dda77%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28558811768%2F9e74%2F810d%2F7ce3%2F70904512fb1a1147fbe35bb3a136794f.flac",
           "lrc": "",
           "duration": 231.046208
-        }
-      },
-      {
-        "key": "kugou:1270D4D693AFD5662239D0C183036206",
-        "at": 1797448878123,
-        "track": {
-          "id": "1270D4D693AFD5662239D0C183036206",
-          "source": "kugou",
-          "name": "八方来财",
-          "artist": "揽佬SKAI ISYOURGOD",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251227/20251227014021620914.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217034614%2Fddfe27937ba8f5853eb2947d6e5ff560%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45350745325%2Fa6e9%2Fbe20%2F15c4%2F993414299517deaa69d72145ae0c0a56.flac",
-          "lrc": "",
-          "duration": 173.037392
         }
       },
       {
