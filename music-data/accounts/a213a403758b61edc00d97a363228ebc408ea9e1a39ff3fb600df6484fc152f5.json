@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797498825428,
+  "updatedAt": 1797498863819,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,9 +13874,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2736,
+      "plays": 2737,
       "sources": {
-        "netease": 1325,
+        "netease": 1326,
         "tencent": 8,
         "local": 8,
         "kugou": 1254,
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:442016694",
+        "at": 1797498856270,
+        "track": {
+          "id": "442016694",
+          "source": "netease",
+          "name": "天ノ弱 -うぃんぐPiano Ver.-",
+          "artist": "Akie秋绘",
+          "album": "",
+          "cover": "https://p2.music.126.net/z68-4CoPo6UQVSPPUKQjeQ==/109951167762964914.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217173908%2F75fac8a671a5476ec0d3644268e16e05%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17016610920%2F4e2a%2Ffe90%2F7770%2F888323bc0c7d89365a12e5f5333585ba.flac",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=442016694",
+          "duration": 273
+        }
+      },
       {
         "key": "kugou:3CAA331C1F90CD132E015D5F5B60B8D9",
         "at": 1797498649012,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217032425%2Ff1e659d4982316f25813fa3042ab8805%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61493814416%2Fc0b6%2Fe08e%2Fe07c%2Facd2cac56abebdfffe1a73cb2e12b0d9.flac",
           "lrc": "",
           "duration": 122.482766
-        }
-      },
-      {
-        "key": "kugou:AC28F0C68FB09ABCBCD170A857357AD8",
-        "at": 1797447559594,
-        "track": {
-          "id": "AC28F0C68FB09ABCBCD170A857357AD8",
-          "source": "kugou",
-          "name": "海屿你 (疯狂对你执着)",
-          "artist": "王村长",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260727/20260727170526388270.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217032409%2F10b033ac00e403485e7a745d7b2c7311%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81936981441%2F83d0%2F0962%2F7620%2Fc79ed358309cd59d7140deffad303475.mp3",
-          "lrc": "",
-          "duration": 434.0778
         }
       }
     ],
