@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797501306289,
+  "updatedAt": 1797501316019,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2769,
+      "plays": 2770,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1286,
+        "kugou": 1287,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:A0EEC43E856726D28BC1D6942116224C",
+        "at": 1797501310366,
+        "track": {
+          "id": "A0EEC43E856726D28BC1D6942116224C",
+          "source": "kugou",
+          "name": "你像风一样出现 (逆着风)",
+          "artist": "玉芬",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260408/20260408184003709478.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217182009%2F1d09474d4a2370c06e8aab67390228b1%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F79632533517%2Fa0d0%2Fcc3e%2F3aa7%2Fbcc9a3017953b8773672ddd8d96bac64.mp3%3Fvuutv%3DZwkkx1ynS9KovJdHQZViHqnzxb4fPxP6fcMqdmc2b6mnk74yoUpe8Drfgn6vAsyile5yZEnSGxPjTJM2Xp0Im8W0MIAAtjTUjSqYu5xBfLg%3D%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 213.88002
+        }
+      },
       {
         "key": "kugou:1BE4E21AB07D5AAA08A8EE3A844A4D78",
         "at": 1797501287975,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171540%2F6082aef0dde03c34a3882d21af170f8c%2Fv3%2F2aa3b9e20cbaab2905a93b53b23647c8%2Fyp%2Ffull%2Fap1005_pi1_s3502171865.mp3",
           "lrc": "",
           "duration": 135.737709
-        }
-      },
-      {
-        "key": "kugou:A834E8A1A784B53B3E14AF2AEFE44D4D",
-        "at": 1797492987647,
-        "track": {
-          "id": "A834E8A1A784B53B3E14AF2AEFE44D4D",
-          "source": "kugou",
-          "name": "พี่ชอบหนูที่สุดเลย (I like you the most)",
-          "artist": "Ponchet / VARINZ",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250221/20250221142514805416.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217160119%2F6f8a86ee6a7581a9a1fab98d49dd1bd4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F33696269905%2Fcf86%2F2b66%2F30e7%2Fb0d638d79801778a3057c78d35cf6471.mp3%3Fvuutv%3DwKm3sW5N0cl9iz8x8E45NVebLr3czWBGTxrvsfL6Rwd7wNP%2B5YYvcBSoKzD0w577Gin%2Fvm%2Fi1mRwcCffI53IS4dxIZPngmtYrzstROnX8dIKA9aoYJ0KYODbtrW1TFaY%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "",
-          "duration": 186.932244
         }
       }
     ],
