@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797511511534,
+  "updatedAt": 1797511527748,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2806,
+      "plays": 2807,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1322,
+        "kugou": 1323,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:F9B8A2A89BDFB002B721028C8C3FFED4",
+        "at": 1797511512712,
+        "track": {
+          "id": "F9B8A2A89BDFB002B721028C8C3FFED4",
+          "source": "kugou",
+          "name": "Cánh Hoa Héo Tàn (AnhVu Remix)",
+          "artist": "mochiii",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250224/20250224170816997821.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217211011%2F68f7bde906ed4c9b51d1657a508f34ad%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58364590379%2F6747%2Fb56e%2F2577%2Fa4e2bd1e7c331957253b64fabfc0e54b.mp3",
+          "lrc": "",
+          "duration": 224.272312
+        }
+      },
       {
         "key": "kugou:33CAF73FD0809D487D3BD9DF95D73892",
         "at": 1797511384679,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217180825%2Fafe87a0ae63a8101f0d7f31806d2ca11%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F84985779031%2F93fc%2F4c6a%2F8761%2F888bebb03181ae3f99a1656b1f2bf7f4.flac",
           "lrc": "",
           "duration": 329.955555
-        }
-      },
-      {
-        "key": "kugou:5EBB82943E207496F5552EAD355E919D",
-        "at": 1797499826413,
-        "track": {
-          "id": "5EBB82943E207496F5552EAD355E919D",
-          "source": "kugou",
-          "name": "You (=I)",
-          "artist": "脸红的思春期",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20190919/20190919173005382424.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217175521%2Fbd7c4332f3de93128833a129bc482118%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61758448946%2Ffaa6%2F2cf0%2Fefe8%2Fca4d07da95eea59679b244267773e625.flac",
-          "lrc": "",
-          "duration": 170.411247
         }
       }
     ],
