@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797522052831,
+  "updatedAt": 1797522067645,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2834,
+      "plays": 2835,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1350,
+        "kugou": 1351,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:21E92A4C7351FFE0BED5934C03A5CE6E",
+        "at": 1797522057722,
+        "track": {
+          "id": "21E92A4C7351FFE0BED5934C03A5CE6E",
+          "source": "kugou",
+          "name": "The Way I Still Love You",
+          "artist": "Reynard Silva",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20211214/20211214160101749386.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218000549%2Fc4e5442fb3132cf03ee4aa43b1abe8f4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F35836010669%2F8c62%2Fc8f6%2F24c7%2F1516d2883e1308de6952e9d90d9379b5.flac",
+          "lrc": "",
+          "duration": 228.08
+        }
+      },
       {
         "key": "kugou:EFB2D74D5884D26F00DEFFDC2EF6EFBA",
         "at": 1797522047226,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217182344%2F73733caa73a0bdc37b9089d12f1fbfd2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17091382677%2F2fa4%2F6c1e%2F56bb%2F4533f404f39fe7e8a455c149a2a9e890.mp3",
           "lrc": "",
           "duration": 196.606802
-        }
-      },
-      {
-        "key": "kugou:835A1579AAB672EEF37F77D7018E364C",
-        "at": 1797501499111,
-        "track": {
-          "id": "835A1579AAB672EEF37F77D7018E364C",
-          "source": "kugou",
-          "name": "YEU 5 (Remix)",
-          "artist": "妄遇Music",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210306/20210306104008931061.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171754%2F9c15367258a4df4006920252bf298384%2Fv3%2F835a1579aab672eef37f77d7018e364c%2Fyp%2Ffull%2Fap1005_pi1_s2368285058.mp3",
-          "lrc": "",
-          "duration": 208.115374
         }
       }
     ],
