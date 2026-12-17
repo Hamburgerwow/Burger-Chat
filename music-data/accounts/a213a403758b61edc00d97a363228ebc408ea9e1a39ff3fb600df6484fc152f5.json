@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797492987348,
+  "updatedAt": 1797492996490,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2712,
+      "plays": 2713,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1230,
+        "kugou": 1231,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:A834E8A1A784B53B3E14AF2AEFE44D4D",
+        "at": 1797492987647,
+        "track": {
+          "id": "A834E8A1A784B53B3E14AF2AEFE44D4D",
+          "source": "kugou",
+          "name": "พี่ชอบหนูที่สุดเลย (I like you the most)",
+          "artist": "Ponchet / VARINZ",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250221/20250221142514805416.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217160119%2F6f8a86ee6a7581a9a1fab98d49dd1bd4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F33696269905%2Fcf86%2F2b66%2F30e7%2Fb0d638d79801778a3057c78d35cf6471.mp3%3Fvuutv%3DwKm3sW5N0cl9iz8x8E45NVebLr3czWBGTxrvsfL6Rwd7wNP%2B5YYvcBSoKzD0w577Gin%2Fvm%2Fi1mRwcCffI53IS4dxIZPngmtYrzstROnX8dIKA9aoYJ0KYODbtrW1TFaY%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 186.932244
+        }
+      },
       {
         "key": "kugou:2D69FBFD021C563E6CF4143BCF55F0B7",
         "at": 1797492930242,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170159%2Fc6665752404a78fb62818426afa032f9%2Fv3%2Fcba4ea61ec25bb57a20c2ed1086d2061%2Fyp%2Ffull%2Fap1005_pi1_s107434609.mp3",
           "lrc": "",
           "duration": 270.706666
-        }
-      },
-      {
-        "key": "kugou:414FAF22FCF4DB9BD405C63B0030D729",
-        "at": 1797443977928,
-        "track": {
-          "id": "414FAF22FCF4DB9BD405C63B0030D729",
-          "source": "kugou",
-          "name": "Good Bye Boogie Dance",
-          "artist": "杏里",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101144232471773.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261217022348%2F349c5cbc45fd72ea40804dcfd002c6ad%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F2518012925%2F9cc4%2Fb7bf%2Fee6e%2Fba42abbce2a8dd3ca65b2383850cd251.flac",
-          "lrc": "",
-          "duration": 272.093333
         }
       }
     ],
