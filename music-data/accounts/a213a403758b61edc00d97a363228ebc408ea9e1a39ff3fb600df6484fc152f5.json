@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797522133537,
+  "updatedAt": 1797522283915,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2836,
+      "plays": 2837,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1352,
+        "kugou": 1353,
         "kuwo": 11,
         "migu": 5
       },
@@ -13931,6 +13931,21 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:21E92A4C7351FFE0BED5934C03A5CE6E",
+        "at": 1797522273463,
+        "track": {
+          "id": "21E92A4C7351FFE0BED5934C03A5CE6E",
+          "source": "kugou",
+          "name": "The Way I Still Love You",
+          "artist": "Reynard Silva",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20211214/20211214160101749386.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218000549%2Fc4e5442fb3132cf03ee4aa43b1abe8f4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F35836010669%2F8c62%2Fc8f6%2F24c7%2F1516d2883e1308de6952e9d90d9379b5.flac",
+          "lrc": "",
+          "duration": 228.08
+        }
+      },
+      {
         "key": "kugou:00D75FA648A07C7C79C21C40312C1350",
         "at": 1797522098776,
         "track": {
@@ -13943,21 +13958,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218000628%2F568ee2e014044b1f9aba5f110a058bd1%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19289255084%2Fb6ae%2F60d7%2Fdc66%2Faa2b66aac638ce1adecde4908b29abd5.flac",
           "lrc": "",
           "duration": 174.19356
-        }
-      },
-      {
-        "key": "kugou:21E92A4C7351FFE0BED5934C03A5CE6E",
-        "at": 1797522057722,
-        "track": {
-          "id": "21E92A4C7351FFE0BED5934C03A5CE6E",
-          "source": "kugou",
-          "name": "The Way I Still Love You",
-          "artist": "Reynard Silva",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20211214/20211214160101749386.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218000549%2Fc4e5442fb3132cf03ee4aa43b1abe8f4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F35836010669%2F8c62%2Fc8f6%2F24c7%2F1516d2883e1308de6952e9d90d9379b5.flac",
-          "lrc": "",
-          "duration": 228.08
         }
       },
       {
