@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797502242697,
+  "updatedAt": 1797503247179,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13872,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2775,
+      "plays": 2781,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1291,
+        "kugou": 1297,
         "kuwo": 11,
         "migu": 5
       },
@@ -13929,15 +13929,77 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:0D9B33974674DE3A191054FAD098393D",
+        "at": 1797503240938,
+        "track": {
+          "id": "0D9B33974674DE3A191054FAD098393D",
+          "source": "kugou",
+          "name": "Free travel",
+          "artist": "Agera",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220711/20220711150925986424.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217185220%2Fcc723ff3ce5ad89c9d834f1a32dc5d80%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61730946951%2F27f0%2F233c%2F8ee9%2Ff55dde33ff272c6249ec2beba715578d.mp3",
+          "lrc": "",
+          "duration": 224.64
+        }
+      },
+      {
+        "key": "kugou:3537969D986FC8C9B94464942D98E80A",
+        "at": 1797502992015,
+        "track": {
+          "id": "3537969D986FC8C9B94464942D98E80A",
+          "source": "kugou",
+          "name": "Floating Star",
+          "artist": "Kirara Magic / Shion Lee",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210317/20210317163706150023.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171811%2Ff32ac832636e140bd5a9b55197e43542%2Fv3%2F3537969d986fc8c9b94464942d98e80a%2Fyp%2Ffull%2Fap1005_pi1_s475235717.mp3",
+          "lrc": "",
+          "duration": 248.571428
+        }
+      },
+      {
+        "key": "kugou:10EB55B23BE47BDFFD509228A263D25B",
+        "at": 1797502259544,
+        "track": {
+          "id": "10EB55B23BE47BDFFD509228A263D25B",
+          "source": "kugou",
+          "name": "Listening for the Weather",
+          "artist": "Bic Runga",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101075628696270.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217183559%2Fe7901ac946ab4b7377da27141e899596%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32103395932%2F30a6%2F9ec0%2F3d44%2F28fddc4c574b976952a2fea176d285bc.mp3",
+          "lrc": "",
+          "duration": 208.677732
+        }
+      },
+      {
+        "key": "kugou:410EC96CA32A99FAC002517B2999683A",
+        "at": 1797502254271,
+        "track": {
+          "id": "410EC96CA32A99FAC002517B2999683A",
+          "source": "kugou",
+          "name": "I love you so.",
+          "artist": "白雾.YM / 弗兰 / 洛天依",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260427/20260427191540119821.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217183553%2Ff1ac1ca8421034cb76ff39b185f68e5e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F79845458912%2F5cde%2F2c30%2Fe5ff%2Fa1848d2df830b316f96c3fd62acb8cc9.mp3%3Fvuutv%3Da4LKBfiTpe%2B4MfbMVeDyWLh0Tau%2BlTQ8UDPZHmqT5wr0snf5OJByqeIu8sbgOM%2FcNxk7UfCCR%2FIuoScRSOsPCvUgxQiwnY6BrsXpp8wPpOdoKkn9LkMRAijX1NZoRBq2%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 168.975963
+        }
+      },
+      {
         "key": ":A395EBACE0B5C77FEFA034868C68EFD7",
         "at": 1797501895640,
         "track": {
           "id": "A395EBACE0B5C77FEFA034868C68EFD7",
+          "source": "",
           "name": "fake ring…",
           "artist": "429",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20241231/20241231213334638669.jpg",
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217182344%2F73733caa73a0bdc37b9089d12f1fbfd2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17091382677%2F2fa4%2F6c1e%2F56bb%2F4533f404f39fe7e8a455c149a2a9e890.mp3",
+          "lrc": "",
           "duration": 143
         }
       },
@@ -14119,21 +14181,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217180825%2Fafe87a0ae63a8101f0d7f31806d2ca11%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F84985779031%2F93fc%2F4c6a%2F8761%2F888bebb03181ae3f99a1656b1f2bf7f4.flac",
           "lrc": "",
           "duration": 329.955555
-        }
-      },
-      {
-        "key": "kugou:410EC96CA32A99FAC002517B2999683A",
-        "at": 1797500593911,
-        "track": {
-          "id": "410EC96CA32A99FAC002517B2999683A",
-          "source": "kugou",
-          "name": "I love you so.",
-          "artist": "白雾.YM / 弗兰 / 洛天依",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260427/20260427191540119821.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217180813%2F4832594c979203817d49acc8a55e4d29%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F79845458912%2F5cde%2F2c30%2Fe5ff%2Fa1848d2df830b316f96c3fd62acb8cc9.mp3%3Fvuutv%3DxWpJr7t%2FR%2B56doCUKWAQaIC7ehCoX0XI7tBdOdsclyHauvxcsKnl1e6EVeFT7VCox%2Fq%2BeC60Fpz7g3zj0lcnzlz6u0QevSvsNmPF4GBOrPTc8POCP4CVvBUpiFricbz6%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "",
-          "duration": 168.975963
         }
       },
       {
@@ -14329,51 +14376,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217170943%2Fb82bcb1a93b54506c6240f4befb140f2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F77767458367%2Fb5cc%2F2df1%2F4f22%2Fd8fbb81b84ef0732b803cc1c41557e24.flac",
           "lrc": "",
           "duration": 169
-        }
-      },
-      {
-        "key": "kugou:4B9D62D493AD3B2DA527FE7C13480FAE",
-        "at": 1797497068202,
-        "track": {
-          "id": "4B9D62D493AD3B2DA527FE7C13480FAE",
-          "source": "kugou",
-          "name": "Superstar",
-          "artist": "Jamelia",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230117/20230117014316255143.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217170316%2F40417b32f21b626c2845c3bd1f366823%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F30516970208%2F3bb1%2F9288%2F51cc%2F88091c0c19a5d0bb7aa1fbc329804700.flac",
-          "lrc": "",
-          "duration": 215.48
-        }
-      },
-      {
-        "key": "kugou:E24906D8F85DBDEF6F73006F03B89FC8",
-        "at": 1797495390766,
-        "track": {
-          "id": "E24906D8F85DBDEF6F73006F03B89FC8",
-          "source": "kugou",
-          "name": "别等",
-          "artist": "吴子健REmi",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220809/20220809161041198514.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217164123%2Fad51e361963bf91d7806a5e8a8075040%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17019428933%2F3b12%2Fcba9%2F8eac%2F4cfdd115805759c6c150c5205952c8bc.flac",
-          "lrc": "",
-          "duration": 162.402104
-        }
-      },
-      {
-        "key": "kugou:1270D4D693AFD5662239D0C183036206",
-        "at": 1797495333829,
-        "track": {
-          "id": "1270D4D693AFD5662239D0C183036206",
-          "source": "kugou",
-          "name": "八方来财",
-          "artist": "揽佬SKAI ISYOURGOD",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251227/20251227014021620914.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217164028%2Ffe126c414d9c29f67d58ec7b95f21e6c%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45350745325%2Fa6e9%2Fbe20%2F15c4%2F993414299517deaa69d72145ae0c0a56.flac",
-          "lrc": "",
-          "duration": 173.037392
         }
       }
     ],
