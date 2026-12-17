@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797497077812,
+  "updatedAt": 1797497986207,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,9 +175,7 @@
             "album": "",
             "pub": 0
           }
-        ],
-        "coverSrc": "platform",
-        "coverAt": 1797496189371
+        ]
       },
       {
         "key": "imp-kugou-user-16",
@@ -13874,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2728,
+      "plays": 2732,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1246,
+        "kugou": 1250,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13928,66 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:4455839DE0F525EFDB8EE0B0B1DAF329",
+        "at": 1797497456626,
+        "track": {
+          "id": "4455839DE0F525EFDB8EE0B0B1DAF329",
+          "source": "kugou",
+          "name": "อาหมวยหาย (Chinese Girl)",
+          "artist": "The Toys",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220111/20220111004406557790.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217171554%2Fe08d4909b13c875f12afadb73ed244a2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F57904684239%2Fb37d%2Fc4d5%2F917b%2F41c6300f392eed3811c4a454b93f3369.flac",
+          "lrc": "",
+          "duration": 193.659729
+        }
+      },
+      {
+        "key": "kugou:C3F7E64E0F4FEDE569DB40931DB1D6AC",
+        "at": 1797497452675,
+        "track": {
+          "id": "C3F7E64E0F4FEDE569DB40931DB1D6AC",
+          "source": "kugou",
+          "name": "做你的行星",
+          "artist": "浣语",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240313/20240313190012286346.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217171547%2Fe55e16ebc3f7ded851b4d3ca96cb72ae%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F34460014317%2F2d1c%2Ff630%2Fae07%2F604576649fe22e2a6fda3a2eccd3fbf9.flac",
+          "lrc": "",
+          "duration": 187.083333
+        }
+      },
+      {
+        "key": "kugou:5EBB82943E207496F5552EAD355E919D",
+        "at": 1797497445622,
+        "track": {
+          "id": "5EBB82943E207496F5552EAD355E919D",
+          "source": "kugou",
+          "name": "You (=I)",
+          "artist": "脸红的思春期",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20190919/20190919173005382424.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261217171538%2Fdb7db249397e0144e131e31b936474f3%2Fymusic%2F1f8d%2F80b7%2F184d%2Faba549d6bff73ebf57f54ccbc5309a3e.flac",
+          "lrc": "",
+          "duration": 170.746666
+        }
+      },
+      {
+        "key": "kugou:33CAF73FD0809D487D3BD9DF95D73892",
+        "at": 1797497088684,
+        "track": {
+          "id": "33CAF73FD0809D487D3BD9DF95D73892",
+          "source": "kugou",
+          "name": "うそつきマカロン (feat. 重音テト)",
+          "artist": "暴飲暴食P / 重音テト",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114093631773334.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217170943%2Fb82bcb1a93b54506c6240f4befb140f2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F77767458367%2Fb5cc%2F2df1%2F4f22%2Fd8fbb81b84ef0732b803cc1c41557e24.flac",
+          "lrc": "",
+          "duration": 169
+        }
+      },
       {
         "key": "kugou:4B9D62D493AD3B2DA527FE7C13480FAE",
         "at": 1797497068202,
@@ -14033,21 +14091,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217160637%2F96619d2cd22f80ac8b4379fc3f980cbc%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F29218401728%2Fded3%2F166f%2F7f9a%2F5efac59bf5642b5f548b758abd3fd3ef.flac",
           "lrc": "",
           "duration": 149.602335
-        }
-      },
-      {
-        "key": "kugou:5EBB82943E207496F5552EAD355E919D",
-        "at": 1797493295760,
-        "track": {
-          "id": "5EBB82943E207496F5552EAD355E919D",
-          "source": "kugou",
-          "name": "You (=I)",
-          "artist": "脸红的思春期",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20190919/20190919173005382424.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261217160631%2Fc5735d9b8b10437be032ed82c0dfad88%2Fymusic%2F1f8d%2F80b7%2F184d%2Faba549d6bff73ebf57f54ccbc5309a3e.flac",
-          "lrc": "",
-          "duration": 170.746666
         }
       },
       {
@@ -14333,51 +14376,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170257%2Fdbb72a68e4fce96ed9bbd56123d8701b%2Fv3%2Fe4d1e1bd810bfc964e95c7371b6584f3%2Fyp%2Ffull%2Fap1005_pi1_s2503423259.mp3",
           "lrc": "",
           "duration": 183.233877
-        }
-      },
-      {
-        "key": "kugou:FF25E7E5373C31661D0C4EFCFAC79BDA",
-        "at": 1797447212145,
-        "track": {
-          "id": "FF25E7E5373C31661D0C4EFCFAC79BDA",
-          "source": "kugou",
-          "name": "少女進行日記",
-          "artist": "朱彦安 / 夏野Natsuno",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20221001/20221001152511206347.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217031709%2F8a780708b07acc7f4df4e2ea9035a356%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19729610303%2F2fdc%2F53d1%2F76c0%2F7f475d814515c4343a5c1a60b0b543e4.flac",
-          "lrc": "",
-          "duration": 232.8
-        }
-      },
-      {
-        "key": "kugou:0FA87EDB247F98E2163AFA7570515EA9",
-        "at": 1797447084673,
-        "track": {
-          "id": "0FA87EDB247F98E2163AFA7570515EA9",
-          "source": "kugou",
-          "name": "Koino Uta (Short Version)",
-          "artist": "鬼頭明里 / Yunomi",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20201113/20201113190205458104.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170250%2F63a48f555e95cfcbbc079f2e75d23551%2Fv3%2F0fa87edb247f98e2163afa7570515ea9%2Fyp%2Ffull%2Fap1005_pi1_s1939472725.mp3",
-          "lrc": "",
-          "duration": 91.5
-        }
-      },
-      {
-        "key": "kugou:204CCA9CD3C7DA9C43BAA5FEBC44F9C4",
-        "at": 1797447015206,
-        "track": {
-          "id": "204CCA9CD3C7DA9C43BAA5FEBC44F9C4",
-          "source": "kugou",
-          "name": "Blissful",
-          "artist": "Ehrling",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101133751189688.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217031243%2Ffde5f1e26a150a9155b228dc39c8c608%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F24207877293%2Fdad5%2F92d2%2Fb405%2F194e9aa014170eed2ca38a28fca39fbd.flac",
-          "lrc": "",
-          "duration": 195.01009
         }
       }
     ],
