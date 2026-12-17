@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797499816722,
+  "updatedAt": 1797499837803,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,7 +175,9 @@
             "album": "",
             "pub": 0
           }
-        ]
+        ],
+        "coverSrc": "platform",
+        "coverAt": 1797499818316
       },
       {
         "key": "imp-kugou-user-16",
@@ -13872,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2746,
+      "plays": 2747,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1263,
+        "kugou": 1264,
         "kuwo": 11,
         "migu": 5
       },
@@ -13928,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:5EBB82943E207496F5552EAD355E919D",
+        "at": 1797499826413,
+        "track": {
+          "id": "5EBB82943E207496F5552EAD355E919D",
+          "source": "kugou",
+          "name": "You (=I)",
+          "artist": "脸红的思春期",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20190919/20190919173005382424.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217175521%2Fbd7c4332f3de93128833a129bc482118%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61758448946%2Ffaa6%2F2cf0%2Fefe8%2Fca4d07da95eea59679b244267773e625.flac",
+          "lrc": "",
+          "duration": 170.411247
+        }
+      },
       {
         "key": "kugou:3CAA331C1F90CD132E015D5F5B60B8D9",
         "at": 1797499793446,
@@ -14091,21 +14108,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217171547%2Fe55e16ebc3f7ded851b4d3ca96cb72ae%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F34460014317%2F2d1c%2Ff630%2Fae07%2F604576649fe22e2a6fda3a2eccd3fbf9.flac",
           "lrc": "",
           "duration": 187.083333
-        }
-      },
-      {
-        "key": "kugou:5EBB82943E207496F5552EAD355E919D",
-        "at": 1797497445622,
-        "track": {
-          "id": "5EBB82943E207496F5552EAD355E919D",
-          "source": "kugou",
-          "name": "You (=I)",
-          "artist": "脸红的思春期",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20190919/20190919173005382424.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261217171538%2Fdb7db249397e0144e131e31b936474f3%2Fymusic%2F1f8d%2F80b7%2F184d%2Faba549d6bff73ebf57f54ccbc5309a3e.flac",
-          "lrc": "",
-          "duration": 170.746666
         }
       },
       {
