@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797526982715,
+  "updatedAt": 1797526994569,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2858,
+      "plays": 2859,
       "sources": {
         "netease": 1326,
         "tencent": 9,
         "local": 8,
-        "kugou": 1373,
+        "kugou": 1374,
         "kuwo": 11,
         "migu": 5
       },
@@ -13913,7 +13913,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 363,
+      "nights": 364,
       "mornings": 79
     },
     "bm:ach": {
@@ -13931,6 +13931,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:14938CC403096382343AF95EA90745D9",
+        "at": 1797526983227,
+        "track": {
+          "id": "14938CC403096382343AF95EA90745D9",
+          "source": "kugou",
+          "name": "Starlight Delight",
+          "artist": "Aika / Moon Jelly",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220526/20220526165335230890.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612180103%2F1a560cad6dd2f5ecae480d93f4c9ae8a%2Fv3%2F14938cc403096382343af95ea90745d9%2Fyp%2Ffull%2Fap1005_pi1_s1476365678.mp3",
+          "lrc": "",
+          "duration": 265.312494
+        }
+      },
       {
         "key": "kugou:5B9834202642933A7E4F226B806BDDFF",
         "at": 1797526960463,
@@ -14364,21 +14379,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217185220%2Fcc723ff3ce5ad89c9d834f1a32dc5d80%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61730946951%2F27f0%2F233c%2F8ee9%2Ff55dde33ff272c6249ec2beba715578d.mp3",
           "lrc": "",
           "duration": 224.64
-        }
-      },
-      {
-        "key": "kugou:3537969D986FC8C9B94464942D98E80A",
-        "at": 1797502992015,
-        "track": {
-          "id": "3537969D986FC8C9B94464942D98E80A",
-          "source": "kugou",
-          "name": "Floating Star",
-          "artist": "Kirara Magic / Shion Lee",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210317/20210317163706150023.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171811%2Ff32ac832636e140bd5a9b55197e43542%2Fv3%2F3537969d986fc8c9b94464942d98e80a%2Fyp%2Ffull%2Fap1005_pi1_s475235717.mp3",
-          "lrc": "",
-          "duration": 248.571428
         }
       }
     ],
