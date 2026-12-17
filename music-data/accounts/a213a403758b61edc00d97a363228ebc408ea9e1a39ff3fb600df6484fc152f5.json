@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797522594682,
+  "updatedAt": 1797522621280,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2838,
+      "plays": 2839,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1354,
+        "kugou": 1355,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:325DB5E98D0B98FFC465F8F573C332F4",
+        "at": 1797522607964,
+        "track": {
+          "id": "325DB5E98D0B98FFC465F8F573C332F4",
+          "source": "kugou",
+          "name": "敢爱敢做",
+          "artist": "林子祥",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260406/20260406181911735360.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218001446%2F3e1636937be3d9d76ae8ef8f5df32560%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11768047447%2F5850%2F88be%2Fff27%2Fb5459089f300893e468db15ba7fbfeb6.flac",
+          "lrc": "",
+          "duration": 296.573333
+        }
+      },
       {
         "key": "kugou:21E92A4C7351FFE0BED5934C03A5CE6E",
         "at": 1797522446068,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217182344%2F73733caa73a0bdc37b9089d12f1fbfd2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17091382677%2F2fa4%2F6c1e%2F56bb%2F4533f404f39fe7e8a455c149a2a9e890.mp3",
           "lrc": "",
           "duration": 143
-        }
-      },
-      {
-        "key": "kugou:A395EBACE0B5C77FEFA034868C68EFD7",
-        "at": 1797501892413,
-        "track": {
-          "id": "A395EBACE0B5C77FEFA034868C68EFD7",
-          "source": "kugou",
-          "name": "fake ring…",
-          "artist": "429",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241231/20241231213334638669.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171800%2Ff2b5fbdf9f88691a6175087894838406%2Fv3%2Fa395ebace0b5c77fefa034868c68efd7%2Fyp%2Ffull%2Fap1005_pi1_s1047805260.mp3",
-          "lrc": "",
-          "duration": 142.612403
         }
       }
     ],
