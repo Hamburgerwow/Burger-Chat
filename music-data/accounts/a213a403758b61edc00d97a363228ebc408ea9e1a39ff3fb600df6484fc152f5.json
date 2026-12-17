@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797495282094,
+  "updatedAt": 1797495297024,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2720,
+      "plays": 2721,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1238,
+        "kugou": 1239,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:F8A1751EED0D233583D333CE5069E575",
+        "at": 1797495284321,
+        "track": {
+          "id": "F8A1751EED0D233583D333CE5069E575",
+          "source": "kugou",
+          "name": "Fallin' All In You",
+          "artist": "Shawn Mendes",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260614/20260614022311762831.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217163942%2Fd466771e5d7b0d292bbebe6686fadaf4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F36264419597%2F9315%2F101e%2Fb4d6%2Fd3b7168be5ffb83f8d7ddea7eb978bd9.mp3",
+          "lrc": "",
+          "duration": 235.746666
+        }
+      },
       {
         "key": "kugou:5B9834202642933A7E4F226B806BDDFF",
         "at": 1797495265064,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217031209%2Fa43943afcdd1c18bd8fa22267ebd17f3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F77767458367%2Fb5cc%2F2df1%2F4f22%2Fd8fbb81b84ef0732b803cc1c41557e24.flac",
           "lrc": "",
           "duration": 169
-        }
-      },
-      {
-        "key": "kugou:7D045028D0FF7420FE6D3984635717A3",
-        "at": 1797446674520,
-        "track": {
-          "id": "7D045028D0FF7420FE6D3984635717A3",
-          "source": "kugou",
-          "name": "テルテルユー",
-          "artist": "鎖那",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240523/20240523144004161866.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217030928%2Fde4540dbe225e6d7e5987f67e1a68fd6%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F36165181821%2F599e%2F2b2b%2F5757%2Fd347dce33f92d4e554b2795ae8034ed1.mp3",
-          "lrc": "",
-          "duration": 186.285691
         }
       }
     ],
