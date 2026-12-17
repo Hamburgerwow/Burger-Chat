@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797498641991,
+  "updatedAt": 1797498659746,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2735,
+      "plays": 2736,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1253,
+        "kugou": 1254,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:3CAA331C1F90CD132E015D5F5B60B8D9",
+        "at": 1797498649012,
+        "track": {
+          "id": "3CAA331C1F90CD132E015D5F5B60B8D9",
+          "source": "kugou",
+          "name": "Hand in Hand",
+          "artist": "livetune / 初音ミク",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20170831/20170831170021140537.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261217173546%2F384aef8521aa71c2597138c768c45aaa%2Fymusic%2Fc9ae%2Fd612%2Fa398%2F8e125cf0ac05ebeef68ce5752331cf10.flac",
+          "lrc": "",
+          "duration": 311.546666
+        }
+      },
       {
         "key": "kugou:A193614EBC328CA3D8B504E8D3E34AE6",
         "at": 1797498376967,
@@ -14033,21 +14048,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217170316%2F40417b32f21b626c2845c3bd1f366823%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F30516970208%2F3bb1%2F9288%2F51cc%2F88091c0c19a5d0bb7aa1fbc329804700.flac",
           "lrc": "",
           "duration": 215.48
-        }
-      },
-      {
-        "key": "kugou:3CAA331C1F90CD132E015D5F5B60B8D9",
-        "at": 1797496600524,
-        "track": {
-          "id": "3CAA331C1F90CD132E015D5F5B60B8D9",
-          "source": "kugou",
-          "name": "Hand in Hand",
-          "artist": "livetune / 初音ミク",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20170831/20170831170021140537.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261217165457%2F64982823ee5100a28f38ca82c963f66a%2Fymusic%2Fc9ae%2Fd612%2Fa398%2F8e125cf0ac05ebeef68ce5752331cf10.flac",
-          "lrc": "",
-          "duration": 311.546666
         }
       },
       {
