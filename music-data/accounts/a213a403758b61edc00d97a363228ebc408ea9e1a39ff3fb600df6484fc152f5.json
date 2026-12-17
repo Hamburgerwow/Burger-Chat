@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797530469670,
+  "updatedAt": 1797530494900,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13933,7 +13933,7 @@
     "bm:history": [
       {
         "key": "kugou:9C4FD81784448782786935A9BD5E651A",
-        "at": 1797530457261,
+        "at": 1797530471340,
         "track": {
           "id": "9C4FD81784448782786935A9BD5E651A",
           "source": "kugou",
@@ -13941,7 +13941,7 @@
           "artist": "Tobu",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20210826/20210826120231980531.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218022554%2Ff3a5110a49c9ee695de82a25c12923eb%2Fjdymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F1657087145%2F9907%2F1aa5%2F3dac%2F2e3a2639f1be51328ef731265d2cd6db.flac",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218022603%2F95034508b0720ca0c6d37b1043a3798f%2Fjdymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F1657087145%2F9907%2F1aa5%2F3dac%2F2e3a2639f1be51328ef731265d2cd6db.flac",
           "lrc": "",
           "duration": 201.975963
         }
