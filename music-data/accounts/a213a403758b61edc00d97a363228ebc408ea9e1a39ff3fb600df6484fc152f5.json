@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797516927840,
+  "updatedAt": 1797520659374,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2823,
+      "plays": 2824,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1339,
+        "kugou": 1340,
         "kuwo": 11,
         "migu": 5
       },
@@ -13932,7 +13932,7 @@
     "bm:history": [
       {
         "key": "kugou:8BB9CF8A30DE26708999D73A3642931F",
-        "at": 1797516913062,
+        "at": 1797520650997,
         "track": {
           "id": "8BB9CF8A30DE26708999D73A3642931F",
           "source": "kugou",
