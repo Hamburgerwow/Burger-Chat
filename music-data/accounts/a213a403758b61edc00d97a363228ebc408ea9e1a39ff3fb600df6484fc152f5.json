@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797500586525,
+  "updatedAt": 1797501166995,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,9 +175,7 @@
             "album": "",
             "pub": 0
           }
-        ],
-        "coverSrc": "platform",
-        "coverAt": 1797499818316
+        ]
       },
       {
         "key": "imp-kugou-user-16",
@@ -13874,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2751,
+      "plays": 2766,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1268,
+        "kugou": 1283,
         "kuwo": 11,
         "migu": 5
       },
@@ -13931,8 +13929,113 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:8B5836E7474F767EA74D8FAC45413344",
+        "at": 1797501147700,
+        "track": {
+          "id": "8B5836E7474F767EA74D8FAC45413344",
+          "source": "kugou",
+          "name": "若月亮没来 (若是月亮还没来)",
+          "artist": "王宇宙Leto / 乔浚丞",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250318/20250318151102541796.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217181711%2Fbfaf797075fe452f1f0fa5e7654a2878%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32987548570%2F507f%2F6685%2F692d%2F0d953805de96ec209493aeba827fd350.mp3",
+          "lrc": "",
+          "duration": 173.82202
+        }
+      },
+      {
+        "key": "kugou:0B089B5E4E35B61A2FA64066693A97A5",
+        "at": 1797501130905,
+        "track": {
+          "id": "0B089B5E4E35B61A2FA64066693A97A5",
+          "source": "kugou",
+          "name": "我的悲伤是水做的",
+          "artist": "ChiliChill乐团 / 洛天依",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230110/20230110135410225182.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171752%2F732c38041b846963ec7122bbe595adef%2Fv3%2F0b089b5e4e35b61a2fa64066693a97a5%2Fyp%2Ffull%2Fap1005_pi1_s453473297.mp3",
+          "lrc": "",
+          "duration": 225.817324
+        }
+      },
+      {
+        "key": "kugou:1F6E4223F354CDAB6033A77BFA2E332D",
+        "at": 1797501114197,
+        "track": {
+          "id": "1F6E4223F354CDAB6033A77BFA2E332D",
+          "source": "kugou",
+          "name": "優しさの記憶 (温柔的回忆)",
+          "artist": "鹿乃",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230804/20230804105138765173.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171744%2F5fcdfb2b5d62176266016899bd7539d0%2Fv3%2F1f6e4223f354cdab6033a77bfa2e332d%2Fyp%2Ffull%2Fap1005_pi1_s3208693168.mp3",
+          "lrc": "",
+          "duration": 294
+        }
+      },
+      {
+        "key": "kugou:7EBF1BB68F8996ABF1AFEB5CCE6855E4",
+        "at": 1797501093733,
+        "track": {
+          "id": "7EBF1BB68F8996ABF1AFEB5CCE6855E4",
+          "source": "kugou",
+          "name": "Is There Someone Else?",
+          "artist": "The Weeknd",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260802/20260802035151113267.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217181234%2F357a79fb2bf6b85782086410b6556305%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F27286731745%2F8398%2Fbefb%2F1e6f%2F5746d2a81af60a34bfaa1e6d18004c52.mp3",
+          "lrc": "",
+          "duration": 199.111111
+        }
+      },
+      {
+        "key": "kugou:9402DC19E926DE38F52EFC54BDAB928D",
+        "at": 1797500964388,
+        "track": {
+          "id": "9402DC19E926DE38F52EFC54BDAB928D",
+          "source": "kugou",
+          "name": "Best Friends",
+          "artist": "The Weeknd",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260802/20260802035151113267.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217181214%2F68b682d6f8c20c5e71453e87fa4ad8aa%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F29327890888%2F3a8f%2F8607%2F723c%2F6bd02bc18a9b28edb739f3c9846142ac.mp3",
+          "lrc": "",
+          "duration": 163.504058
+        }
+      },
+      {
+        "key": "kugou:9B7AE94F9FFC96E34E1C717ACBBA8977",
+        "at": 1797500744846,
+        "track": {
+          "id": "9B7AE94F9FFC96E34E1C717ACBBA8977",
+          "source": "kugou",
+          "name": "HAPPY!!ストレンジフレンズ (HAPPY!奇怪的朋友)",
+          "artist": "富田美憂 / りん / 和氣あず未 / 篠原侑",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20181112/20181112105244676305.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171743%2Fbb864c793afa73f3db92d0e18de90829%2Fv3%2F9b7ae94f9ffc96e34e1c717acbba8977%2Fyp%2Ffull%2Fap1005_pi1_s1818559475.mp3",
+          "lrc": "",
+          "duration": 215.96
+        }
+      },
+      {
+        "key": "kugou:8CE80CF10A01F37354D63E49C1B60B60",
+        "at": 1797500608740,
+        "track": {
+          "id": "8CE80CF10A01F37354D63E49C1B60B60",
+          "source": "kugou",
+          "name": "我记得",
+          "artist": "赵雷",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240102/20240102130103910385.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217180825%2Fafe87a0ae63a8101f0d7f31806d2ca11%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F84985779031%2F93fc%2F4c6a%2F8761%2F888bebb03181ae3f99a1656b1f2bf7f4.flac",
+          "lrc": "",
+          "duration": 329.955555
+        }
+      },
+      {
         "key": "kugou:410EC96CA32A99FAC002517B2999683A",
-        "at": 1797500482172,
+        "at": 1797500593911,
         "track": {
           "id": "410EC96CA32A99FAC002517B2999683A",
           "source": "kugou",
@@ -13940,7 +14043,7 @@
           "artist": "白雾.YM / 弗兰 / 洛天依",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20260427/20260427191540119821.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217175603%2F2b051a352cce1a66b73ecba48c5229e7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F79845458912%2F5cde%2F2c30%2Fe5ff%2Fa1848d2df830b316f96c3fd62acb8cc9.mp3%3Fvuutv%3DyAxdbPz9ZjDI65LFMqHO6VnWaexYPgzt1rX4%2F97BVokpzOEtYG0qtzMTZwEoIRfy6JPaQOpsRqEUu%2B6LM8sNstFvOW7fPJLbqmpbb1w4n93dNkhast5uqPM9BdlalmFN%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217180813%2F4832594c979203817d49acc8a55e4d29%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F79845458912%2F5cde%2F2c30%2Fe5ff%2Fa1848d2df830b316f96c3fd62acb8cc9.mp3%3Fvuutv%3DxWpJr7t%2FR%2B56doCUKWAQaIC7ehCoX0XI7tBdOdsclyHauvxcsKnl1e6EVeFT7VCox%2Fq%2BeC60Fpz7g3zj0lcnzlz6u0QevSvsNmPF4GBOrPTc8POCP4CVvBUpiFricbz6%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
           "lrc": "",
           "duration": 168.975963
         }
@@ -14273,111 +14376,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217160017%2F60d47372724274c4604504aefc610b8c%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F82181611450%2Fb85f%2Fffc4%2F4ac6%2Fc25570666f534b360bf4eb9706f014f0.mp3",
           "lrc": "",
           "duration": 184.821428
-        }
-      },
-      {
-        "key": "kugou:A20049302E24ABB23322C74B4E7AA394",
-        "at": 1797450713201,
-        "track": {
-          "id": "A20049302E24ABB23322C74B4E7AA394",
-          "source": "kugou",
-          "name": "Call of Silence",
-          "artist": "澤野弘之",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20200414/20200414214211536673.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217041651%2Fdcf10aa4c79fe48c025cf2c31e0154e7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28481783330%2Fe7d2%2F7f54%2Fd7f5%2F5f66ebff3e582ca8b850f58fe642568c.flac",
-          "lrc": "",
-          "duration": 178.213333
-        }
-      },
-      {
-        "key": "kugou:464C607C5BAEF1831267DB77A06EFEAA",
-        "at": 1797450447852,
-        "track": {
-          "id": "464C607C5BAEF1831267DB77A06EFEAA",
-          "source": "kugou",
-          "name": "Secret",
-          "artist": "茶太",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101074627273338.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170347%2F31e3929a233fd06c97c1800d09f0dc4d%2Fv3%2F464c607c5baef1831267db77a06efeaa%2Fyp%2Ffull%2Fap1005_pi1_s4013036519.mp3",
-          "lrc": "",
-          "duration": 275.971678
-        }
-      },
-      {
-        "key": "kugou:EEB54F784B0C611298AD1C50884DD0EF",
-        "at": 1797450348316,
-        "track": {
-          "id": "EEB54F784B0C611298AD1C50884DD0EF",
-          "source": "kugou",
-          "name": "Moves Like Jagger (Radio Edit)",
-          "artist": "Maroon 5 / Christina Aguilera",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250417/20250417180310103308.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217041040%2Fd8d6219e4a9f77ec8fb7387d573204c0%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F62737230895%2Fe310%2Fe82b%2Fdc65%2F1fbe77121ced7596e6e37b0836975561.mp3",
-          "lrc": "",
-          "duration": 201.45
-        }
-      },
-      {
-        "key": "kugou:3537969D986FC8C9B94464942D98E80A",
-        "at": 1797450015724,
-        "track": {
-          "id": "3537969D986FC8C9B94464942D98E80A",
-          "source": "kugou",
-          "name": "Floating Star",
-          "artist": "Kirara Magic / Shion Lee",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210317/20210317163706150023.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217040511%2F0937248d9f8db3d18e5d7a29af1e2787%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F7938042679%2F0f7c%2F480e%2F47c1%2F1875c2dc618e20e0e029e4adfd3a8a96.flac",
-          "lrc": "",
-          "duration": 248.571428
-        }
-      },
-      {
-        "key": "kugou:E0BC063819937ADCC195158777FD9A85",
-        "at": 1797449996307,
-        "track": {
-          "id": "E0BC063819937ADCC195158777FD9A85",
-          "source": "kugou",
-          "name": "แฟนใครปะคะ (Final Call)",
-          "artist": "PP KRIT / Girly Berry",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260930/20260930101032942102.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217040455%2F7a855ef3dabe05dbedecfac39d2993e3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F83297849269%2F3462%2Ff56b%2F3232%2F3bbedadec6eba6b410f6d9aa29cd4e1e.flac",
-          "lrc": "",
-          "duration": 171.262145
-        }
-      },
-      {
-        "key": "kugou:FDCE75F4195C7650681D5BE6ADF5973F",
-        "at": 1797448884997,
-        "track": {
-          "id": "FDCE75F4195C7650681D5BE6ADF5973F",
-          "source": "kugou",
-          "name": "目及皆是你",
-          "artist": "小蓝背心",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210527/20210527130848988735.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217034620%2Fad69610588598fcee7e08edde83dda77%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28558811768%2F9e74%2F810d%2F7ce3%2F70904512fb1a1147fbe35bb3a136794f.flac",
-          "lrc": "",
-          "duration": 231.046208
-        }
-      },
-      {
-        "key": "kugou:33B07462D71FB1A1C9AADD7954A13205",
-        "at": 1797448322419,
-        "track": {
-          "id": "33B07462D71FB1A1C9AADD7954A13205",
-          "source": "kugou",
-          "name": "月上弦",
-          "artist": "纳豆nado",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101161326657302.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217033653%2F6d4f363ffd7e3af458a6e9559e3faf07%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28555190878%2Fa6ea%2F0f29%2Fd73a%2F695d61d64ba06e0722a9916722e89f2c.flac",
-          "lrc": "",
-          "duration": 187.485979
         }
       }
     ],
