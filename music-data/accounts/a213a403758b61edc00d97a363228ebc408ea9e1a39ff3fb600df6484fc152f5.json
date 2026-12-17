@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797496699981,
+  "updatedAt": 1797496714648,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2726,
+      "plays": 2727,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1244,
+        "kugou": 1245,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:4B9D62D493AD3B2DA527FE7C13480FAE",
+        "at": 1797496700890,
+        "track": {
+          "id": "4B9D62D493AD3B2DA527FE7C13480FAE",
+          "source": "kugou",
+          "name": "Superstar",
+          "artist": "Jamelia",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230117/20230117014316255143.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217170316%2F40417b32f21b626c2845c3bd1f366823%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F30516970208%2F3bb1%2F9288%2F51cc%2F88091c0c19a5d0bb7aa1fbc329804700.flac",
+          "lrc": "",
+          "duration": 215.48
+        }
+      },
       {
         "key": "kugou:3CAA331C1F90CD132E015D5F5B60B8D9",
         "at": 1797496600524,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217031243%2Ffde5f1e26a150a9155b228dc39c8c608%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F24207877293%2Fdad5%2F92d2%2Fb405%2F194e9aa014170eed2ca38a28fca39fbd.flac",
           "lrc": "",
           "duration": 195.01009
-        }
-      },
-      {
-        "key": "kugou:C29F4BFF11AA7D0D24837FC6C81D22D0",
-        "at": 1797447013485,
-        "track": {
-          "id": "C29F4BFF11AA7D0D24837FC6C81D22D0",
-          "source": "kugou",
-          "name": "半斤八两",
-          "artist": "许冠杰",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20160907/20160907192520435931.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217031511%2Fdcdf0d6be3a6d5aae2bad8d034ece83e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F62807769019%2F80c6%2F9401%2F15d8%2F59650af14c0a4422523add5ca531bc4c.flac",
-          "lrc": "",
-          "duration": 141.866666
         }
       }
     ],
