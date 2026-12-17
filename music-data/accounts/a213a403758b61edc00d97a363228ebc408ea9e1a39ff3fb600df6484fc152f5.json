@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797451605335,
+  "updatedAt": 1797492904197,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -177,7 +177,7 @@
           }
         ],
         "coverSrc": "platform",
-        "coverAt": 1797450704217
+        "coverAt": 1797492885351
       },
       {
         "key": "imp-kugou-user-16",
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2710,
+      "plays": 2711,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1228,
+        "kugou": 1229,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:2EF432903433E07824CD8E4AFC606004",
+        "at": 1797492893790,
+        "track": {
+          "id": "2EF432903433E07824CD8E4AFC606004",
+          "source": "kugou",
+          "name": "ที่เดิม",
+          "artist": "Pun",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101064534598214.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217155953%2Fcae84067741b2244d466c72370b2cf59%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F46018784831%2F7dc0%2F8cd6%2Feb3a%2Fe573fb80c8634ff60118144fe8c734e4.mp3",
+          "lrc": "",
+          "duration": 236.062494
+        }
+      },
       {
         "key": "kugou:410EC96CA32A99FAC002517B2999683A",
         "at": 1797450901249,
@@ -14018,21 +14033,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217040455%2F7a855ef3dabe05dbedecfac39d2993e3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F83297849269%2F3462%2Ff56b%2F3232%2F3bbedadec6eba6b410f6d9aa29cd4e1e.flac",
           "lrc": "",
           "duration": 171.262145
-        }
-      },
-      {
-        "key": "kugou:2EF432903433E07824CD8E4AFC606004",
-        "at": 1797449255666,
-        "track": {
-          "id": "2EF432903433E07824CD8E4AFC606004",
-          "source": "kugou",
-          "name": "ที่เดิม",
-          "artist": "Pun",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101064534598214.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217035235%2F4b48e0d731d779a7d6fd35ba2c3f39a5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F46018784831%2F7dc0%2F8cd6%2Feb3a%2Fe573fb80c8634ff60118144fe8c734e4.mp3",
-          "lrc": "",
-          "duration": 236.062494
         }
       },
       {
