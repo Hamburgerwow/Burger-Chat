@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797529301299,
+  "updatedAt": 1797530469670,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2865,
+      "plays": 2866,
       "sources": {
         "netease": 1326,
         "tencent": 9,
         "local": 8,
-        "kugou": 1380,
+        "kugou": 1381,
         "kuwo": 11,
         "migu": 5
       },
@@ -13913,7 +13913,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 370,
+      "nights": 371,
       "mornings": 79
     },
     "bm:ach": {
@@ -13931,6 +13931,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:9C4FD81784448782786935A9BD5E651A",
+        "at": 1797530457261,
+        "track": {
+          "id": "9C4FD81784448782786935A9BD5E651A",
+          "source": "kugou",
+          "name": "Louder Now",
+          "artist": "Tobu",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210826/20210826120231980531.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218022554%2Ff3a5110a49c9ee695de82a25c12923eb%2Fjdymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F1657087145%2F9907%2F1aa5%2F3dac%2F2e3a2639f1be51328ef731265d2cd6db.flac",
+          "lrc": "",
+          "duration": 201.975963
+        }
+      },
       {
         "key": "kugou:14938CC403096382343AF95EA90745D9",
         "at": 1797529281814,
@@ -14364,21 +14379,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217185318%2F9f6cfbc6b241b2343b2a57e10eb6d327%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45890386896%2F2a44%2Fadbf%2Fb3c7%2Fb57c8181bd7415d8871147f1ed213e0d.mp3",
           "lrc": "",
           "duration": 98.714
-        }
-      },
-      {
-        "key": "kugou:0D9B33974674DE3A191054FAD098393D",
-        "at": 1797503240938,
-        "track": {
-          "id": "0D9B33974674DE3A191054FAD098393D",
-          "source": "kugou",
-          "name": "Free travel",
-          "artist": "Agera",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220711/20220711150925986424.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217185220%2Fcc723ff3ce5ad89c9d834f1a32dc5d80%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61730946951%2F27f0%2F233c%2F8ee9%2Ff55dde33ff272c6249ec2beba715578d.mp3",
-          "lrc": "",
-          "duration": 224.64
         }
       }
     ],
