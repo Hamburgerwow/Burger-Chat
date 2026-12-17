@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797503330173,
+  "updatedAt": 1797503348535,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2782,
+      "plays": 2783,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1298,
+        "kugou": 1299,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:6750732BB573CB232D3697DABB72DEFA",
+        "at": 1797503328388,
+        "track": {
+          "id": "6750732BB573CB232D3697DABB72DEFA",
+          "source": "kugou",
+          "name": "Fool For You",
+          "artist": "Kastra",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250208/20250208181418255267.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217185339%2F31e08a0617809c39cdfde4f79a215054%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F7275726832%2Fe0ee%2Fad12%2F9a79%2Fd014879a6cdbe04533d82eb2f4dc5a4a.mp3",
+          "lrc": "",
+          "duration": 207.272743
+        }
+      },
       {
         "key": "kugou:9657C365E8670D00BAB2EE7907BD1F56",
         "at": 1797503303581,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217171554%2Fe08d4909b13c875f12afadb73ed244a2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F57904684239%2Fb37d%2Fc4d5%2F917b%2F41c6300f392eed3811c4a454b93f3369.flac",
           "lrc": "",
           "duration": 193.659729
-        }
-      },
-      {
-        "key": "kugou:C3F7E64E0F4FEDE569DB40931DB1D6AC",
-        "at": 1797497452675,
-        "track": {
-          "id": "C3F7E64E0F4FEDE569DB40931DB1D6AC",
-          "source": "kugou",
-          "name": "做你的行星",
-          "artist": "浣语",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240313/20240313190012286346.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217171547%2Fe55e16ebc3f7ded851b4d3ca96cb72ae%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F34460014317%2F2d1c%2Ff630%2Fae07%2F604576649fe22e2a6fda3a2eccd3fbf9.flac",
-          "lrc": "",
-          "duration": 187.083333
         }
       }
     ],
