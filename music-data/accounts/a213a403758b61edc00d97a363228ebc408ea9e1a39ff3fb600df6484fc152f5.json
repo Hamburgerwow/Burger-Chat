@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797493368133,
+  "updatedAt": 1797493387997,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2717,
+      "plays": 2718,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1235,
+        "kugou": 1236,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:5B9834202642933A7E4F226B806BDDFF",
+        "at": 1797493369658,
+        "track": {
+          "id": "5B9834202642933A7E4F226B806BDDFF",
+          "source": "kugou",
+          "name": "彼女は旅に出る (她踏上了旅程)",
+          "artist": "鎖那",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241203/20241203170759318169.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171542%2F607dfc7c910bf33c1ff1670a1b505f10%2Fv3%2F5b9834202642933a7e4f226b806bddff%2Fyp%2Ffull%2Fap1005_pi1_s2055073696.mp3",
+          "lrc": "",
+          "duration": 220.506303
+        }
+      },
       {
         "key": "kugou:E24906D8F85DBDEF6F73006F03B89FC8",
         "at": 1797493355640,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217030928%2Fde4540dbe225e6d7e5987f67e1a68fd6%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F36165181821%2F599e%2F2b2b%2F5757%2Fd347dce33f92d4e554b2795ae8034ed1.mp3",
           "lrc": "",
           "duration": 186.285691
-        }
-      },
-      {
-        "key": "kugou:102F36C4DD899CA8AEB93089F685959B",
-        "at": 1797444811672,
-        "track": {
-          "id": "102F36C4DD899CA8AEB93089F685959B",
-          "source": "kugou",
-          "name": "大好きなスキが大好き!!",
-          "artist": "ぽて",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260507/20260507150012743289.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217023403%2Fc3ac74aaeefd6ed75356e1c3a1c17755%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58434530380%2F9077%2F3249%2F121f%2F83dc1a942b2287c23348a105c3c1d3a7.flac",
-          "lrc": "",
-          "duration": 163.69941
         }
       }
     ],
