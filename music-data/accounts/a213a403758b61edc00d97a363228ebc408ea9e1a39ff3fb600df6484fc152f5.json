@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797525667673,
+  "updatedAt": 1797526212143,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2849,
+      "plays": 2850,
       "sources": {
         "netease": 1326,
         "tencent": 9,
         "local": 8,
-        "kugou": 1364,
+        "kugou": 1365,
         "kuwo": 11,
         "migu": 5
       },
@@ -13913,7 +13913,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 354,
+      "nights": 355,
       "mornings": 79
     },
     "bm:ach": {
@@ -13931,6 +13931,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:2A480F248FC8652270EC1D2B540AC8BB",
+        "at": 1797526206542,
+        "track": {
+          "id": "2A480F248FC8652270EC1D2B540AC8BB",
+          "source": "kugou",
+          "name": "The King",
+          "artist": "Paperman",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250801/20250801153758421911.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218011500%2F1f2f5f377776ab1230be6264da33bb62%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F62391411418%2Fa570%2F0d00%2Fc355%2F215838a335ccee322b07798fb70fed71.mp3%3Fvuutv%3DHR%2FWgzw8bR26d4jwjO13B0iHcFdJUSXV99rOkqzNrBGtXRRYqX9vMxmkSwNoPcG%2FINv%2BVrTc%2FiVkg3Jxh2IMlQd7Mb5sUfka1FIgqrtL%2FkqhNnSASfb0tnr8A9VAnpMe%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 166.153854
+        }
+      },
       {
         "key": "tencent:000ijGuW0k88Kd",
         "at": 1797524959909,
@@ -14289,21 +14304,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171845%2F4f68b8d1e9a0b3d9c79f3d1df40c9632%2Fv3%2Fcba4ea61ec25bb57a20c2ed1086d2061%2Fyp%2Ffull%2Fap1005_pi1_s107434609.mp3",
           "lrc": "",
           "duration": 270.706666
-        }
-      },
-      {
-        "key": "kugou:2A480F248FC8652270EC1D2B540AC8BB",
-        "at": 1797504266619,
-        "track": {
-          "id": "2A480F248FC8652270EC1D2B540AC8BB",
-          "source": "kugou",
-          "name": "The King",
-          "artist": "Paperman",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250801/20250801153758421911.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217190652%2F8e461dc7eb5279327acc0d8b8f63d850%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F62391411418%2Fa570%2F0d00%2Fc355%2F215838a335ccee322b07798fb70fed71.mp3%3Fvuutv%3DgvlTCPKziCYecjqKdYRfXMqT0CbtPEiMsFbHOgZllglTlwLA8zqUH5hOJlF00YOYNEJnS9E8te5H%2F0IX%2BlWj%2BmaVf2st6zAsZTWefqafv4WQS%2FHnR2bICroBSsn1cPzJ%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "",
-          "duration": 166.153854
         }
       },
       {
