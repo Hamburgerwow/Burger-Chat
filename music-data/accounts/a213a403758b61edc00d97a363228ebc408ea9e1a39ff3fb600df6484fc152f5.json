@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797504268135,
+  "updatedAt": 1797504403885,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13872,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2784,
+      "plays": 2788,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1300,
+        "kugou": 1304,
         "kuwo": 11,
         "migu": 5
       },
@@ -13929,8 +13929,53 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:59BD27D6D8F30512A4BB2B0B1328EF2D",
+        "at": 1797504397758,
+        "track": {
+          "id": "59BD27D6D8F30512A4BB2B0B1328EF2D",
+          "source": "kugou",
+          "name": "乡愁",
+          "artist": "陈亦洺 / 崔博源 / 祥嘞嘞",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260818/20260818195142587587.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171846%2Fcf9e0fc17881a03dd22cd64f72b65566%2Fv3%2F59bd27d6d8f30512a4bb2b0b1328ef2d%2Fyp%2Ffull%2Fap1005_pi1_s2702031566.mp3",
+          "lrc": "",
+          "duration": 192.727278
+        }
+      },
+      {
+        "key": "kugou:CBA4EA61EC25BB57A20C2ED1086D2061",
+        "at": 1797504358432,
+        "track": {
+          "id": "CBA4EA61EC25BB57A20C2ED1086D2061",
+          "source": "kugou",
+          "name": "Let Me Be With You",
+          "artist": "ラウンド・テーブル",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20150718/20150718114103416375.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171845%2F4f68b8d1e9a0b3d9c79f3d1df40c9632%2Fv3%2Fcba4ea61ec25bb57a20c2ed1086d2061%2Fyp%2Ffull%2Fap1005_pi1_s107434609.mp3",
+          "lrc": "",
+          "duration": 270.706666
+        }
+      },
+      {
+        "key": "kugou:33CAF73FD0809D487D3BD9DF95D73892",
+        "at": 1797504313421,
+        "track": {
+          "id": "33CAF73FD0809D487D3BD9DF95D73892",
+          "source": "kugou",
+          "name": "うそつきマカロン (feat. 重音テト)",
+          "artist": "暴飲暴食P / 重音テト",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114093631773334.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171845%2F7520d3c05fad6ff8d196c8ca60ab8382%2Fv3%2F33caf73fd0809d487d3bd9df95d73892%2Fyp%2Ffull%2Fap1005_pi1_s3230276082.mp3",
+          "lrc": "",
+          "duration": 169
+        }
+      },
+      {
         "key": "kugou:2A480F248FC8652270EC1D2B540AC8BB",
-        "at": 1797504112868,
+        "at": 1797504266619,
         "track": {
           "id": "2A480F248FC8652270EC1D2B540AC8BB",
           "source": "kugou",
@@ -14331,51 +14376,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171718%2Ff4fe15cbaf188d65c47ec624d0cdfe71%2Fv3%2F05bd02adcbc10c3d69b322518a29c61a%2Fyp%2Ffull%2Fap1005_pi1_s208798775.mp3",
           "lrc": "",
           "duration": 132.937142
-        }
-      },
-      {
-        "key": "netease:442016694",
-        "at": 1797498856270,
-        "track": {
-          "id": "442016694",
-          "source": "netease",
-          "name": "天ノ弱 -うぃんぐPiano Ver.-",
-          "artist": "Akie秋绘",
-          "album": "",
-          "cover": "https://p2.music.126.net/z68-4CoPo6UQVSPPUKQjeQ==/109951167762964914.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217173908%2F75fac8a671a5476ec0d3644268e16e05%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17016610920%2F4e2a%2Ffe90%2F7770%2F888323bc0c7d89365a12e5f5333585ba.flac",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=442016694",
-          "duration": 273
-        }
-      },
-      {
-        "key": "kugou:A193614EBC328CA3D8B504E8D3E34AE6",
-        "at": 1797498376967,
-        "track": {
-          "id": "A193614EBC328CA3D8B504E8D3E34AE6",
-          "source": "kugou",
-          "name": "ปักใจ (Still)(Ost. ภพเธอ Love Upon a Time Series)",
-          "artist": "林景云NuNew (Chawarin Perdpiriyawong)",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260520/20260520100651666173.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217173115%2F726210091642a348b2facbe5e0c54c3c%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F80327838203%2F41fe%2F75b5%2F1582%2F347ea162a3a59da6d18983f490797113.flac",
-          "lrc": "",
-          "duration": 211.428562
-        }
-      },
-      {
-        "key": "kugou:2EF432903433E07824CD8E4AFC606004",
-        "at": 1797498002306,
-        "track": {
-          "id": "2EF432903433E07824CD8E4AFC606004",
-          "source": "kugou",
-          "name": "ที่เดิม",
-          "artist": "Pun",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101064534598214.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217172501%2F0d3df627a107b4f75f138fd6bf5ea966%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F46018784831%2F7dc0%2F8cd6%2Feb3a%2Fe573fb80c8634ff60118144fe8c734e4.mp3",
-          "lrc": "",
-          "duration": 236.062494
         }
       }
     ],
