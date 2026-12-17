@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797504403885,
+  "updatedAt": 1797504422298,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,7 +175,9 @@
             "album": "",
             "pub": 0
           }
-        ]
+        ],
+        "coverSrc": "platform",
+        "coverAt": 1797504403465
       },
       {
         "key": "imp-kugou-user-16",
@@ -13872,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2788,
+      "plays": 2790,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1304,
+        "kugou": 1306,
         "kuwo": 11,
         "migu": 5
       },
@@ -13928,6 +13930,36 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:3CAA331C1F90CD132E015D5F5B60B8D9",
+        "at": 1797504414471,
+        "track": {
+          "id": "3CAA331C1F90CD132E015D5F5B60B8D9",
+          "source": "kugou",
+          "name": "Hand in Hand",
+          "artist": "livetune / 初音ミク",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20170831/20170831170021140537.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171846%2Ff0ac3999d5b36f889cd0b8579b546193%2Fv3%2F3caa331c1f90cd132e015d5f5b60b8d9%2Fyp%2Ffull%2Fap1005_pi1_s1637189218.mp3",
+          "lrc": "",
+          "duration": 312
+        }
+      },
+      {
+        "key": "kugou:410EC96CA32A99FAC002517B2999683A",
+        "at": 1797504411287,
+        "track": {
+          "id": "410EC96CA32A99FAC002517B2999683A",
+          "source": "kugou",
+          "name": "I love you so.",
+          "artist": "白雾.YM / 弗兰 / 洛天依",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260427/20260427191540119821.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217191150%2Fa53185501fcecd7e8a797f2f10019334%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F79845458912%2F5cde%2F2c30%2Fe5ff%2Fa1848d2df830b316f96c3fd62acb8cc9.mp3%3Fvuutv%3DzXzA3JN5apCPwJtOPA2fQXtqKKE7pfHy%2FdiORyxT848nWg5BjQZpw5PFbddnCKYf1Y%2BzXLzqkmd5OOMtXyZ9AE%2BKTrdUZLDq79b0k%2BFD%2FBlA2WEOz8gzj7XOEObHJE1b%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 168.975963
+        }
+      },
       {
         "key": "kugou:59BD27D6D8F30512A4BB2B0B1328EF2D",
         "at": 1797504397758,
@@ -14061,21 +14093,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217183559%2Fe7901ac946ab4b7377da27141e899596%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32103395932%2F30a6%2F9ec0%2F3d44%2F28fddc4c574b976952a2fea176d285bc.mp3",
           "lrc": "",
           "duration": 208.677732
-        }
-      },
-      {
-        "key": "kugou:410EC96CA32A99FAC002517B2999683A",
-        "at": 1797502254271,
-        "track": {
-          "id": "410EC96CA32A99FAC002517B2999683A",
-          "source": "kugou",
-          "name": "I love you so.",
-          "artist": "白雾.YM / 弗兰 / 洛天依",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260427/20260427191540119821.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217183553%2Ff1ac1ca8421034cb76ff39b185f68e5e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F79845458912%2F5cde%2F2c30%2Fe5ff%2Fa1848d2df830b316f96c3fd62acb8cc9.mp3%3Fvuutv%3Da4LKBfiTpe%2B4MfbMVeDyWLh0Tau%2BlTQ8UDPZHmqT5wr0snf5OJByqeIu8sbgOM%2FcNxk7UfCCR%2FIuoScRSOsPCvUgxQiwnY6BrsXpp8wPpOdoKkn9LkMRAijX1NZoRBq2%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "",
-          "duration": 168.975963
         }
       },
       {
@@ -14286,21 +14303,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217175521%2Fbd7c4332f3de93128833a129bc482118%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61758448946%2Ffaa6%2F2cf0%2Fefe8%2Fca4d07da95eea59679b244267773e625.flac",
           "lrc": "",
           "duration": 170.411247
-        }
-      },
-      {
-        "key": "kugou:3CAA331C1F90CD132E015D5F5B60B8D9",
-        "at": 1797499793446,
-        "track": {
-          "id": "3CAA331C1F90CD132E015D5F5B60B8D9",
-          "source": "kugou",
-          "name": "Hand in Hand",
-          "artist": "livetune / 初音ミク",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20170831/20170831170021140537.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261217175451%2Fb3cd8b1c37b0b9a6551a52310149b95a%2Fymusic%2Fc9ae%2Fd612%2Fa398%2F8e125cf0ac05ebeef68ce5752331cf10.flac",
-          "lrc": "",
-          "duration": 311.546666
         }
       },
       {
