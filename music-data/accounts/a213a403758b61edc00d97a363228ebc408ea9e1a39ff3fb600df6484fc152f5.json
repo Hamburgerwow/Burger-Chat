@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797498893269,
+  "updatedAt": 1797499116520,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2737,
+      "plays": 2739,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1254,
+        "kugou": 1256,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,36 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:F1AF8D6933623B7C06A25914E7DD49BE",
+        "at": 1797499110191,
+        "track": {
+          "id": "F1AF8D6933623B7C06A25914E7DD49BE",
+          "source": "kugou",
+          "name": "Blue Canvas",
+          "artist": "ClariS",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101190303499870.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217174325%2F2f4ba5b979315d512f889ed7515fb8a1%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32049122748%2Fb99f%2Fa905%2F13b8%2Fb69482f3862cda649c4b1c1512b16950.flac",
+          "lrc": "",
+          "duration": 227.230476
+        }
+      },
+      {
+        "key": "kugou:05BD02ADCBC10C3D69B322518A29C61A",
+        "at": 1797499103057,
+        "track": {
+          "id": "05BD02ADCBC10C3D69B322518A29C61A",
+          "source": "kugou",
+          "name": "神のまにまに (神的随波逐流)",
+          "artist": "初音ミク / 天馬司 / 鳳えむ / 草薙寧々 / 神代類",
+          "album": "",
+          "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20241213/20241213193615809346.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171718%2Ff4fe15cbaf188d65c47ec624d0cdfe71%2Fv3%2F05bd02adcbc10c3d69b322518a29c61a%2Fyp%2Ffull%2Fap1005_pi1_s208798775.mp3",
+          "lrc": "",
+          "duration": 132.937142
+        }
+      },
       {
         "key": "netease:442016694",
         "at": 1797498856270,
@@ -14348,36 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170301%2F9948392d20399fd25872aac0eb2b6285%2Fv3%2F979385c4709ea91445f7dc1efdab29b8%2Fyp%2Ffull%2Fap1005_pi1_s3719857003.mp3",
           "lrc": "",
           "duration": 181.28
-        }
-      },
-      {
-        "key": "kugou:29F9302AF82EB1B09A285DDCF3593CE1",
-        "at": 1797447576507,
-        "track": {
-          "id": "29F9302AF82EB1B09A285DDCF3593CE1",
-          "source": "kugou",
-          "name": "The Carol of the Old Ones",
-          "artist": "H. P. Lovecraft Historical Society",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20200909/20200909111039657959.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217032424%2F39f4a6274e04bcfed742e7be0dd4e34a%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58662472146%2Fe3f7%2F3f95%2Fe267%2Fe01e181300da57d6381910b940cdb24e.flac",
-          "lrc": "",
-          "duration": 78.629637
-        }
-      },
-      {
-        "key": "kugou:EFB2D74D5884D26F00DEFFDC2EF6EFBA",
-        "at": 1797447568160,
-        "track": {
-          "id": "EFB2D74D5884D26F00DEFFDC2EF6EFBA",
-          "source": "kugou",
-          "name": "いますぐ輪廻",
-          "artist": "なきそ",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260606/20260606234611308620.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217032425%2Ff1e659d4982316f25813fa3042ab8805%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61493814416%2Fc0b6%2Fe08e%2Fe07c%2Facd2cac56abebdfffe1a73cb2e12b0d9.flac",
-          "lrc": "",
-          "duration": 122.482766
         }
       }
     ],
