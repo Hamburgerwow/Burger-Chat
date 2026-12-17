@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797499582481,
+  "updatedAt": 1797499598475,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2743,
+      "plays": 2744,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1260,
+        "kugou": 1261,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:BFC525A6A111EC58CD4AD6C55408F7AA",
+        "at": 1797499586497,
+        "track": {
+          "id": "BFC525A6A111EC58CD4AD6C55408F7AA",
+          "source": "kugou",
+          "name": "怪物",
+          "artist": "YOASOBI",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20201213/20201213004603616063.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217175113%2F88d7dab2ae9f10a09bb1c1408dc1c9ce%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28557756751%2Ff9a3%2F82bf%2F06af%2Ffb9f6c2db20d264387ee8844bfd64eaa.flac",
+          "lrc": "",
+          "duration": 206
+        }
+      },
       {
         "key": "kugou:E46E16B5C83E70A9046355BB72C24684",
         "at": 1797499558132,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217033628%2Fa80bd9281a844ac10dec4e0f4fe92e09%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F44073086682%2F0c3d%2Febae%2F1589%2Fc56d84767b6eb62535f399208ec270c4.mp3",
           "lrc": "",
           "duration": 229.666666
-        }
-      },
-      {
-        "key": "kugou:603DC192911733D818CD1B8F5D275F91",
-        "at": 1797448083029,
-        "track": {
-          "id": "603DC192911733D818CD1B8F5D275F91",
-          "source": "kugou",
-          "name": "Say So (Japanese Version)",
-          "artist": "Rainych",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220628/20220628120805148209.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217032705%2F47bd8fc55f0aac1d0e062195bc20e799%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F60670541704%2F4657%2Fb629%2F6186%2F9bd9f0109e7ae12a4aa78d8f6013ced8.flac",
-          "lrc": "",
-          "duration": 242.393106
         }
       }
     ],
