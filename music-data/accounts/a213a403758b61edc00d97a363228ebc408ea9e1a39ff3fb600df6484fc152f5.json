@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797501197582,
+  "updatedAt": 1797501209375,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2767,
+      "plays": 2768,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1284,
+        "kugou": 1285,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:1BE4E21AB07D5AAA08A8EE3A844A4D78",
+        "at": 1797501197831,
+        "track": {
+          "id": "1BE4E21AB07D5AAA08A8EE3A844A4D78",
+          "source": "kugou",
+          "name": "Why U",
+          "artist": "Herme4 / Zy",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260309/20260309171140621646.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217181758%2Ffac17d142aadaf44c2b7c9578e60ba64%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F78871848294%2F03f6%2F76d8%2F97d6%2F5760fd9a5486251f9493afa3740a2f22.mp3",
+          "lrc": "",
+          "duration": 151.875011
+        }
+      },
       {
         "key": "kugou:8B5836E7474F767EA74D8FAC45413344",
         "at": 1797501166772,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217160119%2F6f8a86ee6a7581a9a1fab98d49dd1bd4%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F33696269905%2Fcf86%2F2b66%2F30e7%2Fb0d638d79801778a3057c78d35cf6471.mp3%3Fvuutv%3DwKm3sW5N0cl9iz8x8E45NVebLr3czWBGTxrvsfL6Rwd7wNP%2B5YYvcBSoKzD0w577Gin%2Fvm%2Fi1mRwcCffI53IS4dxIZPngmtYrzstROnX8dIKA9aoYJ0KYODbtrW1TFaY%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
           "lrc": "",
           "duration": 186.932244
-        }
-      },
-      {
-        "key": "kugou:2D69FBFD021C563E6CF4143BCF55F0B7",
-        "at": 1797492930242,
-        "track": {
-          "id": "2D69FBFD021C563E6CF4143BCF55F0B7",
-          "source": "kugou",
-          "name": "Off-Ways",
-          "artist": "MIKS",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260810/20260810181903791722.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217160017%2F60d47372724274c4604504aefc610b8c%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F82181611450%2Fb85f%2Fffc4%2F4ac6%2Fc25570666f534b360bf4eb9706f014f0.mp3",
-          "lrc": "",
-          "duration": 184.821428
         }
       }
     ],
