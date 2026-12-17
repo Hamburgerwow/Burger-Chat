@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797493284828,
+  "updatedAt": 1797493305580,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2714,
+      "plays": 2716,
       "sources": {
         "netease": 1325,
         "tencent": 8,
         "local": 8,
-        "kugou": 1232,
+        "kugou": 1234,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,36 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:DE0F5DD5FF96D4F4FB62B132AFD4658A",
+        "at": 1797493298844,
+        "track": {
+          "id": "DE0F5DD5FF96D4F4FB62B132AFD4658A",
+          "source": "kugou",
+          "name": "Wild Heart",
+          "artist": "Deep Chills / Devinity / RAIKO",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230714/20230714113702832136.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217160637%2F96619d2cd22f80ac8b4379fc3f980cbc%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F29218401728%2Fded3%2F166f%2F7f9a%2F5efac59bf5642b5f548b758abd3fd3ef.flac",
+          "lrc": "",
+          "duration": 149.602335
+        }
+      },
+      {
+        "key": "kugou:5EBB82943E207496F5552EAD355E919D",
+        "at": 1797493295760,
+        "track": {
+          "id": "5EBB82943E207496F5552EAD355E919D",
+          "source": "kugou",
+          "name": "You (=I)",
+          "artist": "脸红的思春期",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20190919/20190919173005382424.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261217160631%2Fc5735d9b8b10437be032ed82c0dfad88%2Fymusic%2F1f8d%2F80b7%2F184d%2Faba549d6bff73ebf57f54ccbc5309a3e.flac",
+          "lrc": "",
+          "duration": 170.746666
+        }
+      },
       {
         "key": "kugou:2AA3B9E20CBAAB2905A93B53B23647C8",
         "at": 1797493241808,
@@ -14348,36 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217023403%2Fc3ac74aaeefd6ed75356e1c3a1c17755%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58434530380%2F9077%2F3249%2F121f%2F83dc1a942b2287c23348a105c3c1d3a7.flac",
           "lrc": "",
           "duration": 163.69941
-        }
-      },
-      {
-        "key": "kugou:BF958C68627CEBED448D113D7129BD24",
-        "at": 1797444415679,
-        "track": {
-          "id": "BF958C68627CEBED448D113D7129BD24",
-          "source": "kugou",
-          "name": "飞花不是花",
-          "artist": "王唯旖",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250826/20250826184241801063.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217023154%2F8db30ddb6e1e2e88e3d66ef1d555e1a5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F60550354766%2F5758%2F49cc%2F458f%2F00f721a2326a15df956041e6fb9e5100.flac",
-          "lrc": "",
-          "duration": 195.161291
-        }
-      },
-      {
-        "key": "kugou:3CAA331C1F90CD132E015D5F5B60B8D9",
-        "at": 1797444315322,
-        "track": {
-          "id": "3CAA331C1F90CD132E015D5F5B60B8D9",
-          "source": "kugou",
-          "name": "Hand in Hand",
-          "artist": "livetune / 初音ミク",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20170831/20170831170021140537.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612170205%2F39234fd9c6341cf7ed1f855d275876dd%2Fv3%2F3caa331c1f90cd132e015d5f5b60b8d9%2Fyp%2Ffull%2Fap1005_pi1_s1637189218.mp3",
-          "lrc": "",
-          "duration": 312
         }
       }
     ],
