@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797511689597,
+  "updatedAt": 1797511716745,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2808,
+      "plays": 2809,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1324,
+        "kugou": 1325,
         "kuwo": 11,
         "migu": 5
       },
@@ -13932,7 +13932,7 @@
     "bm:history": [
       {
         "key": "kugou:F9B8A2A89BDFB002B721028C8C3FFED4",
-        "at": 1797511637987,
+        "at": 1797511700847,
         "track": {
           "id": "F9B8A2A89BDFB002B721028C8C3FFED4",
           "source": "kugou",
@@ -13940,7 +13940,7 @@
           "artist": "mochiii",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20250224/20250224170816997821.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217211011%2F68f7bde906ed4c9b51d1657a508f34ad%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58364590379%2F6747%2Fb56e%2F2577%2Fa4e2bd1e7c331957253b64fabfc0e54b.mp3",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217211319%2Fecbd68d3978e3814dd35132f275be1f3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58364590379%2F6747%2Fb56e%2F2577%2Fa4e2bd1e7c331957253b64fabfc0e54b.mp3",
           "lrc": "",
           "duration": 224.272312
         }
