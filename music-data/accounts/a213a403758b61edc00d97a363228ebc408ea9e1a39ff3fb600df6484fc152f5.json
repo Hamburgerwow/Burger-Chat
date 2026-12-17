@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797504431554,
+  "updatedAt": 1797504726213,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2790,
+      "plays": 2792,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1306,
+        "kugou": 1308,
         "kuwo": 11,
         "migu": 5
       },
@@ -13931,8 +13931,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:1D30C39CD601CAAE6163D0B63DA05309",
+        "at": 1797504716995,
+        "track": {
+          "id": "1D30C39CD601CAAE6163D0B63DA05309",
+          "source": "kugou",
+          "name": "ときめきブローカー",
+          "artist": "P丸様｡",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101165845772199.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217191655%2Fb8aaf5859cc751aca6a664145567c3e6%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19843665501%2F7e98%2F833c%2F808c%2Fc71a5189ca943f623a77a7f5069f8fd5.mp3",
+          "lrc": "",
+          "duration": 204.189659
+        }
+      },
+      {
         "key": "kugou:3CAA331C1F90CD132E015D5F5B60B8D9",
-        "at": 1797504414471,
+        "at": 1797504528655,
         "track": {
           "id": "3CAA331C1F90CD132E015D5F5B60B8D9",
           "source": "kugou",
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217174325%2F2f4ba5b979315d512f889ed7515fb8a1%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32049122748%2Fb99f%2Fa905%2F13b8%2Fb69482f3862cda649c4b1c1512b16950.flac",
           "lrc": "",
           "duration": 227.230476
-        }
-      },
-      {
-        "key": "kugou:05BD02ADCBC10C3D69B322518A29C61A",
-        "at": 1797499103057,
-        "track": {
-          "id": "05BD02ADCBC10C3D69B322518A29C61A",
-          "source": "kugou",
-          "name": "神のまにまに (神的随波逐流)",
-          "artist": "初音ミク / 天馬司 / 鳳えむ / 草薙寧々 / 神代類",
-          "album": "",
-          "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20241213/20241213193615809346.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171718%2Ff4fe15cbaf188d65c47ec624d0cdfe71%2Fv3%2F05bd02adcbc10c3d69b322518a29c61a%2Fyp%2Ffull%2Fap1005_pi1_s208798775.mp3",
-          "lrc": "",
-          "duration": 132.937142
         }
       }
     ],
