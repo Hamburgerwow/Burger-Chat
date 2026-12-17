@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797514525225,
+  "updatedAt": 1797514537625,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2817,
+      "plays": 2818,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1333,
+        "kugou": 1334,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:B5A97AF4BC70A3962CFDB3C534DB8ED6",
+        "at": 1797514527887,
+        "track": {
+          "id": "B5A97AF4BC70A3962CFDB3C534DB8ED6",
+          "source": "kugou",
+          "name": "愛♡スクリ～ム! (我更喜欢你)",
+          "artist": "AiScReam",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241218/20241218142002471826.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612172135%2F617ecd91b00a37a3a0b60edc1c8bccbb%2Fv3%2Fb5a97af4bc70a3962cfdb3c534db8ed6%2Fyp%2Ffull%2Fap1005_pi1_s3856856450.mp3",
+          "lrc": "",
+          "duration": 262.106666
+        }
+      },
       {
         "key": "kugou:CDAE8C7E2FAF7F08DC18E78A1D65117B",
         "at": 1797514503870,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217181234%2F357a79fb2bf6b85782086410b6556305%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F27286731745%2F8398%2Fbefb%2F1e6f%2F5746d2a81af60a34bfaa1e6d18004c52.mp3",
           "lrc": "",
           "duration": 199.111111
-        }
-      },
-      {
-        "key": "kugou:9402DC19E926DE38F52EFC54BDAB928D",
-        "at": 1797500964388,
-        "track": {
-          "id": "9402DC19E926DE38F52EFC54BDAB928D",
-          "source": "kugou",
-          "name": "Best Friends",
-          "artist": "The Weeknd",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260802/20260802035151113267.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217181214%2F68b682d6f8c20c5e71453e87fa4ad8aa%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F29327890888%2F3a8f%2F8607%2F723c%2F6bd02bc18a9b28edb739f3c9846142ac.mp3",
-          "lrc": "",
-          "duration": 163.504058
         }
       }
     ],
