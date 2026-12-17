@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797516798586,
+  "updatedAt": 1797516909076,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2822,
+      "plays": 2823,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1338,
+        "kugou": 1339,
         "kuwo": 11,
         "migu": 5
       },
@@ -13930,6 +13930,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:8BB9CF8A30DE26708999D73A3642931F",
+        "at": 1797516900957,
+        "track": {
+          "id": "8BB9CF8A30DE26708999D73A3642931F",
+          "source": "kugou",
+          "name": "don't wanna (feat. Cat Naps)",
+          "artist": "fcj / Cat naps",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260105/20260105215931836665.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612172214%2Fb077c5233feb02e18dfe0b4d240cae22%2Fv3%2F8bb9cf8a30de26708999d73a3642931f%2Fyp%2Ffull%2Fap1005_pi1_s1756138985.mp3",
+          "lrc": "",
+          "duration": 170.454557
+        }
+      },
       {
         "key": "kugou:33CAF73FD0809D487D3BD9DF95D73892",
         "at": 1797516763239,
@@ -14363,21 +14378,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171744%2F5fcdfb2b5d62176266016899bd7539d0%2Fv3%2F1f6e4223f354cdab6033a77bfa2e332d%2Fyp%2Ffull%2Fap1005_pi1_s3208693168.mp3",
           "lrc": "",
           "duration": 294
-        }
-      },
-      {
-        "key": "kugou:7EBF1BB68F8996ABF1AFEB5CCE6855E4",
-        "at": 1797501093733,
-        "track": {
-          "id": "7EBF1BB68F8996ABF1AFEB5CCE6855E4",
-          "source": "kugou",
-          "name": "Is There Someone Else?",
-          "artist": "The Weeknd",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260802/20260802035151113267.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217181234%2F357a79fb2bf6b85782086410b6556305%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F27286731745%2F8398%2Fbefb%2F1e6f%2F5746d2a81af60a34bfaa1e6d18004c52.mp3",
-          "lrc": "",
-          "duration": 199.111111
         }
       }
     ],
