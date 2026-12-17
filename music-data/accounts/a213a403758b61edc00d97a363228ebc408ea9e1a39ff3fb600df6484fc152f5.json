@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797526249938,
+  "updatedAt": 1797526273941,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2851,
+      "plays": 2852,
       "sources": {
         "netease": 1326,
         "tencent": 9,
         "local": 8,
-        "kugou": 1366,
+        "kugou": 1367,
         "kuwo": 11,
         "migu": 5
       },
@@ -13913,7 +13913,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 356,
+      "nights": 357,
       "mornings": 79
     },
     "bm:ach": {
@@ -13932,8 +13932,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:5B9834202642933A7E4F226B806BDDFF",
+        "at": 1797526253512,
+        "track": {
+          "id": "5B9834202642933A7E4F226B806BDDFF",
+          "source": "kugou",
+          "name": "彼女は旅に出る (她踏上了旅程)",
+          "artist": "鎖那",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241203/20241203170759318169.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612180050%2F61d6f514d6ccd4499783c4d4062426cc%2Fv3%2F5b9834202642933a7e4f226b806bddff%2Fyp%2Ffull%2Fap1005_pi1_s2055073696.mp3",
+          "lrc": "",
+          "duration": 220.506303
+        }
+      },
+      {
         "key": "kugou:2A480F248FC8652270EC1D2B540AC8BB",
-        "at": 1797526223550,
+        "at": 1797526247994,
         "track": {
           "id": "2A480F248FC8652270EC1D2B540AC8BB",
           "source": "kugou",
@@ -14364,21 +14379,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171811%2Ff32ac832636e140bd5a9b55197e43542%2Fv3%2F3537969d986fc8c9b94464942d98e80a%2Fyp%2Ffull%2Fap1005_pi1_s475235717.mp3",
           "lrc": "",
           "duration": 248.571428
-        }
-      },
-      {
-        "key": "kugou:10EB55B23BE47BDFFD509228A263D25B",
-        "at": 1797502259544,
-        "track": {
-          "id": "10EB55B23BE47BDFFD509228A263D25B",
-          "source": "kugou",
-          "name": "Listening for the Weather",
-          "artist": "Bic Runga",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101075628696270.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217183559%2Fe7901ac946ab4b7377da27141e899596%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32103395932%2F30a6%2F9ec0%2F3d44%2F28fddc4c574b976952a2fea176d285bc.mp3",
-          "lrc": "",
-          "duration": 208.677732
         }
       }
     ],
