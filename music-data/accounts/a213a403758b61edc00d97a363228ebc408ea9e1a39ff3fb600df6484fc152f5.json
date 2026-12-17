@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797520659374,
+  "updatedAt": 1797521809285,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,9 +175,7 @@
             "album": "",
             "pub": 0
           }
-        ],
-        "coverSrc": "platform",
-        "coverAt": 1797507677787
+        ]
       },
       {
         "key": "imp-kugou-user-16",
@@ -13874,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2824,
+      "plays": 2830,
       "sources": {
         "netease": 1326,
         "tencent": 8,
         "local": 8,
-        "kugou": 1340,
+        "kugou": 1346,
         "kuwo": 11,
         "migu": 5
       },
@@ -13931,8 +13929,53 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:F4A4761F9F538BAABDE1C08A390148CB",
+        "at": 1797521101356,
+        "track": {
+          "id": "F4A4761F9F538BAABDE1C08A390148CB",
+          "source": "kugou",
+          "name": "Met you and smells guud",
+          "artist": "KBShinya",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230130/20230130164241694270.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217234835%2Fd2f1242016541d3bc62e05a0b1c6cae3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F14084497967%2Fd9c5%2F8889%2F6942%2F160453206307b0f2d2f87d1de952dbad.mp3%3Fvuutv%3Di%2FGtxG2z6YlPTo2Bz%2FnQ9hmZ9TujGwciSbKVmC2RTYv0ZpBZ32GcCT%2BeHqMTxxT7bBpQRnI%2FJ%2FOF2KL1RAXyMAVp7q757%2Fy6hRu4GdThPPlO25NSEyVmZSAtZ8tvL38Q%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 218.823537
+        }
+      },
+      {
+        "key": "kugou:124A836FF541DAB4A6C6600ACD345102",
+        "at": 1797521010701,
+        "track": {
+          "id": "124A836FF541DAB4A6C6600ACD345102",
+          "source": "kugou",
+          "name": "3 Strikes (Explicit)",
+          "artist": "Terror Jr",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250814/20250814193413502734.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217234820%2Fcb449e16b9a6bcc27fa2a99b654556f7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28547460609%2Fb751%2Fab52%2F8bd5%2F809b819839a1ee6ab0e21194f0d94b48.flac",
+          "lrc": "",
+          "duration": 204.756462
+        }
+      },
+      {
+        "key": "kugou:DF70F38E22CD0720831A1D500BE7A473",
+        "at": 1797520898347,
+        "track": {
+          "id": "DF70F38E22CD0720831A1D500BE7A473",
+          "source": "kugou",
+          "name": "MAGENTA POTION (Extended Mix)",
+          "artist": "EmoCosine",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20211106/20211106165900557772.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217234307%2Ffbec5a5cd64b6162137382be68e8c689%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11536493581%2F83fd%2F4706%2F4f51%2F7975d4b03b2a8d9a415c481babf6c9b6.flac",
+          "lrc": "",
+          "duration": 211.2
+        }
+      },
+      {
         "key": "kugou:8BB9CF8A30DE26708999D73A3642931F",
-        "at": 1797520650997,
+        "at": 1797520659174,
         "track": {
           "id": "8BB9CF8A30DE26708999D73A3642931F",
           "source": "kugou",
@@ -14333,51 +14376,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217181758%2Ffac17d142aadaf44c2b7c9578e60ba64%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F78871848294%2F03f6%2F76d8%2F97d6%2F5760fd9a5486251f9493afa3740a2f22.mp3",
           "lrc": "",
           "duration": 151.875011
-        }
-      },
-      {
-        "key": "kugou:8B5836E7474F767EA74D8FAC45413344",
-        "at": 1797501166772,
-        "track": {
-          "id": "8B5836E7474F767EA74D8FAC45413344",
-          "source": "kugou",
-          "name": "若月亮没来 (若是月亮还没来)",
-          "artist": "王宇宙Leto / 乔浚丞",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250318/20250318151102541796.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217181711%2Fbfaf797075fe452f1f0fa5e7654a2878%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32987548570%2F507f%2F6685%2F692d%2F0d953805de96ec209493aeba827fd350.mp3",
-          "lrc": "",
-          "duration": 173.82202
-        }
-      },
-      {
-        "key": "kugou:0B089B5E4E35B61A2FA64066693A97A5",
-        "at": 1797501130905,
-        "track": {
-          "id": "0B089B5E4E35B61A2FA64066693A97A5",
-          "source": "kugou",
-          "name": "我的悲伤是水做的",
-          "artist": "ChiliChill乐团 / 洛天依",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230110/20230110135410225182.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171752%2F732c38041b846963ec7122bbe595adef%2Fv3%2F0b089b5e4e35b61a2fa64066693a97a5%2Fyp%2Ffull%2Fap1005_pi1_s453473297.mp3",
-          "lrc": "",
-          "duration": 225.817324
-        }
-      },
-      {
-        "key": "kugou:1F6E4223F354CDAB6033A77BFA2E332D",
-        "at": 1797501114197,
-        "track": {
-          "id": "1F6E4223F354CDAB6033A77BFA2E332D",
-          "source": "kugou",
-          "name": "優しさの記憶 (温柔的回忆)",
-          "artist": "鹿乃",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230804/20230804105138765173.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171744%2F5fcdfb2b5d62176266016899bd7539d0%2Fv3%2F1f6e4223f354cdab6033a77bfa2e332d%2Fyp%2Ffull%2Fap1005_pi1_s3208693168.mp3",
-          "lrc": "",
-          "duration": 294
         }
       }
     ],
