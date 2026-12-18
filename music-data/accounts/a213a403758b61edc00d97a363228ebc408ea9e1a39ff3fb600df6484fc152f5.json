@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797582188124,
+  "updatedAt": 1797582214677,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2924,
+      "plays": 2925,
       "sources": {
         "netease": 1331,
         "tencent": 10,
         "local": 8,
-        "kugou": 1433,
+        "kugou": 1434,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:12072985F597FC9FB9283F5323E8B3FE",
+        "at": 1797582207502,
+        "track": {
+          "id": "12072985F597FC9FB9283F5323E8B3FE",
+          "source": "kugou",
+          "name": "时光盲盒",
+          "artist": "ChiliChill乐团",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210309/20210309143203778924.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261218164826%2F2b1c2ed0654b12da0efc5d44638445cd%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F14054890023%2Fa53d%2F5566%2Fa225%2Fb4fdf72bcdff3ee73ee6748a6639e67f.mp3",
+          "lrc": "",
+          "duration": 287.195625
+        }
+      },
       {
         "key": "kugou:7D2731B4BE3D79602E19DF76409099F6",
         "at": 1797581973862,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181521%2F70b386bd488b930f5ae546a4126af5f9%2Fv3%2F206fb73d81e142783dc0707e3362ad76%2Fyp%2Ffull%2Fap1005_pi1_s41396190.mp3",
           "lrc": "",
           "duration": 421.12
-        }
-      },
-      {
-        "key": "kugou:E95D3856E0F3C2E4E2B8DB6FDA8A3926",
-        "at": 1797578432150,
-        "track": {
-          "id": "E95D3856E0F3C2E4E2B8DB6FDA8A3926",
-          "source": "kugou",
-          "name": "雨女",
-          "artist": "TsukiP",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240614/20240614175711312912.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181520%2Fab8d0a3a698f63ef70f0d057a703cd0a%2Fv3%2Fe95d3856e0f3c2e4e2b8db6fda8a3926%2Fyp%2Ffull%2Fap1005_pi1_s746329726.mp3",
-          "lrc": "",
-          "duration": 155.612494
         }
       }
     ],
