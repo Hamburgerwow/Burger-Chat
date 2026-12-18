@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797606642905,
+  "updatedAt": 1797606766649,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2972,
+      "plays": 2974,
       "sources": {
         "netease": 1335,
         "tencent": 10,
         "local": 8,
-        "kugou": 1477,
+        "kugou": 1479,
         "kuwo": 11,
         "migu": 5
       },
@@ -13760,8 +13760,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:59866B326BD7E8B21551FEE8207C65A8",
+        "at": 1797606756518,
+        "track": {
+          "id": "59866B326BD7E8B21551FEE8207C65A8",
+          "source": "kugou",
+          "name": "チェリーポップ",
+          "artist": "DECO*27",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260826/20260826083239941287.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612182312%2Fe048bcbb59f4caf6cbff3f5b3e817749%2Fv3%2F59866b326bd7e8b21551fee8207c65a8%2Fyp%2Ffull%2Fap1005_pi1_s1218384688.mp3",
+          "lrc": "",
+          "duration": 138.973333
+        }
+      },
+      {
         "key": "kugou:D5CA61A5B766BD234A702CB2B8B08AF9",
-        "at": 1797604124150,
+        "at": 1797606644453,
         "track": {
           "id": "D5CA61A5B766BD234A702CB2B8B08AF9",
           "source": "kugou",
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218162123%2Fc212edade1be9d272dde82d11dc1af84%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F78136204667%2F24f3%2F21a5%2Fc43e%2F06afacfed8e0978c4d3ef723e0ffc63d.mp3",
           "lrc": "",
           "duration": 248.333333
-        }
-      },
-      {
-        "key": "kugou:2345AB90879AE221FAE8B57802ECFFDF",
-        "at": 1797580530462,
-        "track": {
-          "id": "2345AB90879AE221FAE8B57802ECFFDF",
-          "source": "kugou",
-          "name": "呆头鸟",
-          "artist": "礼越",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260813/20260813100230371549.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218162023%2F1f7df52f441bc98ec30becf845c63f4e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F82181124630%2F8d4e%2F8229%2F29e6%2Feb46f5f6d71089919cef8843b635e8d6.mp3",
-          "lrc": "",
-          "duration": 149.565351
         }
       }
     ],
