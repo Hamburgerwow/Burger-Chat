@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797587612938,
+  "updatedAt": 1797601263899,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2961,
+      "plays": 2963,
       "sources": {
         "netease": 1335,
         "tencent": 10,
         "local": 8,
-        "kugou": 1466,
+        "kugou": 1468,
         "kuwo": 11,
         "migu": 5
       },
@@ -13760,8 +13760,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:8037AA7F8E59E3A370F6509E3FCA553C",
+        "at": 1797601257183,
+        "track": {
+          "id": "8037AA7F8E59E3A370F6509E3FCA553C",
+          "source": "kugou",
+          "name": "曖昧トリップ (暧昧触发)",
+          "artist": "桃箱 / miko",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20171101/20171101102113826656.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612182140%2Ff35abde3c0b056de025520d8166ea069%2Fv3%2F8037aa7f8e59e3a370f6509e3fca553c%2Fyp%2Ffull%2Fap1005_pi1_s4015755820.mp3",
+          "lrc": "",
+          "duration": 184.843514
+        }
+      },
+      {
         "key": "kugou:14938CC403096382343AF95EA90745D9",
-        "at": 1797587536166,
+        "at": 1797601246120,
         "track": {
           "id": "14938CC403096382343AF95EA90745D9",
           "source": "kugou",
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181554%2Fd55f7ee5d4e2166b774a970fc0c1792e%2Fv3%2Faca7da83022ae855ae3e0cbe2dcac959%2Fyp%2Ffull%2Fap1005_pi1_s2578031538.mp3",
           "lrc": "",
           "duration": 205.312517
-        }
-      },
-      {
-        "key": "netease:1347136356",
-        "at": 1797580404714,
-        "track": {
-          "id": "1347136356",
-          "source": "netease",
-          "name": "Who You Foolin",
-          "artist": "Gunna",
-          "album": "",
-          "cover": "https://p2.music.126.net/GeYEpZKavahiKNf_TfllMg==/109951163909548857.jpg?param=240y240",
-          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=1347136356",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1347136356",
-          "duration": 152
         }
       }
     ],
