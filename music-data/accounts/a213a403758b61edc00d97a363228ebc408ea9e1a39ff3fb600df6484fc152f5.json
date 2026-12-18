@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797607295035,
+  "updatedAt": 1797607306728,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2976,
+      "plays": 2977,
       "sources": {
         "netease": 1335,
         "tencent": 10,
         "local": 8,
-        "kugou": 1481,
+        "kugou": 1482,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:D1912B08E1596A9FF593BB6DC669B632",
+        "at": 1797607293340,
+        "track": {
+          "id": "D1912B08E1596A9FF593BB6DC669B632",
+          "source": "kugou",
+          "name": "神っぽいな (像神一样呐)",
+          "artist": "ピノキオピー / 初音ミク",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250221/20250221114613946077.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612182321%2F3b2fabe3543309ffd73b2349092705f1%2Fv3%2Fd1912b08e1596a9ff593bb6dc669b632%2Fyp%2Ffull%2Fap1005_pi1_s3736108893.mp3",
+          "lrc": "",
+          "duration": 203.76043
+        }
+      },
       {
         "key": "kugou:4809EE31DEF9945C7751E3FD7BF7C009",
         "at": 1797607129363,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181602%2F39d836571c3c782c28c49406688a8483%2Fv3%2F809100072fa6277d87a9fc256245e3f9%2Fyp%2Ffull%2Fap1005_pi1_s1194633948.mp3",
           "lrc": "",
           "duration": 132.624988
-        }
-      },
-      {
-        "key": "tencent:004QHZJl2liQI1",
-        "at": 1797580766184,
-        "track": {
-          "id": "004QHZJl2liQI1",
-          "source": "tencent",
-          "name": "DFKHB (Phonk)",
-          "artist": "DJA乐",
-          "album": "",
-          "cover": "https://y.qq.com/music/photo_new/T002R800x800M000003NJC0X13lS5Q.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fws.stream.qqmusic.qq.com%2FC200004QHZJl2liQI1.m4a%3Fguid%3Dapi.vkeys.cn%26vkey%3D0A0163CF226A7E3C34872780EF238762E4ABBC8B3320421A185842E3233392678D951ADC792DC3BE157E6F1C0DCFB660FE1BA53C97F9480E__v2b94c108%26uin%3D1152921505349757380%26fromtag%3D0%26src%3DC200003yyCdA2SBQ0i.m4a%26trace%3D0a5bd36d2787c42d",
-          "lrc": "",
-          "duration": 113.359818
         }
       }
     ],
