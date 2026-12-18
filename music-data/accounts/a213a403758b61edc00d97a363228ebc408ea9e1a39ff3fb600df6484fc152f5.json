@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797581215841,
+  "updatedAt": 1797581238355,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,9 +13702,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2913,
+      "plays": 2914,
       "sources": {
-        "netease": 1328,
+        "netease": 1329,
         "tencent": 10,
         "local": 8,
         "kugou": 1425,
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:409647388",
+        "at": 1797581232815,
+        "track": {
+          "id": "409647388",
+          "source": "netease",
+          "name": "3 Strikes",
+          "artist": "Terror Jr",
+          "album": "",
+          "cover": "https://p1.music.126.net/iFZF7le6cQX_DpPY-udPoQ==/109951164000556824.jpg?param=240y240",
+          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=409647388",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=409647388",
+          "duration": 176
+        }
+      },
       {
         "key": "kugou:CC4B63A399290FC3E930FBF645A8BFFA",
         "at": 1797581187617,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218005419%2F48a84f3166286aa26dc0654e8c0746f6%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F84541845797%2Ffbe3%2Fbddc%2F2d9f%2F524ab60b09982031b48d10727fe8e3cf.mp3%3Fvuutv%3D1GgTspPxyyNFP%2FUzufsFNOSy0hsnKnfKxj5L0o8mFFSUP9AS2IjVhPLLh2JYq2j2TfzyQzs5PYd1LI8Zksf%2FOvbFzxBFTv3hk7JhWlG3UH3SQB7POt%2BBbVuCEgzfeISm%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
           "lrc": "https://api.injahow.cn/meting/?server=tencent&type=lrc&id=000ijGuW0k88Kd",
           "duration": 177.625011
-        }
-      },
-      {
-        "key": "kugou:21E92A4C7351FFE0BED5934C03A5CE6E",
-        "at": 1797524442533,
-        "track": {
-          "id": "21E92A4C7351FFE0BED5934C03A5CE6E",
-          "source": "kugou",
-          "name": "The Way I Still Love You",
-          "artist": "Reynard Silva",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20211214/20211214160101749386.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218003812%2F4e96eafcdf5185f2622d584116dc7633%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F35836010669%2F8c62%2Fc8f6%2F24c7%2F1516d2883e1308de6952e9d90d9379b5.flac",
-          "lrc": "",
-          "duration": 228.08
         }
       }
     ],
