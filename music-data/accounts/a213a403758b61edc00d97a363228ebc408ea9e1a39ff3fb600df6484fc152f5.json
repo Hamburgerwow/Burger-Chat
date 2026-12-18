@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797582589633,
+  "updatedAt": 1797582639998,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13761,7 +13761,7 @@
     "bm:history": [
       {
         "key": "netease:534228257",
-        "at": 1797582583912,
+        "at": 1797582633694,
         "track": {
           "id": "534228257",
           "source": "netease",
@@ -13769,7 +13769,7 @@
           "artist": "3LAU / Carly Paige",
           "album": "",
           "cover": "https://p2.music.126.net/fhGTMfI8oAcApCp-MVmmaw==/109951168437709430.jpg?param=240y240",
-          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=534228257",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.injahow.cn%2Fmeting%2F%3Fserver%3Dnetease%26type%3Durl%26id%3D534228257",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=534228257",
           "duration": 206
         }
