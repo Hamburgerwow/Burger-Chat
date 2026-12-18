@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797586481491,
+  "updatedAt": 1797586512564,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2957,
+      "plays": 2958,
       "sources": {
         "netease": 1335,
         "tencent": 10,
         "local": 8,
-        "kugou": 1462,
+        "kugou": 1463,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:41B3B936C4DA963EFD5CF526768A9AEF",
+        "at": 1797586503387,
+        "track": {
+          "id": "41B3B936C4DA963EFD5CF526768A9AEF",
+          "source": "kugou",
+          "name": "Bad Apple!!",
+          "artist": "のみこ",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20170826/20170826235033393911.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218180002%2F3793718944beb2d117847c5d312e470a%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81351808529%2F8f30%2F7b3d%2Ff5e7%2F65c0690273789fd497085d03330dcb26.mp3",
+          "lrc": "",
+          "duration": 319.426666
+        }
+      },
       {
         "key": "kugou:B3D5D7D3A140628D1605BD392467E348",
         "at": 1797586472386,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181549%2F08411efe5293151b47608cf34b453b58%2Fv3%2F1e93d3d628b2ad72e31a794e68909708%2Fyp%2Ffull%2Fap1005_pi1_s947668299.mp3",
           "lrc": "",
           "duration": 155.151927
-        }
-      },
-      {
-        "key": "kugou:82B7C4FF83C21D4C0D843EAAD9C4D0A1",
-        "at": 1797579974094,
-        "track": {
-          "id": "82B7C4FF83C21D4C0D843EAAD9C4D0A1",
-          "source": "kugou",
-          "name": "roundabout",
-          "artist": "fcj / Ivoris / RYCE",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220224/20220224092401686209.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181545%2F386b24bedfe7700afe5948e7c9320554%2Fv3%2F82b7c4ff83c21d4c0d843eaad9c4d0a1%2Fyp%2Ffull%2Fap1005_pi1_s676946036.mp3",
-          "lrc": "",
-          "duration": 132.931043
         }
       }
     ],
