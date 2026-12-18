@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797581299938,
+  "updatedAt": 1797581313609,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2914,
+      "plays": 2915,
       "sources": {
         "netease": 1329,
         "tencent": 10,
         "local": 8,
-        "kugou": 1425,
+        "kugou": 1426,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:BF2DEB7BFC8C97E3C4A263C6BCAC77C5",
+        "at": 1797581301462,
+        "track": {
+          "id": "BF2DEB7BFC8C97E3C4A263C6BCAC77C5",
+          "source": "kugou",
+          "name": "望春风",
+          "artist": "陶喆",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250623/20250623201903181636.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218163320%2F03367866078be14ab02e86128332e56c%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F18695143140%2Fd508%2F696d%2Ff17c%2F234f1ded524102b2944117baf8caa719.mp3",
+          "lrc": "",
+          "duration": 178.826666
+        }
+      },
       {
         "key": "netease:409647388",
         "at": 1797581282996,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218011500%2F1f2f5f377776ab1230be6264da33bb62%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F62391411418%2Fa570%2F0d00%2Fc355%2F215838a335ccee322b07798fb70fed71.mp3%3Fvuutv%3DHR%2FWgzw8bR26d4jwjO13B0iHcFdJUSXV99rOkqzNrBGtXRRYqX9vMxmkSwNoPcG%2FINv%2BVrTc%2FiVkg3Jxh2IMlQd7Mb5sUfka1FIgqrtL%2FkqhNnSASfb0tnr8A9VAnpMe%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
           "lrc": "",
           "duration": 166.153854
-        }
-      },
-      {
-        "key": "tencent:000ijGuW0k88Kd",
-        "at": 1797524959909,
-        "track": {
-          "id": "000ijGuW0k88Kd",
-          "source": "tencent",
-          "name": "潮湿的冬",
-          "artist": "Dark 3",
-          "album": "",
-          "cover": "https://api.injahow.cn/meting/?server=tencent&type=pic&id=000ijGuW0k88Kd",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218005419%2F48a84f3166286aa26dc0654e8c0746f6%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F84541845797%2Ffbe3%2Fbddc%2F2d9f%2F524ab60b09982031b48d10727fe8e3cf.mp3%3Fvuutv%3D1GgTspPxyyNFP%2FUzufsFNOSy0hsnKnfKxj5L0o8mFFSUP9AS2IjVhPLLh2JYq2j2TfzyQzs5PYd1LI8Zksf%2FOvbFzxBFTv3hk7JhWlG3UH3SQB7POt%2BBbVuCEgzfeISm%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "https://api.injahow.cn/meting/?server=tencent&type=lrc&id=000ijGuW0k88Kd",
-          "duration": 177.625011
         }
       }
     ],
