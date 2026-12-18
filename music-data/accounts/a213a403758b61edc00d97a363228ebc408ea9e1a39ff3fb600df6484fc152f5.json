@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797587103891,
+  "updatedAt": 1797587127076,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2958,
+      "plays": 2959,
       "sources": {
         "netease": 1335,
         "tencent": 10,
         "local": 8,
-        "kugou": 1463,
+        "kugou": 1464,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:FAD0FC02FFFBFDC573DC3301E85194BA",
+        "at": 1797587106483,
+        "track": {
+          "id": "FAD0FC02FFFBFDC573DC3301E85194BA",
+          "source": "kugou",
+          "name": "Calling",
+          "artist": "HoneyComeBear",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20211231/20211231120412967789.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218181005%2F8b19a661334347f0528b78549cbced46%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F12391674261%2F9715%2Fbbde%2F8423%2F57550a87ce76088ecff2375a89839803.mp3",
+          "lrc": "",
+          "duration": 231.000022
+        }
+      },
       {
         "key": "kugou:41B3B936C4DA963EFD5CF526768A9AEF",
         "at": 1797586503387,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181551%2F3df96cd908fe416c0fe4aaf0241119f4%2Fv3%2F9859ad4620f09d35d1f1c1a2e4dd1cbd%2Fyp%2Ffull%2Fap1005_pi1_s4042434335.mp3",
           "lrc": "",
           "duration": 270.344829
-        }
-      },
-      {
-        "key": "kugou:1E93D3D628B2AD72E31A794E68909708",
-        "at": 1797580185917,
-        "track": {
-          "id": "1E93D3D628B2AD72E31A794E68909708",
-          "source": "kugou",
-          "name": "MILLION DOLLAR BABY (VHS)",
-          "artist": "Tommy Richman",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240504/20240504035801880684.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181549%2F08411efe5293151b47608cf34b453b58%2Fv3%2F1e93d3d628b2ad72e31a794e68909708%2Fyp%2Ffull%2Fap1005_pi1_s947668299.mp3",
-          "lrc": "",
-          "duration": 155.151927
         }
       }
     ],
