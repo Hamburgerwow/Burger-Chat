@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797583394569,
+  "updatedAt": 1797583415955,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2933,
+      "plays": 2934,
       "sources": {
         "netease": 1335,
         "tencent": 10,
         "local": 8,
-        "kugou": 1438,
+        "kugou": 1439,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:3B48B721CB9454691B6C602947F924C0",
+        "at": 1797583389293,
+        "track": {
+          "id": "3B48B721CB9454691B6C602947F924C0",
+          "source": "kugou",
+          "name": "Million Days",
+          "artist": "SABAI / Hoang / Ridgely",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20200117/20200117080004415999.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218170807%2Fa554f6727b9f2925f7ee42ad31e1b9b8%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F4263391586%2F4930%2F8b5c%2F9c7b%2F373b88c2581036439a287cfa6d697983.mp3",
+          "lrc": "",
+          "duration": 208.551723
+        }
+      },
       {
         "key": "kugou:6F00A63C139362B7D34BC79A63C340EF",
         "at": 1797583382089,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181538%2F45ed7589b738a10a68092949f75e0674%2Fv3%2Fba874b5ec02d8fb8ea5642a1dca46bfc%2Fyp%2Ffull%2Fap1005_pi1_s750704610.mp3",
           "lrc": "",
           "duration": 224.929705
-        }
-      },
-      {
-        "key": "kugou:8BB9CF8A30DE26708999D73A3642931F",
-        "at": 1797579466526,
-        "track": {
-          "id": "8BB9CF8A30DE26708999D73A3642931F",
-          "source": "kugou",
-          "name": "don't wanna (feat. Cat Naps)",
-          "artist": "fcj / Cat naps",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260105/20260105215931836665.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181534%2F3dc419cf027fa1cde7f90f3f7f306c7e%2Fv3%2F8bb9cf8a30de26708999d73a3642931f%2Fyp%2Ffull%2Fap1005_pi1_s1756138985.mp3",
-          "lrc": "",
-          "duration": 170.454557
         }
       }
     ],
