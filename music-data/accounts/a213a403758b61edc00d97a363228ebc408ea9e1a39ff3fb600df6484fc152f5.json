@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797610598012,
+  "updatedAt": 1797610620203,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2985,
+      "plays": 2986,
       "sources": {
         "netease": 1335,
         "tencent": 10,
         "local": 8,
-        "kugou": 1490,
+        "kugou": 1491,
         "kuwo": 11,
         "migu": 5
       },
@@ -13742,7 +13742,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 396,
+      "nights": 397,
       "mornings": 79
     },
     "bm:ach": {
@@ -13760,6 +13760,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:59866B326BD7E8B21551FEE8207C65A8",
+        "at": 1797610615301,
+        "track": {
+          "id": "59866B326BD7E8B21551FEE8207C65A8",
+          "source": "kugou",
+          "name": "チェリーポップ",
+          "artist": "DECO*27",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260826/20260826083239941287.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612190016%2F54a6cb2ff3ddc6ad483fa0092a248686%2Fv3%2F59866b326bd7e8b21551fee8207c65a8%2Fyp%2Ffull%2Fap1005_pi1_s1218384688.mp3",
+          "lrc": "",
+          "duration": 233.322222
+        }
+      },
       {
         "key": "kugou:007E39455B6EE02BB2E99DD3E143EF5F",
         "at": 1797610583764,
@@ -13803,21 +13818,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612182318%2F9ab915cda615540620ef4fa3d22fcde0%2Fv3%2F4809ee31def9945c7751e3fd7bf7c009%2Fyp%2Ffull%2Fap1005_pi1_s1142827070.mp3",
           "lrc": "",
           "duration": 163.216802
-        }
-      },
-      {
-        "key": "kugou:59866B326BD7E8B21551FEE8207C65A8",
-        "at": 1797606756518,
-        "track": {
-          "id": "59866B326BD7E8B21551FEE8207C65A8",
-          "source": "kugou",
-          "name": "チェリーポップ",
-          "artist": "DECO*27",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260826/20260826083239941287.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612182312%2Fe048bcbb59f4caf6cbff3f5b3e817749%2Fv3%2F59866b326bd7e8b21551fee8207c65a8%2Fyp%2Ffull%2Fap1005_pi1_s1218384688.mp3",
-          "lrc": "",
-          "duration": 138.973333
         }
       },
       {
