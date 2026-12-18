@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797606766649,
+  "updatedAt": 1797606902646,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2974,
+      "plays": 2975,
       "sources": {
         "netease": 1335,
         "tencent": 10,
         "local": 8,
-        "kugou": 1479,
+        "kugou": 1480,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:007E39455B6EE02BB2E99DD3E143EF5F",
+        "at": 1797606895565,
+        "track": {
+          "id": "007E39455B6EE02BB2E99DD3E143EF5F",
+          "source": "kugou",
+          "name": "落空",
+          "artist": "印子月",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250313/20250313161702672952.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218233936%2F523714f1f7f0bca98f61317025ac37a9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28558819051%2F296a%2F4348%2F7863%2F44db19b0e48071999b99c47920987f68.flac",
+          "lrc": "",
+          "duration": 233.322222
+        }
+      },
       {
         "key": "kugou:59866B326BD7E8B21551FEE8207C65A8",
         "at": 1797606756518,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218162240%2F7a484cb4f22c5eb8b6ded13fad5334b8%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F60670542841%2Fd374%2F51b7%2F6736%2F640136590ddcf88c4a01657afe67a3a7.mp3",
           "lrc": "",
           "duration": 242.393106
-        }
-      },
-      {
-        "key": "kugou:24F02FB6D524DDF88ED3DB73DBC8C7A0",
-        "at": 1797580588939,
-        "track": {
-          "id": "24F02FB6D524DDF88ED3DB73DBC8C7A0",
-          "source": "kugou",
-          "name": "ใครเพื่อนแก",
-          "artist": "Bamm",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220811/20220811142406772134.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218162123%2Fc212edade1be9d272dde82d11dc1af84%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F78136204667%2F24f3%2F21a5%2Fc43e%2F06afacfed8e0978c4d3ef723e0ffc63d.mp3",
-          "lrc": "",
-          "duration": 248.333333
         }
       }
     ],
