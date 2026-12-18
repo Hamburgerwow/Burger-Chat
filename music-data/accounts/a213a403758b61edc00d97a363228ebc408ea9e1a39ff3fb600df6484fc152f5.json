@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797581551012,
+  "updatedAt": 1797581601213,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2916,
+      "plays": 2917,
       "sources": {
         "netease": 1329,
         "tencent": 10,
         "local": 8,
-        "kugou": 1427,
+        "kugou": 1428,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:237FD34BF80D05228D4A43F6CD5BEECF",
+        "at": 1797581591203,
+        "track": {
+          "id": "237FD34BF80D05228D4A43F6CD5BEECF",
+          "source": "kugou",
+          "name": "给我一首歌的时间",
+          "artist": "周杰伦",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241118/20241118160622508429.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm10.music.126.net%2F20261218163807%2F6c2ab1b14c96ae5b6fb7a214d7393f6a%2Fymusic%2F525b%2F5458%2F050b%2Fe1b5cbadefc2937504d22a2de4410eb7.mp3%3Fvuutv%3DmcvPioxA76ZeRQW19QS1VTAjgH4yTz0LvUd544ylVX7tXX2pDzBCPJv%2BYXKgOrr6V%2BLx0MouxoNenaMDQwI3iXLClZlltRHniYP8%2FWybPcpfTNXSI%2FiTudQWX%2FTV%2Bnn3%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 255.492312
+        }
+      },
       {
         "key": "kugou:BF2DEB7BFC8C97E3C4A263C6BCAC77C5",
         "at": 1797581535209,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612180050%2F61d6f514d6ccd4499783c4d4062426cc%2Fv3%2F5b9834202642933a7e4f226b806bddff%2Fyp%2Ffull%2Fap1005_pi1_s2055073696.mp3",
           "lrc": "",
           "duration": 220.506303
-        }
-      },
-      {
-        "key": "kugou:2A480F248FC8652270EC1D2B540AC8BB",
-        "at": 1797526247994,
-        "track": {
-          "id": "2A480F248FC8652270EC1D2B540AC8BB",
-          "source": "kugou",
-          "name": "The King",
-          "artist": "Paperman",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250801/20250801153758421911.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218011500%2F1f2f5f377776ab1230be6264da33bb62%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F62391411418%2Fa570%2F0d00%2Fc355%2F215838a335ccee322b07798fb70fed71.mp3%3Fvuutv%3DHR%2FWgzw8bR26d4jwjO13B0iHcFdJUSXV99rOkqzNrBGtXRRYqX9vMxmkSwNoPcG%2FINv%2BVrTc%2FiVkg3Jxh2IMlQd7Mb5sUfka1FIgqrtL%2FkqhNnSASfb0tnr8A9VAnpMe%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "",
-          "duration": 166.153854
         }
       }
     ],
