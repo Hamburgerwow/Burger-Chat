@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797579852308,
+  "updatedAt": 1797579869571,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2898,
+      "plays": 2899,
       "sources": {
         "netease": 1326,
         "tencent": 9,
         "local": 8,
-        "kugou": 1413,
+        "kugou": 1414,
         "kuwo": 11,
         "migu": 5
       },
@@ -13931,6 +13931,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:C29F4BFF11AA7D0D24837FC6C81D22D0",
+        "at": 1797579863540,
+        "track": {
+          "id": "C29F4BFF11AA7D0D24837FC6C81D22D0",
+          "source": "kugou",
+          "name": "半斤八两",
+          "artist": "许冠杰",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20160907/20160907192520435931.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181544%2F72230ec9d70cc0a36dfa39ae20c05527%2Fv3%2Fc29f4bff11aa7d0d24837fc6c81d22d0%2Fyp%2Ffull%2Fap1005_pi1_s1953746498.mp3",
+          "lrc": "",
+          "duration": 140.068571
+        }
+      },
       {
         "key": "kugou:AD8EB669DE709BFBBF640EE282860A6F",
         "at": 1797579815041,
@@ -14364,21 +14379,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217192346%2F4532177df90466e494f7baeca86dc641%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19342531391%2Fa850%2Fa754%2F64ef%2Fc20d218e6b753d6eaf89ea03933f1243.mp3",
           "lrc": "",
           "duration": 195.01009
-        }
-      },
-      {
-        "key": "kugou:6D14620B7E33F2E0BCAF65FB10738651",
-        "at": 1797504932258,
-        "track": {
-          "id": "6D14620B7E33F2E0BCAF65FB10738651",
-          "source": "kugou",
-          "name": "Wanted",
-          "artist": "NOTD / Daya",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210826/20210826174634478308.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217191736%2F4d31a04b8056f5f51e06b4cef49ae4c5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19639801712%2F0df0%2F811a%2Fc81f%2F40a55a7fb803b69b07b60c1d13ffc6ea.mp3",
-          "lrc": "",
-          "duration": 160.997868
         }
       }
     ],
