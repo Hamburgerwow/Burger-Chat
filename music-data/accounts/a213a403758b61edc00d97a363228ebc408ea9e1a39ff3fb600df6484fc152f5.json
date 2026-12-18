@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797578424992,
+  "updatedAt": 1797578441002,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2886,
+      "plays": 2887,
       "sources": {
         "netease": 1326,
         "tencent": 9,
         "local": 8,
-        "kugou": 1401,
+        "kugou": 1402,
         "kuwo": 11,
         "migu": 5
       },
@@ -13931,6 +13931,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:E95D3856E0F3C2E4E2B8DB6FDA8A3926",
+        "at": 1797578432150,
+        "track": {
+          "id": "E95D3856E0F3C2E4E2B8DB6FDA8A3926",
+          "source": "kugou",
+          "name": "雨女",
+          "artist": "TsukiP",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240614/20240614175711312912.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181520%2Fab8d0a3a698f63ef70f0d057a703cd0a%2Fv3%2Fe95d3856e0f3c2e4e2b8db6fda8a3926%2Fyp%2Ffull%2Fap1005_pi1_s746329726.mp3",
+          "lrc": "",
+          "duration": 155.612494
+        }
+      },
       {
         "key": "kugou:325DB5E98D0B98FFC465F8F573C332F4",
         "at": 1797534883469,
@@ -14364,21 +14379,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171845%2F4f68b8d1e9a0b3d9c79f3d1df40c9632%2Fv3%2Fcba4ea61ec25bb57a20c2ed1086d2061%2Fyp%2Ffull%2Fap1005_pi1_s107434609.mp3",
           "lrc": "",
           "duration": 270.706666
-        }
-      },
-      {
-        "key": "kugou:6750732BB573CB232D3697DABB72DEFA",
-        "at": 1797503357590,
-        "track": {
-          "id": "6750732BB573CB232D3697DABB72DEFA",
-          "source": "kugou",
-          "name": "Fool For You",
-          "artist": "Kastra",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250208/20250208181418255267.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217185339%2F31e08a0617809c39cdfde4f79a215054%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F7275726832%2Fe0ee%2Fad12%2F9a79%2Fd014879a6cdbe04533d82eb2f4dc5a4a.mp3",
-          "lrc": "",
-          "duration": 207.272743
         }
       }
     ],
