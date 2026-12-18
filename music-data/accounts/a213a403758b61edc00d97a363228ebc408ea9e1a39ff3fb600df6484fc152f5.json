@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797603946698,
+  "updatedAt": 1797603962084,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2970,
+      "plays": 2971,
       "sources": {
         "netease": 1335,
         "tencent": 10,
         "local": 8,
-        "kugou": 1475,
+        "kugou": 1476,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:D5CA61A5B766BD234A702CB2B8B08AF9",
+        "at": 1797603946106,
+        "track": {
+          "id": "D5CA61A5B766BD234A702CB2B8B08AF9",
+          "source": "kugou",
+          "name": "愛言葉Ⅱ (爱的言语II)",
+          "artist": "初音ミク / DECO*27",
+          "album": "",
+          "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20241213/20241213193615809346.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612182224%2F52b449aacd9446ac8305dbff4f01a945%2Fv3%2Fd5ca61a5b766bd234a702cb2b8b08af9%2Fyp%2Ffull%2Fap1005_pi1_s1802957132.mp3",
+          "lrc": "",
+          "duration": 265.96678
+        }
+      },
       {
         "key": "kugou:E5875D3E89D577839BFD00E33C733C69",
         "at": 1797603893495,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218162023%2F1f7df52f441bc98ec30becf845c63f4e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F82181124630%2F8d4e%2F8229%2F29e6%2Feb46f5f6d71089919cef8843b635e8d6.mp3",
           "lrc": "",
           "duration": 149.565351
-        }
-      },
-      {
-        "key": "kugou:2531F283ECC7B39E22689C864E22C8DE",
-        "at": 1797580509162,
-        "track": {
-          "id": "2531F283ECC7B39E22689C864E22C8DE",
-          "source": "kugou",
-          "name": "เรื่องเมื่อคืน (昨晚的事)",
-          "artist": "SOYBAD",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250904/20250904000502534594.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218162008%2F86adea838a9dbb71e649a735b39efbf2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F44937544225%2F90d3%2F93f3%2F140d%2F10b2fcd49cb6150549979329406ffdc7.mp3",
-          "lrc": "",
-          "duration": 210
         }
       }
     ],
