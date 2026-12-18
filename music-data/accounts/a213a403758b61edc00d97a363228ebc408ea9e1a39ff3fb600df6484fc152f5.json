@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797611686989,
+  "updatedAt": 1797613621058,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2990,
+      "plays": 2992,
       "sources": {
         "netease": 1335,
         "tencent": 10,
         "local": 8,
-        "kugou": 1495,
+        "kugou": 1497,
         "kuwo": 11,
         "migu": 5
       },
@@ -13742,7 +13742,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 401,
+      "nights": 403,
       "mornings": 79
     },
     "bm:ach": {
@@ -13761,8 +13761,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:E5875D3E89D577839BFD00E33C733C69",
+        "at": 1797613615104,
+        "track": {
+          "id": "E5875D3E89D577839BFD00E33C733C69",
+          "source": "kugou",
+          "name": "Tiny Fractures",
+          "artist": "Tom Frane / RJ Pasin",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20231117/20231117042804369007.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261219013152%2Fdad8591b03e867cbc3f2d2797f3ba0f5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F31344928593%2Fe9af%2Fada4%2F9458%2F0fa80985ed250e10f04f10bcd7250895.flac",
+          "lrc": "",
+          "duration": 154.042562
+        }
+      },
+      {
         "key": "kugou:D5CA61A5B766BD234A702CB2B8B08AF9",
-        "at": 1797611598805,
+        "at": 1797613607534,
         "track": {
           "id": "D5CA61A5B766BD234A702CB2B8B08AF9",
           "source": "kugou",
@@ -13833,21 +13848,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612182318%2F9ab915cda615540620ef4fa3d22fcde0%2Fv3%2F4809ee31def9945c7751e3fd7bf7c009%2Fyp%2Ffull%2Fap1005_pi1_s1142827070.mp3",
           "lrc": "",
           "duration": 163.216802
-        }
-      },
-      {
-        "key": "kugou:E5875D3E89D577839BFD00E33C733C69",
-        "at": 1797603893495,
-        "track": {
-          "id": "E5875D3E89D577839BFD00E33C733C69",
-          "source": "kugou",
-          "name": "Tiny Fractures",
-          "artist": "Tom Frane / RJ Pasin",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20231117/20231117042804369007.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612182145%2F851d09de0cd53c2003691dc3dae034b8%2Fv3%2Fe5875d3e89d577839bfd00e33c733c69%2Fyp%2Ffull%2Fap1005_pi1_s39725650.mp3",
-          "lrc": "",
-          "duration": 154.042562
         }
       },
       {
