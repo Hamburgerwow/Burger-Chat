@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797578508346,
+  "updatedAt": 1797578523367,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2887,
+      "plays": 2888,
       "sources": {
         "netease": 1326,
         "tencent": 9,
         "local": 8,
-        "kugou": 1402,
+        "kugou": 1403,
         "kuwo": 11,
         "migu": 5
       },
@@ -13931,6 +13931,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:206FB73D81E142783DC0707E3362AD76",
+        "at": 1797578515090,
+        "track": {
+          "id": "206FB73D81E142783DC0707E3362AD76",
+          "source": "kugou",
+          "name": "相亲相爱",
+          "artist": "陈慧琳 / 张惠妹 / 孙楠 / 古淖文",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20201029/20201029040336308120.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181521%2F70b386bd488b930f5ae546a4126af5f9%2Fv3%2F206fb73d81e142783dc0707e3362ad76%2Fyp%2Ffull%2Fap1005_pi1_s41396190.mp3",
+          "lrc": "",
+          "duration": 421.12
+        }
+      },
       {
         "key": "kugou:E95D3856E0F3C2E4E2B8DB6FDA8A3926",
         "at": 1797578432150,
@@ -14364,21 +14379,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171846%2Fcf9e0fc17881a03dd22cd64f72b65566%2Fv3%2F59bd27d6d8f30512a4bb2b0b1328ef2d%2Fyp%2Ffull%2Fap1005_pi1_s2702031566.mp3",
           "lrc": "",
           "duration": 192.727278
-        }
-      },
-      {
-        "key": "kugou:CBA4EA61EC25BB57A20C2ED1086D2061",
-        "at": 1797504358432,
-        "track": {
-          "id": "CBA4EA61EC25BB57A20C2ED1086D2061",
-          "source": "kugou",
-          "name": "Let Me Be With You",
-          "artist": "ラウンド・テーブル",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20150718/20150718114103416375.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171845%2F4f68b8d1e9a0b3d9c79f3d1df40c9632%2Fv3%2Fcba4ea61ec25bb57a20c2ed1086d2061%2Fyp%2Ffull%2Fap1005_pi1_s107434609.mp3",
-          "lrc": "",
-          "duration": 270.706666
         }
       }
     ],
