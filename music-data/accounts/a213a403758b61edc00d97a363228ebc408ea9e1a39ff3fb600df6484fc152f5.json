@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797579940365,
+  "updatedAt": 1797579952415,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2899,
+      "plays": 2900,
       "sources": {
         "netease": 1326,
         "tencent": 9,
         "local": 8,
-        "kugou": 1414,
+        "kugou": 1415,
         "kuwo": 11,
         "migu": 5
       },
@@ -13931,6 +13931,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:82B7C4FF83C21D4C0D843EAAD9C4D0A1",
+        "at": 1797579942809,
+        "track": {
+          "id": "82B7C4FF83C21D4C0D843EAAD9C4D0A1",
+          "source": "kugou",
+          "name": "roundabout",
+          "artist": "fcj / Ivoris / RYCE",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220224/20220224092401686209.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181545%2F386b24bedfe7700afe5948e7c9320554%2Fv3%2F82b7c4ff83c21d4c0d843eaad9c4d0a1%2Fyp%2Ffull%2Fap1005_pi1_s676946036.mp3",
+          "lrc": "",
+          "duration": 132.931043
+        }
+      },
       {
         "key": "kugou:C29F4BFF11AA7D0D24837FC6C81D22D0",
         "at": 1797579863540,
@@ -14364,21 +14379,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217211319%2Fecbd68d3978e3814dd35132f275be1f3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58364590379%2F6747%2Fb56e%2F2577%2Fa4e2bd1e7c331957253b64fabfc0e54b.mp3",
           "lrc": "",
           "duration": 224.272312
-        }
-      },
-      {
-        "key": "kugou:204CCA9CD3C7DA9C43BAA5FEBC44F9C4",
-        "at": 1797507791417,
-        "track": {
-          "id": "204CCA9CD3C7DA9C43BAA5FEBC44F9C4",
-          "source": "kugou",
-          "name": "Blissful",
-          "artist": "Ehrling",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101133751189688.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217192346%2F4532177df90466e494f7baeca86dc641%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19342531391%2Fa850%2Fa754%2F64ef%2Fc20d218e6b753d6eaf89ea03933f1243.mp3",
-          "lrc": "",
-          "duration": 195.01009
         }
       }
     ],
