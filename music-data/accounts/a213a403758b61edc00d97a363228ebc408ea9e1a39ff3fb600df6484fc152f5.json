@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797585344936,
+  "updatedAt": 1797585365795,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2945,
+      "plays": 2946,
       "sources": {
         "netease": 1335,
         "tencent": 10,
         "local": 8,
-        "kugou": 1450,
+        "kugou": 1451,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:697712B7504DA5541C3ED4D117AE1018",
+        "at": 1797585354091,
+        "track": {
+          "id": "697712B7504DA5541C3ED4D117AE1018",
+          "source": "kugou",
+          "name": "如果当时",
+          "artist": "许嵩",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260318/20260318044711616290.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218174051%2Fe75c2f74458803040383ccc0a6a018ef%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F84985705235%2F0f77%2Ff728%2F1a69%2F8490907bb0c0cdf5ad6a7037b9f79090.mp3",
+          "lrc": "",
+          "duration": 314.839365
+        }
+      },
       {
         "key": "kugou:04BF97D7F46445917D6AD69113C476EB",
         "at": 1797585336085,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181544%2F72230ec9d70cc0a36dfa39ae20c05527%2Fv3%2Fc29f4bff11aa7d0d24837fc6c81d22d0%2Fyp%2Ffull%2Fap1005_pi1_s1953746498.mp3",
           "lrc": "",
           "duration": 140.068571
-        }
-      },
-      {
-        "key": "kugou:AD8EB669DE709BFBBF640EE282860A6F",
-        "at": 1797579815041,
-        "track": {
-          "id": "AD8EB669DE709BFBBF640EE282860A6F",
-          "source": "kugou",
-          "name": "ภพเธอ (Fated)(From \"ภพเธอ Love Upon a Time\")",
-          "artist": "FirstOne",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260324/20260324171421280547.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218160830%2F5796ec447d57076911294e0838fda748%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F79153973253%2Ff7ad%2F55e8%2F1cf7%2F710e8a912f6e6c236d5a45745bfc5705.mp3",
-          "lrc": "",
-          "duration": 250.455986
         }
       }
     ],
