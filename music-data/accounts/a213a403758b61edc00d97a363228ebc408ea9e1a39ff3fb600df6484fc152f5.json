@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797579977235,
+  "updatedAt": 1797580991859,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,9 +175,7 @@
             "album": "",
             "pub": 0
           }
-        ],
-        "coverSrc": "platform",
-        "coverAt": 1797578411492
+        ]
       },
       {
         "key": "imp-kugou-user-16",
@@ -13874,12 +13872,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2900,
+      "plays": 2911,
       "sources": {
-        "netease": 1326,
-        "tencent": 9,
+        "netease": 1327,
+        "tencent": 10,
         "local": 8,
-        "kugou": 1415,
+        "kugou": 1424,
         "kuwo": 11,
         "migu": 5
       },
@@ -13932,8 +13930,158 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:809100072FA6277D87A9FC256245E3F9",
+        "at": 1797580969298,
+        "track": {
+          "id": "809100072FA6277D87A9FC256245E3F9",
+          "source": "kugou",
+          "name": "夏染",
+          "artist": "Cloud3 Lab",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260825/20260825093730971152.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181602%2F39d836571c3c782c28c49406688a8483%2Fv3%2F809100072fa6277d87a9fc256245e3f9%2Fyp%2Ffull%2Fap1005_pi1_s1194633948.mp3",
+          "lrc": "",
+          "duration": 132.624988
+        }
+      },
+      {
+        "key": "tencent:004QHZJl2liQI1",
+        "at": 1797580766184,
+        "track": {
+          "id": "004QHZJl2liQI1",
+          "source": "tencent",
+          "name": "DFKHB (Phonk)",
+          "artist": "DJA乐",
+          "album": "",
+          "cover": "https://y.qq.com/music/photo_new/T002R800x800M000003NJC0X13lS5Q.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fws.stream.qqmusic.qq.com%2FC200004QHZJl2liQI1.m4a%3Fguid%3Dapi.vkeys.cn%26vkey%3D0A0163CF226A7E3C34872780EF238762E4ABBC8B3320421A185842E3233392678D951ADC792DC3BE157E6F1C0DCFB660FE1BA53C97F9480E__v2b94c108%26uin%3D1152921505349757380%26fromtag%3D0%26src%3DC200003yyCdA2SBQ0i.m4a%26trace%3D0a5bd36d2787c42d",
+          "lrc": "",
+          "duration": 113.359818
+        }
+      },
+      {
+        "key": "kugou:603DC192911733D818CD1B8F5D275F91",
+        "at": 1797580665319,
+        "track": {
+          "id": "603DC192911733D818CD1B8F5D275F91",
+          "source": "kugou",
+          "name": "Say So (Japanese Version)",
+          "artist": "Rainych",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220628/20220628120805148209.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218162240%2F7a484cb4f22c5eb8b6ded13fad5334b8%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F60670542841%2Fd374%2F51b7%2F6736%2F640136590ddcf88c4a01657afe67a3a7.mp3",
+          "lrc": "",
+          "duration": 242.393106
+        }
+      },
+      {
+        "key": "kugou:24F02FB6D524DDF88ED3DB73DBC8C7A0",
+        "at": 1797580588939,
+        "track": {
+          "id": "24F02FB6D524DDF88ED3DB73DBC8C7A0",
+          "source": "kugou",
+          "name": "ใครเพื่อนแก",
+          "artist": "Bamm",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220811/20220811142406772134.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218162123%2Fc212edade1be9d272dde82d11dc1af84%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F78136204667%2F24f3%2F21a5%2Fc43e%2F06afacfed8e0978c4d3ef723e0ffc63d.mp3",
+          "lrc": "",
+          "duration": 248.333333
+        }
+      },
+      {
+        "key": "kugou:2345AB90879AE221FAE8B57802ECFFDF",
+        "at": 1797580530462,
+        "track": {
+          "id": "2345AB90879AE221FAE8B57802ECFFDF",
+          "source": "kugou",
+          "name": "呆头鸟",
+          "artist": "礼越",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260813/20260813100230371549.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218162023%2F1f7df52f441bc98ec30becf845c63f4e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F82181124630%2F8d4e%2F8229%2F29e6%2Feb46f5f6d71089919cef8843b635e8d6.mp3",
+          "lrc": "",
+          "duration": 149.565351
+        }
+      },
+      {
+        "key": "kugou:2531F283ECC7B39E22689C864E22C8DE",
+        "at": 1797580509162,
+        "track": {
+          "id": "2531F283ECC7B39E22689C864E22C8DE",
+          "source": "kugou",
+          "name": "เรื่องเมื่อคืน (昨晚的事)",
+          "artist": "SOYBAD",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250904/20250904000502534594.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218162008%2F86adea838a9dbb71e649a735b39efbf2%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F44937544225%2F90d3%2F93f3%2F140d%2F10b2fcd49cb6150549979329406ffdc7.mp3",
+          "lrc": "",
+          "duration": 210
+        }
+      },
+      {
+        "key": "kugou:ACA7DA83022AE855AE3E0CBE2DCAC959",
+        "at": 1797580470338,
+        "track": {
+          "id": "ACA7DA83022AE855AE3E0CBE2DCAC959",
+          "source": "kugou",
+          "name": "泡泡",
+          "artist": "AB陈宥羽 / 菜圆圆",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250710/20250710192251672642.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181554%2Fd55f7ee5d4e2166b774a970fc0c1792e%2Fv3%2Faca7da83022ae855ae3e0cbe2dcac959%2Fyp%2Ffull%2Fap1005_pi1_s2578031538.mp3",
+          "lrc": "",
+          "duration": 205.312517
+        }
+      },
+      {
+        "key": "netease:1347136356",
+        "at": 1797580404714,
+        "track": {
+          "id": "1347136356",
+          "source": "netease",
+          "name": "Who You Foolin",
+          "artist": "Gunna",
+          "album": "",
+          "cover": "https://p2.music.126.net/GeYEpZKavahiKNf_TfllMg==/109951163909548857.jpg?param=240y240",
+          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=1347136356",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1347136356",
+          "duration": 152
+        }
+      },
+      {
+        "key": "kugou:9859AD4620F09D35D1F1C1A2E4DD1CBD",
+        "at": 1797580302046,
+        "track": {
+          "id": "9859AD4620F09D35D1F1C1A2E4DD1CBD",
+          "source": "kugou",
+          "name": "find my way",
+          "artist": "fcj / Moon Jelly / shirovw",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260717/20260717005922328975.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181551%2F3df96cd908fe416c0fe4aaf0241119f4%2Fv3%2F9859ad4620f09d35d1f1c1a2e4dd1cbd%2Fyp%2Ffull%2Fap1005_pi1_s4042434335.mp3",
+          "lrc": "",
+          "duration": 270.344829
+        }
+      },
+      {
+        "key": "kugou:1E93D3D628B2AD72E31A794E68909708",
+        "at": 1797580185917,
+        "track": {
+          "id": "1E93D3D628B2AD72E31A794E68909708",
+          "source": "kugou",
+          "name": "MILLION DOLLAR BABY (VHS)",
+          "artist": "Tommy Richman",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240504/20240504035801880684.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181549%2F08411efe5293151b47608cf34b453b58%2Fv3%2F1e93d3d628b2ad72e31a794e68909708%2Fyp%2Ffull%2Fap1005_pi1_s947668299.mp3",
+          "lrc": "",
+          "duration": 155.151927
+        }
+      },
+      {
         "key": "kugou:82B7C4FF83C21D4C0D843EAAD9C4D0A1",
-        "at": 1797579942809,
+        "at": 1797579974094,
         "track": {
           "id": "82B7C4FF83C21D4C0D843EAAD9C4D0A1",
           "source": "kugou",
@@ -14229,156 +14377,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218000628%2F568ee2e014044b1f9aba5f110a058bd1%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19289255084%2Fb6ae%2F60d7%2Fdc66%2Faa2b66aac638ce1adecde4908b29abd5.flac",
           "lrc": "",
           "duration": 174.19356
-        }
-      },
-      {
-        "key": "kugou:EFB2D74D5884D26F00DEFFDC2EF6EFBA",
-        "at": 1797522047226,
-        "track": {
-          "id": "EFB2D74D5884D26F00DEFFDC2EF6EFBA",
-          "source": "kugou",
-          "name": "いますぐ輪廻",
-          "artist": "なきそ",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260606/20260606234611308620.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218000255%2F0f24a0c2b9b2589fa488e70ad1461890%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61493814416%2Fc0b6%2Fe08e%2Fe07c%2Facd2cac56abebdfffe1a73cb2e12b0d9.flac",
-          "lrc": "",
-          "duration": 122.482766
-        }
-      },
-      {
-        "key": "kugou:98EB07AD8EAF74BF56DECE55518AD63E",
-        "at": 1797521854223,
-        "track": {
-          "id": "98EB07AD8EAF74BF56DECE55518AD63E",
-          "source": "kugou",
-          "name": "Bleeding Love",
-          "artist": "Ni/Co",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160441821685.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218000221%2Fbfb641dfb2ddeb16c5a8a76e9f744931%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28558814200%2F1384%2F2763%2Fd653%2Fe98fb0df97600768fc49536867fcafe3.flac",
-          "lrc": "",
-          "duration": 152.020657
-        }
-      },
-      {
-        "key": "kugou:F4A4761F9F538BAABDE1C08A390148CB",
-        "at": 1797521809948,
-        "track": {
-          "id": "F4A4761F9F538BAABDE1C08A390148CB",
-          "source": "kugou",
-          "name": "Met you and smells guud",
-          "artist": "KBShinya",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230130/20230130164241694270.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217234835%2Fd2f1242016541d3bc62e05a0b1c6cae3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F14084497967%2Fd9c5%2F8889%2F6942%2F160453206307b0f2d2f87d1de952dbad.mp3%3Fvuutv%3Di%2FGtxG2z6YlPTo2Bz%2FnQ9hmZ9TujGwciSbKVmC2RTYv0ZpBZ32GcCT%2BeHqMTxxT7bBpQRnI%2FJ%2FOF2KL1RAXyMAVp7q757%2Fy6hRu4GdThPPlO25NSEyVmZSAtZ8tvL38Q%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "",
-          "duration": 218.823537
-        }
-      },
-      {
-        "key": "kugou:124A836FF541DAB4A6C6600ACD345102",
-        "at": 1797521010701,
-        "track": {
-          "id": "124A836FF541DAB4A6C6600ACD345102",
-          "source": "kugou",
-          "name": "3 Strikes (Explicit)",
-          "artist": "Terror Jr",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250814/20250814193413502734.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217234820%2Fcb449e16b9a6bcc27fa2a99b654556f7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28547460609%2Fb751%2Fab52%2F8bd5%2F809b819839a1ee6ab0e21194f0d94b48.flac",
-          "lrc": "",
-          "duration": 204.756462
-        }
-      },
-      {
-        "key": "kugou:DF70F38E22CD0720831A1D500BE7A473",
-        "at": 1797520898347,
-        "track": {
-          "id": "DF70F38E22CD0720831A1D500BE7A473",
-          "source": "kugou",
-          "name": "MAGENTA POTION (Extended Mix)",
-          "artist": "EmoCosine",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20211106/20211106165900557772.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217234307%2Ffbec5a5cd64b6162137382be68e8c689%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11536493581%2F83fd%2F4706%2F4f51%2F7975d4b03b2a8d9a415c481babf6c9b6.flac",
-          "lrc": "",
-          "duration": 211.2
-        }
-      },
-      {
-        "key": "kugou:B5A97AF4BC70A3962CFDB3C534DB8ED6",
-        "at": 1797514527887,
-        "track": {
-          "id": "B5A97AF4BC70A3962CFDB3C534DB8ED6",
-          "source": "kugou",
-          "name": "愛♡スクリ～ム! (我更喜欢你)",
-          "artist": "AiScReam",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241218/20241218142002471826.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612172135%2F617ecd91b00a37a3a0b60edc1c8bccbb%2Fv3%2Fb5a97af4bc70a3962cfdb3c534db8ed6%2Fyp%2Ffull%2Fap1005_pi1_s3856856450.mp3",
-          "lrc": "",
-          "duration": 262.106666
-        }
-      },
-      {
-        "key": "kugou:CDAE8C7E2FAF7F08DC18E78A1D65117B",
-        "at": 1797514503870,
-        "track": {
-          "id": "CDAE8C7E2FAF7F08DC18E78A1D65117B",
-          "source": "kugou",
-          "name": "美人鱼",
-          "artist": "林俊杰",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250221/20250221180752107045.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217213340%2F539a81a0795fbcdd67003113228f030b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61760420200%2F24d4%2Fadf9%2Fea08%2Ff313d7cd227e37e697bba83a2378accb.flac",
-          "lrc": "",
-          "duration": 252.122267
-        }
-      },
-      {
-        "key": "kugou:D2CAC573B53AE8A360C8C32263B9482A",
-        "at": 1797512449054,
-        "track": {
-          "id": "D2CAC573B53AE8A360C8C32263B9482A",
-          "source": "kugou",
-          "name": "Love Me Like You Do",
-          "artist": "Ellie Goulding",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250207/20250207161227687229.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217212110%2Fc1afbb476aa3e4ffcb403a489c57c099%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32370029021%2Fcee7%2F7117%2Fd215%2Fda79e1087d6bd54f7f1d97d037c22138.mp3",
-          "lrc": "",
-          "duration": 250.334331
-        }
-      },
-      {
-        "key": "kugou:D1912B08E1596A9FF593BB6DC669B632",
-        "at": 1797511720110,
-        "track": {
-          "id": "D1912B08E1596A9FF593BB6DC669B632",
-          "source": "kugou",
-          "name": "神っぽいな (像神一样呐)",
-          "artist": "ピノキオピー / 初音ミク",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250221/20250221114613946077.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612172048%2Fe035fda59635faa0473910a81d335efd%2Fv3%2Fd1912b08e1596a9ff593bb6dc669b632%2Fyp%2Ffull%2Fap1005_pi1_s3736108893.mp3",
-          "lrc": "",
-          "duration": 203.76043
-        }
-      },
-      {
-        "key": "kugou:F9B8A2A89BDFB002B721028C8C3FFED4",
-        "at": 1797511700847,
-        "track": {
-          "id": "F9B8A2A89BDFB002B721028C8C3FFED4",
-          "source": "kugou",
-          "name": "Cánh Hoa Héo Tàn (AnhVu Remix)",
-          "artist": "mochiii",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250224/20250224170816997821.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261217211319%2Fecbd68d3978e3814dd35132f275be1f3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58364590379%2F6747%2Fb56e%2F2577%2Fa4e2bd1e7c331957253b64fabfc0e54b.mp3",
-          "lrc": "",
-          "duration": 224.272312
         }
       }
     ],
