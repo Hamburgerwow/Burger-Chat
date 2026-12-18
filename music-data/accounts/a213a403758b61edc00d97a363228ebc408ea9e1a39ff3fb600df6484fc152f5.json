@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797581106252,
+  "updatedAt": 1797581193597,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2912,
+      "plays": 2913,
       "sources": {
         "netease": 1328,
         "tencent": 10,
         "local": 8,
-        "kugou": 1424,
+        "kugou": 1425,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:CC4B63A399290FC3E930FBF645A8BFFA",
+        "at": 1797581187617,
+        "track": {
+          "id": "CC4B63A399290FC3E930FBF645A8BFFA",
+          "source": "kugou",
+          "name": "What Do You Mean?",
+          "artist": "Justin Bieber",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20200909/20200909122402570378.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218163126%2F1f6c787482867ce55521b13f75c5c2cd%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28481778712%2Fda19%2F6a20%2F33ae%2Ff7337a2d416112332bf07534235bec93.mp3",
+          "lrc": "",
+          "duration": 207.546666
+        }
+      },
       {
         "key": "netease:809100072FA6277D87A9FC256245E3F9",
         "at": 1797581070183,
@@ -14027,21 +14042,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181528%2F636a58e12b458a4503890586fef00374%2Fv3%2F102f36c4dd899ca8aeb93089f685959b%2Fyp%2Ffull%2Fap1005_pi1_s352509514.mp3",
           "lrc": "",
           "duration": 163.69941
-        }
-      },
-      {
-        "key": "kugou:CC4B63A399290FC3E930FBF645A8BFFA",
-        "at": 1797578842270,
-        "track": {
-          "id": "CC4B63A399290FC3E930FBF645A8BFFA",
-          "source": "kugou",
-          "name": "What Do You Mean?",
-          "artist": "Justin Bieber",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20200909/20200909122402570378.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218155220%2F71abec9728d19e7e9eb8bdf6d6ca2c47%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28481778712%2Fda19%2F6a20%2F33ae%2Ff7337a2d416112332bf07534235bec93.mp3",
-          "lrc": "",
-          "duration": 207.546666
         }
       },
       {
