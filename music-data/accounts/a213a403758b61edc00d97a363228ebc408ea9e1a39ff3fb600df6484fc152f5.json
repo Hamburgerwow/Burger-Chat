@@ -3,811 +3,957 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797620221242,
+  "updatedAt": 1797620819590,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
       {
         "key": "imp-kugou-user-27",
-        "platform": "kugou",
-        "id": "27",
         "title": "GIVE纯音乐",
-        "count": 72,
+        "display": "GIVE纯音乐",
+        "platform": "kugou",
+        "source": "kugou",
+        "id": "27",
         "cover": "https://c1.kgimg.com/custom/{size}/20251219/20251219001030519645.jpg",
-        "demo": 0,
+        "count": 72,
         "updatedAt": 1797619003948,
+        "demo": 0,
         "tracks": [
           {
             "name": "DFKHB (Phonk)",
             "artist": "DJA乐",
             "dur": "1:53",
-            "cover": "https://imge.kugou.com/stdmusic/400/20251210/20251210160841236601.jpg",
+            "rawDur": 113,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20251210/20251210160841236601.jpg",
             "lrc": "",
             "id": "0CE51FE499D74806A780CA5F3DC5561B",
             "src": "kugou",
-            "rawDur": 113
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Afterlife",
             "artist": "ADTurnUp",
             "dur": "2:30",
-            "cover": "https://imge.kugou.com/stdmusic/400/20251027/20251027202420320532.jpg",
+            "rawDur": 150,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20251027/20251027202420320532.jpg",
             "lrc": "",
             "id": "B845F61617B56F9847426BFCE86C2CB5",
             "src": "kugou",
-            "rawDur": 150
+            "album": "",
+            "pub": 0
           },
           {
             "name": "魔法少女達の百年祭",
             "artist": "上海アリス幻樂団",
             "dur": "2:33",
-            "cover": "https://imge.kugou.com/stdmusic/400/20241227/20241227181436696934.jpg",
+            "rawDur": 153,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20241227/20241227181436696934.jpg",
             "lrc": "",
             "id": "51A6D4B47467A4D147142209CFB4AAA1",
             "src": "kugou",
-            "rawDur": 153
+            "album": "",
+            "pub": 0
           },
           {
             "name": "夏染",
             "artist": "Cloud3 Lab",
             "dur": "2:12",
-            "cover": "https://imge.kugou.com/stdmusic/400/20260825/20260825093730971152.jpg",
+            "rawDur": 132,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20260825/20260825093730971152.jpg",
             "lrc": "",
             "id": "809100072FA6277D87A9FC256245E3F9",
             "src": "kugou",
-            "rawDur": 132
+            "album": "",
+            "pub": 0
           },
           {
             "name": "月茶会",
             "artist": "灰澈",
             "dur": "3:06",
-            "cover": "https://imge.kugou.com/stdmusic/400/20240508/20240508161315403798.jpg",
+            "rawDur": 186,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20240508/20240508161315403798.jpg",
             "lrc": "",
             "id": "9DA50A3AD9429BBBAFE88512B54C5A02",
             "src": "kugou",
-            "rawDur": 186
+            "album": "",
+            "pub": 0
           },
           {
             "name": "ICEMAN (FREEZE THE WORLD)",
             "artist": "Drake / Forgotten",
             "dur": "2:36",
-            "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20241216/20241216203707451373.jpg",
+            "rawDur": 156,
             "url": "",
+            "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20241216/20241216203707451373.jpg",
             "lrc": "",
             "id": "52E4C357649D6B415040ACF1771B86FC",
             "src": "kugou",
-            "rawDur": 156
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Remember",
             "artist": "PIKASONIC",
             "dur": "3:45",
-            "cover": "https://imge.kugou.com/stdmusic/400/20230113/20230113164714190756.jpg",
+            "rawDur": 225,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20230113/20230113164714190756.jpg",
             "lrc": "",
             "id": "262074CB47FB7B675F00F8DC241C1939",
             "src": "kugou",
-            "rawDur": 225
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Silverdust",
             "artist": "Geoxor",
             "dur": "4:21",
-            "cover": "https://imge.kugou.com/stdmusic/400/20240429/20240429204904241561.jpg",
+            "rawDur": 261,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20240429/20240429204904241561.jpg",
             "lrc": "",
             "id": "CBEAF0DAB7E9DBC05A64D06D90F77E2C",
             "src": "kugou",
-            "rawDur": 261
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Stay with me",
             "artist": "Explore.7",
             "dur": "2:39",
-            "cover": "https://imge.kugou.com/stdmusic/400/20260131/20260131154224297424.jpg",
+            "rawDur": 159,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20260131/20260131154224297424.jpg",
             "lrc": "",
             "id": "453D4149D3E6692BFC408971D40D686D",
             "src": "kugou",
-            "rawDur": 159
+            "album": "",
+            "pub": 0
           },
           {
             "name": "MONTAGEM 486",
             "artist": "XRAY / LumynX",
             "dur": "1:58",
-            "cover": "https://imge.kugou.com/stdmusic/400/20251113/20251113174230823800.jpg",
+            "rawDur": 118,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20251113/20251113174230823800.jpg",
             "lrc": "",
             "id": "8B8B6DD79B29E226E06F1F31D064CA84",
             "src": "kugou",
-            "rawDur": 118
+            "album": "",
+            "pub": 0
           },
           {
             "name": "China-A",
             "artist": "徐梦圆",
             "dur": "3:33",
-            "cover": "https://imge.kugou.com/stdmusic/400/20200909/20200909134930940258.jpg",
+            "rawDur": 213,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20200909/20200909134930940258.jpg",
             "lrc": "",
             "id": "1CCE1B4087592451C8046020036D2967",
             "src": "kugou",
-            "rawDur": 213
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Love Yo (宿命感)",
             "artist": "DJSKing",
             "dur": "2:52",
-            "cover": "https://imge.kugou.com/stdmusic/400/20251117/20251117171526234022.jpg",
+            "rawDur": 172,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20251117/20251117171526234022.jpg",
             "lrc": "",
             "id": "AB9E572CAAED8AF749AF377861BCF81B",
             "src": "kugou",
-            "rawDur": 172
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Love Yo (氛围感)",
             "artist": "Pradaxi",
             "dur": "2:56",
-            "cover": "https://imge.kugou.com/stdmusic/400/20251030/20251030162441123121.jpg",
+            "rawDur": 176,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20251030/20251030162441123121.jpg",
             "lrc": "",
             "id": "E0C77436856C25A29DB19939A6444FE0",
             "src": "kugou",
-            "rawDur": 176
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Caught In Trap",
             "artist": "NULL",
             "dur": "2:08",
-            "cover": "https://imge.kugou.com/stdmusic/400/20250905/20250905142253194456.jpg",
+            "rawDur": 128,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20250905/20250905142253194456.jpg",
             "lrc": "",
             "id": "B8C06E9D14D2827119683DE4092641D5",
             "src": "kugou",
-            "rawDur": 128
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Got It",
             "artist": "凇仔",
             "dur": "2:08",
-            "cover": "https://imge.kugou.com/stdmusic/400/20251205/20251205212912287690.jpg",
+            "rawDur": 128,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20251205/20251205212912287690.jpg",
             "lrc": "",
             "id": "ACFDFACEC96AA61E471D0F2336F5ADB1",
             "src": "kugou",
-            "rawDur": 128
+            "album": "",
+            "pub": 0
           },
           {
             "name": "3：30PM",
             "artist": "しゃろう",
             "dur": "2:20",
-            "cover": "https://imge.kugou.com/stdmusic/400/20240701/20240701113305736553.jpg",
+            "rawDur": 140,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20240701/20240701113305736553.jpg",
             "lrc": "",
             "id": "D7015C8E81F81F284EDF56D424DE5B7C",
             "src": "kugou",
-            "rawDur": 140
+            "album": "",
+            "pub": 0
           },
           {
             "name": "MALVADO DE VAPO (FUNK)",
             "artist": "顾奈Ya",
             "dur": "2:02",
-            "cover": "https://imge.kugou.com/stdmusic/400/20250901/20250901172241129695.jpg",
+            "rawDur": 122,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20250901/20250901172241129695.jpg",
             "lrc": "",
             "id": "0049CF1AA8DE514B01B4BD95208DC07C",
             "src": "kugou",
-            "rawDur": 122
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Galaxy",
             "artist": "Geoxor",
             "dur": "3:38",
-            "cover": "https://imge.kugou.com/stdmusic/400/20210210/20210210205004588526.jpg",
+            "rawDur": 218,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20210210/20210210205004588526.jpg",
             "lrc": "",
             "id": "EA7A6F31AF69D470BC1B02935AC42025",
             "src": "kugou",
-            "rawDur": 218
+            "album": "",
+            "pub": 0
           },
           {
             "name": "ZYRE (SLOWED)",
             "artist": "Zynyx / KREZUS",
             "dur": "1:58",
-            "cover": "https://imge.kugou.com/stdmusic/400/20251011/20251011015632181338.jpg",
+            "rawDur": 118,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20251011/20251011015632181338.jpg",
             "lrc": "",
             "id": "1EABAB351C69E9560BA45606D54AE2F4",
             "src": "kugou",
-            "rawDur": 118
+            "album": "",
+            "pub": 0
           },
           {
             "name": "This Club is Not 4 U",
             "artist": "EmoCosine / Shin DongHun",
             "dur": "3:09",
-            "cover": "https://imge.kugou.com/stdmusic/400/20260511/20260511001317491502.jpg",
+            "rawDur": 189,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20260511/20260511001317491502.jpg",
             "lrc": "",
             "id": "15910C43F804884F0A1188667285C228",
             "src": "kugou",
-            "rawDur": 189
+            "album": "",
+            "pub": 0
           },
           {
             "name": "My Darling",
             "artist": "FLAVOREALM!味之领域 / Dyako",
             "dur": "3:39",
-            "cover": "https://imge.kugou.com/stdmusic/400/20240924/20240924144601967508.jpg",
+            "rawDur": 219,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20240924/20240924144601967508.jpg",
             "lrc": "",
             "id": "28380272513D0226A263CD37644931C7",
             "src": "kugou",
-            "rawDur": 219
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Moneko",
             "artist": "Geoxor",
             "dur": "2:48",
-            "cover": "https://imge.kugou.com/stdmusic/400/20200716/20200716144810887098.jpg",
+            "rawDur": 168,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20200716/20200716144810887098.jpg",
             "lrc": "",
             "id": "1CC0297CD792CFFA42B224AAA9E0019C",
             "src": "kugou",
-            "rawDur": 168
+            "album": "",
+            "pub": 0
           },
           {
             "name": "0.0?",
             "artist": "TSAR",
             "dur": "2:58",
-            "cover": "https://imge.kugou.com/stdmusic/400/20170825/20170825180107249161.jpg",
+            "rawDur": 178,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20170825/20170825180107249161.jpg",
             "lrc": "",
             "id": "7BA66F5CE196AD31747A106BC52FE992",
             "src": "kugou",
-            "rawDur": 178
+            "album": "",
+            "pub": 0
           },
           {
             "name": "フンフンフン♪だよ、らき☆すた (Fun Fun Fun dayo, Lucky Star)",
             "artist": "神前暁",
             "dur": "1:40",
-            "cover": "https://imge.kugou.com/stdmusic/400/20241029/20241029161103147608.jpg",
+            "rawDur": 100,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20241029/20241029161103147608.jpg",
             "lrc": "",
             "id": "9E382EB7130C9704BB7447CD2F807AA1",
             "src": "kugou",
-            "rawDur": 100
+            "album": "",
+            "pub": 0
           },
           {
             "name": "水谷家の食卓",
             "artist": "中山真斗",
             "dur": "1:58",
-            "cover": "https://imge.kugou.com/stdmusic/400/20240326/20240326165307700637.jpg",
+            "rawDur": 118,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20240326/20240326165307700637.jpg",
             "lrc": "",
             "id": "05BCDC19733B4D9D20D02923CED6FBDC",
             "src": "kugou",
-            "rawDur": 118
+            "album": "",
+            "pub": 0
           },
           {
             "name": "cyanic",
             "artist": "LhoU",
             "dur": "2:48",
-            "cover": "https://imge.kugou.com/stdmusic/400/20150720/20150720125317560784.jpg",
+            "rawDur": 168,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20150720/20150720125317560784.jpg",
             "lrc": "",
             "id": "2EDED30DCC4BB5360359CDE3DF33F2D9",
             "src": "kugou",
-            "rawDur": 168
+            "album": "",
+            "pub": 0
           },
           {
             "name": "いつもの風景から始まる物語",
             "artist": "神前暁",
             "dur": "3:52",
-            "cover": "https://imge.kugou.com/stdmusic/400/20201007/20201007084330326933.jpg",
+            "rawDur": 232,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20201007/20201007084330326933.jpg",
             "lrc": "",
             "id": "C67A3AD015FADC23FAE7C8D8256852D3",
             "src": "kugou",
-            "rawDur": 232
+            "album": "",
+            "pub": 0
           },
           {
             "name": "FC - 玛丽医生 - BGM",
             "artist": "GMR",
             "dur": "2:34",
-            "cover": "https://imge.kugou.com/stdmusic/400/20150720/20150720181109323468.jpg",
+            "rawDur": 154,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20150720/20150720181109323468.jpg",
             "lrc": "",
             "id": "4BB7007D8642A282D4732DA744717535",
             "src": "kugou",
-            "rawDur": 154
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Color-X (3D版)",
             "artist": "徐梦圆",
             "dur": "4:04",
-            "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101151206668973.jpg",
+            "rawDur": 244,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101151206668973.jpg",
             "lrc": "",
             "id": "0DA56F3F268C06E3DD87247ED49FD862",
             "src": "kugou",
-            "rawDur": 244
+            "album": "",
+            "pub": 0
           },
           {
             "name": "ぷわぷわり (轻飘飘)",
             "artist": "中山真斗",
             "dur": "1:37",
-            "cover": "https://imge.kugou.com/stdmusic/400/20240326/20240326165307700637.jpg",
+            "rawDur": 97,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20240326/20240326165307700637.jpg",
             "lrc": "",
             "id": "B020DF635EF8F1EECA799A0DF22F641A",
             "src": "kugou",
-            "rawDur": 97
+            "album": "",
+            "pub": 0
           },
           {
             "name": "环岛庆典",
             "artist": "曾志豪",
             "dur": "2:14",
-            "cover": "https://imge.kugou.com/stdmusic/400/20150718/20150718125640180710.jpg",
+            "rawDur": 134,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20150718/20150718125640180710.jpg",
             "lrc": "",
             "id": "0CC3318315A9F39FC3B37FD67F7D4142",
             "src": "kugou",
-            "rawDur": 134
+            "album": "",
+            "pub": 0
           },
           {
             "name": "单车之旅",
             "artist": "曾志豪",
             "dur": "2:18",
-            "cover": "https://imge.kugou.com/stdmusic/400/20150718/20150718125640180710.jpg",
+            "rawDur": 138,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20150718/20150718125640180710.jpg",
             "lrc": "",
             "id": "5A5A4F05568DB1282C20C398045FF0A7",
             "src": "kugou",
-            "rawDur": 138
+            "album": "",
+            "pub": 0
           },
           {
             "name": "A Little Story (小故事)",
             "artist": "Valentin",
             "dur": "3:24",
-            "cover": "https://imge.kugou.com/stdmusic/400/20250326/20250326183804513007.jpg",
+            "rawDur": 204,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20250326/20250326183804513007.jpg",
             "lrc": "",
             "id": "1AF302122EEC6FD7FEA78D93D5CE1838",
             "src": "kugou",
-            "rawDur": 204
+            "album": "",
+            "pub": 0
           },
           {
             "name": "欢沁",
             "artist": "林海",
             "dur": "3:13",
-            "cover": "https://imge.kugou.com/stdmusic/400/20250207/20250207161332959680.jpg",
+            "rawDur": 193,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20250207/20250207161332959680.jpg",
             "lrc": "",
             "id": "2EA261ADC67289A729893EF29881CAFA",
             "src": "kugou",
-            "rawDur": 193
+            "album": "",
+            "pub": 0
           },
           {
             "name": "馬鹿ふたり",
             "artist": "折戸伸治",
             "dur": "2:28",
-            "cover": "https://imge.kugou.com/stdmusic/400/20250424/20250424180908436870.jpg",
+            "rawDur": 148,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20250424/20250424180908436870.jpg",
             "lrc": "",
             "id": "701D8C7BC595C9B28BADCFC83D59CC45",
             "src": "kugou",
-            "rawDur": 148
+            "album": "",
+            "pub": 0
           },
           {
             "name": "どれだけ希望を持ったのか",
             "artist": "中山真斗",
             "dur": "1:53",
-            "cover": "https://imge.kugou.com/stdmusic/400/20240326/20240326165307700637.jpg",
+            "rawDur": 113,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20240326/20240326165307700637.jpg",
             "lrc": "",
             "id": "4B2930A47C4D9B2F53FFB3E272F89864",
             "src": "kugou",
-            "rawDur": 113
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Green Screen",
             "artist": "Usagi Flap",
             "dur": "2:08",
-            "cover": "https://imge.kugou.com/stdmusic/400/20260803/20260803170925797294.jpg",
+            "rawDur": 128,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20260803/20260803170925797294.jpg",
             "lrc": "",
             "id": "21BBB4B64C43A86FFE42C8A59C9FA143",
             "src": "kugou",
-            "rawDur": 128
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Rainbow Flavor!",
             "artist": "SuggestedCopy7 / Yashuu_",
             "dur": "2:39",
-            "cover": "https://imge.kugou.com/stdmusic/400/20230421/20230421193639680829.jpg",
+            "rawDur": 159,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20230421/20230421193639680829.jpg",
             "lrc": "",
             "id": "DEE71EBEAEEB87B529963CCF429F5969",
             "src": "kugou",
-            "rawDur": 159
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Sea (海)",
             "artist": "Pam_dinosaur",
             "dur": "2:49",
-            "cover": "https://imge.kugou.com/stdmusic/400/20260520/20260520190026104170.jpg",
+            "rawDur": 169,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20260520/20260520190026104170.jpg",
             "lrc": "",
             "id": "1B6BFFB9C8D1435D282495DC18746976",
             "src": "kugou",
-            "rawDur": 169
+            "album": "",
+            "pub": 0
           },
           {
             "name": "dreams (Explicit)",
             "artist": "dxnger.",
             "dur": "2:31",
-            "cover": "https://imge.kugou.com/stdmusic/400/20230814/20230814104101350864.jpg",
+            "rawDur": 151,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20230814/20230814104101350864.jpg",
             "lrc": "",
             "id": "F974362A4D8D44621F0C25226B7B38F6",
             "src": "kugou",
-            "rawDur": 151
+            "album": "",
+            "pub": 0
           },
           {
             "name": "流萤之森",
             "artist": "Namibia",
             "dur": "2:20",
-            "cover": "https://imge.kugou.com/stdmusic/400/20211124/20211124201822658333.jpg",
+            "rawDur": 140,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20211124/20211124201822658333.jpg",
             "lrc": "",
             "id": "443EACEC3367745DFBD123B2A4B3F422",
             "src": "kugou",
-            "rawDur": 140
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Shawty",
             "artist": "✿",
             "dur": "2:03",
-            "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101195916628038.jpg",
+            "rawDur": 123,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101195916628038.jpg",
             "lrc": "",
             "id": "4F883F5F25F143C638219C7CDE436190",
             "src": "kugou",
-            "rawDur": 123
+            "album": "",
+            "pub": 0
           },
           {
             "name": "夏天与未白镇 (魂狼 remix)",
             "artist": "魂狼",
             "dur": "2:15",
-            "cover": "https://imge.kugou.com/stdmusic/400/20230613/20230613151300646312.jpg",
+            "rawDur": 135,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20230613/20230613151300646312.jpg",
             "lrc": "",
             "id": "F7B360BEE0EBB3C961146D1C0F173E88",
             "src": "kugou",
-            "rawDur": 135
+            "album": "",
+            "pub": 0
           },
           {
             "name": "乙女日和",
             "artist": "松田彬人",
             "dur": "1:37",
-            "cover": "https://imge.kugou.com/stdmusic/400/20260527/20260527141222115368.jpg",
+            "rawDur": 97,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20260527/20260527141222115368.jpg",
             "lrc": "",
             "id": "E09326B9FEA1D827B673EB137CE6D265",
             "src": "kugou",
-            "rawDur": 97
+            "album": "",
+            "pub": 0
           },
           {
             "name": "give me a call (萌萌哒)",
             "artist": "404Hz",
             "dur": "2:35",
-            "cover": "https://imge.kugou.com/stdmusic/400/20260823/20260823063402674041.jpg",
+            "rawDur": 155,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20260823/20260823063402674041.jpg",
             "lrc": "",
             "id": "7BCFDFF37231854E1D798DA102714324",
             "src": "kugou",
-            "rawDur": 155
+            "album": "",
+            "pub": 0
           },
           {
             "name": "竹子物语",
             "artist": "仁辰 / 于行",
             "dur": "2:02",
-            "cover": "https://imge.kugou.com/stdmusic/400/20241117/20241117164525108464.jpg",
+            "rawDur": 122,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20241117/20241117164525108464.jpg",
             "lrc": "",
             "id": "743DB54085CC8429CFC21C5EC026F44D",
             "src": "kugou",
-            "rawDur": 122
+            "album": "",
+            "pub": 0
           },
           {
             "name": "下课人声音乐 (32秒片段)",
             "artist": "纯音乐",
             "dur": "0:32",
-            "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20241213/20241213193616414432.jpg",
+            "rawDur": 32,
             "url": "",
+            "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20241213/20241213193616414432.jpg",
             "lrc": "",
             "id": "BDD25CE243A6C40F2C4F1F2CD7065E58",
             "src": "kugou",
-            "rawDur": 32
+            "album": "",
+            "pub": 0
           },
           {
             "name": "constant moderato (the animation version)",
             "artist": "若忆",
             "dur": "1:26",
-            "cover": "https://imge.kugou.com/stdmusic/400/20250119/20250119114814137216.jpg",
+            "rawDur": 86,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20250119/20250119114814137216.jpg",
             "lrc": "",
             "id": "A386A6C1A4DE44D432822D8CCB2219B4",
             "src": "kugou",
-            "rawDur": 86
+            "album": "",
+            "pub": 0
           },
           {
             "name": "赶绵羊",
             "artist": "幽幽",
             "dur": "1:55",
-            "cover": "https://imge.kugou.com/stdmusic/400/20260329/20260329133511886276.jpg",
+            "rawDur": 115,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20260329/20260329133511886276.jpg",
             "lrc": "",
             "id": "FEB30C0E4415FFAFEFD57F8846164550",
             "src": "kugou",
-            "rawDur": 115
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Oiia Oiia (小猫进行曲)",
             "artist": "Knorr",
             "dur": "3:57",
-            "cover": "https://imge.kugou.com/stdmusic/400/20250102/20250102175435122209.jpg",
+            "rawDur": 237,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20250102/20250102175435122209.jpg",
             "lrc": "",
             "id": "07589DC4D7D3BFC59B0DE64C8373AA12",
             "src": "kugou",
-            "rawDur": 237
+            "album": "",
+            "pub": 0
           },
           {
             "name": "サンタは中央線でやってくる (圣诞老人坐着中央线来了)",
             "artist": "しゃろう",
             "dur": "3:52",
-            "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101161950892112.jpg",
+            "rawDur": 232,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101161950892112.jpg",
             "lrc": "",
             "id": "98F7DCFCF754518A24533484D496088C",
             "src": "kugou",
-            "rawDur": 232
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Lemonade",
             "artist": "PIKASONIC",
             "dur": "3:41",
-            "cover": "https://imge.kugou.com/stdmusic/400/20220811/20220811201209321605.jpg",
+            "rawDur": 221,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20220811/20220811201209321605.jpg",
             "lrc": "",
             "id": "14B5129A76C2B13447D6C890694DC1CC",
             "src": "kugou",
-            "rawDur": 221
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Diamond Eyes",
             "artist": "负离子SYNTHETIC",
             "dur": "3:36",
-            "cover": "https://imge.kugou.com/stdmusic/400/20230908/20230908102901509459.jpg",
+            "rawDur": 216,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20230908/20230908102901509459.jpg",
             "lrc": "",
             "id": "8FC5A98E89F414BACB2978BDEE6BFF03",
             "src": "kugou",
-            "rawDur": 216
+            "album": "",
+            "pub": 0
           },
           {
             "name": "PDD",
             "artist": "徐梦圆",
             "dur": "3:58",
-            "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101103402208926.jpg",
+            "rawDur": 238,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101103402208926.jpg",
             "lrc": "",
             "id": "5A3EBCA9ED4DB99B149BF934C8F96670",
             "src": "kugou",
-            "rawDur": 238
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Moe Phonk",
             "artist": "Gaiyu",
             "dur": "2:02",
-            "cover": "https://imge.kugou.com/stdmusic/400/20230926/20230926004903497878.jpg",
+            "rawDur": 122,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20230926/20230926004903497878.jpg",
             "lrc": "",
             "id": "8EB1B87EFEDD25E4E0E533A1FD54C7E1",
             "src": "kugou",
-            "rawDur": 122
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Summer (Sample this)",
             "artist": "Pam_dinosaur",
             "dur": "2:24",
-            "cover": "https://imge.kugou.com/stdmusic/400/20230831/20230831214309218334.jpg",
+            "rawDur": 144,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20230831/20230831214309218334.jpg",
             "lrc": "",
             "id": "F85202EB9274EE2471DEDFBD0F009DEB",
             "src": "kugou",
-            "rawDur": 144
+            "album": "",
+            "pub": 0
           },
           {
             "name": "自由意志的沉沦",
             "artist": "DJ铁柱",
             "dur": "2:40",
-            "cover": "https://imge.kugou.com/stdmusic/400/20240925/20240925180241484682.jpg",
+            "rawDur": 160,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20240925/20240925180241484682.jpg",
             "lrc": "",
             "id": "CDAC2560E103C76AB9E3DA024E7A72B8",
             "src": "kugou",
-            "rawDur": 160
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Lapis",
             "artist": "SHIKI",
             "dur": "4:36",
-            "cover": "https://imge.kugou.com/stdmusic/400/20150719/20150719080252915435.jpg",
+            "rawDur": 276,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20150719/20150719080252915435.jpg",
             "lrc": "",
             "id": "8DF386D2467C296825DDC6B5C09530C8",
             "src": "kugou",
-            "rawDur": 276
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Patience",
             "artist": "ＴＲＡ＄Ｈ",
             "dur": "1:46",
-            "cover": "https://imge.kugou.com/stdmusic/400/20190821/20190821000209842776.jpg",
+            "rawDur": 106,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20190821/20190821000209842776.jpg",
             "lrc": "",
             "id": "384C91E0932BFF87790B409AAD39F889",
             "src": "kugou",
-            "rawDur": 106
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Sea Of Problems",
             "artist": "XloveSF",
             "dur": "2:30",
-            "cover": "https://imge.kugou.com/stdmusic/400/20240307/20240307183324707521.jpg",
+            "rawDur": 150,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20240307/20240307183324707521.jpg",
             "lrc": "",
             "id": "FDA717745535633DC57CD01118519CCC",
             "src": "kugou",
-            "rawDur": 150
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Cedar Shed",
             "artist": "Koloto",
             "dur": "3:10",
-            "cover": "https://imge.kugou.com/stdmusic/400/20200909/20200909123105125936.jpg",
+            "rawDur": 190,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20200909/20200909123105125936.jpg",
             "lrc": "",
             "id": "9305398B060EEABF55E4C2F8582DDB2D",
             "src": "kugou",
-            "rawDur": 190
+            "album": "",
+            "pub": 0
           },
           {
             "name": "my whole life has changed",
             "artist": "f3rb",
             "dur": "2:15",
-            "cover": "https://imge.kugou.com/stdmusic/400/20250424/20250424182803344579.jpg",
+            "rawDur": 135,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20250424/20250424182803344579.jpg",
             "lrc": "",
             "id": "009BA9BC1C615BB27DFD7E1E825BBF17",
             "src": "kugou",
-            "rawDur": 135
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Nichirin",
             "artist": "Nor",
             "dur": "2:10",
-            "cover": "https://imge.kugou.com/stdmusic/400/20241008/20241008111504249104.jpg",
+            "rawDur": 130,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20241008/20241008111504249104.jpg",
             "lrc": "",
             "id": "E29C6A81A00187AD263621A6293437D1",
             "src": "kugou",
-            "rawDur": 130
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Connected Sky",
             "artist": "KARUT / 蔚蓝档案",
             "dur": "2:01",
-            "cover": "https://imge.kugou.com/stdmusic/400/20231024/20231024182403272021.jpg",
+            "rawDur": 121,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20231024/20231024182403272021.jpg",
             "lrc": "",
             "id": "D332453FC44968010430B6D1B8C6E0F6",
             "src": "kugou",
-            "rawDur": 121
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Sun (网友改编)",
             "artist": "Steerner / Martelle",
             "dur": "1:32",
-            "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20210828/20210828113659719183.png",
+            "rawDur": 92,
             "url": "",
+            "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20210828/20210828113659719183.png",
             "lrc": "",
             "id": "D85A8665D1F515C35B572DC959ECC4BE",
             "src": "kugou",
-            "rawDur": 92
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Chaos Nya",
             "artist": "Kirara Magic",
             "dur": "2:41",
-            "cover": "https://imge.kugou.com/stdmusic/400/20260202/20260202190024133093.jpg",
+            "rawDur": 161,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20260202/20260202190024133093.jpg",
             "lrc": "",
             "id": "4DC8A32B8457B1010B6376DE28E5DB10",
             "src": "kugou",
-            "rawDur": 161
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Princess",
             "artist": "PIKASONIC",
             "dur": "3:09",
-            "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101172101547017.jpg",
+            "rawDur": 189,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101172101547017.jpg",
             "lrc": "",
             "id": "BB6EDBE4460E4C771DA3D5AE036083FC",
             "src": "kugou",
-            "rawDur": 189
+            "album": "",
+            "pub": 0
           },
           {
             "name": "CHINA-春风",
             "artist": "徐梦圆",
             "dur": "2:33",
-            "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101161700358700.jpg",
+            "rawDur": 153,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101161700358700.jpg",
             "lrc": "",
             "id": "A899309F435010D17AAE03623CF76B12",
             "src": "kugou",
-            "rawDur": 153
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Skydive",
             "artist": "PIKASONIC",
             "dur": "3:10",
-            "cover": "https://imge.kugou.com/stdmusic/400/20231024/20231024210002957152.jpg",
+            "rawDur": 190,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20231024/20231024210002957152.jpg",
             "lrc": "",
             "id": "B0EB460DB9D0EF1156855FEA388F4934",
             "src": "kugou",
-            "rawDur": 190
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Night Drive",
             "artist": "Wilee",
             "dur": "2:04",
-            "cover": "https://imge.kugou.com/stdmusic/400/20250305/20250305040803132422.jpg",
+            "rawDur": 124,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20250305/20250305040803132422.jpg",
             "lrc": "",
             "id": "63A14EE9B4978FE40B05AC48AC42C0AD",
             "src": "kugou",
-            "rawDur": 124
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Sea of Tranquility",
             "artist": "Bemax",
             "dur": "2:05",
-            "cover": "https://imge.kugou.com/stdmusic/400/20230623/20230623175001366876.jpg",
+            "rawDur": 125,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20230623/20230623175001366876.jpg",
             "lrc": "",
             "id": "19C8545FEDDF45F3A4055B142D00A78E",
             "src": "kugou",
-            "rawDur": 125
+            "album": "",
+            "pub": 0
           },
           {
             "name": "Flora",
             "artist": "Kirara Magic / PIKASONIC",
             "dur": "3:27",
-            "cover": "https://imge.kugou.com/stdmusic/400/20230926/20230926014501284217.jpg",
+            "rawDur": 207,
             "url": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20230926/20230926014501284217.jpg",
             "lrc": "",
             "id": "DFF38556846B3325E750BD79763DEBC2",
             "src": "kugou",
-            "rawDur": 207
+            "album": "",
+            "pub": 0
           }
         ]
       },
@@ -14506,12 +14652,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3015,
+      "plays": 3019,
       "sources": {
         "netease": 1335,
-        "tencent": 15,
+        "tencent": 16,
         "local": 8,
-        "kugou": 1515,
+        "kugou": 1518,
         "kuwo": 11,
         "migu": 5
       },
@@ -14546,7 +14692,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 426,
+      "nights": 430,
       "mornings": 79
     },
     "bm:ach": {
@@ -14565,8 +14711,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
+        "at": 1797620568457,
+        "track": {
+          "id": "17E5E84C1A210528A998A4C1C5DAFBD3",
+          "source": "kugou",
+          "name": "Always Been You",
+          "artist": "StarlingEDM / 9ethes",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241002/20241002010106894480.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612190258%2F2e7c7e043be3947430820105942d5fb2%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
+          "lrc": "",
+          "duration": 137.142879
+        }
+      },
+      {
         "key": "tencent:004QHZJl2liQI1",
-        "at": 1797620213730,
+        "at": 1797620222090,
         "track": {
           "id": "004QHZJl2liQI1",
           "source": "tencent",
@@ -14607,21 +14768,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612190238%2Faea3035e9ca3232b63391c5c2d897b34%2Fv3%2Ff90be042dc7eb01d61b0815d64328769%2Fyp%2Ffull%2Fap1005_pi1_s1472862047.mp3",
           "lrc": "",
           "duration": 307.014897
-        }
-      },
-      {
-        "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
-        "at": 1797619132471,
-        "track": {
-          "id": "17E5E84C1A210528A998A4C1C5DAFBD3",
-          "source": "kugou",
-          "name": "Always Been You",
-          "artist": "StarlingEDM / 9ethes",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241002/20241002010106894480.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612190238%2Fc4ecb9fb1060b91f8abe421637b48d48%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
-          "lrc": "",
-          "duration": 137.142879
         }
       },
       {
