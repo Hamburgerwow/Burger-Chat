@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797581971715,
+  "updatedAt": 1797581987630,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2923,
+      "plays": 2924,
       "sources": {
         "netease": 1331,
         "tencent": 10,
         "local": 8,
-        "kugou": 1432,
+        "kugou": 1433,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:7D2731B4BE3D79602E19DF76409099F6",
+        "at": 1797581973862,
+        "track": {
+          "id": "7D2731B4BE3D79602E19DF76409099F6",
+          "source": "kugou",
+          "name": "氹我",
+          "artist": "JW",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250125/20250125121724771447.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218164432%2Fbad48974e5a2034f315ed5e92cb7d604%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32092095148%2F2a22%2F4e0d%2F11cd%2Feaba9f79bd77bae317080693471b660d.mp3",
+          "lrc": "",
+          "duration": 215.992018
+        }
+      },
       {
         "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
         "at": 1797581868125,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181520%2Fab8d0a3a698f63ef70f0d057a703cd0a%2Fv3%2Fe95d3856e0f3c2e4e2b8db6fda8a3926%2Fyp%2Ffull%2Fap1005_pi1_s746329726.mp3",
           "lrc": "",
           "duration": 155.612494
-        }
-      },
-      {
-        "key": "kugou:325DB5E98D0B98FFC465F8F573C332F4",
-        "at": 1797534883469,
-        "track": {
-          "id": "325DB5E98D0B98FFC465F8F573C332F4",
-          "source": "kugou",
-          "name": "敢爱敢做",
-          "artist": "林子祥",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260406/20260406181911735360.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218030854%2F79619818af3e8fbafb23dfeb718e20d7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11768047447%2F5850%2F88be%2Fff27%2Fb5459089f300893e468db15ba7fbfeb6.flac",
-          "lrc": "",
-          "duration": 296.573333
         }
       }
     ],
