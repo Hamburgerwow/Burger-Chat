@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797581863654,
+  "updatedAt": 1797581879685,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2922,
+      "plays": 2923,
       "sources": {
         "netease": 1331,
         "tencent": 10,
         "local": 8,
-        "kugou": 1431,
+        "kugou": 1432,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
+        "at": 1797581868125,
+        "track": {
+          "id": "1CA8E8934C5404BC8639F488B365947F",
+          "source": "kugou",
+          "name": "空白",
+          "artist": "Pank / 罗凯元（SUPER KY）",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251219/20251219110351733733.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218164247%2Fb80052a61740a04d5c20530c0fd30062%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61849418606%2F9931%2F7aba%2F7b3d%2Fded3a8598efe13d6f96f8960b3680386.mp3",
+          "lrc": "",
+          "duration": 174.805291
+        }
+      },
       {
         "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
         "at": 1797581815127,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218030854%2F79619818af3e8fbafb23dfeb718e20d7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11768047447%2F5850%2F88be%2Fff27%2Fb5459089f300893e468db15ba7fbfeb6.flac",
           "lrc": "",
           "duration": 296.573333
-        }
-      },
-      {
-        "key": "kugou:33CAF73FD0809D487D3BD9DF95D73892",
-        "at": 1797533015108,
-        "track": {
-          "id": "33CAF73FD0809D487D3BD9DF95D73892",
-          "source": "kugou",
-          "name": "うそつきマカロン (feat. 重音テト)",
-          "artist": "暴飲暴食P / 重音テト",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260114/20260114093631773334.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218030337%2Fa4a98cb9cc45adf8760aa0f5b2ef70bf%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F77767458367%2Fb5cc%2F2df1%2F4f22%2Fd8fbb81b84ef0732b803cc1c41557e24.flac",
-          "lrc": "",
-          "duration": 169
         }
       }
     ],
