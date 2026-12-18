@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797584735137,
+  "updatedAt": 1797584771779,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2941,
+      "plays": 2942,
       "sources": {
         "netease": 1335,
         "tencent": 10,
         "local": 8,
-        "kugou": 1446,
+        "kugou": 1447,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:04BF97D7F46445917D6AD69113C476EB",
+        "at": 1797584764701,
+        "track": {
+          "id": "04BF97D7F46445917D6AD69113C476EB",
+          "source": "kugou",
+          "name": "Once upon a Time",
+          "artist": "Max Oazo / Moonessa",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217144540186255.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218173053%2Fb2d29b65fea51369df88a7ee57de505f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F14096539762%2F9b6c%2Fbfe4%2F9176%2F036f81b6fa347154800b95a4b6ab8558.mp3",
+          "lrc": "",
+          "duration": 206.373605
+        }
+      },
       {
         "key": "kugou:3B48B721CB9454691B6C602947F924C0",
         "at": 1797584712487,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218160830%2F5796ec447d57076911294e0838fda748%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F79153973253%2Ff7ad%2F55e8%2F1cf7%2F710e8a912f6e6c236d5a45745bfc5705.mp3",
           "lrc": "",
           "duration": 250.455986
-        }
-      },
-      {
-        "key": "kugou:BA874B5EC02D8FB8EA5642A1DCA46BFC",
-        "at": 1797579660989,
-        "track": {
-          "id": "BA874B5EC02D8FB8EA5642A1DCA46BFC",
-          "source": "kugou",
-          "name": "Écoute Chérie (聆听爱人)",
-          "artist": "Vendredi sur mer",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260702/20260702143302559234.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181538%2F45ed7589b738a10a68092949f75e0674%2Fv3%2Fba874b5ec02d8fb8ea5642a1dca46bfc%2Fyp%2Ffull%2Fap1005_pi1_s750704610.mp3",
-          "lrc": "",
-          "duration": 224.929705
         }
       }
     ],
