@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797581019499,
+  "updatedAt": 1797581034296,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -175,7 +175,9 @@
             "album": "",
             "pub": 0
           }
-        ]
+        ],
+        "coverSrc": "platform",
+        "coverAt": 1797581020082
       },
       {
         "key": "imp-kugou-user-16",
@@ -13872,9 +13874,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2911,
+      "plays": 2912,
       "sources": {
-        "netease": 1327,
+        "netease": 1328,
         "tencent": 10,
         "local": 8,
         "kugou": 1424,
@@ -13929,6 +13931,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:809100072FA6277D87A9FC256245E3F9",
+        "at": 1797581022498,
+        "track": {
+          "id": "809100072FA6277D87A9FC256245E3F9",
+          "source": "netease",
+          "name": "夏染",
+          "artist": "Cloud3 Lab",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260825/20260825093730971152.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181602%2F39d836571c3c782c28c49406688a8483%2Fv3%2F809100072fa6277d87a9fc256245e3f9%2Fyp%2Ffull%2Fap1005_pi1_s1194633948.mp3",
+          "lrc": "",
+          "duration": 132.624988
+        }
+      },
       {
         "key": "kugou:809100072FA6277D87A9FC256245E3F9",
         "at": 1797580969298,
@@ -14362,21 +14379,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218003812%2F4e96eafcdf5185f2622d584116dc7633%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F35836010669%2F8c62%2Fc8f6%2F24c7%2F1516d2883e1308de6952e9d90d9379b5.flac",
           "lrc": "",
           "duration": 228.08
-        }
-      },
-      {
-        "key": "kugou:00D75FA648A07C7C79C21C40312C1350",
-        "at": 1797522098776,
-        "track": {
-          "id": "00D75FA648A07C7C79C21C40312C1350",
-          "source": "kugou",
-          "name": "Black Magic",
-          "artist": "Jonasu",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228162426416744.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218000628%2F568ee2e014044b1f9aba5f110a058bd1%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19289255084%2Fb6ae%2F60d7%2Fdc66%2Faa2b66aac638ce1adecde4908b29abd5.flac",
-          "lrc": "",
-          "duration": 174.19356
         }
       }
     ],
