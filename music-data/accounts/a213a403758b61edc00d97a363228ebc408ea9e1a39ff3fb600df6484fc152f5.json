@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797579784304,
+  "updatedAt": 1797579828845,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2897,
+      "plays": 2898,
       "sources": {
         "netease": 1326,
         "tencent": 9,
         "local": 8,
-        "kugou": 1412,
+        "kugou": 1413,
         "kuwo": 11,
         "migu": 5
       },
@@ -13931,6 +13931,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:AD8EB669DE709BFBBF640EE282860A6F",
+        "at": 1797579815041,
+        "track": {
+          "id": "AD8EB669DE709BFBBF640EE282860A6F",
+          "source": "kugou",
+          "name": "ภพเธอ (Fated)(From \"ภพเธอ Love Upon a Time\")",
+          "artist": "FirstOne",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260324/20260324171421280547.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218160830%2F5796ec447d57076911294e0838fda748%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F79153973253%2Ff7ad%2F55e8%2F1cf7%2F710e8a912f6e6c236d5a45745bfc5705.mp3",
+          "lrc": "",
+          "duration": 250.455986
+        }
+      },
       {
         "key": "kugou:BA874B5EC02D8FB8EA5642A1DCA46BFC",
         "at": 1797579660989,
@@ -14364,21 +14379,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217191736%2F4d31a04b8056f5f51e06b4cef49ae4c5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19639801712%2F0df0%2F811a%2Fc81f%2F40a55a7fb803b69b07b60c1d13ffc6ea.mp3",
           "lrc": "",
           "duration": 160.997868
-        }
-      },
-      {
-        "key": "kugou:2EF432903433E07824CD8E4AFC606004",
-        "at": 1797504750412,
-        "track": {
-          "id": "2EF432903433E07824CD8E4AFC606004",
-          "source": "kugou",
-          "name": "ที่เดิม",
-          "artist": "Pun",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101064534598214.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217191729%2F9fa8102c459596d7b8e25f85db7c197b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F46018784831%2F7dc0%2F8cd6%2Feb3a%2Fe573fb80c8634ff60118144fe8c734e4.mp3",
-          "lrc": "",
-          "duration": 236.062494
         }
       }
     ],
