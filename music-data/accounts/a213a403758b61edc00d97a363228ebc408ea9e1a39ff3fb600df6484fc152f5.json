@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797578919862,
+  "updatedAt": 1797578930315,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2891,
+      "plays": 2892,
       "sources": {
         "netease": 1326,
         "tencent": 9,
         "local": 8,
-        "kugou": 1406,
+        "kugou": 1407,
         "kuwo": 11,
         "migu": 5
       },
@@ -13931,6 +13931,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:102F36C4DD899CA8AEB93089F685959B",
+        "at": 1797578919443,
+        "track": {
+          "id": "102F36C4DD899CA8AEB93089F685959B",
+          "source": "kugou",
+          "name": "大好きなスキが大好き!!",
+          "artist": "ぽて",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260507/20260507150012743289.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181528%2F636a58e12b458a4503890586fef00374%2Fv3%2F102f36c4dd899ca8aeb93089f685959b%2Fyp%2Ffull%2Fap1005_pi1_s352509514.mp3",
+          "lrc": "",
+          "duration": 163.69941
+        }
+      },
       {
         "key": "kugou:CC4B63A399290FC3E930FBF645A8BFFA",
         "at": 1797578842270,
@@ -14364,21 +14379,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171846%2Ff0ac3999d5b36f889cd0b8579b546193%2Fv3%2F3caa331c1f90cd132e015d5f5b60b8d9%2Fyp%2Ffull%2Fap1005_pi1_s1637189218.mp3",
           "lrc": "",
           "duration": 312
-        }
-      },
-      {
-        "key": "kugou:410EC96CA32A99FAC002517B2999683A",
-        "at": 1797504411287,
-        "track": {
-          "id": "410EC96CA32A99FAC002517B2999683A",
-          "source": "kugou",
-          "name": "I love you so.",
-          "artist": "白雾.YM / 弗兰 / 洛天依",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260427/20260427191540119821.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217191150%2Fa53185501fcecd7e8a797f2f10019334%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F79845458912%2F5cde%2F2c30%2Fe5ff%2Fa1848d2df830b316f96c3fd62acb8cc9.mp3%3Fvuutv%3DzXzA3JN5apCPwJtOPA2fQXtqKKE7pfHy%2FdiORyxT848nWg5BjQZpw5PFbddnCKYf1Y%2BzXLzqkmd5OOMtXyZ9AE%2BKTrdUZLDq79b0k%2BFD%2FBlA2WEOz8gzj7XOEObHJE1b%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "",
-          "duration": 168.975963
         }
       }
     ],
