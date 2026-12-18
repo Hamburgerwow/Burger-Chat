@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797579495773,
+  "updatedAt": 1797579506804,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2895,
+      "plays": 2896,
       "sources": {
         "netease": 1326,
         "tencent": 9,
         "local": 8,
-        "kugou": 1410,
+        "kugou": 1411,
         "kuwo": 11,
         "migu": 5
       },
@@ -13931,6 +13931,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:BA874B5EC02D8FB8EA5642A1DCA46BFC",
+        "at": 1797579494848,
+        "track": {
+          "id": "BA874B5EC02D8FB8EA5642A1DCA46BFC",
+          "source": "kugou",
+          "name": "Écoute Chérie (聆听爱人)",
+          "artist": "Vendredi sur mer",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260702/20260702143302559234.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181538%2F45ed7589b738a10a68092949f75e0674%2Fv3%2Fba874b5ec02d8fb8ea5642a1dca46bfc%2Fyp%2Ffull%2Fap1005_pi1_s750704610.mp3",
+          "lrc": "",
+          "duration": 224.929705
+        }
+      },
       {
         "key": "kugou:8BB9CF8A30DE26708999D73A3642931F",
         "at": 1797579466526,
@@ -14364,21 +14379,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217191729%2F9fa8102c459596d7b8e25f85db7c197b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F46018784831%2F7dc0%2F8cd6%2Feb3a%2Fe573fb80c8634ff60118144fe8c734e4.mp3",
           "lrc": "",
           "duration": 236.062494
-        }
-      },
-      {
-        "key": "kugou:1D30C39CD601CAAE6163D0B63DA05309",
-        "at": 1797504716995,
-        "track": {
-          "id": "1D30C39CD601CAAE6163D0B63DA05309",
-          "source": "kugou",
-          "name": "ときめきブローカー",
-          "artist": "P丸様｡",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101165845772199.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217191655%2Fb8aaf5859cc751aca6a664145567c3e6%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19843665501%2F7e98%2F833c%2F808c%2Fc71a5189ca943f623a77a7f5069f8fd5.mp3",
-          "lrc": "",
-          "duration": 204.189659
         }
       }
     ],
