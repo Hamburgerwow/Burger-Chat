@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797582501830,
+  "updatedAt": 1797582589633,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,9 +13702,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2928,
+      "plays": 2929,
       "sources": {
-        "netease": 1331,
+        "netease": 1332,
         "tencent": 10,
         "local": 8,
         "kugou": 1437,
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:534228257",
+        "at": 1797582583912,
+        "track": {
+          "id": "534228257",
+          "source": "netease",
+          "name": "Touch",
+          "artist": "3LAU / Carly Paige",
+          "album": "",
+          "cover": "https://p2.music.126.net/fhGTMfI8oAcApCp-MVmmaw==/109951168437709430.jpg?param=240y240",
+          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=534228257",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=534228257",
+          "duration": 206
+        }
+      },
       {
         "key": "kugou:2E9563113CEB8432A913043C02FCCD48",
         "at": 1797582491700,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218155554%2Fc3a27a4c9148cb980dae6dc8557721ff%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F79845458912%2F5cde%2F2c30%2Fe5ff%2Fa1848d2df830b316f96c3fd62acb8cc9.mp3%3Fvuutv%3DNu47rqscuMMiVdLxY41nPva%2Ff9nk%2BmkjQJ186gpmWXg10O3lOdtR3cENqUWAyuryG74vryb6fSz2DmyI3DgSgD8XEUCvrnRaFKj7oyrBHdDqslC5%2FDUhI7sOn3xhEAc4%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
           "lrc": "",
           "duration": 168.975963
-        }
-      },
-      {
-        "key": "kugou:102F36C4DD899CA8AEB93089F685959B",
-        "at": 1797578919443,
-        "track": {
-          "id": "102F36C4DD899CA8AEB93089F685959B",
-          "source": "kugou",
-          "name": "大好きなスキが大好き!!",
-          "artist": "ぽて",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260507/20260507150012743289.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181528%2F636a58e12b458a4503890586fef00374%2Fv3%2F102f36c4dd899ca8aeb93089f685959b%2Fyp%2Ffull%2Fap1005_pi1_s352509514.mp3",
-          "lrc": "",
-          "duration": 163.69941
         }
       }
     ],
