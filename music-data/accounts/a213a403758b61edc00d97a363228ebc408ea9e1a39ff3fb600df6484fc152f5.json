@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797581772481,
+  "updatedAt": 1797581791616,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2920,
+      "plays": 2921,
       "sources": {
         "netease": 1331,
         "tencent": 10,
         "local": 8,
-        "kugou": 1429,
+        "kugou": 1430,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:2A376B84AF54AD7801F1834ECB5EAD70",
+        "at": 1797581779875,
+        "track": {
+          "id": "2A376B84AF54AD7801F1834ECB5EAD70",
+          "source": "kugou",
+          "name": "His Theme ▸ Sprightly (DJ20001S1版)",
+          "artist": "20001S1 / Toby Fox",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101172438101791.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181616%2Fac66c7482052bc1023501ec5ddd3e98e%2Fv3%2F2a376b84af54ad7801f1834ecb5ead70%2Fyp%2Ffull%2Fap1005_pi1_s1943546820.mp3",
+          "lrc": "",
+          "duration": 175.438367
+        }
+      },
       {
         "key": "netease:1416400960",
         "at": 1797581732361,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612180238%2F88d0d4fa934ebf641e9130071d4f51b4%2Fv3%2Fde0f5dd5ff96d4f4fb62b132afd4658a%2Fyp%2Ffull%2Fap1005_pi1_s3743884390.mp3",
           "lrc": "",
           "duration": 149.602335
-        }
-      },
-      {
-        "key": "kugou:9C4FD81784448782786935A9BD5E651A",
-        "at": 1797532538437,
-        "track": {
-          "id": "9C4FD81784448782786935A9BD5E651A",
-          "source": "kugou",
-          "name": "Louder Now",
-          "artist": "Tobu",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210826/20210826120231980531.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218022603%2F95034508b0720ca0c6d37b1043a3798f%2Fjdymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F1657087145%2F9907%2F1aa5%2F3dac%2F2e3a2639f1be51328ef731265d2cd6db.flac",
-          "lrc": "",
-          "duration": 201.975963
         }
       }
     ],
