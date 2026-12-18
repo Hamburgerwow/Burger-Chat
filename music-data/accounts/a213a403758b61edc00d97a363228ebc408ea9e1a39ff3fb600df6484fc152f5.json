@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797587528602,
+  "updatedAt": 1797587540606,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2960,
+      "plays": 2961,
       "sources": {
         "netease": 1335,
         "tencent": 10,
         "local": 8,
-        "kugou": 1465,
+        "kugou": 1466,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:14938CC403096382343AF95EA90745D9",
+        "at": 1797587536166,
+        "track": {
+          "id": "14938CC403096382343AF95EA90745D9",
+          "source": "kugou",
+          "name": "Starlight Delight",
+          "artist": "Aika / Moon Jelly",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220526/20220526165335230890.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181751%2F6c51b68b16b8ccac17ba70178ba73b66%2Fv3%2F14938cc403096382343af95ea90745d9%2Fyp%2Ffull%2Fap1005_pi1_s1476365678.mp3",
+          "lrc": "",
+          "duration": 218.659024
+        }
+      },
       {
         "key": "kugou:FAD0FC02FFFBFDC573DC3301E85194BA",
         "at": 1797587489020,
@@ -14192,21 +14207,6 @@
           "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=1347136356",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1347136356",
           "duration": 152
-        }
-      },
-      {
-        "key": "kugou:9859AD4620F09D35D1F1C1A2E4DD1CBD",
-        "at": 1797580302046,
-        "track": {
-          "id": "9859AD4620F09D35D1F1C1A2E4DD1CBD",
-          "source": "kugou",
-          "name": "find my way",
-          "artist": "fcj / Moon Jelly / shirovw",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260717/20260717005922328975.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181551%2F3df96cd908fe416c0fe4aaf0241119f4%2Fv3%2F9859ad4620f09d35d1f1c1a2e4dd1cbd%2Fyp%2Ffull%2Fap1005_pi1_s4042434335.mp3",
-          "lrc": "",
-          "duration": 270.344829
         }
       }
     ],
