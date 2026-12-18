@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797586325311,
+  "updatedAt": 1797586347235,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2954,
+      "plays": 2955,
       "sources": {
         "netease": 1335,
         "tencent": 10,
         "local": 8,
-        "kugou": 1459,
+        "kugou": 1460,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:B3D5D7D3A140628D1605BD392467E348",
+        "at": 1797586327335,
+        "track": {
+          "id": "B3D5D7D3A140628D1605BD392467E348",
+          "source": "kugou",
+          "name": "有何不可",
+          "artist": "许嵩",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260318/20260318044711616290.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218175706%2Fab0d4219489314c7461c1d34702d7621%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F34287177091%2Fb852%2F8969%2Fceb6%2F250324d84c3ab356be7b2b022813c0de.mp3",
+          "lrc": "",
+          "duration": 241.840816
+        }
+      },
       {
         "key": "kugou:697712B7504DA5541C3ED4D117AE1018",
         "at": 1797586306316,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181545%2F386b24bedfe7700afe5948e7c9320554%2Fv3%2F82b7c4ff83c21d4c0d843eaad9c4d0a1%2Fyp%2Ffull%2Fap1005_pi1_s676946036.mp3",
           "lrc": "",
           "duration": 132.931043
-        }
-      },
-      {
-        "key": "kugou:C29F4BFF11AA7D0D24837FC6C81D22D0",
-        "at": 1797579863540,
-        "track": {
-          "id": "C29F4BFF11AA7D0D24837FC6C81D22D0",
-          "source": "kugou",
-          "name": "半斤八两",
-          "artist": "许冠杰",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20160907/20160907192520435931.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181544%2F72230ec9d70cc0a36dfa39ae20c05527%2Fv3%2Fc29f4bff11aa7d0d24837fc6c81d22d0%2Fyp%2Ffull%2Fap1005_pi1_s1953746498.mp3",
-          "lrc": "",
-          "duration": 140.068571
         }
       }
     ],
