@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797581816770,
+  "updatedAt": 1797581827601,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2921,
+      "plays": 2922,
       "sources": {
         "netease": 1331,
         "tencent": 10,
         "local": 8,
-        "kugou": 1430,
+        "kugou": 1431,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
+        "at": 1797581815127,
+        "track": {
+          "id": "17E5E84C1A210528A998A4C1C5DAFBD3",
+          "source": "kugou",
+          "name": "Always Been You",
+          "artist": "StarlingEDM / 9ethes",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241002/20241002010106894480.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181616%2F0bb1d6968aac820246aa0513be1213ac%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
+          "lrc": "",
+          "duration": 137.142879
+        }
+      },
       {
         "key": "kugou:2A376B84AF54AD7801F1834ECB5EAD70",
         "at": 1797581779875,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218030337%2Fa4a98cb9cc45adf8760aa0f5b2ef70bf%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F77767458367%2Fb5cc%2F2df1%2F4f22%2Fd8fbb81b84ef0732b803cc1c41557e24.flac",
           "lrc": "",
           "duration": 169
-        }
-      },
-      {
-        "key": "kugou:DE0F5DD5FF96D4F4FB62B132AFD4658A",
-        "at": 1797532725845,
-        "track": {
-          "id": "DE0F5DD5FF96D4F4FB62B132AFD4658A",
-          "source": "kugou",
-          "name": "Wild Heart",
-          "artist": "Deep Chills / Devinity / RAIKO",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230714/20230714113702832136.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612180238%2F88d0d4fa934ebf641e9130071d4f51b4%2Fv3%2Fde0f5dd5ff96d4f4fb62b132afd4658a%2Fyp%2Ffull%2Fap1005_pi1_s3743884390.mp3",
-          "lrc": "",
-          "duration": 149.602335
         }
       }
     ],
