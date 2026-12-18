@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797610680256,
+  "updatedAt": 1797611604748,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2987,
+      "plays": 2990,
       "sources": {
         "netease": 1335,
         "tencent": 10,
         "local": 8,
-        "kugou": 1492,
+        "kugou": 1495,
         "kuwo": 11,
         "migu": 5
       },
@@ -13742,7 +13742,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 398,
+      "nights": 401,
       "mornings": 79
     },
     "bm:ach": {
@@ -13761,8 +13761,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:D5CA61A5B766BD234A702CB2B8B08AF9",
+        "at": 1797611598805,
+        "track": {
+          "id": "D5CA61A5B766BD234A702CB2B8B08AF9",
+          "source": "kugou",
+          "name": "愛言葉Ⅱ (爱的言语II)",
+          "artist": "初音ミク / DECO*27",
+          "album": "",
+          "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20241213/20241213193615809346.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612190033%2Fec974ed432f3e8ecacf93fda58212e61%2Fv3%2Fd5ca61a5b766bd234a702cb2b8b08af9%2Fyp%2Ffull%2Fap1005_pi1_s1802957132.mp3",
+          "lrc": "",
+          "duration": 265.96678
+        }
+      },
+      {
         "key": "kugou:59866B326BD7E8B21551FEE8207C65A8",
-        "at": 1797610664885,
+        "at": 1797611588204,
         "track": {
           "id": "59866B326BD7E8B21551FEE8207C65A8",
           "source": "kugou",
@@ -13818,21 +13833,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612182318%2F9ab915cda615540620ef4fa3d22fcde0%2Fv3%2F4809ee31def9945c7751e3fd7bf7c009%2Fyp%2Ffull%2Fap1005_pi1_s1142827070.mp3",
           "lrc": "",
           "duration": 163.216802
-        }
-      },
-      {
-        "key": "kugou:D5CA61A5B766BD234A702CB2B8B08AF9",
-        "at": 1797606644453,
-        "track": {
-          "id": "D5CA61A5B766BD234A702CB2B8B08AF9",
-          "source": "kugou",
-          "name": "愛言葉Ⅱ (爱的言语II)",
-          "artist": "初音ミク / DECO*27",
-          "album": "",
-          "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20241213/20241213193615809346.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612182224%2F52b449aacd9446ac8305dbff4f01a945%2Fv3%2Fd5ca61a5b766bd234a702cb2b8b08af9%2Fyp%2Ffull%2Fap1005_pi1_s1802957132.mp3",
-          "lrc": "",
-          "duration": 265.96678
         }
       },
       {
