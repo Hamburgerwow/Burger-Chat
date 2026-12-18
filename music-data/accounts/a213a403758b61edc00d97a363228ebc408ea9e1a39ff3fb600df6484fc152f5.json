@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797578748637,
+  "updatedAt": 1797578851667,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13874,12 +13874,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2890,
+      "plays": 2891,
       "sources": {
         "netease": 1326,
         "tencent": 9,
         "local": 8,
-        "kugou": 1405,
+        "kugou": 1406,
         "kuwo": 11,
         "migu": 5
       },
@@ -13931,6 +13931,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:CC4B63A399290FC3E930FBF645A8BFFA",
+        "at": 1797578842270,
+        "track": {
+          "id": "CC4B63A399290FC3E930FBF645A8BFFA",
+          "source": "kugou",
+          "name": "What Do You Mean?",
+          "artist": "Justin Bieber",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20200909/20200909122402570378.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218155220%2F71abec9728d19e7e9eb8bdf6d6ca2c47%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28481778712%2Fda19%2F6a20%2F33ae%2Ff7337a2d416112332bf07534235bec93.mp3",
+          "lrc": "",
+          "duration": 207.546666
+        }
+      },
       {
         "key": "kugou:206FB73D81E142783DC0707E3362AD76",
         "at": 1797578744661,
@@ -14364,21 +14379,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261217191150%2Fa53185501fcecd7e8a797f2f10019334%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F79845458912%2F5cde%2F2c30%2Fe5ff%2Fa1848d2df830b316f96c3fd62acb8cc9.mp3%3Fvuutv%3DzXzA3JN5apCPwJtOPA2fQXtqKKE7pfHy%2FdiORyxT848nWg5BjQZpw5PFbddnCKYf1Y%2BzXLzqkmd5OOMtXyZ9AE%2BKTrdUZLDq79b0k%2BFD%2FBlA2WEOz8gzj7XOEObHJE1b%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
           "lrc": "",
           "duration": 168.975963
-        }
-      },
-      {
-        "key": "kugou:59BD27D6D8F30512A4BB2B0B1328EF2D",
-        "at": 1797504397758,
-        "track": {
-          "id": "59BD27D6D8F30512A4BB2B0B1328EF2D",
-          "source": "kugou",
-          "name": "乡愁",
-          "artist": "陈亦洺 / 崔博源 / 祥嘞嘞",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260818/20260818195142587587.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612171846%2Fcf9e0fc17881a03dd22cd64f72b65566%2Fv3%2F59bd27d6d8f30512a4bb2b0b1328ef2d%2Fyp%2Ffull%2Fap1005_pi1_s2702031566.mp3",
-          "lrc": "",
-          "duration": 192.727278
         }
       }
     ],
