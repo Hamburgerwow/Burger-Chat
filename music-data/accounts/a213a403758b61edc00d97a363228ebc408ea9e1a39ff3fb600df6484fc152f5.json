@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797607511188,
+  "updatedAt": 1797608732291,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2977,
+      "plays": 2978,
       "sources": {
         "netease": 1335,
         "tencent": 10,
         "local": 8,
-        "kugou": 1482,
+        "kugou": 1483,
         "kuwo": 11,
         "migu": 5
       },
@@ -13761,7 +13761,7 @@
     "bm:history": [
       {
         "key": "kugou:D1912B08E1596A9FF593BB6DC669B632",
-        "at": 1797607293340,
+        "at": 1797608719251,
         "track": {
           "id": "D1912B08E1596A9FF593BB6DC669B632",
           "source": "kugou",
@@ -13769,7 +13769,7 @@
           "artist": "ピノキオピー / 初音ミク",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20250221/20250221114613946077.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612182321%2F3b2fabe3543309ffd73b2349092705f1%2Fv3%2Fd1912b08e1596a9ff593bb6dc669b632%2Fyp%2Ffull%2Fap1005_pi1_s3736108893.mp3",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612182345%2F48822a2e13e8ee17fde5d30e4fed4c05%2Fv3%2Fd1912b08e1596a9ff593bb6dc669b632%2Fyp%2Ffull%2Fap1005_pi1_s3736108893.mp3",
           "lrc": "",
           "duration": 203.76043
         }
