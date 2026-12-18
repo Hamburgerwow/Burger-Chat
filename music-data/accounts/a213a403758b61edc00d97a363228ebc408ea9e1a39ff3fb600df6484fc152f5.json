@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797581708762,
+  "updatedAt": 1797581720122,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,9 +13702,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 2918,
+      "plays": 2919,
       "sources": {
-        "netease": 1329,
+        "netease": 1330,
         "tencent": 10,
         "local": 8,
         "kugou": 1429,
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:36307815",
+        "at": 1797581706975,
+        "track": {
+          "id": "36307815",
+          "source": "netease",
+          "name": "Lose Control",
+          "artist": "Hedley",
+          "album": "",
+          "cover": "https://p2.music.126.net/tFnC8m3U0Zsz6aetS88ihQ==/3383197281175339.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218164005%2Fe043f4f791ba604f3ce3eea682cb196f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19699223879%2Fd19f%2F4db8%2F40e8%2F4f515d68a7b58d4464255b293fc9f392.mp3",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=36307815",
+          "duration": 226.693333
+        }
+      },
       {
         "key": "kugou:237FD34BF80D05228D4A43F6CD5BEECF",
         "at": 1797581691470,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612180103%2F1a560cad6dd2f5ecae480d93f4c9ae8a%2Fv3%2F14938cc403096382343af95ea90745d9%2Fyp%2Ffull%2Fap1005_pi1_s1476365678.mp3",
           "lrc": "",
           "duration": 265.312494
-        }
-      },
-      {
-        "key": "kugou:5B9834202642933A7E4F226B806BDDFF",
-        "at": 1797526960463,
-        "track": {
-          "id": "5B9834202642933A7E4F226B806BDDFF",
-          "source": "kugou",
-          "name": "彼女は旅に出る (她踏上了旅程)",
-          "artist": "鎖那",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241203/20241203170759318169.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612180050%2F61d6f514d6ccd4499783c4d4062426cc%2Fv3%2F5b9834202642933a7e4f226b806bddff%2Fyp%2Ffull%2Fap1005_pi1_s2055073696.mp3",
-          "lrc": "",
-          "duration": 220.506303
         }
       }
     ],
