@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797582231526,
+  "updatedAt": 1797582274842,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2925,
+      "plays": 2926,
       "sources": {
         "netease": 1331,
         "tencent": 10,
         "local": 8,
-        "kugou": 1434,
+        "kugou": 1435,
         "kuwo": 11,
         "migu": 5
       },
@@ -13759,6 +13759,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:2E9563113CEB8432A913043C02FCCD48",
+        "at": 1797582267484,
+        "track": {
+          "id": "2E9563113CEB8432A913043C02FCCD48",
+          "source": "kugou",
+          "name": "心跳23事",
+          "artist": "小野道ono",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260811/20260811010225515320.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181624%2F32cdd740e439b6ca98238c28b4ec2188%2Fv3%2F2e9563113ceb8432a913043c02fccd48%2Fyp%2Ffull%2Fap1005_pi1_s43081324.mp3",
+          "lrc": "",
+          "duration": 260.79102
+        }
+      },
       {
         "key": "kugou:12072985F597FC9FB9283F5323E8B3FE",
         "at": 1797582207502,
@@ -14192,21 +14207,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181528%2F636a58e12b458a4503890586fef00374%2Fv3%2F102f36c4dd899ca8aeb93089f685959b%2Fyp%2Ffull%2Fap1005_pi1_s352509514.mp3",
           "lrc": "",
           "duration": 163.69941
-        }
-      },
-      {
-        "key": "kugou:206FB73D81E142783DC0707E3362AD76",
-        "at": 1797578744661,
-        "track": {
-          "id": "206FB73D81E142783DC0707E3362AD76",
-          "source": "kugou",
-          "name": "相亲相爱",
-          "artist": "陈慧琳 / 张惠妹 / 孙楠 / 古淖文",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20201029/20201029040336308120.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181521%2F70b386bd488b930f5ae546a4126af5f9%2Fv3%2F206fb73d81e142783dc0707e3362ad76%2Fyp%2Ffull%2Fap1005_pi1_s41396190.mp3",
-          "lrc": "",
-          "duration": 421.12
         }
       }
     ],
