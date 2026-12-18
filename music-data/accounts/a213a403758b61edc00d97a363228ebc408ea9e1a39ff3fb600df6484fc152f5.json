@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797585870637,
+  "updatedAt": 1797586311850,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2949,
+      "plays": 2953,
       "sources": {
         "netease": 1335,
         "tencent": 10,
         "local": 8,
-        "kugou": 1454,
+        "kugou": 1458,
         "kuwo": 11,
         "migu": 5
       },
@@ -13761,7 +13761,7 @@
     "bm:history": [
       {
         "key": "kugou:697712B7504DA5541C3ED4D117AE1018",
-        "at": 1797585842836,
+        "at": 1797586219774,
         "track": {
           "id": "697712B7504DA5541C3ED4D117AE1018",
           "source": "kugou",
@@ -13769,7 +13769,7 @@
           "artist": "许嵩",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20260318/20260318044711616290.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218174856%2F36877b047559debe66266c0b3f1b983d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F84985705235%2F0f77%2Ff728%2F1a69%2F8490907bb0c0cdf5ad6a7037b9f79090.mp3",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218175054%2F13f12463b08530827bcde728e322ac56%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F84985705235%2F0f77%2Ff728%2F1a69%2F8490907bb0c0cdf5ad6a7037b9f79090.mp3",
           "lrc": "",
           "duration": 314.839365
         }
