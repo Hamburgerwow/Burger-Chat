@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797582294885,
+  "updatedAt": 1797582357706,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -13702,12 +13702,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 2926,
+      "plays": 2927,
       "sources": {
         "netease": 1331,
         "tencent": 10,
         "local": 8,
-        "kugou": 1435,
+        "kugou": 1436,
         "kuwo": 11,
         "migu": 5
       },
@@ -13761,7 +13761,7 @@
     "bm:history": [
       {
         "key": "kugou:2E9563113CEB8432A913043C02FCCD48",
-        "at": 1797582267484,
+        "at": 1797582347863,
         "track": {
           "id": "2E9563113CEB8432A913043C02FCCD48",
           "source": "kugou",
@@ -13769,7 +13769,7 @@
           "artist": "小野道ono",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20260811/20260811010225515320.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181624%2F32cdd740e439b6ca98238c28b4ec2188%2Fv3%2F2e9563113ceb8432a913043c02fccd48%2Fyp%2Ffull%2Fap1005_pi1_s43081324.mp3",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181625%2F98c0f2bacf6b124a3513c7659e236155%2Fv3%2F2e9563113ceb8432a913043c02fccd48%2Fyp%2Ffull%2Fap1005_pi1_s43081324.mp3",
           "lrc": "",
           "duration": 260.79102
         }
