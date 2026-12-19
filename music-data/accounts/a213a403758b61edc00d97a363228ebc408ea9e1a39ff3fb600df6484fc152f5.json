@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797700010388,
+  "updatedAt": 1797700091722,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -25740,12 +25740,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3084,
+      "plays": 3086,
       "sources": {
         "netease": 1342,
         "tencent": 16,
         "local": 8,
-        "kugou": 1576,
+        "kugou": 1578,
         "kuwo": 11,
         "migu": 5
       },
@@ -25781,7 +25781,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 441,
+      "nights": 443,
       "mornings": 79
     },
     "bm:ach": {
@@ -25800,8 +25800,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:4C72915EE50080C6344FD183580AAE13",
+        "at": 1797700081434,
+        "track": {
+          "id": "4C72915EE50080C6344FD183580AAE13",
+          "source": "kugou",
+          "name": "Crush 2",
+          "artist": "Tezdy / W/N / Tien",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240708/20240708185005173128.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220013259%2Fa4e22971bac30cee0ffa82c876397929%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F4498970012%2F1eb2%2Fe7d2%2Fa903%2Fd34ae656388a9639d4bcdd17c5db5089.flac",
+          "lrc": "",
+          "duration": 119.587687
+        }
+      },
+      {
         "key": "kugou:9002966641BCD9BDBF0452809C19DC5F",
-        "at": 1797699993944,
+        "at": 1797700077288,
         "track": {
           "id": "9002966641BCD9BDBF0452809C19DC5F",
           "source": "kugou",
@@ -26232,21 +26247,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612182345%2F48822a2e13e8ee17fde5d30e4fed4c05%2Fv3%2Fd1912b08e1596a9ff593bb6dc669b632%2Fyp%2Ffull%2Fap1005_pi1_s3736108893.mp3",
           "lrc": "",
           "duration": 203.76043
-        }
-      },
-      {
-        "key": "kugou:4809EE31DEF9945C7751E3FD7BF7C009",
-        "at": 1797607129363,
-        "track": {
-          "id": "4809EE31DEF9945C7751E3FD7BF7C009",
-          "source": "kugou",
-          "name": "T氏の話を信じるな (Don’t Believe in T)(feat. 初音ミク & 重音テト)",
-          "artist": "ピノキオピー / 初音ミク / 重音テト",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250617/20250617122242536751.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612182318%2F9ab915cda615540620ef4fa3d22fcde0%2Fv3%2F4809ee31def9945c7751e3fd7bf7c009%2Fyp%2Ffull%2Fap1005_pi1_s1142827070.mp3",
-          "lrc": "",
-          "duration": 163.216802
         }
       }
     ],
