@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797700580518,
+  "updatedAt": 1797700814242,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -25740,9 +25740,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 3090,
+      "plays": 3091,
       "sources": {
-        "netease": 1342,
+        "netease": 1343,
         "tencent": 16,
         "local": 8,
         "kugou": 1582,
@@ -25781,7 +25781,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 447,
+      "nights": 448,
       "mornings": 79
     },
     "bm:ach": {
@@ -25799,6 +25799,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:3414542626",
+        "at": 1797700801452,
+        "track": {
+          "id": "3414542626",
+          "source": "netease",
+          "name": "花间笑",
+          "artist": "礼越",
+          "album": "",
+          "cover": "https://p1.music.126.net/h0PeAieiv6DinNmqfvk2vg==/109951173672258960.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220014500%2F3689d40cc454a607c69a675aaf90734b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81915301330%2F2f6b%2Ff4cd%2Fe277%2Faaed8ff61f18a0f86c099b03af42d80e.flac",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3414542626",
+          "duration": 193
+        }
+      },
       {
         "key": "kugou:01B0989AE7F4B36172C0DD4B1E0CE148",
         "at": 1797700565605,
@@ -26232,21 +26247,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261219013152%2Fdad8591b03e867cbc3f2d2797f3ba0f5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F31344928593%2Fe9af%2Fada4%2F9458%2F0fa80985ed250e10f04f10bcd7250895.flac",
           "lrc": "",
           "duration": 154.042562
-        }
-      },
-      {
-        "key": "kugou:D1912B08E1596A9FF593BB6DC669B632",
-        "at": 1797609144957,
-        "track": {
-          "id": "D1912B08E1596A9FF593BB6DC669B632",
-          "source": "kugou",
-          "name": "神っぽいな (像神一样呐)",
-          "artist": "ピノキオピー / 初音ミク",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250221/20250221114613946077.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612182345%2F48822a2e13e8ee17fde5d30e4fed4c05%2Fv3%2Fd1912b08e1596a9ff593bb6dc669b632%2Fyp%2Ffull%2Fap1005_pi1_s3736108893.mp3",
-          "lrc": "",
-          "duration": 203.76043
         }
       }
     ],
