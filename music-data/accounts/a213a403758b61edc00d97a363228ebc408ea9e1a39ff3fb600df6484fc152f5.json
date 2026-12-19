@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797693828497,
+  "updatedAt": 1797693852368,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -27737,12 +27737,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3050,
+      "plays": 3051,
       "sources": {
         "netease": 1336,
         "tencent": 16,
         "local": 8,
-        "kugou": 1548,
+        "kugou": 1549,
         "kuwo": 11,
         "migu": 5
       },
@@ -27796,6 +27796,21 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:01B0989AE7F4B36172C0DD4B1E0CE148",
+        "at": 1797693839943,
+        "track": {
+          "id": "01B0989AE7F4B36172C0DD4B1E0CE148",
+          "source": "kugou",
+          "name": "Ngỏ Lời (告白)",
+          "artist": "Suni",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260729/20260729225711313300.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192323%2F0f2b702ab0b46d6b5f1c0008c8db6107%2Fv3%2F01b0989ae7f4b36172c0dd4b1e0ce148%2Fyp%2Ffull%2Fap1005_pi1_s1870185400.mp3",
+          "lrc": "",
+          "duration": 235.744693
+        }
+      },
+      {
         "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
         "at": 1797693821502,
         "track": {
@@ -27808,21 +27823,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192308%2F915edf48bae5729a27245c2780456552%2Fv3%2Fb4e07b87001ab6130040b8a1440b19fe%2Fyp%2Ffull%2Fap1005_pi1_s286565875.mp3",
           "lrc": "",
           "duration": 207.75
-        }
-      },
-      {
-        "key": "kugou:01B0989AE7F4B36172C0DD4B1E0CE148",
-        "at": 1797692893163,
-        "track": {
-          "id": "01B0989AE7F4B36172C0DD4B1E0CE148",
-          "source": "kugou",
-          "name": "Ngỏ Lời (告白)",
-          "artist": "Suni",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260729/20260729225711313300.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192302%2F9131c1a3079cf7a2360b5b76f02d448f%2Fv3%2F01b0989ae7f4b36172c0dd4b1e0ce148%2Fyp%2Ffull%2Fap1005_pi1_s1870185400.mp3",
-          "lrc": "",
-          "duration": 235.744693
         }
       },
       {
