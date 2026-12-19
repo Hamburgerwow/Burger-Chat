@@ -1,0 +1,9 @@
+{
+  "email": "2476760921@qq.com",
+  "localId": "5c845c07-ce05-4b04-80c4-c7dc793a4f12",
+  "kind": "verify",
+  "provider": "supabase",
+  "exp": 1797777731661,
+  "used": false,
+  "createdAt": 1797691331661
+}
