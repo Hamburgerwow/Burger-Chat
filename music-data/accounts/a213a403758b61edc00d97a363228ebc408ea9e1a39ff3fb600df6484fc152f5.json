@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797690744531,
+  "updatedAt": 1797690759457,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -14652,12 +14652,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3030,
+      "plays": 3031,
       "sources": {
         "netease": 1336,
         "tencent": 16,
         "local": 8,
-        "kugou": 1528,
+        "kugou": 1529,
         "kuwo": 11,
         "migu": 5
       },
@@ -14710,6 +14710,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:2FF5CF3808DF57AB04AE3223283799AE",
+        "at": 1797690746625,
+        "track": {
+          "id": "2FF5CF3808DF57AB04AE3223283799AE",
+          "source": "kugou",
+          "name": "SKYLINE",
+          "artist": "김세정",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20200317/20200317151108334831.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261219225724%2Fab385d9a78de7ef9f0dc66e1648eb8fb%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F80107595719%2F4c99%2F68b8%2F3e60%2F6e24e54ecb9df4884a79671b81eea57b.mp3",
+          "lrc": "",
+          "duration": 209.49043
+        }
+      },
       {
         "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
         "at": 1797690734103,
@@ -15143,21 +15158,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218164031%2F4d4f44f64f0e0698a3595840fe10fda5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F44035243625%2F97a9%2Fef22%2F1a31%2Fe372c1efb7441798da43bf31c5d4651b.mp3",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1416400960",
           "duration": 260.893333
-        }
-      },
-      {
-        "key": "netease:36307815",
-        "at": 1797581706975,
-        "track": {
-          "id": "36307815",
-          "source": "netease",
-          "name": "Lose Control",
-          "artist": "Hedley",
-          "album": "",
-          "cover": "https://p2.music.126.net/tFnC8m3U0Zsz6aetS88ihQ==/3383197281175339.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218164005%2Fe043f4f791ba604f3ce3eea682cb196f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19699223879%2Fd19f%2F4db8%2F40e8%2F4f515d68a7b58d4464255b293fc9f392.mp3",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=36307815",
-          "duration": 226.693333
         }
       }
     ],
