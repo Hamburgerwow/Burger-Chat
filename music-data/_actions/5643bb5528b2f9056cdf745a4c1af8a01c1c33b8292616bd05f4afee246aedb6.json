@@ -4,6 +4,7 @@
   "kind": "verify",
   "provider": "supabase",
   "exp": 1797777731661,
-  "used": false,
-  "createdAt": 1797691331661
+  "used": true,
+  "createdAt": 1797691331661,
+  "usedAt": 1797691371065
 }
