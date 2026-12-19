@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797699991910,
+  "updatedAt": 1797700010388,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -25740,12 +25740,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3083,
+      "plays": 3084,
       "sources": {
         "netease": 1342,
         "tencent": 16,
         "local": 8,
-        "kugou": 1575,
+        "kugou": 1576,
         "kuwo": 11,
         "migu": 5
       },
@@ -25781,7 +25781,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 440,
+      "nights": 441,
       "mornings": 79
     },
     "bm:ach": {
@@ -25799,6 +25799,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:9002966641BCD9BDBF0452809C19DC5F",
+        "at": 1797699993944,
+        "track": {
+          "id": "9002966641BCD9BDBF0452809C19DC5F",
+          "source": "kugou",
+          "name": "Bo Xì Bo (暂停)",
+          "artist": "Hoàng Thùy Linh",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101174226896729.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220013132%2Fdf7579599ba76afe03c4d26b9999d359%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61571023455%2F7a75%2Fa5e1%2F6236%2Fdf4cbc9009eb3124ead69e69b6bf35b4.mp3",
+          "lrc": "",
+          "duration": 172
+        }
+      },
       {
         "key": "kugou:D866A72C7DDAF189771A2116C0A435D3",
         "at": 1797699922576,
@@ -26232,21 +26247,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612182318%2F9ab915cda615540620ef4fa3d22fcde0%2Fv3%2F4809ee31def9945c7751e3fd7bf7c009%2Fyp%2Ffull%2Fap1005_pi1_s1142827070.mp3",
           "lrc": "",
           "duration": 163.216802
-        }
-      },
-      {
-        "key": "kugou:8037AA7F8E59E3A370F6509E3FCA553C",
-        "at": 1797601257183,
-        "track": {
-          "id": "8037AA7F8E59E3A370F6509E3FCA553C",
-          "source": "kugou",
-          "name": "曖昧トリップ (暧昧触发)",
-          "artist": "桃箱 / miko",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20171101/20171101102113826656.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612182140%2Ff35abde3c0b056de025520d8166ea069%2Fv3%2F8037aa7f8e59e3a370f6509e3fca553c%2Fyp%2Ffull%2Fap1005_pi1_s4015755820.mp3",
-          "lrc": "",
-          "duration": 184.843514
         }
       }
     ],
