@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797693937481,
+  "updatedAt": 1797693985082,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -27737,12 +27737,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3052,
+      "plays": 3053,
       "sources": {
         "netease": 1336,
         "tencent": 16,
         "local": 8,
-        "kugou": 1550,
+        "kugou": 1551,
         "kuwo": 11,
         "migu": 5
       },
@@ -27795,6 +27795,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
+        "at": 1797693977528,
+        "track": {
+          "id": "17E5E84C1A210528A998A4C1C5DAFBD3",
+          "source": "kugou",
+          "name": "Always Been You",
+          "artist": "StarlingEDM / 9ethes",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241002/20241002010106894480.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192326%2Fc62ed0295db9120003eb06040ddb0e42%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
+          "lrc": "",
+          "duration": 137.142879
+        }
+      },
       {
         "key": "kugou:01B0989AE7F4B36172C0DD4B1E0CE148",
         "at": 1797693924846,
@@ -27868,21 +27883,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261219225724%2Fab385d9a78de7ef9f0dc66e1648eb8fb%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F80107595719%2F4c99%2F68b8%2F3e60%2F6e24e54ecb9df4884a79671b81eea57b.mp3",
           "lrc": "",
           "duration": 209.49043
-        }
-      },
-      {
-        "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
-        "at": 1797690734103,
-        "track": {
-          "id": "17E5E84C1A210528A998A4C1C5DAFBD3",
-          "source": "kugou",
-          "name": "Always Been You",
-          "artist": "StarlingEDM / 9ethes",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241002/20241002010106894480.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192156%2F46cb82268511f19b00ad69048feff21c%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
-          "lrc": "",
-          "duration": 137.142879
         }
       },
       {
