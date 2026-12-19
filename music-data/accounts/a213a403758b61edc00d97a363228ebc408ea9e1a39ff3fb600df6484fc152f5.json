@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797694461609,
+  "updatedAt": 1797694586740,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30110,9 +30110,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 3059,
+      "plays": 3060,
       "sources": {
-        "netease": 1337,
+        "netease": 1338,
         "tencent": 16,
         "local": 8,
         "kugou": 1556,
@@ -30168,6 +30168,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:17E5E84C1A210528A998A4C1C5DAFBD3",
+        "at": 1797694579314,
+        "track": {
+          "id": "17E5E84C1A210528A998A4C1C5DAFBD3",
+          "source": "netease",
+          "name": "Always Been You",
+          "artist": "StarlingEDM / 9ethes",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241002/20241002010106894480.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192326%2Fc62ed0295db9120003eb06040ddb0e42%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
+          "lrc": "",
+          "duration": 137.142879
+        }
+      },
       {
         "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
         "at": 1797694338927,
@@ -30601,21 +30616,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181643%2F0b9dd10628eda9a6d37da8bef19ab6f0%2Fv3%2F6f00a63c139362b7d34bc79a63c340ef%2Fyp%2Ffull%2Fap1005_pi1_s2163285609.mp3",
           "lrc": "",
           "duration": 152.25
-        }
-      },
-      {
-        "key": "netease:534228257",
-        "at": 1797583367210,
-        "track": {
-          "id": "534228257",
-          "source": "netease",
-          "name": "Touch",
-          "artist": "3LAU / Carly Paige",
-          "album": "",
-          "cover": "https://p2.music.126.net/fhGTMfI8oAcApCp-MVmmaw==/109951168437709430.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.injahow.cn%2Fmeting%2F%3Fserver%3Dnetease%26type%3Durl%26id%3D534228257",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=534228257",
-          "duration": 206
         }
       }
     ],
