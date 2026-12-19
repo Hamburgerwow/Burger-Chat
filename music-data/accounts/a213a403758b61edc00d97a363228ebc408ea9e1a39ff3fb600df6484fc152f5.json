@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797701867683,
+  "updatedAt": 1797702431714,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -28112,9 +28112,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 3099,
+      "plays": 3101,
       "sources": {
-        "netease": 1351,
+        "netease": 1353,
         "tencent": 16,
         "local": 8,
         "kugou": 1582,
@@ -28153,7 +28153,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 456,
+      "nights": 458,
       "mornings": 79
     },
     "bm:ach": {
@@ -28173,7 +28173,7 @@
     "bm:history": [
       {
         "key": "netease:3414542626",
-        "at": 1797701849147,
+        "at": 1797702420881,
         "track": {
           "id": "3414542626",
           "source": "netease",
