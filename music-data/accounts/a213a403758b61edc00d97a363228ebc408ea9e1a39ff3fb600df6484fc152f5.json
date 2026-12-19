@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797695322227,
+  "updatedAt": 1797695352876,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30110,12 +30110,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3071,
+      "plays": 3072,
       "sources": {
         "netease": 1339,
         "tencent": 16,
         "local": 8,
-        "kugou": 1566,
+        "kugou": 1567,
         "kuwo": 11,
         "migu": 5
       },
@@ -30168,6 +30168,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:102F36C4DD899CA8AEB93089F685959B",
+        "at": 1797695335941,
+        "track": {
+          "id": "102F36C4DD899CA8AEB93089F685959B",
+          "source": "kugou",
+          "name": "大好きなスキが大好き!!",
+          "artist": "ぽて",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260507/20260507150012743289.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192348%2F714ddc024f160e3634e475351c9f5504%2Fv3%2F102f36c4dd899ca8aeb93089f685959b%2Fyp%2Ffull%2Fap1005_pi1_s352509514.mp3",
+          "lrc": "",
+          "duration": 163.69941
+        }
+      },
       {
         "key": "kugou:13007CFBA8590E9549DFDE8118E8AB3E",
         "at": 1797695305595,
@@ -30601,21 +30616,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218175054%2F13f12463b08530827bcde728e322ac56%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F84985705235%2F0f77%2Ff728%2F1a69%2F8490907bb0c0cdf5ad6a7037b9f79090.mp3",
           "lrc": "",
           "duration": 314.839365
-        }
-      },
-      {
-        "key": "kugou:04BF97D7F46445917D6AD69113C476EB",
-        "at": 1797585336085,
-        "track": {
-          "id": "04BF97D7F46445917D6AD69113C476EB",
-          "source": "kugou",
-          "name": "Once upon a Time",
-          "artist": "Max Oazo / Moonessa",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217144540186255.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218173053%2Fb2d29b65fea51369df88a7ee57de505f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F14096539762%2F9b6c%2Fbfe4%2F9176%2F036f81b6fa347154800b95a4b6ab8558.mp3",
-          "lrc": "",
-          "duration": 206.373605
         }
       }
     ],
