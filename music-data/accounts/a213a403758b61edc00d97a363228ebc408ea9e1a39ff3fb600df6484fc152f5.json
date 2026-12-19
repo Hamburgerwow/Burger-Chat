@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797694084922,
+  "updatedAt": 1797694107710,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -27737,12 +27737,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3054,
+      "plays": 3055,
       "sources": {
         "netease": 1336,
         "tencent": 16,
         "local": 8,
-        "kugou": 1552,
+        "kugou": 1553,
         "kuwo": 11,
         "migu": 5
       },
@@ -27795,6 +27795,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:974BA658991CF32B4EF415A6CE1A25FF",
+        "at": 1797694083493,
+        "track": {
+          "id": "974BA658991CF32B4EF415A6CE1A25FF",
+          "source": "kugou",
+          "name": "Outside",
+          "artist": "MdL / Palm Trees / Abi F Jones",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240424/20240424000904332869.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192327%2Ff99cc92d9806e9027a6729a9bc5c1e57%2Fv3%2F974ba658991cf32b4ef415a6ce1a25ff%2Fyp%2Ffull%2Fap1005_pi1_s2606947899.mp3",
+          "lrc": "",
+          "duration": 177.474353
+        }
+      },
       {
         "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
         "at": 1797694056219,
@@ -28228,21 +28243,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181625%2F98c0f2bacf6b124a3513c7659e236155%2Fv3%2F2e9563113ceb8432a913043c02fccd48%2Fyp%2Ffull%2Fap1005_pi1_s43081324.mp3",
           "lrc": "",
           "duration": 260.79102
-        }
-      },
-      {
-        "key": "kugou:12072985F597FC9FB9283F5323E8B3FE",
-        "at": 1797582207502,
-        "track": {
-          "id": "12072985F597FC9FB9283F5323E8B3FE",
-          "source": "kugou",
-          "name": "时光盲盒",
-          "artist": "ChiliChill乐团",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210309/20210309143203778924.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261218164826%2F2b1c2ed0654b12da0efc5d44638445cd%2Fymusic%2Fobj%2Fw5zDlMODwrDDiGjCn8Ky%2F14054890023%2Fa53d%2F5566%2Fa225%2Fb4fdf72bcdff3ee73ee6748a6639e67f.mp3",
-          "lrc": "",
-          "duration": 287.195625
         }
       }
     ],
