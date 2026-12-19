@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797687205496,
+  "updatedAt": 1797687289209,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -14652,12 +14652,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3022,
+      "plays": 3023,
       "sources": {
         "netease": 1336,
         "tencent": 16,
         "local": 8,
-        "kugou": 1520,
+        "kugou": 1521,
         "kuwo": 11,
         "migu": 5
       },
@@ -14712,7 +14712,7 @@
     "bm:history": [
       {
         "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
-        "at": 1797687202565,
+        "at": 1797687277787,
         "track": {
           "id": "F90BE042DC7EB01D61B0815D64328769",
           "source": "kugou",
@@ -14720,7 +14720,7 @@
           "artist": "南瓜造梦局",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192132%2F9fb7a9b28ad271fb82996e858238321a%2Fv3%2Ff90be042dc7eb01d61b0815d64328769%2Fyp%2Ffull%2Fap1005_pi1_s1472862047.mp3",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192133%2F75f72e39dff75fc71ffb25899f5a1f22%2Fv3%2Ff90be042dc7eb01d61b0815d64328769%2Fyp%2Ffull%2Fap1005_pi1_s1472862047.mp3",
           "lrc": "",
           "duration": 307.014897
         }
