@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797687096467,
+  "updatedAt": 1797687109559,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -14652,9 +14652,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 3020,
+      "plays": 3021,
       "sources": {
-        "netease": 1335,
+        "netease": 1336,
         "tencent": 16,
         "local": 8,
         "kugou": 1519,
@@ -14710,6 +14710,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:2674852803",
+        "at": 1797687100099,
+        "track": {
+          "id": "2674852803",
+          "source": "netease",
+          "name": "SLOW MOTION (CASTLE. Remix)",
+          "artist": "Jonah Marais / Castle.",
+          "album": "",
+          "cover": "https://p2.music.126.net/pDeb-lPF2VWskEFYAsJcPQ==/109951170480663531.jpg?param=240y240",
+          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=2674852803",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2674852803",
+          "duration": 186.977
+        }
+      },
       {
         "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
         "at": 1797621395529,
@@ -15143,21 +15158,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218164005%2Fe043f4f791ba604f3ce3eea682cb196f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F19699223879%2Fd19f%2F4db8%2F40e8%2F4f515d68a7b58d4464255b293fc9f392.mp3",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=36307815",
           "duration": 226.693333
-        }
-      },
-      {
-        "key": "kugou:237FD34BF80D05228D4A43F6CD5BEECF",
-        "at": 1797581691470,
-        "track": {
-          "id": "237FD34BF80D05228D4A43F6CD5BEECF",
-          "source": "kugou",
-          "name": "给我一首歌的时间",
-          "artist": "周杰伦",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241118/20241118160622508429.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm10.music.126.net%2F20261218163807%2F6c2ab1b14c96ae5b6fb7a214d7393f6a%2Fymusic%2F525b%2F5458%2F050b%2Fe1b5cbadefc2937504d22a2de4410eb7.mp3%3Fvuutv%3DmcvPioxA76ZeRQW19QS1VTAjgH4yTz0LvUd544ylVX7tXX2pDzBCPJv%2BYXKgOrr6V%2BLx0MouxoNenaMDQwI3iXLClZlltRHniYP8%2FWybPcpfTNXSI%2FiTudQWX%2FTV%2Bnn3%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "",
-          "duration": 255.492312
         }
       }
     ],
