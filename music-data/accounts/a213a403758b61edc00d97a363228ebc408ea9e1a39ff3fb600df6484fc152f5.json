@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797695225545,
+  "updatedAt": 1797695255360,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30110,12 +30110,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3069,
+      "plays": 3070,
       "sources": {
         "netease": 1339,
         "tencent": 16,
         "local": 8,
-        "kugou": 1564,
+        "kugou": 1565,
         "kuwo": 11,
         "migu": 5
       },
@@ -30168,6 +30168,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:13007CFBA8590E9549DFDE8118E8AB3E",
+        "at": 1797695221618,
+        "track": {
+          "id": "13007CFBA8590E9549DFDE8118E8AB3E",
+          "source": "kugou",
+          "name": "一个人旅行",
+          "artist": "张惠雅",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250808/20250808145358934321.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220001156%2F3c3ca43563b02cd2ceddfd0ae3c62296%2Fjdymusic%2F510f%2F0e08%2F0e08%2Ffe144980f19b51cbf0f19be22bbc2f4b.mp3",
+          "lrc": "",
+          "duration": 229.774149
+        }
+      },
       {
         "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
         "at": 1797695208692,
@@ -30601,21 +30616,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218173053%2Fb2d29b65fea51369df88a7ee57de505f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F14096539762%2F9b6c%2Fbfe4%2F9176%2F036f81b6fa347154800b95a4b6ab8558.mp3",
           "lrc": "",
           "duration": 206.373605
-        }
-      },
-      {
-        "key": "kugou:3B48B721CB9454691B6C602947F924C0",
-        "at": 1797584712487,
-        "track": {
-          "id": "3B48B721CB9454691B6C602947F924C0",
-          "source": "kugou",
-          "name": "Million Days",
-          "artist": "SABAI / Hoang / Ridgely",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20200117/20200117080004415999.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218170807%2Fa554f6727b9f2925f7ee42ad31e1b9b8%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F4263391586%2F4930%2F8b5c%2F9c7b%2F373b88c2581036439a287cfa6d697983.mp3",
-          "lrc": "",
-          "duration": 208.551723
         }
       }
     ],
