@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797695150929,
+  "updatedAt": 1797695167839,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30110,12 +30110,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3068,
+      "plays": 3069,
       "sources": {
         "netease": 1339,
         "tencent": 16,
         "local": 8,
-        "kugou": 1563,
+        "kugou": 1564,
         "kuwo": 11,
         "migu": 5
       },
@@ -30168,6 +30168,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
+        "at": 1797695151010,
+        "track": {
+          "id": "B4E07B87001AB6130040B8A1440B19FE",
+          "source": "kugou",
+          "name": "Lần Hẹn Hò Đầu Tiên (越南甜妹舞)",
+          "artist": "Erceso",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101193012843584.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192345%2Fe6f72a4804d90b4bceed2c9a80a39f98%2Fv3%2Fb4e07b87001ab6130040b8a1440b19fe%2Fyp%2Ffull%2Fap1005_pi1_s286565875.mp3",
+          "lrc": "",
+          "duration": 207.75
+        }
+      },
       {
         "key": "kugou:08692E6367988ABE69E91931BEDFD9B3",
         "at": 1797695125853,
@@ -30256,21 +30271,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192323%2F0f2b702ab0b46d6b5f1c0008c8db6107%2Fv3%2F01b0989ae7f4b36172c0dd4b1e0ce148%2Fyp%2Ffull%2Fap1005_pi1_s1870185400.mp3",
           "lrc": "",
           "duration": 235.744693
-        }
-      },
-      {
-        "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
-        "at": 1797693821502,
-        "track": {
-          "id": "B4E07B87001AB6130040B8A1440B19FE",
-          "source": "kugou",
-          "name": "Lần Hẹn Hò Đầu Tiên (越南甜妹舞)",
-          "artist": "Erceso",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101193012843584.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192308%2F915edf48bae5729a27245c2780456552%2Fv3%2Fb4e07b87001ab6130040b8a1440b19fe%2Fyp%2Ffull%2Fap1005_pi1_s286565875.mp3",
-          "lrc": "",
-          "duration": 207.75
         }
       },
       {
