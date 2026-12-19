@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797699804159,
+  "updatedAt": 1797699843070,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -15463,7 +15463,8 @@
             "album": "",
             "pub": 0
           }
-        ]
+        ],
+        "trackCoverAt": 1797699817761
       },
       {
         "key": "imp-kugou-user-27",
@@ -16424,7 +16425,7 @@
         "id": "16",
         "cover": "https://c1.kgimg.com/custom/{size}/20261111/20261111210504846986.jpg",
         "count": 1052,
-        "updatedAt": 1797699778449,
+        "updatedAt": 1797699831608,
         "demo": 0,
         "tracks": [
           {
@@ -28001,7 +28002,8 @@
           }
         ],
         "gcid": "collection_3_983785654_16_0",
-        "coverSrc": "platform"
+        "coverSrc": "platform",
+        "trackCoverAt": 1797699827520
       }
     ],
     "bm:lx-sources": [
@@ -28112,12 +28114,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3081,
+      "plays": 3082,
       "sources": {
         "netease": 1342,
         "tencent": 16,
         "local": 8,
-        "kugou": 1573,
+        "kugou": 1574,
         "kuwo": 11,
         "migu": 5
       },
@@ -28153,7 +28155,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 438,
+      "nights": 439,
       "mornings": 79
     },
     "bm:ach": {
@@ -28172,8 +28174,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:D866A72C7DDAF189771A2116C0A435D3",
+        "at": 1797699823556,
+        "track": {
+          "id": "D866A72C7DDAF189771A2116C0A435D3",
+          "source": "kugou",
+          "name": "let it go",
+          "artist": "陈老师lilc / 陈俞霏",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260130/20260130222104349294.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220012836%2F18d713673acad2fd8d8a75117f925a41%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F78162885973%2F47eb%2F66e4%2F7695%2Fd396f47fb20427dec32ff222fe390fa5.flac",
+          "lrc": "",
+          "duration": 183.731083
+        }
+      },
+      {
         "key": "netease:1968908199",
-        "at": 1797699795523,
+        "at": 1797699803608,
         "track": {
           "id": "1968908199",
           "source": "netease",
@@ -28604,21 +28621,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612182140%2Ff35abde3c0b056de025520d8166ea069%2Fv3%2F8037aa7f8e59e3a370f6509e3fca553c%2Fyp%2Ffull%2Fap1005_pi1_s4015755820.mp3",
           "lrc": "",
           "duration": 184.843514
-        }
-      },
-      {
-        "key": "kugou:14938CC403096382343AF95EA90745D9",
-        "at": 1797601246120,
-        "track": {
-          "id": "14938CC403096382343AF95EA90745D9",
-          "source": "kugou",
-          "name": "Starlight Delight",
-          "artist": "Aika / Moon Jelly",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220526/20220526165335230890.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181751%2F6c51b68b16b8ccac17ba70178ba73b66%2Fv3%2F14938cc403096382343af95ea90745d9%2Fyp%2Ffull%2Fap1005_pi1_s1476365678.mp3",
-          "lrc": "",
-          "duration": 218.659024
         }
       }
     ],
