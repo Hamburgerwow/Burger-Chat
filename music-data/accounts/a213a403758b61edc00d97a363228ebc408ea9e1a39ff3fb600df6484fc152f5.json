@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797697509284,
+  "updatedAt": 1797698043197,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30110,9 +30110,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 3076,
+      "plays": 3077,
       "sources": {
-        "netease": 1339,
+        "netease": 1340,
         "tencent": 16,
         "local": 8,
         "kugou": 1571,
@@ -30151,7 +30151,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 433,
+      "nights": 434,
       "mornings": 79
     },
     "bm:ach": {
@@ -30169,6 +30169,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:0CF164BCCC34FDA0E7C766346406922E",
+        "at": 1797698029030,
+        "track": {
+          "id": "0CF164BCCC34FDA0E7C766346406922E",
+          "source": "netease",
+          "name": "ギジコイ (疑似恋)",
+          "artist": "浜野はるき",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260225/20260225150541304101.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192349%2Fe40a42879a0090593c2d0dc61b880e72%2Fv3%2F0cf164bccc34fda0e7c766346406922e%2Fyp%2Ffull%2Fap1005_pi1_s478135256.mp3",
+          "lrc": "",
+          "duration": 216.875011
+        }
+      },
       {
         "key": "kugou:0CF164BCCC34FDA0E7C766346406922E",
         "at": 1797696105301,
@@ -30602,21 +30617,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218180002%2F3793718944beb2d117847c5d312e470a%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81351808529%2F8f30%2F7b3d%2Ff5e7%2F65c0690273789fd497085d03330dcb26.mp3",
           "lrc": "",
           "duration": 319.426666
-        }
-      },
-      {
-        "key": "kugou:B3D5D7D3A140628D1605BD392467E348",
-        "at": 1797586472386,
-        "track": {
-          "id": "B3D5D7D3A140628D1605BD392467E348",
-          "source": "kugou",
-          "name": "有何不可",
-          "artist": "许嵩",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260318/20260318044711616290.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261218175706%2Fab0d4219489314c7461c1d34702d7621%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F34287177091%2Fb852%2F8969%2Fceb6%2F250324d84c3ab356be7b2b022813c0de.mp3",
-          "lrc": "",
-          "duration": 241.840816
         }
       }
     ],
