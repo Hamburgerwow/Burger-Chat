@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797692439880,
+  "updatedAt": 1797692463897,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -14652,12 +14652,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3037,
+      "plays": 3038,
       "sources": {
         "netease": 1336,
         "tencent": 16,
         "local": 8,
-        "kugou": 1535,
+        "kugou": 1536,
         "kuwo": 11,
         "migu": 5
       },
@@ -14710,6 +14710,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
+        "at": 1797692448505,
+        "track": {
+          "id": "2886DB04C5D3684F108F04F22A5C0D16",
+          "source": "kugou",
+          "name": "Lunisolar",
+          "artist": "SHAUN",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20170621/20170621081010458930.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192300%2F464c9866e797da4942c4e5fb4b877fd2%2Fv3%2F2886db04c5d3684f108f04f22a5c0d16%2Fyp%2Ffull%2Fap1005_pi1_s744959996.mp3",
+          "lrc": "",
+          "duration": 222.571428
+        }
+      },
       {
         "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
         "at": 1797692419210,
@@ -15143,21 +15158,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612181616%2Fac66c7482052bc1023501ec5ddd3e98e%2Fv3%2F2a376b84af54ad7801f1834ecb5ead70%2Fyp%2Ffull%2Fap1005_pi1_s1943546820.mp3",
           "lrc": "",
           "duration": 175.438367
-        }
-      },
-      {
-        "key": "netease:1416400960",
-        "at": 1797581732361,
-        "track": {
-          "id": "1416400960",
-          "source": "netease",
-          "name": "飛行艇",
-          "artist": "King Gnu",
-          "album": "",
-          "cover": "https://p1.music.126.net/GTApmr9Brx-DkqqIaxccBQ==/109951169345261377.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261218164031%2F4d4f44f64f0e0698a3595840fe10fda5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F44035243625%2F97a9%2Fef22%2F1a31%2Fe372c1efb7441798da43bf31c5d4651b.mp3",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1416400960",
-          "duration": 260.893333
         }
       }
     ],
