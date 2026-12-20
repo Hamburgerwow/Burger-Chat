@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797771088539,
+  "updatedAt": 1797771104491,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -25762,12 +25762,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3207,
+      "plays": 3208,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1673,
+        "kugou": 1674,
         "kuwo": 11,
         "migu": 5
       },
@@ -25821,6 +25821,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:7D2731B4BE3D79602E19DF76409099F6",
+        "at": 1797771095729,
+        "track": {
+          "id": "7D2731B4BE3D79602E19DF76409099F6",
+          "source": "kugou",
+          "name": "氹我",
+          "artist": "JW",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250125/20250125121724771447.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220211634%2F70f1f78e50e88c8a3f3ec3d27d5526fe%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32092095148%2F2a22%2F4e0d%2F11cd%2Feaba9f79bd77bae317080693471b660d.mp3",
+          "lrc": "",
+          "duration": 215.992018
+        }
+      },
       {
         "key": "kugou:EBACB0EA8CB81F61A8A66EC239F1E481",
         "at": 1797770980632,
@@ -26254,21 +26269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201545%2Fe0483bba2f50ee4197488801a93bacb8%2Fv3%2Fc11c4c7ed556c9db56acb957ddde3878%2Fyp%2Ffull%2Fap1005_pi1_s950370712.mp3",
           "lrc": "",
           "duration": 136.231473
-        }
-      },
-      {
-        "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
-        "at": 1797752711195,
-        "track": {
-          "id": "D67AA91AB9CA87594FA824B44997C717",
-          "source": "kugou",
-          "name": "Eh!",
-          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20231213/20231213190509476582.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220160255%2F50b081904d557c9ab6c8dab192da33d3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32097800162%2Fedf0%2F736a%2F17df%2F0df6c949fc5b12eec5a7e42dc6cfea74.mp3",
-          "lrc": "",
-          "duration": 200.443562
         }
       }
     ],
