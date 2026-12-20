@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797750574227,
+  "updatedAt": 1797750627109,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -28115,12 +28115,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3111,
+      "plays": 3112,
       "sources": {
         "netease": 1361,
         "tencent": 16,
         "local": 8,
-        "kugou": 1584,
+        "kugou": 1585,
         "kuwo": 11,
         "migu": 5
       },
@@ -28174,6 +28174,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:F35ADAE5A6CECB88A2088458459873F9",
+        "at": 1797750610018,
+        "track": {
+          "id": "F35ADAE5A6CECB88A2088458459873F9",
+          "source": "kugou",
+          "name": "天ノ弱",
+          "artist": "Akie秋绘",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220114/20220114125002785472.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261220153508%2F40acc949c6de9b41458a0643ab7f4793%2Fymusic%2Ffe30%2Fbb99%2Fbdb8%2F6a559ad691e66453b8737142308c4fca.mp3",
+          "lrc": "",
+          "duration": 273.516167
+        }
+      },
       {
         "key": "netease:2133584601",
         "at": 1797750553087,
@@ -28607,21 +28622,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261219023742%2Fc67e9a42f5c05a287e995a5276c40f0e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F84985779031%2F93fc%2F4c6a%2F8761%2F888bebb03181ae3f99a1656b1f2bf7f4.flac",
           "lrc": "",
           "duration": 329.955555
-        }
-      },
-      {
-        "key": "kugou:007E39455B6EE02BB2E99DD3E143EF5F",
-        "at": 1797617549385,
-        "track": {
-          "id": "007E39455B6EE02BB2E99DD3E143EF5F",
-          "source": "kugou",
-          "name": "落空",
-          "artist": "印子月",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250313/20250313161702672952.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261219023719%2Ff79828c55bc54197f8948c69680be11d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28558819051%2F296a%2F4348%2F7863%2F44db19b0e48071999b99c47920987f68.flac",
-          "lrc": "",
-          "duration": 233.322222
         }
       }
     ],
