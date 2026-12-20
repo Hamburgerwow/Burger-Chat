@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797751535102,
+  "updatedAt": 1797751622135,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -28115,12 +28115,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3123,
+      "plays": 3124,
       "sources": {
         "netease": 1362,
         "tencent": 16,
         "local": 8,
-        "kugou": 1595,
+        "kugou": 1596,
         "kuwo": 11,
         "migu": 5
       },
@@ -28174,6 +28174,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:EFB2D74D5884D26F00DEFFDC2EF6EFBA",
+        "at": 1797751610170,
+        "track": {
+          "id": "EFB2D74D5884D26F00DEFFDC2EF6EFBA",
+          "source": "kugou",
+          "name": "いますぐ輪廻",
+          "artist": "なきそ",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260606/20260606234611308620.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201526%2Fd4ec24b2604f62897a5b0ee91e8a2fba%2Fv3%2Fefb2d74d5884d26f00deffdc2ef6efba%2Fyp%2Ffull%2Fap1005_pi1_s3835691124.mp3",
+          "lrc": "",
+          "duration": 122.482766
+        }
+      },
       {
         "key": "kugou:D1EE03268BB8DF1A0A4F782800893B41",
         "at": 1797751506160,
@@ -28607,21 +28622,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192300%2F464c9866e797da4942c4e5fb4b877fd2%2Fv3%2F2886db04c5d3684f108f04f22a5c0d16%2Fyp%2Ffull%2Fap1005_pi1_s744959996.mp3",
           "lrc": "",
           "duration": 222.571428
-        }
-      },
-      {
-        "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
-        "at": 1797692419210,
-        "track": {
-          "id": "1CA8E8934C5404BC8639F488B365947F",
-          "source": "kugou",
-          "name": "空白",
-          "artist": "Pank / 罗凯元（SUPER KY）",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251219/20251219110351733733.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261219232506%2F323ca24ef1bf795b2a174aa2c7a4c13e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61849418606%2F9931%2F7aba%2F7b3d%2Fded3a8598efe13d6f96f8960b3680386.mp3",
-          "lrc": "",
-          "duration": 174.805291
         }
       }
     ],
