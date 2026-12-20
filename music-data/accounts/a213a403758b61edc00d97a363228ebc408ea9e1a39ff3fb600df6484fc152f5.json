@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797785323562,
+  "updatedAt": 1797785562348,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -18505,7 +18505,7 @@
         "id": "16",
         "cover": "https://c1.kgimg.com/custom/{size}/20261111/20261111210504846986.jpg",
         "count": 1053,
-        "updatedAt": 1797782039938,
+        "updatedAt": 1797785327927,
         "demo": 0,
         "tracks": [
           {
@@ -30204,12 +30204,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3304,
+      "plays": 3307,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1770,
+        "kugou": 1773,
         "kuwo": 11,
         "migu": 5
       },
@@ -30246,7 +30246,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 491,
+      "nights": 494,
       "mornings": 79
     },
     "bm:ach": {
@@ -30265,8 +30265,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:864F341946ED30F5F27AFF91CACA265C",
+        "at": 1797785506361,
+        "track": {
+          "id": "864F341946ED30F5F27AFF91CACA265C",
+          "source": "kugou",
+          "name": "燕回巷",
+          "artist": "兔裹煎蛋卷",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220120/20220120201814998335.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221011450%2F1b7d6e6a35f5b74980f29e4ecf28beca%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F22054025152%2F1a83%2Fa1cf%2Fe000%2Ffec81d77aa0fee5c259ed435180c042c.flac",
+          "lrc": "",
+          "duration": 238.151145
+        }
+      },
+      {
         "key": "kugou:FBC63BFFE09666BB729891CC1ED99CC7",
-        "at": 1797785288630,
+        "at": 1797785358267,
         "track": {
           "id": "FBC63BFFE09666BB729891CC1ED99CC7",
           "source": "kugou",
@@ -30697,21 +30712,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201756%2F559b95821c48fe6193888ea0f5c3cbb0%2Fv3%2Ff90be042dc7eb01d61b0815d64328769%2Fyp%2Ffull%2Fap1005_pi1_s1472862047.mp3",
           "lrc": "",
           "duration": 307.014897
-        }
-      },
-      {
-        "key": "kugou:F690843491E65992B48EAAEBC46CE6C3",
-        "at": 1797760384922,
-        "track": {
-          "id": "F690843491E65992B48EAAEBC46CE6C3",
-          "source": "kugou",
-          "name": "落下 (いっぱつにゅうこんver.)",
-          "artist": "日向文",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220719/20220719170806222130.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201753%2Fbb556d73dd547b7e144e7518bf590682%2Fv3%2Ff690843491e65992b48eaaebc46ce6c3%2Fyp%2Ffull%2Fap1005_pi1_s3701534384.mp3",
-          "lrc": "",
-          "duration": 166
         }
       }
     ],
