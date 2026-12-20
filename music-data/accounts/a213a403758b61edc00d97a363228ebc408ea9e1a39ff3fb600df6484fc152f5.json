@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797785135721,
+  "updatedAt": 1797785180729,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30204,12 +30204,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3301,
+      "plays": 3302,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1767,
+        "kugou": 1768,
         "kuwo": 11,
         "migu": 5
       },
@@ -30246,7 +30246,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 488,
+      "nights": 489,
       "mornings": 79
     },
     "bm:ach": {
@@ -30264,6 +30264,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:FBC63BFFE09666BB729891CC1ED99CC7",
+        "at": 1797785137104,
+        "track": {
+          "id": "FBC63BFFE09666BB729891CC1ED99CC7",
+          "source": "kugou",
+          "name": "月亮啊",
+          "artist": "LBI利比（时柏尘）",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230511/20230511183901341594.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221011032%2F5ebf50cbb1957be438bb457bb63ae80a%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F27601305218%2F9733%2F8e0c%2Ffb21%2Fa19cf6ebcc7f33b3d4107cdfcc6a6a1a.flac",
+          "lrc": "",
+          "duration": 143.17425
+        }
+      },
       {
         "key": "kugou:7D045028D0FF7420FE6D3984635717A3",
         "at": 1797785127330,
@@ -30472,21 +30487,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220213706%2F0029c3a3ace0adf273dfb01d0b139dd9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F62976184811%2F7981%2F1e17%2Fcb7a%2Fdd55eea08dd80b79a92ff90869ecbb8e.mp3",
           "lrc": "",
           "duration": 195.813877
-        }
-      },
-      {
-        "key": "kugou:FBC63BFFE09666BB729891CC1ED99CC7",
-        "at": 1797772189171,
-        "track": {
-          "id": "FBC63BFFE09666BB729891CC1ED99CC7",
-          "source": "kugou",
-          "name": "月亮啊",
-          "artist": "LBI利比（时柏尘）",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230511/20230511183901341594.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220212933%2F11cd678ad320d6619ebc3b94eb13c3f1%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F27601304845%2F1bd6%2Fc6d5%2F3040%2F546edc8ed986efaec0ae2a39ce27b715.mp3",
-          "lrc": "",
-          "duration": 143.17425
         }
       },
       {
