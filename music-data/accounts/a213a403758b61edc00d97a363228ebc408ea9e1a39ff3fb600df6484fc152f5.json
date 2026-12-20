@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797783634172,
+  "updatedAt": 1797783663403,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30204,12 +30204,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3285,
+      "plays": 3287,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1751,
+        "kugou": 1753,
         "kuwo": 11,
         "migu": 5
       },
@@ -30246,7 +30246,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 472,
+      "nights": 474,
       "mornings": 79
     },
     "bm:ach": {
@@ -30264,6 +30264,36 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:39D1941C2AE042BD4C0E84460EC8DB5E",
+        "at": 1797783653693,
+        "track": {
+          "id": "39D1941C2AE042BD4C0E84460EC8DB5E",
+          "source": "kugou",
+          "name": "Out Of Time with Tomoko Aran",
+          "artist": "The Weeknd / 亜蘭知子",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260829/20260829042711412684.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221004547%2F9f2c5c5d2460b97d5a48609afd54e5cc%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F82551032558%2F92e7%2F87d7%2F90a6%2Fa4873568ff287bae64ef83413640d314.mp3",
+          "lrc": "",
+          "duration": 224.272312
+        }
+      },
+      {
+        "key": "kugou:8FBFB66C704BAEAC8A9B66828B5488DC",
+        "at": 1797783648461,
+        "track": {
+          "id": "8FBFB66C704BAEAC8A9B66828B5488DC",
+          "source": "kugou",
+          "name": "Come With Me",
+          "artist": "anders",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220621/20220621171303326591.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221004545%2Fbeaec236f3d20045294054846a6c998d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F16515174085%2Fa717%2F5ff5%2Fe0fb%2F8857652d4d48c3a71348c2353caad60a.mp3",
+          "lrc": "",
+          "duration": 213.940702
+        }
+      },
       {
         "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
         "at": 1797783629858,
@@ -30682,36 +30712,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201731%2Fe3c49b79b85429763dec2bffea200a36%2Fv3%2Fb623acd8d82c2bf396c75fb50e1f0686%2Fyp%2Ffull%2Fap1005_pi1_s4122495817.mp3",
           "lrc": "",
           "duration": 167.209795
-        }
-      },
-      {
-        "key": "kugou:6FCDA1799BF091A6F855ABF29B9DB009",
-        "at": 1797758457918,
-        "track": {
-          "id": "6FCDA1799BF091A6F855ABF29B9DB009",
-          "source": "kugou",
-          "name": "Treasure",
-          "artist": "Bruno Mars",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250207/20250207161143769152.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220174526%2Fb4eb12365a36ce0b65dc919f365d6e4d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17285550142%2F7ae1%2F6caa%2Ffa6d%2F490b546550dad184043f80d6c42c6bf5.mp3",
-          "lrc": "",
-          "duration": 178.56
-        }
-      },
-      {
-        "key": "kugou:14E7252CD232371BDFF8EB652281F20F",
-        "at": 1797758417566,
-        "track": {
-          "id": "14E7252CD232371BDFF8EB652281F20F",
-          "source": "kugou",
-          "name": "Heartless (Explicit)",
-          "artist": "The Weeknd",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260805/20260805040223196737.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220172422%2F1a5264481012e0c2a6e38e417ffcc441%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F33451082197%2Faa83%2F9dc0%2F4c0b%2F62f0b61e67eec38e71b60f14df946760.mp3",
-          "lrc": "",
-          "duration": 198.266666
         }
       }
     ],
