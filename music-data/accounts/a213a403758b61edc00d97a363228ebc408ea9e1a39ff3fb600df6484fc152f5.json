@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797751423952,
+  "updatedAt": 1797751439024,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -16427,7 +16427,7 @@
         "id": "16",
         "cover": "https://c1.kgimg.com/custom/{size}/20261111/20261111210504846986.jpg",
         "count": 1052,
-        "updatedAt": 1797750014140,
+        "updatedAt": 1797751428537,
         "demo": 0,
         "tracks": [
           {
@@ -28115,12 +28115,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3121,
+      "plays": 3122,
       "sources": {
         "netease": 1362,
         "tencent": 16,
         "local": 8,
-        "kugou": 1593,
+        "kugou": 1594,
         "kuwo": 11,
         "migu": 5
       },
@@ -28176,11 +28176,11 @@
     "bm:history": [
       {
         "key": "kugou:302B24992C2ED2E865B56CD2780FC89F",
-        "at": 1797751393340,
+        "at": 1797751423898,
         "track": {
           "id": "302B24992C2ED2E865B56CD2780FC89F",
           "source": "kugou",
-          "name": "Feels Like",
+          "name": "天ノ弱 (天之弱)(うぃんぐPiano Ver.)",
           "artist": "Kitsune",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20210810/20210810064702358569.jpg",
