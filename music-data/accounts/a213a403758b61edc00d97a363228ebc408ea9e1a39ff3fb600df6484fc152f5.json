@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797770797766,
+  "updatedAt": 1797770815405,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -25762,12 +25762,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3205,
+      "plays": 3206,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1671,
+        "kugou": 1672,
         "kuwo": 11,
         "migu": 5
       },
@@ -25821,6 +25821,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:EBACB0EA8CB81F61A8A66EC239F1E481",
+        "at": 1797770801166,
+        "track": {
+          "id": "EBACB0EA8CB81F61A8A66EC239F1E481",
+          "source": "kugou",
+          "name": "ONE LAST TIME (Prod.AmPm)",
+          "artist": "eill",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20190923/20190923142302604184.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612202046%2Fd536c0958266304e6a3543e8728447bb%2Fv3%2Febacb0ea8cb81f61a8a66ec239f1e481%2Fyp%2Ffull%2Fap1005_pi1_s3849030863.mp3",
+          "lrc": "",
+          "duration": 208.445532
+        }
+      },
       {
         "key": "kugou:FA7EA1545B8460DA6B796B7EA145B1C5",
         "at": 1797770778452,
@@ -26254,21 +26269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220160255%2F50b081904d557c9ab6c8dab192da33d3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32097800162%2Fedf0%2F736a%2F17df%2F0df6c949fc5b12eec5a7e42dc6cfea74.mp3",
           "lrc": "",
           "duration": 200.443562
-        }
-      },
-      {
-        "key": "kugou:43D93EED0B05299AB013ED9458665F42",
-        "at": 1797752204090,
-        "track": {
-          "id": "43D93EED0B05299AB013ED9458665F42",
-          "source": "kugou",
-          "name": "Dream with Me",
-          "artist": "EmoCosine",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20211106/20211106165900557772.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201536%2F19a8c9b77db561fc2df553b1de46b4be%2Fv3%2F43d93eed0b05299ab013ed9458665f42%2Fyp%2Ffull%2Fap1005_pi1_s1601396388.mp3",
-          "lrc": "",
-          "duration": 205.935487
         }
       }
     ],
