@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797750413456,
+  "updatedAt": 1797750440695,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -28115,12 +28115,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3109,
+      "plays": 3110,
       "sources": {
         "netease": 1360,
         "tencent": 16,
         "local": 8,
-        "kugou": 1583,
+        "kugou": 1584,
         "kuwo": 11,
         "migu": 5
       },
@@ -28174,6 +28174,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:71EEC0E9EF143E9730D7BB536724FD3C",
+        "at": 1797750430686,
+        "track": {
+          "id": "71EEC0E9EF143E9730D7BB536724FD3C",
+          "source": "kugou",
+          "name": "如果最后走了",
+          "artist": "陈老师lilc",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260130/20260130222104349294.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220153207%2F9cc733912157b5a653520fd2bd79e11e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F78153021401%2Fd3a3%2F92e6%2F38f7%2F42eddd880a3745a145e56f6a199a32ce.mp3%3Fvuutv%3D2k3Kt22gug2oTZBsReB2jYq%2FkrYe88E%2F0M9nJNHWRSIIiGweCeTueM5xuMy7NF6bXgfDqop1YNo1mRLFHQ9z51Q75ep2mAPM%2FNFtw%2BtNa%2BjUyws8kJ2eol%2FcXE7kXGN6%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 232.340437
+        }
+      },
       {
         "key": "kugou:01B0989AE7F4B36172C0DD4B1E0CE148",
         "at": 1797750321103,
@@ -28607,21 +28622,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612190200%2Fb960dd6cb58c31c91bc28c4a7a4bf9cc%2Fv3%2F59866b326bd7e8b21551fee8207c65a8%2Fyp%2Ffull%2Fap1005_pi1_s1218384688.mp3",
           "lrc": "",
           "duration": 138.973333
-        }
-      },
-      {
-        "key": "kugou:D5CA61A5B766BD234A702CB2B8B08AF9",
-        "at": 1797616835189,
-        "track": {
-          "id": "D5CA61A5B766BD234A702CB2B8B08AF9",
-          "source": "kugou",
-          "name": "愛言葉Ⅱ (爱的言语II)",
-          "artist": "初音ミク / DECO*27",
-          "album": "",
-          "cover": "https://singerimg.kugou.com/uploadpic/softhead/400/20241213/20241213193615809346.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612190107%2Fb5bf469433216193bd00601083bd32c0%2Fv3%2Fd5ca61a5b766bd234a702cb2b8b08af9%2Fyp%2Ffull%2Fap1005_pi1_s1802957132.mp3",
-          "lrc": "",
-          "duration": 265.96678
         }
       }
     ],
