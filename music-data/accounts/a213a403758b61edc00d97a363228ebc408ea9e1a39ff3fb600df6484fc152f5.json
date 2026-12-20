@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797789244212,
+  "updatedAt": 1797790021631,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -18505,7 +18505,7 @@
         "id": "16",
         "cover": "https://c1.kgimg.com/custom/{size}/20261111/20261111210504846986.jpg",
         "count": 1053,
-        "updatedAt": 1797788722867,
+        "updatedAt": 1797789337660,
         "demo": 0,
         "tracks": [
           {
@@ -30204,12 +30204,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3329,
+      "plays": 3337,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1793,
+        "kugou": 1801,
         "kuwo": 11,
         "migu": 5
       },
@@ -30246,7 +30246,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 516,
+      "nights": 524,
       "mornings": 79
     },
     "bm:ach": {
@@ -30266,7 +30266,7 @@
     "bm:history": [
       {
         "key": "kugou:08B0D9C7605D3D61477D25CBE68B3C80",
-        "at": 1797788755181,
+        "at": 1797790009007,
         "track": {
           "id": "08B0D9C7605D3D61477D25CBE68B3C80",
           "source": "kugou",
@@ -30274,7 +30274,7 @@
           "artist": "礼越",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20260731/20260731204701957844.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221021054%2F4e04e57e734de9861afdc26dcc6aae8e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81915301330%2F2f6b%2Ff4cd%2Fe277%2Faaed8ff61f18a0f86c099b03af42d80e.flac",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221022205%2Feb20d01f2e5da4fe60ec8bd0bd45cf97%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81915301330%2F2f6b%2Ff4cd%2Fe277%2Faaed8ff61f18a0f86c099b03af42d80e.flac",
           "lrc": "",
           "duration": 193.177188
         }
