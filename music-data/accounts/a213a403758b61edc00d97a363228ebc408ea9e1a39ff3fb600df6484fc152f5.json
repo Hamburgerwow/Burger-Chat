@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797785051810,
+  "updatedAt": 1797785094575,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30204,12 +30204,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3299,
+      "plays": 3300,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1765,
+        "kugou": 1766,
         "kuwo": 11,
         "migu": 5
       },
@@ -30246,7 +30246,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 486,
+      "nights": 487,
       "mornings": 79
     },
     "bm:ach": {
@@ -30264,6 +30264,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:88F049DE14CA450D1D1647B0DA12AD86",
+        "at": 1797785074195,
+        "track": {
+          "id": "88F049DE14CA450D1D1647B0DA12AD86",
+          "source": "kugou",
+          "name": "ใจสมใจ (心心相印)",
+          "artist": "TheChanisara",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101192329318177.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221010933%2F531b9b8fe4e808fc9bee3639e2e9bb7e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F33415436059%2F0a25%2F595c%2F4e37%2F65b310f44565bf3b92121cb436c99004.mp3",
+          "lrc": "",
+          "duration": 196.774195
+        }
+      },
       {
         "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
         "at": 1797785038206,
@@ -30697,21 +30712,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220181710%2F5696edd40850bf8e910e73a59bec8961%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F84985672400%2Ff607%2F0b5e%2F4bfd%2Fbeeb0c1bf5a38df80c592257f5af4c28.mp3",
           "lrc": "",
           "duration": 182.532063
-        }
-      },
-      {
-        "key": "kugou:E95D3856E0F3C2E4E2B8DB6FDA8A3926",
-        "at": 1797760143039,
-        "track": {
-          "id": "E95D3856E0F3C2E4E2B8DB6FDA8A3926",
-          "source": "kugou",
-          "name": "雨女",
-          "artist": "TsukiP",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240614/20240614175711312912.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201745%2F6e2ec77591d7ba51b353080f40fae12b%2Fv3%2Fe95d3856e0f3c2e4e2b8db6fda8a3926%2Fyp%2Ffull%2Fap1005_pi1_s746329726.mp3",
-          "lrc": "",
-          "duration": 155.612494
         }
       }
     ],
