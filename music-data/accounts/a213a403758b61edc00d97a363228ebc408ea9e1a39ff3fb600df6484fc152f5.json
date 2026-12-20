@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797758419536,
+  "updatedAt": 1797758579606,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -16424,7 +16424,7 @@
         "id": "16",
         "cover": "https://c1.kgimg.com/custom/{size}/20261111/20261111210504846986.jpg",
         "count": 1053,
-        "updatedAt": 1797758066852,
+        "updatedAt": 1797758419961,
         "demo": 0,
         "tracks": [
           {
@@ -28123,12 +28123,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3157,
+      "plays": 3159,
       "sources": {
         "netease": 1363,
         "tencent": 16,
         "local": 8,
-        "kugou": 1628,
+        "kugou": 1630,
         "kuwo": 11,
         "migu": 5
       },
@@ -28183,8 +28183,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:6FCDA1799BF091A6F855ABF29B9DB009",
+        "at": 1797758457918,
+        "track": {
+          "id": "6FCDA1799BF091A6F855ABF29B9DB009",
+          "source": "kugou",
+          "name": "Treasure",
+          "artist": "Bruno Mars",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250207/20250207161143769152.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220174526%2Fb4eb12365a36ce0b65dc919f365d6e4d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17285550142%2F7ae1%2F6caa%2Ffa6d%2F490b546550dad184043f80d6c42c6bf5.mp3",
+          "lrc": "",
+          "duration": 178.56
+        }
+      },
+      {
         "key": "kugou:14E7252CD232371BDFF8EB652281F20F",
-        "at": 1797758399389,
+        "at": 1797758417566,
         "track": {
           "id": "14E7252CD232371BDFF8EB652281F20F",
           "source": "kugou",
@@ -28615,21 +28630,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220152538%2F73edb639f9880af1f34aa0ddbbae8c62%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81915301278%2F0875%2Fbea8%2Ff2f4%2F6700a208359c0101c33e4474657119bf.mp3",
           "lrc": "",
           "duration": 193.177188
-        }
-      },
-      {
-        "key": "netease:3414542626",
-        "at": 1797703372335,
-        "track": {
-          "id": "3414542626",
-          "source": "netease",
-          "name": "花间笑",
-          "artist": "礼越",
-          "album": "",
-          "cover": "https://p1.music.126.net/h0PeAieiv6DinNmqfvk2vg==/109951173672258960.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220015023%2Ff53b603f33c54ebd01c047620aaecd80%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81915301330%2F2f6b%2Ff4cd%2Fe277%2Faaed8ff61f18a0f86c099b03af42d80e.flac",
-          "lrc": "",
-          "duration": 193
         }
       }
     ],
