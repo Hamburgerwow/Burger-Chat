@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797786030203,
+  "updatedAt": 1797787556328,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30204,12 +30204,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3310,
+      "plays": 3321,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1776,
+        "kugou": 1787,
         "kuwo": 11,
         "migu": 5
       },
@@ -30246,7 +30246,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 497,
+      "nights": 508,
       "mornings": 79
     },
     "bm:ach": {
@@ -30265,8 +30265,158 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:E3C609D57FEF050D7799FBA89B8ABEC1",
+        "at": 1797787399591,
+        "track": {
+          "id": "E3C609D57FEF050D7799FBA89B8ABEC1",
+          "source": "kugou",
+          "name": "失眠的夜 (DJ版)",
+          "artist": "宋孟君",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210727/20210727005624744586.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221014800%2F7d38bd07a952a2968d649d7ea226146a%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F76421351029%2F05a7%2F8973%2Fd085%2F771ef5cb3dd4515c1a2ac78d14bc8ce9.mp3%3Fvuutv%3DzbI73EIfF%2BEGEoxbRKqClDWwi%2FjCv2tlLjf65eadqzdmjEy2XWE2N%2BwSlv07Nbdd1ty72RKZxwQ415AiOr8xTgMfHeAr38K1RgOPjjw7HLM7H96QxBc67%2FBXU2dq4gXb%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 226.7
+        }
+      },
+      {
+        "key": "kugou:CBAB4AB8D340C977AB800C1ED4D35ED9",
+        "at": 1797787149006,
+        "track": {
+          "id": "CBAB4AB8D340C977AB800C1ED4D35ED9",
+          "source": "kugou",
+          "name": "多幸运",
+          "artist": "韩安旭",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260612/20260612154021974390.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221014348%2F13f9f712fa1cdfde5cda9ed4a1b55471%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28481790756%2Fec40%2F1c11%2F887f%2F656aca95fcec9f6b8bb97cedbacae0db.flac",
+          "lrc": "",
+          "duration": 249.330702
+        }
+      },
+      {
+        "key": "kugou:2345AB90879AE221FAE8B57802ECFFDF",
+        "at": 1797786997225,
+        "track": {
+          "id": "2345AB90879AE221FAE8B57802ECFFDF",
+          "source": "kugou",
+          "name": "呆头鸟",
+          "artist": "礼越",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260813/20260813100230371549.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221014133%2Fe26bdc973ddac8538be1ad05f6f4e4c9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F82181125373%2F1175%2F5125%2F6514%2F610e24e712eef8f1f10d4b07bfb62d1a.flac",
+          "lrc": "",
+          "duration": 149.565351
+        }
+      },
+      {
+        "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
+        "at": 1797786989579,
+        "track": {
+          "id": "D67AA91AB9CA87594FA824B44997C717",
+          "source": "kugou",
+          "name": "Eh!",
+          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20231213/20231213190509476582.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221014126%2Fff73102fd785f4fba9f81b64e03126c9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32097800670%2Facb9%2F47b8%2F199f%2F3a20ae1c8da7a544ece026c658db5b19.flac",
+          "lrc": "",
+          "duration": 200.443562
+        }
+      },
+      {
+        "key": "kugou:C29F4BFF11AA7D0D24837FC6C81D22D0",
+        "at": 1797786978731,
+        "track": {
+          "id": "C29F4BFF11AA7D0D24837FC6C81D22D0",
+          "source": "kugou",
+          "name": "半斤八两",
+          "artist": "许冠杰",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20160907/20160907192520435931.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221014117%2Fa30d54b9a76a5214a955bc226947ae06%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F62807769019%2F80c6%2F9401%2F15d8%2F59650af14c0a4422523add5ca531bc4c.flac",
+          "lrc": "",
+          "duration": 141.866666
+        }
+      },
+      {
+        "key": "kugou:30361FC86F06A847CBD689862C558EF1",
+        "at": 1797786959707,
+        "track": {
+          "id": "30361FC86F06A847CBD689862C558EF1",
+          "source": "kugou",
+          "name": "This is Real",
+          "artist": "Aria Flux",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250711/20250711074221962006.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221014042%2Fadef32343cc51a88359ab930e0a4a9d6%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F30075599292%2F61af%2F5b77%2Fd8e6%2F3d7fd9fe5b8b02076e6d04207413ce8d.mp3",
+          "lrc": "",
+          "duration": 199.16
+        }
+      },
+      {
+        "key": "kugou:82B7C4FF83C21D4C0D843EAAD9C4D0A1",
+        "at": 1797786825357,
+        "track": {
+          "id": "82B7C4FF83C21D4C0D843EAAD9C4D0A1",
+          "source": "kugou",
+          "name": "roundabout",
+          "artist": "fcj / Ivoris / RYCE",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220224/20220224092401686209.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221013843%2F5656e396efaf17486c5e83e633f73576%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F13207309643%2Fa342%2F9875%2Fca45%2F6786de946ce0122bed1cbfdca7ca8683.flac",
+          "lrc": "",
+          "duration": 132.931043
+        }
+      },
+      {
+        "key": "kugou:CFBDC7C9CDB89DE0A1216D4F5073C8E9",
+        "at": 1797786813186,
+        "track": {
+          "id": "CFBDC7C9CDB89DE0A1216D4F5073C8E9",
+          "source": "kugou",
+          "name": "ลูกคุณหนู (富家千金)",
+          "artist": "MEYOU / Pun",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240303/20240303071303333532.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612210113%2F98673fa032465c7cd5ee455bacd3cfcc%2Fv3%2Fcfbdc7c9cdb89de0a1216d4f5073c8e9%2Fyp%2Ffull%2Fap1005_pi1_s939050572.mp3",
+          "lrc": "",
+          "duration": 228.520839
+        }
+      },
+      {
+        "key": "kugou:CB9C00CEDB4787C5DA460155DB584823",
+        "at": 1797786590410,
+        "track": {
+          "id": "CB9C00CEDB4787C5DA460155DB584823",
+          "source": "kugou",
+          "name": "我要你走的，又要你回来",
+          "artist": "XMASwu吴骜",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260827/20260827213518776284.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612210109%2F6b69f7c530a72076120ba28a9cda5967%2Fv3%2Fcb9c00cedb4787c5da460155db584823%2Fyp%2Ffull%2Fap1005_pi1_s2245718818.mp3",
+          "lrc": "",
+          "duration": 215.806281
+        }
+      },
+      {
+        "key": "kugou:781C7B03DAC61FDDE29F335B92344D1E",
+        "at": 1797786423866,
+        "track": {
+          "id": "781C7B03DAC61FDDE29F335B92344D1E",
+          "source": "kugou",
+          "name": "One Day",
+          "artist": "Diamond Pistols / Emily Vaughn",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20190507/20190507002302482656.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261221013202%2F48ce5d429c1e1dd8102a49813c41f85b%2Fymusic%2F0359%2F0f09%2F0053%2F430bf1ca6d8c68d57c4079575ffdfa38.mp3",
+          "lrc": "",
+          "duration": 164.627845
+        }
+      },
+      {
         "key": "kugou:864F341946ED30F5F27AFF91CACA265C",
-        "at": 1797785993544,
+        "at": 1797786278155,
         "track": {
           "id": "864F341946ED30F5F27AFF91CACA265C",
           "source": "kugou",
@@ -30274,7 +30424,7 @@
           "artist": "兔裹煎蛋卷",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20220120/20220120201814998335.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221011450%2F1b7d6e6a35f5b74980f29e4ecf28beca%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F22054025152%2F1a83%2Fa1cf%2Fe000%2Ffec81d77aa0fee5c259ed435180c042c.flac",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221012937%2F0ae24e44061df32d8584bb09a1c275ef%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F22054022325%2Fd300%2Fff82%2F75ef%2Fe0995f645e5437837422c94f404bd62d.mp3",
           "lrc": "",
           "duration": 238.151145
         }
@@ -30562,156 +30712,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612202046%2Fd536c0958266304e6a3543e8728447bb%2Fv3%2Febacb0ea8cb81f61a8a66ec239f1e481%2Fyp%2Ffull%2Fap1005_pi1_s3849030863.mp3",
           "lrc": "",
           "duration": 208.445532
-        }
-      },
-      {
-        "key": "kugou:FA7EA1545B8460DA6B796B7EA145B1C5",
-        "at": 1797770778452,
-        "track": {
-          "id": "FA7EA1545B8460DA6B796B7EA145B1C5",
-          "source": "kugou",
-          "name": "19",
-          "artist": "Lazy Weekends",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20190619/20190619193804217725.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220211101%2F60d1dd9955c9b35b2c83298d8c7f8441%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32402365399%2Fdc87%2F0428%2Fee40%2F6c8048a48cb79420fcd24a431cc1ea6a.mp3",
-          "lrc": "",
-          "duration": 181.920022
-        }
-      },
-      {
-        "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
-        "at": 1797770693894,
-        "track": {
-          "id": "1CA8E8934C5404BC8639F488B365947F",
-          "source": "kugou",
-          "name": "空白",
-          "artist": "Pank / 罗凯元（SUPER KY）",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251219/20251219110351733733.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220204736%2F234c1eec9d6b7064e792f54352966ade%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61849418606%2F9931%2F7aba%2F7b3d%2Fded3a8598efe13d6f96f8960b3680386.mp3",
-          "lrc": "",
-          "duration": 174.805291
-        }
-      },
-      {
-        "key": "kugou:08692E6367988ABE69E91931BEDFD9B3",
-        "at": 1797769344011,
-        "track": {
-          "id": "08692E6367988ABE69E91931BEDFD9B3",
-          "source": "kugou",
-          "name": "青春如流星",
-          "artist": "陈老师lilc / Nicole尼克猫",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260130/20260130222104349294.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220204722%2F47a00b9080d08e6203c2965e9aac578d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F78153010684%2Fe364%2Fe3dd%2F6f3f%2Ffa0251804d64354e5ba0b09628c569bc.mp3%3Fvuutv%3DJw%2FsxREV00NXqswgzyzQTRbw7ZXLGw5s7MDdZO6E8dks70VxLBTlOi%2BfC538K%2F%2Fw4a2pWqVV9CD%2Bkgv9b0a866MMHakmprN%2FZfXA2tGe%2FbA%3D%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "",
-          "duration": 171.9375
-        }
-      },
-      {
-        "key": "kugou:01B0989AE7F4B36172C0DD4B1E0CE148",
-        "at": 1797767796406,
-        "track": {
-          "id": "01B0989AE7F4B36172C0DD4B1E0CE148",
-          "source": "kugou",
-          "name": "Ngỏ Lời (告白)",
-          "artist": "Suni",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260729/20260729225711313300.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201956%2F0578a9cce8c882b80b97cbf5cc386072%2Fv3%2F01b0989ae7f4b36172c0dd4b1e0ce148%2Fyp%2Ffull%2Fap1005_pi1_s1870185400.mp3",
-          "lrc": "",
-          "duration": 235.744693
-        }
-      },
-      {
-        "key": "netease:2729390570",
-        "at": 1797767719491,
-        "track": {
-          "id": "2729390570",
-          "source": "netease",
-          "name": "伞",
-          "artist": "江辰",
-          "album": "",
-          "cover": "https://p2.music.126.net/nl3_xgb3EkQ8E_PBPeKxSg==/109951172477768747.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220202017%2Fd62a3bd352e04206a8880096722a8e48%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F62197823205%2F8fbe%2F8971%2F2d3a%2F6719df5c9f3ec8d1b7bc772b9c487c63.flac",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2729390570",
-          "duration": 209.017
-        }
-      },
-      {
-        "key": "kugou:1CCE1B4087592451C8046020036D2967",
-        "at": 1797765976382,
-        "track": {
-          "id": "1CCE1B4087592451C8046020036D2967",
-          "source": "kugou",
-          "name": "夏染",
-          "artist": "徐梦圆",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20200909/20200909134930940258.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261220183136%2F900fb0ec727396aaf7f9f8d042d98dd9%2Fymusic%2F3e13%2F6ab1%2Fee29%2F043ac574ced20a6f405a595b49880d9a.flac",
-          "lrc": "",
-          "duration": 213.284081
-        }
-      },
-      {
-        "key": "netease:3423898369",
-        "at": 1797761139245,
-        "track": {
-          "id": "3423898369",
-          "source": "netease",
-          "name": "夏染（夏天是风的调色师）",
-          "artist": "Cloud3 Lab",
-          "album": "",
-          "cover": "https://p2.music.126.net/1dLZ_wBdcvAPfszvkWlhqg==/109951173791197902.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220182653%2Ff037c64116c368dc0e2f3576263ddc2f%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F82368502074%2F86b8%2F2427%2F936e%2F580a7fcdac8e32f9ce419c2d9f6eb6c0.flac",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3423898369",
-          "duration": 133
-        }
-      },
-      {
-        "key": "kugou:809100072FA6277D87A9FC256245E3F9",
-        "at": 1797760895031,
-        "track": {
-          "id": "809100072FA6277D87A9FC256245E3F9",
-          "source": "kugou",
-          "name": "夏染",
-          "artist": "Cloud3 Lab",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260825/20260825093730971152.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220182604%2F070444b62ffdc11eeb4316bebb0b2270%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45656203239%2F91e5%2F42c7%2F5ba2%2F0487d131820f2e2beb65f255a3e8eff7.flac",
-          "lrc": "",
-          "duration": 262.05882
-        }
-      },
-      {
-        "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
-        "at": 1797760613182,
-        "track": {
-          "id": "17E5E84C1A210528A998A4C1C5DAFBD3",
-          "source": "kugou",
-          "name": "Always Been You",
-          "artist": "StarlingEDM / 9ethes",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241002/20241002010106894480.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201756%2Fbbb627d414aa5bccbac0665ea95533c2%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
-          "lrc": "",
-          "duration": 137.142879
-        }
-      },
-      {
-        "key": "kugou:F90BE042DC7EB01D61B0815D64328769",
-        "at": 1797760579394,
-        "track": {
-          "id": "F90BE042DC7EB01D61B0815D64328769",
-          "source": "kugou",
-          "name": "隐藏结局",
-          "artist": "南瓜造梦局",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201756%2F559b95821c48fe6193888ea0f5c3cbb0%2Fv3%2Ff90be042dc7eb01d61b0815d64328769%2Fyp%2Ffull%2Fap1005_pi1_s1472862047.mp3",
-          "lrc": "",
-          "duration": 307.014897
         }
       }
     ],
