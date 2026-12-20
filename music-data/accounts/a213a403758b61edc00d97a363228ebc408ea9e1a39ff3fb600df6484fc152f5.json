@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797771104491,
+  "updatedAt": 1797771131926,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -25762,12 +25762,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3208,
+      "plays": 3209,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1674,
+        "kugou": 1675,
         "kuwo": 11,
         "migu": 5
       },
@@ -25821,6 +25821,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:650099EFD1C0B141BD8FEEDD42917EF4",
+        "at": 1797771114722,
+        "track": {
+          "id": "650099EFD1C0B141BD8FEEDD42917EF4",
+          "source": "kugou",
+          "name": "Sweatshirt",
+          "artist": "Patrick Hizon / EJEAN",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230329/20230329131302664113.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612202051%2F0191b65c30fe3cf3304475f1f41fefd6%2Fv3%2F650099efd1c0b141bd8feedd42917ef4%2Fyp%2Ffull%2Fap1005_pi1_s1935239233.mp3",
+          "lrc": "",
+          "duration": 165.980702
+        }
+      },
       {
         "key": "kugou:7D2731B4BE3D79602E19DF76409099F6",
         "at": 1797771095729,
@@ -26254,21 +26269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201553%2Fc87b3a02c6137286672c0c1600b6c9fe%2Fv3%2F8e21c8f3484fb56833f563754a05cb25%2Fyp%2Ffull%2Fap1005_pi1_s3814100096.mp3",
           "lrc": "",
           "duration": 274.568344
-        }
-      },
-      {
-        "key": "kugou:C11C4C7ED556C9DB56ACB957DDDE3878",
-        "at": 1797753126739,
-        "track": {
-          "id": "C11C4C7ED556C9DB56ACB957DDDE3878",
-          "source": "kugou",
-          "name": "人是猫",
-          "artist": "张卡斯 / 洛天依",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260622/20260622180211539313.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201545%2Fe0483bba2f50ee4197488801a93bacb8%2Fv3%2Fc11c4c7ed556c9db56acb957ddde3878%2Fyp%2Ffull%2Fap1005_pi1_s950370712.mp3",
-          "lrc": "",
-          "duration": 136.231473
         }
       }
     ],
