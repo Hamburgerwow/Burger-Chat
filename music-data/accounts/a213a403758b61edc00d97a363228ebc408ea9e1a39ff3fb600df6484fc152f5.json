@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797788075264,
+  "updatedAt": 1797788108954,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30204,12 +30204,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3324,
+      "plays": 3325,
       "sources": {
         "netease": 1369,
         "tencent": 16,
         "local": 8,
-        "kugou": 1789,
+        "kugou": 1790,
         "kuwo": 11,
         "migu": 5
       },
@@ -30246,7 +30246,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 511,
+      "nights": 512,
       "mornings": 79
     },
     "bm:ach": {
@@ -30264,6 +30264,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:20E1605DF02D21D88E7D11F3FBDC0BE9",
+        "at": 1797788067695,
+        "track": {
+          "id": "20E1605DF02D21D88E7D11F3FBDC0BE9",
+          "source": "kugou",
+          "name": "If I Ever",
+          "artist": "Conor Maynard",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250311/20250311105028622666.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221015922%2Ff53e6245dc00521e3c29bee13ebe6ff5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F25131920408%2F298b%2F894b%2Ff2cd%2F2f255bd8d72a72d6fd20caf5a0c4664a.flac",
+          "lrc": "",
+          "duration": 194.181836
+        }
+      },
       {
         "key": "kugou:E3C609D57FEF050D7799FBA89B8ABEC1",
         "at": 1797787873458,
@@ -30697,21 +30712,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612202051%2F0191b65c30fe3cf3304475f1f41fefd6%2Fv3%2F650099efd1c0b141bd8feedd42917ef4%2Fyp%2Ffull%2Fap1005_pi1_s1935239233.mp3",
           "lrc": "",
           "duration": 165.980702
-        }
-      },
-      {
-        "key": "kugou:7D2731B4BE3D79602E19DF76409099F6",
-        "at": 1797771095729,
-        "track": {
-          "id": "7D2731B4BE3D79602E19DF76409099F6",
-          "source": "kugou",
-          "name": "氹我",
-          "artist": "JW",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250125/20250125121724771447.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220211634%2F70f1f78e50e88c8a3f3ec3d27d5526fe%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32092095148%2F2a22%2F4e0d%2F11cd%2Feaba9f79bd77bae317080693471b660d.mp3",
-          "lrc": "",
-          "duration": 215.992018
         }
       }
     ],
