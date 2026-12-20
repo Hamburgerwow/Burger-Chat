@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797751330983,
+  "updatedAt": 1797751377433,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -28115,12 +28115,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3119,
+      "plays": 3120,
       "sources": {
         "netease": 1362,
         "tencent": 16,
         "local": 8,
-        "kugou": 1591,
+        "kugou": 1592,
         "kuwo": 11,
         "migu": 5
       },
@@ -28174,6 +28174,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:4401E3D3AA10FD601A4DBC1CB2B84593",
+        "at": 1797751368177,
+        "track": {
+          "id": "4401E3D3AA10FD601A4DBC1CB2B84593",
+          "source": "kugou",
+          "name": "ロンリーユニバース (Lonely Universe)",
+          "artist": "初音ミク / aqu3ra",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220418/20220418153055275955.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201522%2F98a4878187785281b262dc6786d65873%2Fv3%2F4401e3d3aa10fd601a4dbc1cb2b84593%2Fyp%2Ffull%2Fap1005_pi1_s2930220570.mp3",
+          "lrc": "",
+          "duration": 221.480249
+        }
+      },
       {
         "key": "kugou:38C2E32FE6AC8CB9AF6D0E7563D4990B",
         "at": 1797751315967,
@@ -28607,21 +28622,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192133%2F75f72e39dff75fc71ffb25899f5a1f22%2Fv3%2Ff90be042dc7eb01d61b0815d64328769%2Fyp%2Ffull%2Fap1005_pi1_s1472862047.mp3",
           "lrc": "",
           "duration": 307.014897
-        }
-      },
-      {
-        "key": "netease:2674852803",
-        "at": 1797687100099,
-        "track": {
-          "id": "2674852803",
-          "source": "netease",
-          "name": "SLOW MOTION (CASTLE. Remix)",
-          "artist": "Jonah Marais / Castle.",
-          "album": "",
-          "cover": "https://p2.music.126.net/pDeb-lPF2VWskEFYAsJcPQ==/109951170480663531.jpg?param=240y240",
-          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=2674852803",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2674852803",
-          "duration": 186.977
         }
       }
     ],
