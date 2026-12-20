@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797787830353,
+  "updatedAt": 1797787894926,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30204,12 +30204,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3323,
+      "plays": 3324,
       "sources": {
         "netease": 1369,
         "tencent": 16,
         "local": 8,
-        "kugou": 1788,
+        "kugou": 1789,
         "kuwo": 11,
         "migu": 5
       },
@@ -30246,7 +30246,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 510,
+      "nights": 511,
       "mornings": 79
     },
     "bm:ach": {
@@ -30264,6 +30264,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:E3C609D57FEF050D7799FBA89B8ABEC1",
+        "at": 1797787873458,
+        "track": {
+          "id": "E3C609D57FEF050D7799FBA89B8ABEC1",
+          "source": "kugou",
+          "name": "失眠的夜 (DJ版)",
+          "artist": "宋孟君",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210727/20210727005624744586.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221015554%2Fdf43bfdd44da30b833ddda50d9ecb7c9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F76421351029%2F05a7%2F8973%2Fd085%2F771ef5cb3dd4515c1a2ac78d14bc8ce9.mp3%3Fvuutv%3D%2BYDXg8aMNfId3eTWg27v5Lg3TYpO3hTM7slzEdqy7UskkyTuzfRSMkhU%2Fuy5xmOgmA7%2FoOreIIK1FhvOEmwfSVpDKI8hQzYmQM9cwwHJoCODg1tEwwtZqKs3yOpjF4P%2B%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 226.7
+        }
+      },
       {
         "key": "kugou:CBAB4AB8D340C977AB800C1ED4D35ED9",
         "at": 1797787623275,
@@ -30285,21 +30300,6 @@
         "track": {
           "id": "E3C609D57FEF050D7799FBA89B8ABEC1",
           "source": "netease",
-          "name": "失眠的夜 (DJ版)",
-          "artist": "宋孟君",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210727/20210727005624744586.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221014800%2F7d38bd07a952a2968d649d7ea226146a%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F76421351029%2F05a7%2F8973%2Fd085%2F771ef5cb3dd4515c1a2ac78d14bc8ce9.mp3%3Fvuutv%3DzbI73EIfF%2BEGEoxbRKqClDWwi%2FjCv2tlLjf65eadqzdmjEy2XWE2N%2BwSlv07Nbdd1ty72RKZxwQ415AiOr8xTgMfHeAr38K1RgOPjjw7HLM7H96QxBc67%2FBXU2dq4gXb%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "",
-          "duration": 226.7
-        }
-      },
-      {
-        "key": "kugou:E3C609D57FEF050D7799FBA89B8ABEC1",
-        "at": 1797787399591,
-        "track": {
-          "id": "E3C609D57FEF050D7799FBA89B8ABEC1",
-          "source": "kugou",
           "name": "失眠的夜 (DJ版)",
           "artist": "宋孟君",
           "album": "",
