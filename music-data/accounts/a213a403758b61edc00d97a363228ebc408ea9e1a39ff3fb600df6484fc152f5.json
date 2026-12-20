@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797753631143,
+  "updatedAt": 1797757109450,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -16424,7 +16424,7 @@
         "id": "16",
         "cover": "https://c1.kgimg.com/custom/{size}/20261111/20261111210504846986.jpg",
         "count": 1052,
-        "updatedAt": 1797753562077,
+        "updatedAt": 1797753631317,
         "demo": 0,
         "tracks": [
           {
@@ -28112,12 +28112,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3143,
+      "plays": 3152,
       "sources": {
         "netease": 1363,
         "tencent": 16,
         "local": 8,
-        "kugou": 1614,
+        "kugou": 1623,
         "kuwo": 11,
         "migu": 5
       },
@@ -28171,6 +28171,81 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:9859AD4620F09D35D1F1C1A2E4DD1CBD",
+        "at": 1797754698628,
+        "track": {
+          "id": "9859AD4620F09D35D1F1C1A2E4DD1CBD",
+          "source": "kugou",
+          "name": "find my way",
+          "artist": "fcj / Moon Jelly / shirovw",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260717/20260717005922328975.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201614%2Fc35f6eb255c726a8698c25c0e31fa017%2Fv3%2F9859ad4620f09d35d1f1c1a2e4dd1cbd%2Fyp%2Ffull%2Fap1005_pi1_s4042434335.mp3",
+          "lrc": "",
+          "duration": 270.344829
+        }
+      },
+      {
+        "key": "kugou:781C7B03DAC61FDDE29F335B92344D1E",
+        "at": 1797754178726,
+        "track": {
+          "id": "781C7B03DAC61FDDE29F335B92344D1E",
+          "source": "kugou",
+          "name": "One Day",
+          "artist": "Diamond Pistols / Emily Vaughn",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20190507/20190507002302482656.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261220163434%2Fdf1e90af1e1de9728c5a2f564887002b%2Fymusic%2F0359%2F0f09%2F0053%2F430bf1ca6d8c68d57c4079575ffdfa38.mp3",
+          "lrc": "",
+          "duration": 164.627845
+        }
+      },
+      {
+        "key": "kugou:FF6DCD358F450EB26796ED6C6B7D9A55",
+        "at": 1797753985836,
+        "track": {
+          "id": "FF6DCD358F450EB26796ED6C6B7D9A55",
+          "source": "kugou",
+          "name": "Hạ Phỏm (下垂)",
+          "artist": "Hoàng Thùy Linh",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101174226896729.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220163124%2Fdf1adb4be7bd405a1e99e98066fdcf1d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F62976184811%2F7981%2F1e17%2Fcb7a%2Fdd55eea08dd80b79a92ff90869ecbb8e.mp3",
+          "lrc": "",
+          "duration": 195.813877
+        }
+      },
+      {
+        "key": "kugou:5F2AE656FF66FEEB7A7EC186C071411A",
+        "at": 1797753958244,
+        "track": {
+          "id": "5F2AE656FF66FEEB7A7EC186C071411A",
+          "source": "kugou",
+          "name": "น่ารักมั้ยไม่รู้ (可爱不可爱)",
+          "artist": "Butterbear",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240530/20240530010401690945.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201605%2Fd287e68f74912a2ac24bc1732bd465a3%2Fv3%2F5f2ae656ff66feeb7a7ec186c071411a%2Fyp%2Ffull%2Fap1005_pi1_s3719846177.mp3",
+          "lrc": "",
+          "duration": 175.438367
+        }
+      },
+      {
+        "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
+        "at": 1797753888010,
+        "track": {
+          "id": "2886DB04C5D3684F108F04F22A5C0D16",
+          "source": "kugou",
+          "name": "Lunisolar",
+          "artist": "SHAUN",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20170621/20170621081010458930.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201600%2F14a1319f0870d820822b57be075795ab%2Fv3%2F2886db04c5d3684f108f04f22a5c0d16%2Fyp%2Ffull%2Fap1005_pi1_s744959996.mp3",
+          "lrc": "",
+          "duration": 222.571428
+        }
+      },
       {
         "key": "kugou:E691E042A89DC25430020452B992C556",
         "at": 1797753233388,
@@ -28544,81 +28619,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220013132%2Fdf7579599ba76afe03c4d26b9999d359%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61571023455%2F7a75%2Fa5e1%2F6236%2Fdf4cbc9009eb3124ead69e69b6bf35b4.mp3",
           "lrc": "",
           "duration": 172
-        }
-      },
-      {
-        "key": "kugou:D866A72C7DDAF189771A2116C0A435D3",
-        "at": 1797699922576,
-        "track": {
-          "id": "D866A72C7DDAF189771A2116C0A435D3",
-          "source": "kugou",
-          "name": "let it go",
-          "artist": "陈老师lilc / 陈俞霏",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260130/20260130222104349294.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220012836%2F18d713673acad2fd8d8a75117f925a41%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F78162885973%2F47eb%2F66e4%2F7695%2Fd396f47fb20427dec32ff222fe390fa5.flac",
-          "lrc": "",
-          "duration": 183.731083
-        }
-      },
-      {
-        "key": "netease:1968908199",
-        "at": 1797699803608,
-        "track": {
-          "id": "1968908199",
-          "source": "netease",
-          "name": "Bo Xì Bo",
-          "artist": "Hoàng Thùy Linh",
-          "album": "",
-          "cover": "https://p1.music.126.net/t9SPgdZacnRwKPwTD1YONg==/109951167738633245.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220012813%2F31e774ee0fefbd1d7ee96b09824d1bb9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61571022360%2Ff74e%2F3d8c%2F7768%2F48a5d0a4e4a10f752f45a87cc8afad17.flac",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1968908199",
-          "duration": 172
-        }
-      },
-      {
-        "key": "kugou:01A46FEB62B7E24818994C9C865BC0B2",
-        "at": 1797698272035,
-        "track": {
-          "id": "01A46FEB62B7E24818994C9C865BC0B2",
-          "source": "kugou",
-          "name": "Pop Pop (feat. seoseo)",
-          "artist": "张诗瑜SIU / seoseo(서서)",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240805/20240805032703676785.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220010040%2F7a075dc3d0d18f0f83ca6ffb97b686c8%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F11835317907%2Fd5b2%2Fadf8%2Fcc30%2Fe5066093b6a10044a37d6721a011b342.mp3",
-          "lrc": "",
-          "duration": 145.4717
-        }
-      },
-      {
-        "key": "netease:0CF164BCCC34FDA0E7C766346406922E",
-        "at": 1797698106935,
-        "track": {
-          "id": "0CF164BCCC34FDA0E7C766346406922E",
-          "source": "netease",
-          "name": "ギジコイ (疑似恋)",
-          "artist": "浜野はるき",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260225/20260225150541304101.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192349%2Fe40a42879a0090593c2d0dc61b880e72%2Fv3%2F0cf164bccc34fda0e7c766346406922e%2Fyp%2Ffull%2Fap1005_pi1_s478135256.mp3",
-          "lrc": "",
-          "duration": 216.875011
-        }
-      },
-      {
-        "key": "kugou:0CF164BCCC34FDA0E7C766346406922E",
-        "at": 1797696105301,
-        "track": {
-          "id": "0CF164BCCC34FDA0E7C766346406922E",
-          "source": "kugou",
-          "name": "ギジコイ (疑似恋)",
-          "artist": "浜野はるき",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260225/20260225150541304101.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192349%2Fe40a42879a0090593c2d0dc61b880e72%2Fv3%2F0cf164bccc34fda0e7c766346406922e%2Fyp%2Ffull%2Fap1005_pi1_s478135256.mp3",
-          "lrc": "",
-          "duration": 216.875011
         }
       }
     ],
