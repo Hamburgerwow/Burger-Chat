@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797752078574,
+  "updatedAt": 1797752125059,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -28112,12 +28112,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3128,
+      "plays": 3129,
       "sources": {
         "netease": 1363,
         "tencent": 16,
         "local": 8,
-        "kugou": 1599,
+        "kugou": 1600,
         "kuwo": 11,
         "migu": 5
       },
@@ -28171,6 +28171,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:1CDA977A7FC0BCCC23BC7DF4D0194389",
+        "at": 1797752107720,
+        "track": {
+          "id": "1CDA977A7FC0BCCC23BC7DF4D0194389",
+          "source": "kugou",
+          "name": "Copines",
+          "artist": "Aya Nakamura",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20200906/20200906143705334672.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220160004%2Fe77fad60d53a483dbf6ed321265505c8%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17120714072%2Fafd3%2F6088%2F9291%2Fc5fdfbd2e2eb72b345e4425132d315ac.mp3",
+          "lrc": "",
+          "duration": 171.72
+        }
+      },
       {
         "key": "netease:E4D1E1BD810BFC964E95C7371B6584F3",
         "at": 1797752065290,
@@ -28604,21 +28619,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192326%2Fc62ed0295db9120003eb06040ddb0e42%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
           "lrc": "",
           "duration": 137.142879
-        }
-      },
-      {
-        "key": "netease:2116978038",
-        "at": 1797694248965,
-        "track": {
-          "id": "2116978038",
-          "source": "netease",
-          "name": "Always Been You",
-          "artist": "9ethes / StarlingEDM",
-          "album": "",
-          "cover": "https://p2.music.126.net/pBvrUDo-jZZfE6z6KRFXEg==/109951170006213120.jpg?param=240y240",
-          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=2116978038",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2116978038",
-          "duration": 137
         }
       }
     ],
