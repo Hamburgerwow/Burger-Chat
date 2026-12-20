@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797788165658,
+  "updatedAt": 1797788347704,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30204,12 +30204,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3325,
+      "plays": 3326,
       "sources": {
         "netease": 1369,
         "tencent": 16,
         "local": 8,
-        "kugou": 1790,
+        "kugou": 1791,
         "kuwo": 11,
         "migu": 5
       },
@@ -30246,7 +30246,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 512,
+      "nights": 513,
       "mornings": 79
     },
     "bm:ach": {
@@ -30264,6 +30264,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:29F9302AF82EB1B09A285DDCF3593CE1",
+        "at": 1797788336660,
+        "track": {
+          "id": "29F9302AF82EB1B09A285DDCF3593CE1",
+          "source": "kugou",
+          "name": "The Carol of the Old Ones",
+          "artist": "H. P. Lovecraft Historical Society",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20200909/20200909111039657959.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221020354%2F0ac92a368cefa69271c361540ffe3d37%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58662472146%2Fe3f7%2F3f95%2Fe267%2Fe01e181300da57d6381910b940cdb24e.flac",
+          "lrc": "",
+          "duration": 78.62964
+        }
+      },
       {
         "key": "kugou:20E1605DF02D21D88E7D11F3FBDC0BE9",
         "at": 1797788116339,
@@ -30697,21 +30712,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220211910%2F147cb28a2d44961535dc68724ac1e294%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58364590379%2F6747%2Fb56e%2F2577%2Fa4e2bd1e7c331957253b64fabfc0e54b.mp3",
           "lrc": "",
           "duration": 224.272312
-        }
-      },
-      {
-        "key": "kugou:650099EFD1C0B141BD8FEEDD42917EF4",
-        "at": 1797771114722,
-        "track": {
-          "id": "650099EFD1C0B141BD8FEEDD42917EF4",
-          "source": "kugou",
-          "name": "Sweatshirt",
-          "artist": "Patrick Hizon / EJEAN",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230329/20230329131302664113.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612202051%2F0191b65c30fe3cf3304475f1f41fefd6%2Fv3%2F650099efd1c0b141bd8feedd42917ef4%2Fyp%2Ffull%2Fap1005_pi1_s1935239233.mp3",
-          "lrc": "",
-          "duration": 165.980702
         }
       }
     ],
