@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797751499623,
+  "updatedAt": 1797751515231,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -28115,12 +28115,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3122,
+      "plays": 3123,
       "sources": {
         "netease": 1362,
         "tencent": 16,
         "local": 8,
-        "kugou": 1594,
+        "kugou": 1595,
         "kuwo": 11,
         "migu": 5
       },
@@ -28174,6 +28174,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:D1EE03268BB8DF1A0A4F782800893B41",
+        "at": 1797751506160,
+        "track": {
+          "id": "D1EE03268BB8DF1A0A4F782800893B41",
+          "source": "kugou",
+          "name": "Before It's Over",
+          "artist": "S1lva / Luma",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220427/20220427181111881475.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201524%2Fe3f2526a638d9bc5a82fd6904d797eaf%2Fv3%2Fd1ee03268bb8df1a0a4f782800893b41%2Fyp%2Ffull%2Fap1005_pi1_s3974074238.mp3",
+          "lrc": "",
+          "duration": 200.571428
+        }
+      },
       {
         "key": "kugou:302B24992C2ED2E865B56CD2780FC89F",
         "at": 1797751483874,
@@ -28607,21 +28622,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261219232506%2F323ca24ef1bf795b2a174aa2c7a4c13e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61849418606%2F9931%2F7aba%2F7b3d%2Fded3a8598efe13d6f96f8960b3680386.mp3",
           "lrc": "",
           "duration": 174.805291
-        }
-      },
-      {
-        "key": "kugou:2FF5CF3808DF57AB04AE3223283799AE",
-        "at": 1797690746625,
-        "track": {
-          "id": "2FF5CF3808DF57AB04AE3223283799AE",
-          "source": "kugou",
-          "name": "SKYLINE",
-          "artist": "김세정",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20200317/20200317151108334831.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261219225724%2Fab385d9a78de7ef9f0dc66e1648eb8fb%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F80107595719%2F4c99%2F68b8%2F3e60%2F6e24e54ecb9df4884a79671b81eea57b.mp3",
-          "lrc": "",
-          "duration": 209.49043
         }
       }
     ],
