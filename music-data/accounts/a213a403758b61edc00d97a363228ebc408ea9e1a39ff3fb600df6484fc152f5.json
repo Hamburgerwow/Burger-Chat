@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797793389216,
+  "updatedAt": 1797793399515,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30266,7 +30266,7 @@
     "bm:history": [
       {
         "key": "kugou:08B0D9C7605D3D61477D25CBE68B3C80",
-        "at": 1797793379143,
+        "at": 1797793385224,
         "track": {
           "id": "08B0D9C7605D3D61477D25CBE68B3C80",
           "source": "kugou",
@@ -30274,7 +30274,7 @@
           "artist": "礼越",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20260731/20260731204701957844.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221022205%2Feb20d01f2e5da4fe60ec8bd0bd45cf97%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81915301330%2F2f6b%2Ff4cd%2Fe277%2Faaed8ff61f18a0f86c099b03af42d80e.flac",
+          "url": "https://m701.music.126.net/20261221032801/cdeb78cde167cbee5f88bb218b30f432/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/81915301330/2f6b/f4cd/e277/aaed8ff61f18a0f86c099b03af42d80e.flac",
           "lrc": "",
           "duration": 193.177188
         }
