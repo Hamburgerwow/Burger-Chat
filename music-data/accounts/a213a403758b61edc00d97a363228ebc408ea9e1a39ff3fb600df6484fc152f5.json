@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797793999503,
+  "updatedAt": 1797794088519,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -18505,7 +18505,7 @@
         "id": "16",
         "cover": "https://c1.kgimg.com/custom/{size}/20261111/20261111210504846986.jpg",
         "count": 1053,
-        "updatedAt": 1797793098604,
+        "updatedAt": 1797794029474,
         "demo": 0,
         "tracks": [
           {
@@ -30204,12 +30204,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3344,
+      "plays": 3345,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1808,
+        "kugou": 1809,
         "kuwo": 11,
         "migu": 5
       },
@@ -30246,7 +30246,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 531,
+      "nights": 532,
       "mornings": 79
     },
     "bm:ach": {
@@ -30264,6 +30264,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:08692E6367988ABE69E91931BEDFD9B3",
+        "at": 1797794073855,
+        "track": {
+          "id": "08692E6367988ABE69E91931BEDFD9B3",
+          "source": "kugou",
+          "name": "青春如流星",
+          "artist": "陈老师lilc / Nicole尼克猫",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260130/20260130222104349294.jpg",
+          "url": "https://m801.music.126.net/20261221033929/7ff286b9029513f16c2c77913c194f34/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/78153011029/ae5b/1bfa/a58b/304f3c2c34ebe81837b4bdd5a01feba9.flac",
+          "lrc": "",
+          "duration": 171.9375
+        }
+      },
       {
         "key": "kugou:08B0D9C7605D3D61477D25CBE68B3C80",
         "at": 1797793989365,
@@ -30697,21 +30712,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220223123%2Facec4ed18ee50505ada235e9e86bb1af%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F76780208883%2Fd7bc%2F5176%2F8eb0%2F7663b2065e6c60794291264ae3dad0d2.mp3",
           "lrc": "",
           "duration": 199.018231
-        }
-      },
-      {
-        "key": "kugou:C8B0AAFD41B1A69BCE97BAE3631F72A0",
-        "at": 1797775460862,
-        "track": {
-          "id": "C8B0AAFD41B1A69BCE97BAE3631F72A0",
-          "source": "kugou",
-          "name": "ง้อ (求和)(ALRIGHT)",
-          "artist": "FOURTH",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240819/20240819021001161973.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612202203%2Fb35b2e1aace6608fb1a25b96c3751fdb%2Fv3%2Fc8b0aafd41b1a69bce97bae3631f72a0%2Fyp%2Ffull%2Fap1005_pi1_s4207239142.mp3",
-          "lrc": "",
-          "duration": 185.4
         }
       }
     ],
