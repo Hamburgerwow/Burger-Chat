@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797778732144,
+  "updatedAt": 1797778746320,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -25762,12 +25762,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3253,
+      "plays": 3254,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1719,
+        "kugou": 1720,
         "kuwo": 11,
         "migu": 5
       },
@@ -25821,6 +25821,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:FED09EFC454D2BDE0BE4434D4B1B7B4A",
+        "at": 1797778735086,
+        "track": {
+          "id": "FED09EFC454D2BDE0BE4434D4B1B7B4A",
+          "source": "kugou",
+          "name": "小星星",
+          "artist": "汪苏泷",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160339633270.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261220232353%2F90f8c7affed5d272d7bbcee1a0e4ea39%2Fymusic%2F0608%2F5452%2F560e%2F1bfb998965c8dc88315badd23987f0f3.mp3",
+          "lrc": "",
+          "duration": 196.885963
+        }
+      },
       {
         "key": "kugou:08B0D9C7605D3D61477D25CBE68B3C80",
         "at": 1797778718709,
@@ -26254,21 +26269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201658%2F01ecf90e2d8681c29f9b861a8dc62332%2Fv3%2F9859ad4620f09d35d1f1c1a2e4dd1cbd%2Fyp%2Ffull%2Fap1005_pi1_s4042434335.mp3",
           "lrc": "",
           "duration": 270.344829
-        }
-      },
-      {
-        "key": "kugou:BD63F5D864CE50BCCD79BD6DD2103B3E",
-        "at": 1797757132764,
-        "track": {
-          "id": "BD63F5D864CE50BCCD79BD6DD2103B3E",
-          "source": "kugou",
-          "name": "Do It Right",
-          "artist": "Austin Mahone",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240119/20240119060103252791.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201658%2F50c76f73d65b4033952ef36fbaf43972%2Fv3%2Fbd63f5d864ce50bccd79bd6dd2103b3e%2Fyp%2Ffull%2Fap1005_pi1_s3696430289.mp3",
-          "lrc": "",
-          "duration": 225.976598
         }
       }
     ],
