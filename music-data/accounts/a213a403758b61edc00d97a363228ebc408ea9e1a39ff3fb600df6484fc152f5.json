@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797751170824,
+  "updatedAt": 1797751330983,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -28115,12 +28115,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3118,
+      "plays": 3119,
       "sources": {
         "netease": 1362,
         "tencent": 16,
         "local": 8,
-        "kugou": 1590,
+        "kugou": 1591,
         "kuwo": 11,
         "migu": 5
       },
@@ -28174,6 +28174,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:38C2E32FE6AC8CB9AF6D0E7563D4990B",
+        "at": 1797751315967,
+        "track": {
+          "id": "38C2E32FE6AC8CB9AF6D0E7563D4990B",
+          "source": "kugou",
+          "name": "Kids in Love",
+          "artist": "DEAMN",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260125/20260125004052172004.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220154650%2Fe8e0170e95748f36ca70f0b945369672%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F14940613752%2F2f3c%2F9a63%2Fedcc%2Fe4197c4f4892d09a70fdacb5a6477e95.mp3",
+          "lrc": "",
+          "duration": 168.81356
+        }
+      },
       {
         "key": "kugou:B847B9A8D53DEEC9A13B576DBCB93A15",
         "at": 1797751166627,
@@ -28607,21 +28622,6 @@
           "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=2674852803",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2674852803",
           "duration": 186.977
-        }
-      },
-      {
-        "key": "tencent:004QHZJl2liQI1",
-        "at": 1797620222090,
-        "track": {
-          "id": "004QHZJl2liQI1",
-          "source": "tencent",
-          "name": "DFKHB (Phonk)",
-          "artist": "DJA乐",
-          "album": "",
-          "cover": "https://y.qq.com/music/photo_new/T002R800x800M000003NJC0X13lS5Q.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fws.stream.qqmusic.qq.com%2FC200004QHZJl2liQI1.m4a%3Fguid%3Dapi.vkeys.cn%26vkey%3D0A0163CF226A7E3C34872780EF238762E4ABBC8B3320421A185842E3233392678D951ADC792DC3BE157E6F1C0DCFB660FE1BA53C97F9480E__v2b94c108%26uin%3D1152921505349757380%26fromtag%3D0%26src%3DC200003yyCdA2SBQ0i.m4a%26trace%3D0a5bd36d2787c42d",
-          "lrc": "https://api.injahow.cn/meting/?server=tencent&type=lrc&id=004QHZJl2liQI1",
-          "duration": 113.359818
         }
       }
     ],
