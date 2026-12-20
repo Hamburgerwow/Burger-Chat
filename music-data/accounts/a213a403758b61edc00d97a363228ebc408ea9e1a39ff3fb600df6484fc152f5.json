@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797759328474,
+  "updatedAt": 1797759709915,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -14062,7 +14062,7 @@
         "id": "16",
         "cover": "https://c1.kgimg.com/custom/{size}/20261111/20261111210504846986.jpg",
         "count": 1053,
-        "updatedAt": 1797758579456,
+        "updatedAt": 1797759343609,
         "demo": 0,
         "tracks": [
           {
@@ -25761,12 +25761,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3166,
+      "plays": 3170,
       "sources": {
         "netease": 1364,
         "tencent": 16,
         "local": 8,
-        "kugou": 1636,
+        "kugou": 1640,
         "kuwo": 11,
         "migu": 5
       },
@@ -25821,8 +25821,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:8037AA7F8E59E3A370F6509E3FCA553C",
+        "at": 1797759695341,
+        "track": {
+          "id": "8037AA7F8E59E3A370F6509E3FCA553C",
+          "source": "kugou",
+          "name": "曖昧トリップ (暧昧触发)",
+          "artist": "桃箱 / miko",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20171101/20171101102113826656.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201738%2Fd83580c003806b302189bbab99cd0356%2Fv3%2F8037aa7f8e59e3a370f6509e3fca553c%2Fyp%2Ffull%2Fap1005_pi1_s4015755820.mp3",
+          "lrc": "",
+          "duration": 184.843514
+        }
+      },
+      {
         "key": "kugou:14938CC403096382343AF95EA90745D9",
-        "at": 1797759310372,
+        "at": 1797759669957,
         "track": {
           "id": "14938CC403096382343AF95EA90745D9",
           "source": "kugou",
@@ -25830,7 +25845,7 @@
           "artist": "Aika / Moon Jelly",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20220526/20220526165335230890.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201734%2Ff447edda805415f51451f42de989b0e4%2Fv3%2F14938cc403096382343af95ea90745d9%2Fyp%2Ffull%2Fap1005_pi1_s1476365678.mp3",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201738%2F3f4707f46ba0b232737a3ae485a42b62%2Fv3%2F14938cc403096382343af95ea90745d9%2Fyp%2Ffull%2Fap1005_pi1_s1476365678.mp3",
           "lrc": "",
           "duration": 265.312494
         }
@@ -26253,21 +26268,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220153707%2F3c2f74407a3b4cde224d35c0d892ccb0%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28482010816%2F7a34%2F4dd5%2F7bbf%2F70ca57f3a943d619c27f1c8df286e4c6.mp3",
           "lrc": "",
           "duration": 215.625011
-        }
-      },
-      {
-        "key": "netease:2133584601",
-        "at": 1797750643208,
-        "track": {
-          "id": "2133584601",
-          "source": "netease",
-          "name": "天ノ弱 (天之弱)(うぃんぐPiano Ver.)",
-          "artist": "梨绪Rio",
-          "album": "",
-          "cover": "https://p2.music.126.net/je_zitUeNWKbJ5AAT943LA==/109951173060615660.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220153352%2Fe15563de71ea42aaeea4e9b8c6a087ba%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F34271619858%2Fafbc%2Feca9%2F8534%2Fab0e9f295c38a285ee6a352f48d0b047.mp3%3Fvuutv%3DcGmisrW0w7OTyI3vm7uh3A%2FdPDdJHwpwu2kF6Jv6guApAKdavsYibHNFdZ2m45eh75Lrs6n%2FOD7eEGDQ2X5KFyt6IkyUF%2B0%2B8SVMOJKdZD2ipHTbUI20DPwxHXQoCQWq%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2133584601",
-          "duration": 88.874937
         }
       }
     ],
