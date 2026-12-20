@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797750978251,
+  "updatedAt": 1797751002962,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -28115,12 +28115,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3116,
+      "plays": 3117,
       "sources": {
         "netease": 1362,
         "tencent": 16,
         "local": 8,
-        "kugou": 1588,
+        "kugou": 1589,
         "kuwo": 11,
         "migu": 5
       },
@@ -28174,6 +28174,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:B847B9A8D53DEEC9A13B576DBCB93A15",
+        "at": 1797750993296,
+        "track": {
+          "id": "B847B9A8D53DEEC9A13B576DBCB93A15",
+          "source": "kugou",
+          "name": "In My Room (feat. KMNZ LIZ)",
+          "artist": "キツネDJ / KMNZ LIZ",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260707/20260707180521722671.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201516%2F4710101236acf3ae0dc6cb33d0d1d265%2Fv3%2Fb847b9a8d53deec9a13b576dbcb93a15%2Fyp%2Ffull%2Fap1005_pi1_s1789044420.mp3",
+          "lrc": "",
+          "duration": 168
+        }
+      },
       {
         "key": "kugou:7CCB262E25D7511BBFFDB9E51BBBAF16",
         "at": 1797750970820,
@@ -28607,21 +28622,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fws.stream.qqmusic.qq.com%2FC200004QHZJl2liQI1.m4a%3Fguid%3Dapi.vkeys.cn%26vkey%3D0A0163CF226A7E3C34872780EF238762E4ABBC8B3320421A185842E3233392678D951ADC792DC3BE157E6F1C0DCFB660FE1BA53C97F9480E__v2b94c108%26uin%3D1152921505349757380%26fromtag%3D0%26src%3DC200003yyCdA2SBQ0i.m4a%26trace%3D0a5bd36d2787c42d",
           "lrc": "https://api.injahow.cn/meting/?server=tencent&type=lrc&id=004QHZJl2liQI1",
           "duration": 113.359818
-        }
-      },
-      {
-        "key": "kugou:63D626669932E4C02C9C858EAFA6F660",
-        "at": 1797619200558,
-        "track": {
-          "id": "63D626669932E4C02C9C858EAFA6F660",
-          "source": "kugou",
-          "name": "您点的 Claude 已转接",
-          "artist": "南瓜造梦局",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20261107/20261107174039105138.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612190238%2Fe575ea8ecce0d76491316478605910ee%2Fv3%2F63d626669932e4c02c9c858eafa6f660%2Fyp%2Ffull%2Fap1005_pi1_s3541032342.mp3",
-          "lrc": "",
-          "duration": 227.2
         }
       }
     ],
