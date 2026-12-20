@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797784395628,
+  "updatedAt": 1797784455676,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30204,12 +30204,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3294,
+      "plays": 3295,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1760,
+        "kugou": 1761,
         "kuwo": 11,
         "migu": 5
       },
@@ -30246,7 +30246,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 481,
+      "nights": 482,
       "mornings": 79
     },
     "bm:ach": {
@@ -30264,6 +30264,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
+        "at": 1797784445285,
+        "track": {
+          "id": "2886DB04C5D3684F108F04F22A5C0D16",
+          "source": "kugou",
+          "name": "Lunisolar",
+          "artist": "SHAUN",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20170621/20170621081010458930.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221005903%2F10df0287a249301978d8a2ee1a4b27f6%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28482054945%2Fc8d7%2F4969%2Fe396%2Fda2981a71040acc7b80d7579c4a6126c.flac",
+          "lrc": "",
+          "duration": 222.571428
+        }
+      },
       {
         "key": "kugou:E0BC063819937ADCC195158777FD9A85",
         "at": 1797784379256,
@@ -30697,21 +30712,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201745%2F6e2ec77591d7ba51b353080f40fae12b%2Fv3%2Fe95d3856e0f3c2e4e2b8db6fda8a3926%2Fyp%2Ffull%2Fap1005_pi1_s746329726.mp3",
           "lrc": "",
           "duration": 155.612494
-        }
-      },
-      {
-        "key": "kugou:8037AA7F8E59E3A370F6509E3FCA553C",
-        "at": 1797759907351,
-        "track": {
-          "id": "8037AA7F8E59E3A370F6509E3FCA553C",
-          "source": "kugou",
-          "name": "曖昧トリップ (暧昧触发)",
-          "artist": "桃箱 / miko",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20171101/20171101102113826656.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201738%2Fd83580c003806b302189bbab99cd0356%2Fv3%2F8037aa7f8e59e3a370f6509e3fca553c%2Fyp%2Ffull%2Fap1005_pi1_s4015755820.mp3",
-          "lrc": "",
-          "duration": 184.843514
         }
       }
     ],
