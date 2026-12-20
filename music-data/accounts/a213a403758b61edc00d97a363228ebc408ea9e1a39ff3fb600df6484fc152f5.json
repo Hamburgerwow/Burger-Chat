@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797750510152,
+  "updatedAt": 1797750560662,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -28115,9 +28115,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 3110,
+      "plays": 3111,
       "sources": {
-        "netease": 1360,
+        "netease": 1361,
         "tencent": 16,
         "local": 8,
         "kugou": 1584,
@@ -28174,6 +28174,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:2133584601",
+        "at": 1797750553087,
+        "track": {
+          "id": "2133584601",
+          "source": "netease",
+          "name": "天ノ弱 (天之弱)(うぃんぐPiano Ver.)",
+          "artist": "梨绪Rio",
+          "album": "",
+          "cover": "https://p2.music.126.net/je_zitUeNWKbJ5AAT943LA==/109951173060615660.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220153352%2Fe15563de71ea42aaeea4e9b8c6a087ba%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F34271619858%2Fafbc%2Feca9%2F8534%2Fab0e9f295c38a285ee6a352f48d0b047.mp3%3Fvuutv%3DcGmisrW0w7OTyI3vm7uh3A%2FdPDdJHwpwu2kF6Jv6guApAKdavsYibHNFdZ2m45eh75Lrs6n%2FOD7eEGDQ2X5KFyt6IkyUF%2B0%2B8SVMOJKdZD2ipHTbUI20DPwxHXQoCQWq%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2133584601",
+          "duration": 88.874937
+        }
+      },
       {
         "key": "kugou:71EEC0E9EF143E9730D7BB536724FD3C",
         "at": 1797750430686,
@@ -28607,21 +28622,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261219023719%2Ff79828c55bc54197f8948c69680be11d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28558819051%2F296a%2F4348%2F7863%2F44db19b0e48071999b99c47920987f68.flac",
           "lrc": "",
           "duration": 233.322222
-        }
-      },
-      {
-        "key": "kugou:59866B326BD7E8B21551FEE8207C65A8",
-        "at": 1797617536466,
-        "track": {
-          "id": "59866B326BD7E8B21551FEE8207C65A8",
-          "source": "kugou",
-          "name": "チェリーポップ",
-          "artist": "DECO*27",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260826/20260826083239941287.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612190200%2Fb960dd6cb58c31c91bc28c4a7a4bf9cc%2Fv3%2F59866b326bd7e8b21551fee8207c65a8%2Fyp%2Ffull%2Fap1005_pi1_s1218384688.mp3",
-          "lrc": "",
-          "duration": 138.973333
         }
       }
     ],
