@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797750051358,
+  "updatedAt": 1797750088606,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -28112,9 +28112,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 3106,
+      "plays": 3107,
       "sources": {
-        "netease": 1358,
+        "netease": 1359,
         "tencent": 16,
         "local": 8,
         "kugou": 1582,
@@ -28173,7 +28173,7 @@
     "bm:history": [
       {
         "key": "netease:花间笑",
-        "at": 1797703395337,
+        "at": 1797750048844,
         "track": {
           "id": "",
           "source": "netease",
@@ -28181,7 +28181,7 @@
           "artist": "礼越",
           "album": "",
           "cover": "https://p1.music.126.net/h0PeAieiv6DinNmqfvk2vg==/109951173672258960.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220015023%2Ff53b603f33c54ebd01c047620aaecd80%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81915301330%2F2f6b%2Ff4cd%2Fe277%2Faaed8ff61f18a0f86c099b03af42d80e.flac",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220152538%2F73edb639f9880af1f34aa0ddbbae8c62%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81915301278%2F0875%2Fbea8%2Ff2f4%2F6700a208359c0101c33e4474657119bf.mp3",
           "lrc": "",
           "duration": 193.177188
         }
