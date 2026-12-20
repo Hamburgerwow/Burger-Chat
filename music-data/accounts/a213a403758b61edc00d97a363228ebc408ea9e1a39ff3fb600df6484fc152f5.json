@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797771245839,
+  "updatedAt": 1797771263580,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -25762,12 +25762,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3211,
+      "plays": 3212,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1677,
+        "kugou": 1678,
         "kuwo": 11,
         "migu": 5
       },
@@ -25821,6 +25821,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:F9B8A2A89BDFB002B721028C8C3FFED4",
+        "at": 1797771252159,
+        "track": {
+          "id": "F9B8A2A89BDFB002B721028C8C3FFED4",
+          "source": "kugou",
+          "name": "Cánh Hoa Héo Tàn (AnhVu Remix)",
+          "artist": "mochiii",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250224/20250224170816997821.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220211910%2F147cb28a2d44961535dc68724ac1e294%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58364590379%2F6747%2Fb56e%2F2577%2Fa4e2bd1e7c331957253b64fabfc0e54b.mp3",
+          "lrc": "",
+          "duration": 224.272312
+        }
+      },
       {
         "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
         "at": 1797771230810,
@@ -26254,21 +26269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201600%2F14a1319f0870d820822b57be075795ab%2Fv3%2F2886db04c5d3684f108f04f22a5c0d16%2Fyp%2Ffull%2Fap1005_pi1_s744959996.mp3",
           "lrc": "",
           "duration": 222.571428
-        }
-      },
-      {
-        "key": "kugou:E691E042A89DC25430020452B992C556",
-        "at": 1797753233388,
-        "track": {
-          "id": "E691E042A89DC25430020452B992C556",
-          "source": "kugou",
-          "name": "爱爱爱",
-          "artist": "方大同",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250303/20250303101103488525.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220161032%2F8dfca4798d4a0dd787b978b79064ec49%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17282861393%2F8f61%2F968d%2F8672%2Fd6b29eca0da4bbf231a4b705ab195df2.mp3",
-          "lrc": "",
-          "duration": 213.266666
         }
       }
     ],
