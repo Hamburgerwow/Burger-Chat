@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797752137255,
+  "updatedAt": 1797753255163,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -16424,7 +16424,7 @@
         "id": "16",
         "cover": "https://c1.kgimg.com/custom/{size}/20261111/20261111210504846986.jpg",
         "count": 1052,
-        "updatedAt": 1797752015827,
+        "updatedAt": 1797752139149,
         "demo": 0,
         "tracks": [
           {
@@ -28112,12 +28112,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3129,
+      "plays": 3143,
       "sources": {
         "netease": 1363,
         "tencent": 16,
         "local": 8,
-        "kugou": 1600,
+        "kugou": 1614,
         "kuwo": 11,
         "migu": 5
       },
@@ -28172,8 +28172,98 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:E691E042A89DC25430020452B992C556",
+        "at": 1797753233388,
+        "track": {
+          "id": "E691E042A89DC25430020452B992C556",
+          "source": "kugou",
+          "name": "爱爱爱",
+          "artist": "方大同",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250303/20250303101103488525.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220161032%2F8dfca4798d4a0dd787b978b79064ec49%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17282861393%2F8f61%2F968d%2F8672%2Fd6b29eca0da4bbf231a4b705ab195df2.mp3",
+          "lrc": "",
+          "duration": 213.266666
+        }
+      },
+      {
+        "key": "kugou:8E21C8F3484FB56833F563754A05CB25",
+        "at": 1797753231353,
+        "track": {
+          "id": "8E21C8F3484FB56833F563754A05CB25",
+          "source": "kugou",
+          "name": "有我呢",
+          "artist": "郭一凡",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230803/20230803171602735758.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201553%2Fc87b3a02c6137286672c0c1600b6c9fe%2Fv3%2F8e21c8f3484fb56833f563754a05cb25%2Fyp%2Ffull%2Fap1005_pi1_s3814100096.mp3",
+          "lrc": "",
+          "duration": 274.568344
+        }
+      },
+      {
+        "key": "kugou:C11C4C7ED556C9DB56ACB957DDDE3878",
+        "at": 1797753126739,
+        "track": {
+          "id": "C11C4C7ED556C9DB56ACB957DDDE3878",
+          "source": "kugou",
+          "name": "人是猫",
+          "artist": "张卡斯 / 洛天依",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260622/20260622180211539313.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201545%2Fe0483bba2f50ee4197488801a93bacb8%2Fv3%2Fc11c4c7ed556c9db56acb957ddde3878%2Fyp%2Ffull%2Fap1005_pi1_s950370712.mp3",
+          "lrc": "",
+          "duration": 136.231473
+        }
+      },
+      {
+        "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
+        "at": 1797752711195,
+        "track": {
+          "id": "D67AA91AB9CA87594FA824B44997C717",
+          "source": "kugou",
+          "name": "Eh!",
+          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20231213/20231213190509476582.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220160255%2F50b081904d557c9ab6c8dab192da33d3%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32097800162%2Fedf0%2F736a%2F17df%2F0df6c949fc5b12eec5a7e42dc6cfea74.mp3",
+          "lrc": "",
+          "duration": 200.443562
+        }
+      },
+      {
+        "key": "kugou:43D93EED0B05299AB013ED9458665F42",
+        "at": 1797752204090,
+        "track": {
+          "id": "43D93EED0B05299AB013ED9458665F42",
+          "source": "kugou",
+          "name": "Dream with Me",
+          "artist": "EmoCosine",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20211106/20211106165900557772.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201536%2F19a8c9b77db561fc2df553b1de46b4be%2Fv3%2F43d93eed0b05299ab013ed9458665f42%2Fyp%2Ffull%2Fap1005_pi1_s1601396388.mp3",
+          "lrc": "",
+          "duration": 205.935487
+        }
+      },
+      {
+        "key": "kugou:0D520519BDFE1CE0071AF809BE4C9906",
+        "at": 1797752196230,
+        "track": {
+          "id": "0D520519BDFE1CE0071AF809BE4C9906",
+          "source": "kugou",
+          "name": "爱江山更爱美人",
+          "artist": "小阿枫",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20190826/20190826182003740380.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220160134%2Ff8623aebecb28452565c0c35db99bb14%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F35498784836%2F2982%2F03b7%2F626c%2F525e2e74b6bf4aed008a922df2e7bc18.mp3",
+          "lrc": "",
+          "duration": 320.333333
+        }
+      },
+      {
         "key": "kugou:1CDA977A7FC0BCCC23BC7DF4D0194389",
-        "at": 1797752107720,
+        "at": 1797752186913,
         "track": {
           "id": "1CDA977A7FC0BCCC23BC7DF4D0194389",
           "source": "kugou",
@@ -28529,96 +28619,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192349%2Fe40a42879a0090593c2d0dc61b880e72%2Fv3%2F0cf164bccc34fda0e7c766346406922e%2Fyp%2Ffull%2Fap1005_pi1_s478135256.mp3",
           "lrc": "",
           "duration": 216.875011
-        }
-      },
-      {
-        "key": "kugou:102F36C4DD899CA8AEB93089F685959B",
-        "at": 1797695351387,
-        "track": {
-          "id": "102F36C4DD899CA8AEB93089F685959B",
-          "source": "kugou",
-          "name": "大好きなスキが大好き!!",
-          "artist": "ぽて",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260507/20260507150012743289.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192348%2F714ddc024f160e3634e475351c9f5504%2Fv3%2F102f36c4dd899ca8aeb93089f685959b%2Fyp%2Ffull%2Fap1005_pi1_s352509514.mp3",
-          "lrc": "",
-          "duration": 163.69941
-        }
-      },
-      {
-        "key": "kugou:13007CFBA8590E9549DFDE8118E8AB3E",
-        "at": 1797695305595,
-        "track": {
-          "id": "13007CFBA8590E9549DFDE8118E8AB3E",
-          "source": "kugou",
-          "name": "一个人旅行",
-          "artist": "张惠雅",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250808/20250808145358934321.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220001156%2F3c3ca43563b02cd2ceddfd0ae3c62296%2Fjdymusic%2F510f%2F0e08%2F0e08%2Ffe144980f19b51cbf0f19be22bbc2f4b.mp3",
-          "lrc": "",
-          "duration": 229.774149
-        }
-      },
-      {
-        "key": "kugou:B4E07B87001AB6130040B8A1440B19FE",
-        "at": 1797695208692,
-        "track": {
-          "id": "B4E07B87001AB6130040B8A1440B19FE",
-          "source": "kugou",
-          "name": "Lần Hẹn Hò Đầu Tiên (越南甜妹舞)",
-          "artist": "Erceso",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101193012843584.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192345%2Fe6f72a4804d90b4bceed2c9a80a39f98%2Fv3%2Fb4e07b87001ab6130040b8a1440b19fe%2Fyp%2Ffull%2Fap1005_pi1_s286565875.mp3",
-          "lrc": "",
-          "duration": 207.75
-        }
-      },
-      {
-        "key": "kugou:08692E6367988ABE69E91931BEDFD9B3",
-        "at": 1797695125853,
-        "track": {
-          "id": "08692E6367988ABE69E91931BEDFD9B3",
-          "source": "kugou",
-          "name": "青春如流星",
-          "artist": "陈老师lilc / Nicole尼克猫",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260130/20260130222104349294.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220000238%2F3ebf833b44307569e27f118be65da52e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F78153010684%2Fe364%2Fe3dd%2F6f3f%2Ffa0251804d64354e5ba0b09628c569bc.mp3%3Fvuutv%3DKXWl5yYfvoaXtQ6EM1M3yo0Rj8EBJSfZJ2EuX6ZAUXoEcWqf%2F5EQmxkpJtTjdRp4LRM8gcBgxfLSwxqwHk23oPkYk01Hnbel8y9pAhrMDi4%3D%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "",
-          "duration": 171.9375
-        }
-      },
-      {
-        "key": "netease:17E5E84C1A210528A998A4C1C5DAFBD3",
-        "at": 1797694647761,
-        "track": {
-          "id": "17E5E84C1A210528A998A4C1C5DAFBD3",
-          "source": "netease",
-          "name": "Always Been You",
-          "artist": "StarlingEDM / 9ethes",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241002/20241002010106894480.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192326%2Fc62ed0295db9120003eb06040ddb0e42%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
-          "lrc": "",
-          "duration": 137.142879
-        }
-      },
-      {
-        "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
-        "at": 1797694338927,
-        "track": {
-          "id": "17E5E84C1A210528A998A4C1C5DAFBD3",
-          "source": "kugou",
-          "name": "Always Been You",
-          "artist": "StarlingEDM / 9ethes",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241002/20241002010106894480.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192326%2Fc62ed0295db9120003eb06040ddb0e42%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
-          "lrc": "",
-          "duration": 137.142879
         }
       }
     ],
