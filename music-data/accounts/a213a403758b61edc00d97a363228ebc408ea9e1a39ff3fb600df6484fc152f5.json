@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797767823856,
+  "updatedAt": 1797769356019,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -25762,12 +25762,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3199,
+      "plays": 3200,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1665,
+        "kugou": 1666,
         "kuwo": 11,
         "migu": 5
       },
@@ -25821,6 +25821,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:08692E6367988ABE69E91931BEDFD9B3",
+        "at": 1797769344011,
+        "track": {
+          "id": "08692E6367988ABE69E91931BEDFD9B3",
+          "source": "kugou",
+          "name": "青春如流星",
+          "artist": "陈老师lilc / Nicole尼克猫",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260130/20260130222104349294.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220204722%2F47a00b9080d08e6203c2965e9aac578d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F78153010684%2Fe364%2Fe3dd%2F6f3f%2Ffa0251804d64354e5ba0b09628c569bc.mp3%3Fvuutv%3DJw%2FsxREV00NXqswgzyzQTRbw7ZXLGw5s7MDdZO6E8dks70VxLBTlOi%2BfC538K%2F%2Fw4a2pWqVV9CD%2Bkgv9b0a866MMHakmprN%2FZfXA2tGe%2FbA%3D%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 171.9375
+        }
+      },
       {
         "key": "kugou:01B0989AE7F4B36172C0DD4B1E0CE148",
         "at": 1797767796406,
@@ -26254,21 +26269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220160004%2Fe77fad60d53a483dbf6ed321265505c8%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17120714072%2Fafd3%2F6088%2F9291%2Fc5fdfbd2e2eb72b345e4425132d315ac.mp3",
           "lrc": "",
           "duration": 171.72
-        }
-      },
-      {
-        "key": "netease:E4D1E1BD810BFC964E95C7371B6584F3",
-        "at": 1797752065290,
-        "track": {
-          "id": "E4D1E1BD810BFC964E95C7371B6584F3",
-          "source": "netease",
-          "name": "全速向光",
-          "artist": "蔚蓝档案 / 橘光 (江雨轩) / 橘望 (名前桑)",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260727/20260727150302559603.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201529%2Fff9bfc0b09b640f7154e87466e1843c8%2Fv3%2Fe4d1e1bd810bfc964e95c7371b6584f3%2Fyp%2Ffull%2Fap1005_pi1_s2503423259.mp3",
-          "lrc": "",
-          "duration": 190.004467
         }
       }
     ],
