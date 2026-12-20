@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797775426891,
+  "updatedAt": 1797775472070,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -25762,12 +25762,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3234,
+      "plays": 3235,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1700,
+        "kugou": 1701,
         "kuwo": 11,
         "migu": 5
       },
@@ -25821,6 +25821,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:C8B0AAFD41B1A69BCE97BAE3631F72A0",
+        "at": 1797775460862,
+        "track": {
+          "id": "C8B0AAFD41B1A69BCE97BAE3631F72A0",
+          "source": "kugou",
+          "name": "ง้อ (求和)(ALRIGHT)",
+          "artist": "FOURTH",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240819/20240819021001161973.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612202203%2Fb35b2e1aace6608fb1a25b96c3751fdb%2Fv3%2Fc8b0aafd41b1a69bce97bae3631f72a0%2Fyp%2Ffull%2Fap1005_pi1_s4207239142.mp3",
+          "lrc": "",
+          "duration": 185.4
+        }
+      },
       {
         "key": "kugou:FF6DCD358F450EB26796ED6C6B7D9A55",
         "at": 1797775420400,
@@ -26254,21 +26269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261220163434%2Fdf1e90af1e1de9728c5a2f564887002b%2Fymusic%2F0359%2F0f09%2F0053%2F430bf1ca6d8c68d57c4079575ffdfa38.mp3",
           "lrc": "",
           "duration": 164.627845
-        }
-      },
-      {
-        "key": "kugou:5F2AE656FF66FEEB7A7EC186C071411A",
-        "at": 1797753958244,
-        "track": {
-          "id": "5F2AE656FF66FEEB7A7EC186C071411A",
-          "source": "kugou",
-          "name": "น่ารักมั้ยไม่รู้ (可爱不可爱)",
-          "artist": "Butterbear",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240530/20240530010401690945.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201605%2Fd287e68f74912a2ac24bc1732bd465a3%2Fv3%2F5f2ae656ff66feeb7a7ec186c071411a%2Fyp%2Ffull%2Fap1005_pi1_s3719846177.mp3",
-          "lrc": "",
-          "duration": 175.438367
         }
       }
     ],
