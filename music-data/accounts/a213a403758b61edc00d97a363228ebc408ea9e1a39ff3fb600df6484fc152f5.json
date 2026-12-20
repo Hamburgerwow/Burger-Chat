@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797785123730,
+  "updatedAt": 1797785135721,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30204,12 +30204,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3300,
+      "plays": 3301,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1766,
+        "kugou": 1767,
         "kuwo": 11,
         "migu": 5
       },
@@ -30246,7 +30246,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 487,
+      "nights": 488,
       "mornings": 79
     },
     "bm:ach": {
@@ -30265,8 +30265,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:7D045028D0FF7420FE6D3984635717A3",
+        "at": 1797785127330,
+        "track": {
+          "id": "7D045028D0FF7420FE6D3984635717A3",
+          "source": "kugou",
+          "name": "テルテルユー",
+          "artist": "鎖那",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240523/20240523144004161866.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221010930%2Fb701976fb35478d8af7ac5972f2061ae%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F36165181821%2F599e%2F2b2b%2F5757%2Fd347dce33f92d4e554b2795ae8034ed1.mp3",
+          "lrc": "",
+          "duration": 186.285691
+        }
+      },
+      {
         "key": "kugou:88F049DE14CA450D1D1647B0DA12AD86",
-        "at": 1797785110257,
+        "at": 1797785120211,
         "track": {
           "id": "88F049DE14CA450D1D1647B0DA12AD86",
           "source": "kugou",
@@ -30697,21 +30712,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201753%2Fbb556d73dd547b7e144e7518bf590682%2Fv3%2Ff690843491e65992b48eaaebc46ce6c3%2Fyp%2Ffull%2Fap1005_pi1_s3701534384.mp3",
           "lrc": "",
           "duration": 166
-        }
-      },
-      {
-        "key": "kugou:F79A3C1551ED318532DB701FDFE29832",
-        "at": 1797760331426,
-        "track": {
-          "id": "F79A3C1551ED318532DB701FDFE29832",
-          "source": "kugou",
-          "name": "一千零一夜",
-          "artist": "刘美麟",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240621/20240621143402491459.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220181710%2F5696edd40850bf8e910e73a59bec8961%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F84985672400%2Ff607%2F0b5e%2F4bfd%2Fbeeb0c1bf5a38df80c592257f5af4c28.mp3",
-          "lrc": "",
-          "duration": 182.532063
         }
       }
     ],
