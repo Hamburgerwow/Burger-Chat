@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797767669455,
+  "updatedAt": 1797767734425,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -14062,7 +14062,7 @@
         "id": "16",
         "cover": "https://c1.kgimg.com/custom/{size}/20261111/20261111210504846986.jpg",
         "count": 1053,
-        "updatedAt": 1797766696366,
+        "updatedAt": 1797767704890,
         "demo": 0,
         "tracks": [
           {
@@ -25762,9 +25762,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 3197,
+      "plays": 3198,
       "sources": {
-        "netease": 1367,
+        "netease": 1368,
         "tencent": 16,
         "local": 8,
         "kugou": 1664,
@@ -25821,6 +25821,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:2729390570",
+        "at": 1797767719491,
+        "track": {
+          "id": "2729390570",
+          "source": "netease",
+          "name": "伞",
+          "artist": "江辰",
+          "album": "",
+          "cover": "https://p2.music.126.net/nl3_xgb3EkQ8E_PBPeKxSg==/109951172477768747.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220202017%2Fd62a3bd352e04206a8880096722a8e48%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F62197823205%2F8fbe%2F8971%2F2d3a%2F6719df5c9f3ec8d1b7bc772b9c487c63.flac",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2729390570",
+          "duration": 209.017
+        }
+      },
       {
         "key": "kugou:08B0D9C7605D3D61477D25CBE68B3C80",
         "at": 1797767628426,
@@ -25999,21 +26014,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201731%2Fe3c49b79b85429763dec2bffea200a36%2Fv3%2Fb623acd8d82c2bf396c75fb50e1f0686%2Fyp%2Ffull%2Fap1005_pi1_s4122495817.mp3",
           "lrc": "",
           "duration": 167.209795
-        }
-      },
-      {
-        "key": "netease:2729390570",
-        "at": 1797758583970,
-        "track": {
-          "id": "2729390570",
-          "source": "netease",
-          "name": "伞",
-          "artist": "江辰",
-          "album": "",
-          "cover": "https://p1.music.126.net/nl3_xgb3EkQ8E_PBPeKxSg==/109951172477768747.jpg?param=240y240",
-          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=2729390570",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2729390570",
-          "duration": 209.017
         }
       },
       {
