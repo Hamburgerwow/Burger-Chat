@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797769356019,
+  "updatedAt": 1797769373842,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -25762,12 +25762,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3200,
+      "plays": 3201,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1666,
+        "kugou": 1667,
         "kuwo": 11,
         "migu": 5
       },
@@ -25821,6 +25821,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
+        "at": 1797769357299,
+        "track": {
+          "id": "1CA8E8934C5404BC8639F488B365947F",
+          "source": "kugou",
+          "name": "空白",
+          "artist": "Pank / 罗凯元（SUPER KY）",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251219/20251219110351733733.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220204736%2F234c1eec9d6b7064e792f54352966ade%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F61849418606%2F9931%2F7aba%2F7b3d%2Fded3a8598efe13d6f96f8960b3680386.mp3",
+          "lrc": "",
+          "duration": 174.805291
+        }
+      },
       {
         "key": "kugou:08692E6367988ABE69E91931BEDFD9B3",
         "at": 1797769344011,
@@ -26254,21 +26269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220160134%2Ff8623aebecb28452565c0c35db99bb14%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F35498784836%2F2982%2F03b7%2F626c%2F525e2e74b6bf4aed008a922df2e7bc18.mp3",
           "lrc": "",
           "duration": 320.333333
-        }
-      },
-      {
-        "key": "kugou:1CDA977A7FC0BCCC23BC7DF4D0194389",
-        "at": 1797752186913,
-        "track": {
-          "id": "1CDA977A7FC0BCCC23BC7DF4D0194389",
-          "source": "kugou",
-          "name": "Copines",
-          "artist": "Aya Nakamura",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20200906/20200906143705334672.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220160004%2Fe77fad60d53a483dbf6ed321265505c8%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17120714072%2Fafd3%2F6088%2F9291%2Fc5fdfbd2e2eb72b345e4425132d315ac.mp3",
-          "lrc": "",
-          "duration": 171.72
         }
       }
     ],
