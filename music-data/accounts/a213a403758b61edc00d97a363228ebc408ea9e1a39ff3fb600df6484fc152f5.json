@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797783297966,
+  "updatedAt": 1797783318673,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30204,12 +30204,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3282,
+      "plays": 3283,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1748,
+        "kugou": 1749,
         "kuwo": 11,
         "migu": 5
       },
@@ -30246,7 +30246,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 469,
+      "nights": 470,
       "mornings": 79
     },
     "bm:ach": {
@@ -30264,6 +30264,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
+        "at": 1797783300536,
+        "track": {
+          "id": "172003E0B335817E59EA3A56072EC7AF",
+          "source": "kugou",
+          "name": "Living Death",
+          "artist": "Pun",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425084803883033.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221003953%2F73909968e23e7de3646d14ec18fbbefa%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F59578194010%2F875b%2Ff9b1%2F8e42%2Fe0fd7e58c755fa5f61074277aded30bb.flac",
+          "lrc": "",
+          "duration": 258.82356
+        }
+      },
       {
         "key": "kugou:49DA62D5A0C893894E24CA1595BFC9D4",
         "at": 1797783287431,
@@ -30382,21 +30397,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220211910%2F147cb28a2d44961535dc68724ac1e294%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58364590379%2F6747%2Fb56e%2F2577%2Fa4e2bd1e7c331957253b64fabfc0e54b.mp3",
           "lrc": "",
           "duration": 224.272312
-        }
-      },
-      {
-        "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
-        "at": 1797771230810,
-        "track": {
-          "id": "172003E0B335817E59EA3A56072EC7AF",
-          "source": "kugou",
-          "name": "Living Death",
-          "artist": "Pun",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425084803883033.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220211710%2Fd7ad0e1dd3b57d2ae69a1f3241d4a892%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F59578182929%2Fe011%2Facee%2Fe0ed%2F42d20cfde706819087bb63c87abc4644.mp3",
-          "lrc": "",
-          "duration": 258.82356
         }
       },
       {
