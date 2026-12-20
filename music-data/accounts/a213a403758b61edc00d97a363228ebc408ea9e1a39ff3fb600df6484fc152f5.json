@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797779609631,
+  "updatedAt": 1797779635976,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -27672,12 +27672,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3260,
+      "plays": 3261,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1726,
+        "kugou": 1727,
         "kuwo": 11,
         "migu": 5
       },
@@ -27731,6 +27731,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:49DA62D5A0C893894E24CA1595BFC9D4",
+        "at": 1797779624004,
+        "track": {
+          "id": "49DA62D5A0C893894E24CA1595BFC9D4",
+          "source": "kugou",
+          "name": "Bloom",
+          "artist": "Dabin / Dia Frampton",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20231009/20231009181704181928.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612202313%2F331a393c4f8d717b4fa6f453f5901ddc%2Fv3%2F49da62d5a0c893894e24ca1595bfc9d4%2Fyp%2Ffull%2Fap1005_pi1_s2391165395.mp3",
+          "lrc": "",
+          "duration": 240.014126
+        }
+      },
       {
         "key": "kugou:08B0D9C7605D3D61477D25CBE68B3C80",
         "at": 1797779603558,
@@ -28164,21 +28179,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220172422%2F1a5264481012e0c2a6e38e417ffcc441%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F33451082197%2Faa83%2F9dc0%2F4c0b%2F62f0b61e67eec38e71b60f14df946760.mp3",
           "lrc": "",
           "duration": 198.266666
-        }
-      },
-      {
-        "key": "kugou:9859AD4620F09D35D1F1C1A2E4DD1CBD",
-        "at": 1797757134242,
-        "track": {
-          "id": "9859AD4620F09D35D1F1C1A2E4DD1CBD",
-          "source": "kugou",
-          "name": "find my way",
-          "artist": "fcj / Moon Jelly / shirovw",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260717/20260717005922328975.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201658%2F01ecf90e2d8681c29f9b861a8dc62332%2Fv3%2F9859ad4620f09d35d1f1c1a2e4dd1cbd%2Fyp%2Ffull%2Fap1005_pi1_s4042434335.mp3",
-          "lrc": "",
-          "duration": 270.344829
         }
       }
     ],
