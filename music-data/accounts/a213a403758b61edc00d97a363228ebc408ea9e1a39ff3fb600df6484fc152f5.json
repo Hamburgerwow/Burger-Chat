@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797788347704,
+  "updatedAt": 1797788378290,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30204,12 +30204,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3326,
+      "plays": 3327,
       "sources": {
         "netease": 1369,
         "tencent": 16,
         "local": 8,
-        "kugou": 1791,
+        "kugou": 1792,
         "kuwo": 11,
         "migu": 5
       },
@@ -30246,7 +30246,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 513,
+      "nights": 514,
       "mornings": 79
     },
     "bm:ach": {
@@ -30264,6 +30264,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:AC28F0C68FB09ABCBCD170A857357AD8",
+        "at": 1797788356423,
+        "track": {
+          "id": "AC28F0C68FB09ABCBCD170A857357AD8",
+          "source": "kugou",
+          "name": "海屿你 (疯狂对你执着)",
+          "artist": "王村长",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260727/20260727170526388270.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221020408%2F415a047e6412d685135d6d10ed47bdf7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81936981441%2F83d0%2F0962%2F7620%2Fc79ed358309cd59d7140deffad303475.mp3",
+          "lrc": "",
+          "duration": 434.0778
+        }
+      },
       {
         "key": "kugou:29F9302AF82EB1B09A285DDCF3593CE1",
         "at": 1797788336660,
@@ -30697,21 +30712,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220213706%2F0029c3a3ace0adf273dfb01d0b139dd9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F62976184811%2F7981%2F1e17%2Fcb7a%2Fdd55eea08dd80b79a92ff90869ecbb8e.mp3",
           "lrc": "",
           "duration": 195.813877
-        }
-      },
-      {
-        "key": "kugou:F9B8A2A89BDFB002B721028C8C3FFED4",
-        "at": 1797771847466,
-        "track": {
-          "id": "F9B8A2A89BDFB002B721028C8C3FFED4",
-          "source": "kugou",
-          "name": "Cánh Hoa Héo Tàn (AnhVu Remix)",
-          "artist": "mochiii",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250224/20250224170816997821.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220211910%2F147cb28a2d44961535dc68724ac1e294%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58364590379%2F6747%2Fb56e%2F2577%2Fa4e2bd1e7c331957253b64fabfc0e54b.mp3",
-          "lrc": "",
-          "duration": 224.272312
         }
       }
     ],
