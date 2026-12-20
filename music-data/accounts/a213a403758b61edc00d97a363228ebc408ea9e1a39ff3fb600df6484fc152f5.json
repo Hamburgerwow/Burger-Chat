@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797771131926,
+  "updatedAt": 1797771156599,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -25762,12 +25762,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3209,
+      "plays": 3210,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1675,
+        "kugou": 1676,
         "kuwo": 11,
         "migu": 5
       },
@@ -25821,6 +25821,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
+        "at": 1797771133513,
+        "track": {
+          "id": "172003E0B335817E59EA3A56072EC7AF",
+          "source": "kugou",
+          "name": "Living Death",
+          "artist": "Pun",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425084803883033.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220211710%2Fd7ad0e1dd3b57d2ae69a1f3241d4a892%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F59578182929%2Fe011%2Facee%2Fe0ed%2F42d20cfde706819087bb63c87abc4644.mp3",
+          "lrc": "",
+          "duration": 258.82356
+        }
+      },
       {
         "key": "kugou:650099EFD1C0B141BD8FEEDD42917EF4",
         "at": 1797771114722,
@@ -26254,21 +26269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220161032%2F8dfca4798d4a0dd787b978b79064ec49%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17282861393%2F8f61%2F968d%2F8672%2Fd6b29eca0da4bbf231a4b705ab195df2.mp3",
           "lrc": "",
           "duration": 213.266666
-        }
-      },
-      {
-        "key": "kugou:8E21C8F3484FB56833F563754A05CB25",
-        "at": 1797753231353,
-        "track": {
-          "id": "8E21C8F3484FB56833F563754A05CB25",
-          "source": "kugou",
-          "name": "有我呢",
-          "artist": "郭一凡",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230803/20230803171602735758.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201553%2Fc87b3a02c6137286672c0c1600b6c9fe%2Fv3%2F8e21c8f3484fb56833f563754a05cb25%2Fyp%2Ffull%2Fap1005_pi1_s3814100096.mp3",
-          "lrc": "",
-          "duration": 274.568344
         }
       }
     ],
