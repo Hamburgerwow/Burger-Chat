@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797753561568,
+  "updatedAt": 1797753631143,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -16424,7 +16424,7 @@
         "id": "16",
         "cover": "https://c1.kgimg.com/custom/{size}/20261111/20261111210504846986.jpg",
         "count": 1052,
-        "updatedAt": 1797753262155,
+        "updatedAt": 1797753562077,
         "demo": 0,
         "tracks": [
           {
@@ -28112,12 +28112,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3147,
+      "plays": 3143,
       "sources": {
         "netease": 1363,
         "tencent": 16,
         "local": 8,
-        "kugou": 1618,
+        "kugou": 1614,
         "kuwo": 11,
         "migu": 5
       },
@@ -28172,38 +28172,8 @@
     "bm:favorites": [],
     "bm:history": [
       {
-        "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
-        "at": 1797753462028,
-        "track": {
-          "id": "2886DB04C5D3684F108F04F22A5C0D16",
-          "source": "kugou",
-          "name": "Lunisolar",
-          "artist": "SHAUN",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20170621/20170621081010458930.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201557%2F9010e2c8b804fb2cfb12c04aa94a0b1f%2Fv3%2F2886db04c5d3684f108f04f22a5c0d16%2Fyp%2Ffull%2Fap1005_pi1_s744959996.mp3",
-          "lrc": "",
-          "duration": 222.571428
-        }
-      },
-      {
-        "key": "kugou:8E21C8F3484FB56833F563754A05CB25",
-        "at": 1797753351814,
-        "track": {
-          "id": "8E21C8F3484FB56833F563754A05CB25",
-          "source": "kugou",
-          "name": "有我呢",
-          "artist": "郭一凡",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230803/20230803171602735758.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201554%2Fdf6b0555a4609ed4a6eb9d6e3887df3f%2Fv3%2F8e21c8f3484fb56833f563754a05cb25%2Fyp%2Ffull%2Fap1005_pi1_s3814100096.mp3",
-          "lrc": "",
-          "duration": 274.568344
-        }
-      },
-      {
         "key": "kugou:E691E042A89DC25430020452B992C556",
-        "at": 1797753260051,
+        "at": 1797753233388,
         "track": {
           "id": "E691E042A89DC25430020452B992C556",
           "source": "kugou",
@@ -28211,9 +28181,24 @@
           "artist": "方大同",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20250303/20250303101103488525.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220161918%2Fa8ccbfa420052a68fc979dde9460d27e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17282861393%2F8f61%2F968d%2F8672%2Fd6b29eca0da4bbf231a4b705ab195df2.mp3",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220161032%2F8dfca4798d4a0dd787b978b79064ec49%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F17282861393%2F8f61%2F968d%2F8672%2Fd6b29eca0da4bbf231a4b705ab195df2.mp3",
           "lrc": "",
           "duration": 213.266666
+        }
+      },
+      {
+        "key": "kugou:8E21C8F3484FB56833F563754A05CB25",
+        "at": 1797753231353,
+        "track": {
+          "id": "8E21C8F3484FB56833F563754A05CB25",
+          "source": "kugou",
+          "name": "有我呢",
+          "artist": "郭一凡",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230803/20230803171602735758.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201553%2Fc87b3a02c6137286672c0c1600b6c9fe%2Fv3%2F8e21c8f3484fb56833f563754a05cb25%2Fyp%2Ffull%2Fap1005_pi1_s3814100096.mp3",
+          "lrc": "",
+          "duration": 274.568344
         }
       },
       {
@@ -28612,6 +28597,21 @@
         "track": {
           "id": "0CF164BCCC34FDA0E7C766346406922E",
           "source": "netease",
+          "name": "ギジコイ (疑似恋)",
+          "artist": "浜野はるき",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260225/20260225150541304101.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192349%2Fe40a42879a0090593c2d0dc61b880e72%2Fv3%2F0cf164bccc34fda0e7c766346406922e%2Fyp%2Ffull%2Fap1005_pi1_s478135256.mp3",
+          "lrc": "",
+          "duration": 216.875011
+        }
+      },
+      {
+        "key": "kugou:0CF164BCCC34FDA0E7C766346406922E",
+        "at": 1797696105301,
+        "track": {
+          "id": "0CF164BCCC34FDA0E7C766346406922E",
+          "source": "kugou",
           "name": "ギジコイ (疑似恋)",
           "artist": "浜野はるき",
           "album": "",
