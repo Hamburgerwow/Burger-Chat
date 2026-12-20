@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797770742102,
+  "updatedAt": 1797770797766,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -25762,12 +25762,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3204,
+      "plays": 3205,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1670,
+        "kugou": 1671,
         "kuwo": 11,
         "migu": 5
       },
@@ -25821,6 +25821,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:FA7EA1545B8460DA6B796B7EA145B1C5",
+        "at": 1797770778452,
+        "track": {
+          "id": "FA7EA1545B8460DA6B796B7EA145B1C5",
+          "source": "kugou",
+          "name": "19",
+          "artist": "Lazy Weekends",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20190619/20190619193804217725.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261220211101%2F60d1dd9955c9b35b2c83298d8c7f8441%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32402365399%2Fdc87%2F0428%2Fee40%2F6c8048a48cb79420fcd24a431cc1ea6a.mp3",
+          "lrc": "",
+          "duration": 181.920022
+        }
+      },
       {
         "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
         "at": 1797770693894,
@@ -26254,21 +26269,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201536%2F19a8c9b77db561fc2df553b1de46b4be%2Fv3%2F43d93eed0b05299ab013ed9458665f42%2Fyp%2Ffull%2Fap1005_pi1_s1601396388.mp3",
           "lrc": "",
           "duration": 205.935487
-        }
-      },
-      {
-        "key": "kugou:0D520519BDFE1CE0071AF809BE4C9906",
-        "at": 1797752196230,
-        "track": {
-          "id": "0D520519BDFE1CE0071AF809BE4C9906",
-          "source": "kugou",
-          "name": "爱江山更爱美人",
-          "artist": "小阿枫",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20190826/20190826182003740380.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220160134%2Ff8623aebecb28452565c0c35db99bb14%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F35498784836%2F2982%2F03b7%2F626c%2F525e2e74b6bf4aed008a922df2e7bc18.mp3",
-          "lrc": "",
-          "duration": 320.333333
         }
       }
     ],
