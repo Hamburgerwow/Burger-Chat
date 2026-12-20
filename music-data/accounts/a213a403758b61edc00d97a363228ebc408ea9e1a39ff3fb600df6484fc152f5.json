@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797780352894,
+  "updatedAt": 1797780371845,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -27733,7 +27733,7 @@
     "bm:history": [
       {
         "key": "kugou:49DA62D5A0C893894E24CA1595BFC9D4",
-        "at": 1797780337918,
+        "at": 1797780354917,
         "track": {
           "id": "49DA62D5A0C893894E24CA1595BFC9D4",
           "source": "kugou",
@@ -27741,7 +27741,7 @@
           "artist": "Dabin / Dia Frampton",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20231009/20231009181704181928.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612202313%2F331a393c4f8d717b4fa6f453f5901ddc%2Fv3%2F49da62d5a0c893894e24ca1595bfc9d4%2Fyp%2Ffull%2Fap1005_pi1_s2391165395.mp3",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612202325%2F6e4d5254421e3d5c7cb54577c292a198%2Fv3%2F49da62d5a0c893894e24ca1595bfc9d4%2Fyp%2Ffull%2Fap1005_pi1_s2391165395.mp3",
           "lrc": "",
           "duration": 240.014126
         }
