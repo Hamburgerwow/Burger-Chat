@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797767784797,
+  "updatedAt": 1797767810071,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -25823,7 +25823,7 @@
     "bm:history": [
       {
         "key": "kugou:01B0989AE7F4B36172C0DD4B1E0CE148",
-        "at": 1797767761762,
+        "at": 1797767787859,
         "track": {
           "id": "01B0989AE7F4B36172C0DD4B1E0CE148",
           "source": "kugou",
@@ -25831,7 +25831,7 @@
           "artist": "Suni",
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20260729/20260729225711313300.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201955%2F475b6337e8c6334e59597817e77b9ff1%2Fv3%2F01b0989ae7f4b36172c0dd4b1e0ce148%2Fyp%2Ffull%2Fap1005_pi1_s1870185400.mp3",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201956%2F0578a9cce8c882b80b97cbf5cc386072%2Fv3%2F01b0989ae7f4b36172c0dd4b1e0ce148%2Fyp%2Ffull%2Fap1005_pi1_s1870185400.mp3",
           "lrc": "",
           "duration": 235.744693
         }
