@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797750627109,
+  "updatedAt": 1797750653861,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -28115,9 +28115,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 3112,
+      "plays": 3113,
       "sources": {
-        "netease": 1361,
+        "netease": 1362,
         "tencent": 16,
         "local": 8,
         "kugou": 1585,
@@ -28175,23 +28175,8 @@
     "bm:favorites": [],
     "bm:history": [
       {
-        "key": "kugou:F35ADAE5A6CECB88A2088458459873F9",
-        "at": 1797750610018,
-        "track": {
-          "id": "F35ADAE5A6CECB88A2088458459873F9",
-          "source": "kugou",
-          "name": "天ノ弱",
-          "artist": "Akie秋绘",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220114/20220114125002785472.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261220153508%2F40acc949c6de9b41458a0643ab7f4793%2Fymusic%2Ffe30%2Fbb99%2Fbdb8%2F6a559ad691e66453b8737142308c4fca.mp3",
-          "lrc": "",
-          "duration": 273.516167
-        }
-      },
-      {
         "key": "netease:2133584601",
-        "at": 1797750553087,
+        "at": 1797750643208,
         "track": {
           "id": "2133584601",
           "source": "netease",
@@ -28202,6 +28187,21 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220153352%2Fe15563de71ea42aaeea4e9b8c6a087ba%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F34271619858%2Fafbc%2Feca9%2F8534%2Fab0e9f295c38a285ee6a352f48d0b047.mp3%3Fvuutv%3DcGmisrW0w7OTyI3vm7uh3A%2FdPDdJHwpwu2kF6Jv6guApAKdavsYibHNFdZ2m45eh75Lrs6n%2FOD7eEGDQ2X5KFyt6IkyUF%2B0%2B8SVMOJKdZD2ipHTbUI20DPwxHXQoCQWq%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2133584601",
           "duration": 88.874937
+        }
+      },
+      {
+        "key": "kugou:F35ADAE5A6CECB88A2088458459873F9",
+        "at": 1797750633473,
+        "track": {
+          "id": "F35ADAE5A6CECB88A2088458459873F9",
+          "source": "kugou",
+          "name": "天ノ弱",
+          "artist": "Akie秋绘",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220114/20220114125002785472.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261220153508%2F40acc949c6de9b41458a0643ab7f4793%2Fymusic%2Ffe30%2Fbb99%2Fbdb8%2F6a559ad691e66453b8737142308c4fca.mp3",
+          "lrc": "",
+          "duration": 273.516167
         }
       },
       {
