@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797750269057,
+  "updatedAt": 1797750318300,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -10958,12 +10958,13 @@
             "dur": "2:07",
             "rawDur": 127,
             "url": "",
-            "cover": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20240708/20240708213201137002.jpg",
             "lrc": "",
             "id": "27C957A3203322F2CD24A588D0453322",
             "src": "kugou",
             "album": "",
-            "pub": 0
+            "pub": 0,
+            "coverSrc": "platform"
           },
           {
             "name": "不得不爱",
@@ -15066,12 +15067,13 @@
             "dur": "1:02",
             "rawDur": 62,
             "url": "",
-            "cover": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20240718/20240718193505109752.jpg",
             "lrc": "",
             "id": "A76B099EBB9C965C6897569216E52EFD",
             "src": "kugou",
             "album": "",
-            "pub": 0
+            "pub": 0,
+            "coverSrc": "platform"
           },
           {
             "name": "告白气球",
@@ -15463,7 +15465,8 @@
             "album": "",
             "pub": 0
           }
-        ]
+        ],
+        "trackCoverAt": 1797750310146
       },
       {
         "key": "imp-kugou-user-27",
