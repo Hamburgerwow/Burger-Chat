@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797795135272,
+  "updatedAt": 1797795147107,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30204,12 +30204,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3346,
+      "plays": 3347,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1810,
+        "kugou": 1811,
         "kuwo": 11,
         "migu": 5
       },
@@ -30246,7 +30246,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 533,
+      "nights": 534,
       "mornings": 79
     },
     "bm:ach": {
@@ -30264,6 +30264,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:01B0989AE7F4B36172C0DD4B1E0CE148",
+        "at": 1797795141193,
+        "track": {
+          "id": "01B0989AE7F4B36172C0DD4B1E0CE148",
+          "source": "kugou",
+          "name": "Ngỏ Lời (告白)",
+          "artist": "Suni",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260729/20260729225711313300.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612210332%2F4d8cfbe3447a2507c1bdbd0553e8afa1%2Fv3%2F01b0989ae7f4b36172c0dd4b1e0ce148%2Fyp%2Ffull%2Fap1005_pi1_s1870185400.mp3",
+          "lrc": "",
+          "duration": 235.744693
+        }
+      },
       {
         "key": "kugou:08692E6367988ABE69E91931BEDFD9B3",
         "at": 1797795126838,
@@ -30697,21 +30712,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261220232353%2F90f8c7affed5d272d7bbcee1a0e4ea39%2Fymusic%2F0608%2F5452%2F560e%2F1bfb998965c8dc88315badd23987f0f3.mp3",
           "lrc": "",
           "duration": 196.885963
-        }
-      },
-      {
-        "key": "kugou:9DA445E35FBDA7D813B40A211DB05E4B",
-        "at": 1797778560733,
-        "track": {
-          "id": "9DA445E35FBDA7D813B40A211DB05E4B",
-          "source": "kugou",
-          "name": "Gieo Quẻ (卜卦)",
-          "artist": "Hoàng Thùy Linh / Đen",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250101/20250101174347227651.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261220223123%2Facec4ed18ee50505ada235e9e86bb1af%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F76780208883%2Fd7bc%2F5176%2F8eb0%2F7663b2065e6c60794291264ae3dad0d2.mp3",
-          "lrc": "",
-          "duration": 199.018231
         }
       }
     ],
