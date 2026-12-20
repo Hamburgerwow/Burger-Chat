@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797750858473,
+  "updatedAt": 1797750876904,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -28115,12 +28115,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3114,
+      "plays": 3115,
       "sources": {
         "netease": 1362,
         "tencent": 16,
         "local": 8,
-        "kugou": 1586,
+        "kugou": 1587,
         "kuwo": 11,
         "migu": 5
       },
@@ -28174,6 +28174,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:7CCB262E25D7511BBFFDB9E51BBBAF16",
+        "at": 1797750861276,
+        "track": {
+          "id": "7CCB262E25D7511BBFFDB9E51BBBAF16",
+          "source": "kugou",
+          "name": "花月成双",
+          "artist": "泠鸢yousa",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210419/20210419182550677446.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201514%2Ff3d2a376c5e365b37a4203d4e2058b45%2Fv3%2F7ccb262e25d7511bbffdb9e51bbbaf16%2Fyp%2Ffull%2Fap1005_pi1_s1147431751.mp3",
+          "lrc": "",
+          "duration": 197.333446
+        }
+      },
       {
         "key": "kugou:EED77E827DAAF2C72E1DAA476B0FBDBA",
         "at": 1797750730249,
@@ -28607,21 +28622,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612190238%2Fe575ea8ecce0d76491316478605910ee%2Fv3%2F63d626669932e4c02c9c858eafa6f660%2Fyp%2Ffull%2Fap1005_pi1_s3541032342.mp3",
           "lrc": "",
           "duration": 227.2
-        }
-      },
-      {
-        "key": "kugou:809100072FA6277D87A9FC256245E3F9",
-        "at": 1797619124328,
-        "track": {
-          "id": "809100072FA6277D87A9FC256245E3F9",
-          "source": "kugou",
-          "name": "夏染",
-          "artist": "Cloud3 Lab",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260825/20260825093730971152.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261219030340%2F598c754b59c55746b1f424fb99470c32%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F45656203239%2F91e5%2F42c7%2F5ba2%2F0487d131820f2e2beb65f255a3e8eff7.flac",
-          "lrc": "",
-          "duration": 262.05882
         }
       }
     ],
