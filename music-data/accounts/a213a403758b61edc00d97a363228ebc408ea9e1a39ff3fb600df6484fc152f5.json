@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797783982514,
+  "updatedAt": 1797784013507,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30204,12 +30204,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3289,
+      "plays": 3291,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1755,
+        "kugou": 1757,
         "kuwo": 11,
         "migu": 5
       },
@@ -30246,7 +30246,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 476,
+      "nights": 478,
       "mornings": 79
     },
     "bm:ach": {
@@ -30265,8 +30265,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:EDE0686FBA82BD90943F7EF67E62ADE8",
+        "at": 1797784002139,
+        "track": {
+          "id": "EDE0686FBA82BD90943F7EF67E62ADE8",
+          "source": "kugou",
+          "name": "城里的月光",
+          "artist": "许美静",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241206/20241206175539633971.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221005140%2F57028824f7e757801e568cda19f64451%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28261734362%2F7830%2Fae76%2F0093%2Ff36fcda453f3eb5ae9e045c005fe9ff6.mp3",
+          "lrc": "",
+          "duration": 316.4
+        }
+      },
+      {
         "key": "kugou:39D1941C2AE042BD4C0E84460EC8DB5E",
-        "at": 1797783977719,
+        "at": 1797783984096,
         "track": {
           "id": "39D1941C2AE042BD4C0E84460EC8DB5E",
           "source": "kugou",
@@ -30697,21 +30712,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201738%2F3f4707f46ba0b232737a3ae485a42b62%2Fv3%2F14938cc403096382343af95ea90745d9%2Fyp%2Ffull%2Fap1005_pi1_s1476365678.mp3",
           "lrc": "",
           "duration": 265.312494
-        }
-      },
-      {
-        "key": "kugou:B623ACD8D82C2BF396C75FB50E1F0686",
-        "at": 1797759178412,
-        "track": {
-          "id": "B623ACD8D82C2BF396C75FB50E1F0686",
-          "source": "kugou",
-          "name": "もうどくちゅうい (猛毒注意)",
-          "artist": "有绪",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230716/20230716105337626579.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201731%2Fe3c49b79b85429763dec2bffea200a36%2Fv3%2Fb623acd8d82c2bf396c75fb50e1f0686%2Fyp%2Ffull%2Fap1005_pi1_s4122495817.mp3",
-          "lrc": "",
-          "duration": 167.209795
         }
       }
     ],
