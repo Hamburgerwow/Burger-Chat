@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797778746320,
+  "updatedAt": 1797778757047,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -25762,12 +25762,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3254,
+      "plays": 3255,
       "sources": {
         "netease": 1368,
         "tencent": 16,
         "local": 8,
-        "kugou": 1720,
+        "kugou": 1721,
         "kuwo": 11,
         "migu": 5
       },
@@ -25822,6 +25822,21 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:08B0D9C7605D3D61477D25CBE68B3C80",
+        "at": 1797778744526,
+        "track": {
+          "id": "08B0D9C7605D3D61477D25CBE68B3C80",
+          "source": "kugou",
+          "name": "花间笑",
+          "artist": "礼越",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260731/20260731204701957844.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612202256%2F5b5827e3a116700ad0dea5bc50deb839%2Fv3%2F08b0d9c7605d3d61477d25cbe68b3c80%2Fyp%2Ffull%2Fap1005_pi1_s1583358739.mp3",
+          "lrc": "",
+          "duration": 193.177188
+        }
+      },
+      {
         "key": "kugou:FED09EFC454D2BDE0BE4434D4B1B7B4A",
         "at": 1797778735086,
         "track": {
@@ -25834,21 +25849,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261220232353%2F90f8c7affed5d272d7bbcee1a0e4ea39%2Fymusic%2F0608%2F5452%2F560e%2F1bfb998965c8dc88315badd23987f0f3.mp3",
           "lrc": "",
           "duration": 196.885963
-        }
-      },
-      {
-        "key": "kugou:08B0D9C7605D3D61477D25CBE68B3C80",
-        "at": 1797778718709,
-        "track": {
-          "id": "08B0D9C7605D3D61477D25CBE68B3C80",
-          "source": "kugou",
-          "name": "花间笑",
-          "artist": "礼越",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260731/20260731204701957844.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612202256%2F5b5827e3a116700ad0dea5bc50deb839%2Fv3%2F08b0d9c7605d3d61477d25cbe68b3c80%2Fyp%2Ffull%2Fap1005_pi1_s1583358739.mp3",
-          "lrc": "",
-          "duration": 193.177188
         }
       },
       {
