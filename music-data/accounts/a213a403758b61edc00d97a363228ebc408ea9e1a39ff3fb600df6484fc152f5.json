@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797787623806,
+  "updatedAt": 1797787644280,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30204,12 +30204,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3322,
+      "plays": 3323,
       "sources": {
         "netease": 1369,
         "tencent": 16,
         "local": 8,
-        "kugou": 1787,
+        "kugou": 1788,
         "kuwo": 11,
         "migu": 5
       },
@@ -30246,7 +30246,7 @@
       "imports": 1,
       "quality": 49,
       "lyrics": 347,
-      "nights": 509,
+      "nights": 510,
       "mornings": 79
     },
     "bm:ach": {
@@ -30264,6 +30264,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:CBAB4AB8D340C977AB800C1ED4D35ED9",
+        "at": 1797787623275,
+        "track": {
+          "id": "CBAB4AB8D340C977AB800C1ED4D35ED9",
+          "source": "kugou",
+          "name": "多幸运",
+          "artist": "韩安旭",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260612/20260612154021974390.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221015159%2Fd5ecb3420026213f3b578d0daba20a88%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28481790756%2Fec40%2F1c11%2F887f%2F656aca95fcec9f6b8bb97cedbacae0db.flac",
+          "lrc": "",
+          "duration": 249.330702
+        }
+      },
       {
         "key": "netease:E3C609D57FEF050D7799FBA89B8ABEC1",
         "at": 1797787602369,
@@ -30292,21 +30307,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221014800%2F7d38bd07a952a2968d649d7ea226146a%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F76421351029%2F05a7%2F8973%2Fd085%2F771ef5cb3dd4515c1a2ac78d14bc8ce9.mp3%3Fvuutv%3DzbI73EIfF%2BEGEoxbRKqClDWwi%2FjCv2tlLjf65eadqzdmjEy2XWE2N%2BwSlv07Nbdd1ty72RKZxwQ415AiOr8xTgMfHeAr38K1RgOPjjw7HLM7H96QxBc67%2FBXU2dq4gXb%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
           "lrc": "",
           "duration": 226.7
-        }
-      },
-      {
-        "key": "kugou:CBAB4AB8D340C977AB800C1ED4D35ED9",
-        "at": 1797787149006,
-        "track": {
-          "id": "CBAB4AB8D340C977AB800C1ED4D35ED9",
-          "source": "kugou",
-          "name": "多幸运",
-          "artist": "韩安旭",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260612/20260612154021974390.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221014348%2F13f9f712fa1cdfde5cda9ed4a1b55471%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28481790756%2Fec40%2F1c11%2F887f%2F656aca95fcec9f6b8bb97cedbacae0db.flac",
-          "lrc": "",
-          "duration": 249.330702
         }
       },
       {
