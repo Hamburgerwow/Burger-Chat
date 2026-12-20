@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797752031222,
+  "updatedAt": 1797752069029,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -28112,9 +28112,9 @@
       }
     ],
     "bm:stats": {
-      "plays": 3127,
+      "plays": 3128,
       "sources": {
-        "netease": 1362,
+        "netease": 1363,
         "tencent": 16,
         "local": 8,
         "kugou": 1599,
@@ -28171,6 +28171,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:E4D1E1BD810BFC964E95C7371B6584F3",
+        "at": 1797752057442,
+        "track": {
+          "id": "E4D1E1BD810BFC964E95C7371B6584F3",
+          "source": "netease",
+          "name": "全速向光",
+          "artist": "蔚蓝档案 / 橘光 (江雨轩) / 橘望 (名前桑)",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260727/20260727150302559603.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201529%2Fff9bfc0b09b640f7154e87466e1843c8%2Fv3%2Fe4d1e1bd810bfc964e95c7371b6584f3%2Fyp%2Ffull%2Fap1005_pi1_s2503423259.mp3",
+          "lrc": "",
+          "duration": 190.004467
+        }
+      },
       {
         "key": "kugou:E4D1E1BD810BFC964E95C7371B6584F3",
         "at": 1797751901150,
@@ -28604,21 +28619,6 @@
           "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=2116978038",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2116978038",
           "duration": 137
-        }
-      },
-      {
-        "key": "kugou:974BA658991CF32B4EF415A6CE1A25FF",
-        "at": 1797694083493,
-        "track": {
-          "id": "974BA658991CF32B4EF415A6CE1A25FF",
-          "source": "kugou",
-          "name": "Outside",
-          "artist": "MdL / Palm Trees / Abi F Jones",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240424/20240424000904332869.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192327%2Ff99cc92d9806e9027a6729a9bc5c1e57%2Fv3%2F974ba658991cf32b4ef415a6ce1a25ff%2Fyp%2Ffull%2Fap1005_pi1_s2606947899.mp3",
-          "lrc": "",
-          "duration": 177.474353
         }
       }
     ],
