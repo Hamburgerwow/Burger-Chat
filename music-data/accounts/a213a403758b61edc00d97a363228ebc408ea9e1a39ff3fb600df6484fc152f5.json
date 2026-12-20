@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797751817440,
+  "updatedAt": 1797751908851,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -28115,12 +28115,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3126,
+      "plays": 3127,
       "sources": {
         "netease": 1362,
         "tencent": 16,
         "local": 8,
-        "kugou": 1598,
+        "kugou": 1599,
         "kuwo": 11,
         "migu": 5
       },
@@ -28174,6 +28174,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:E4D1E1BD810BFC964E95C7371B6584F3",
+        "at": 1797751901150,
+        "track": {
+          "id": "E4D1E1BD810BFC964E95C7371B6584F3",
+          "source": "kugou",
+          "name": "全速向光",
+          "artist": "蔚蓝档案 / 橘光 (江雨轩) / 橘望 (名前桑)",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260727/20260727150302559603.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612201529%2Fff9bfc0b09b640f7154e87466e1843c8%2Fv3%2Fe4d1e1bd810bfc964e95c7371b6584f3%2Fyp%2Ffull%2Fap1005_pi1_s2503423259.mp3",
+          "lrc": "",
+          "duration": 190.004467
+        }
+      },
       {
         "key": "kugou:EFB2D74D5884D26F00DEFFDC2EF6EFBA",
         "at": 1797751759414,
@@ -28607,21 +28622,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192327%2Ff99cc92d9806e9027a6729a9bc5c1e57%2Fv3%2F974ba658991cf32b4ef415a6ce1a25ff%2Fyp%2Ffull%2Fap1005_pi1_s2606947899.mp3",
           "lrc": "",
           "duration": 177.474353
-        }
-      },
-      {
-        "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
-        "at": 1797692448505,
-        "track": {
-          "id": "2886DB04C5D3684F108F04F22A5C0D16",
-          "source": "kugou",
-          "name": "Lunisolar",
-          "artist": "SHAUN",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20170621/20170621081010458930.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612192300%2F464c9866e797da4942c4e5fb4b877fd2%2Fv3%2F2886db04c5d3684f108f04f22a5c0d16%2Fyp%2Ffull%2Fap1005_pi1_s744959996.mp3",
-          "lrc": "",
-          "duration": 222.571428
         }
       }
     ],
