@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797856841324,
+  "updatedAt": 1797856869733,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3389,
+      "plays": 3390,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1853,
+        "kugou": 1854,
         "kuwo": 11,
         "migu": 5
       },
@@ -30267,6 +30267,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:172003E0B335817E59EA3A56072EC7AF",
+        "at": 1797856861683,
+        "track": {
+          "id": "172003E0B335817E59EA3A56072EC7AF",
+          "source": "kugou",
+          "name": "Living Death",
+          "artist": "Pun",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250425/20250425084803883033.jpg",
+          "url": "https://m801.music.126.net/20261221210556/3fe488a949ec720fc72a149cde5d0f42/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/59578182929/e011/acee/e0ed/42d20cfde706819087bb63c87abc4644.mp3",
+          "lrc": "",
+          "duration": 258.82356
+        }
+      },
       {
         "key": "kugou:01B0989AE7F4B36172C0DD4B1E0CE148",
         "at": 1797856819072,
@@ -30700,21 +30715,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221014133%2Fe26bdc973ddac8538be1ad05f6f4e4c9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F82181125373%2F1175%2F5125%2F6514%2F610e24e712eef8f1f10d4b07bfb62d1a.flac",
           "lrc": "",
           "duration": 149.565351
-        }
-      },
-      {
-        "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
-        "at": 1797786989579,
-        "track": {
-          "id": "D67AA91AB9CA87594FA824B44997C717",
-          "source": "kugou",
-          "name": "Eh!",
-          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20231213/20231213190509476582.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221014126%2Fff73102fd785f4fba9f81b64e03126c9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32097800670%2Facb9%2F47b8%2F199f%2F3a20ae1c8da7a544ece026c658db5b19.flac",
-          "lrc": "",
-          "duration": 200.443562
         }
       }
     ],
