@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797842530465,
+  "updatedAt": 1797843141016,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3361,
+      "plays": 3363,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1825,
+        "kugou": 1827,
         "kuwo": 11,
         "migu": 5
       },
@@ -30267,6 +30267,36 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:4F5939F5BCA8367A4AFA36EFB1261FD4",
+        "at": 1797843087535,
+        "track": {
+          "id": "4F5939F5BCA8367A4AFA36EFB1261FD4",
+          "source": "kugou",
+          "name": "The Other Guy",
+          "artist": "Stevie Hoang",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217145217750148.jpg",
+          "url": "https://m801.music.126.net/20261221171614/a92defc7339e7b72c051b3d324ae8f25/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/4201920851/d895/2e03/8c46/ee4d0e897d7d4a4c164293351c06d5e0.mp3",
+          "lrc": "",
+          "duration": 215.96
+        }
+      },
+      {
+        "key": "kugou:5BA911EC31096F91D9099B31F2F7D1A8",
+        "at": 1797842895256,
+        "track": {
+          "id": "5BA911EC31096F91D9099B31F2F7D1A8",
+          "source": "kugou",
+          "name": "Shed A Light",
+          "artist": "Robin Schulz / David Guetta / Cheat Codes",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250809/20250809005022417307.jpg",
+          "url": "https://m701.music.126.net/20261221171259/18a6f082bc4a10e7c6c21b0165cefaca/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/17244703384/5196/3ddb/bbe8/bde359576505e60ddf14575f31393c39.mp3",
+          "lrc": "",
+          "duration": 191.379138
+        }
+      },
       {
         "key": "kugou:C7671B54799F62E0D51F67FA4EADAE55",
         "at": 1797842520837,
@@ -30685,36 +30715,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612210109%2F6b69f7c530a72076120ba28a9cda5967%2Fv3%2Fcb9c00cedb4787c5da460155db584823%2Fyp%2Ffull%2Fap1005_pi1_s2245718818.mp3",
           "lrc": "",
           "duration": 215.806281
-        }
-      },
-      {
-        "key": "kugou:781C7B03DAC61FDDE29F335B92344D1E",
-        "at": 1797786423866,
-        "track": {
-          "id": "781C7B03DAC61FDDE29F335B92344D1E",
-          "source": "kugou",
-          "name": "One Day",
-          "artist": "Diamond Pistols / Emily Vaughn",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20190507/20190507002302482656.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261221013202%2F48ce5d429c1e1dd8102a49813c41f85b%2Fymusic%2F0359%2F0f09%2F0053%2F430bf1ca6d8c68d57c4079575ffdfa38.mp3",
-          "lrc": "",
-          "duration": 164.627845
-        }
-      },
-      {
-        "key": "kugou:864F341946ED30F5F27AFF91CACA265C",
-        "at": 1797786278155,
-        "track": {
-          "id": "864F341946ED30F5F27AFF91CACA265C",
-          "source": "kugou",
-          "name": "燕回巷",
-          "artist": "兔裹煎蛋卷",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220120/20220120201814998335.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221012937%2F0ae24e44061df32d8584bb09a1c275ef%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F22054022325%2Fd300%2Fff82%2F75ef%2Fe0995f645e5437837422c94f404bd62d.mp3",
-          "lrc": "",
-          "duration": 238.151145
         }
       }
     ],
