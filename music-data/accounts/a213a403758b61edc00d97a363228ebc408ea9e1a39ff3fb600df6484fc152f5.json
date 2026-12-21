@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797842519297,
+  "updatedAt": 1797842530465,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3360,
+      "plays": 3361,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1824,
+        "kugou": 1825,
         "kuwo": 11,
         "migu": 5
       },
@@ -30267,6 +30267,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:C7671B54799F62E0D51F67FA4EADAE55",
+        "at": 1797842520837,
+        "track": {
+          "id": "C7671B54799F62E0D51F67FA4EADAE55",
+          "source": "kugou",
+          "name": "Star Unkind (Lanfranchi & Farina Remix)",
+          "artist": "2Someone",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260804/20260804103402777098.jpg",
+          "url": "https://m801.music.126.net/20261221170700/3cbc82501aae4dc25953101210a06c5e/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/12600256801/54f2/e185/63ef/ca2390e28d292a5b304a556b27eb3d9b.mp3",
+          "lrc": "",
+          "duration": 372.27102
+        }
+      },
       {
         "key": "kugou:BAA1D4830B9D772E4EEB49E753162FAC",
         "at": 1797842463991,
@@ -30700,21 +30715,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221012937%2F0ae24e44061df32d8584bb09a1c275ef%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F22054022325%2Fd300%2Fff82%2F75ef%2Fe0995f645e5437837422c94f404bd62d.mp3",
           "lrc": "",
           "duration": 238.151145
-        }
-      },
-      {
-        "key": "kugou:FBC63BFFE09666BB729891CC1ED99CC7",
-        "at": 1797785358267,
-        "track": {
-          "id": "FBC63BFFE09666BB729891CC1ED99CC7",
-          "source": "kugou",
-          "name": "月亮啊",
-          "artist": "LBI利比（时柏尘）",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230511/20230511183901341594.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221011032%2F5ebf50cbb1957be438bb457bb63ae80a%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F27601305218%2F9733%2F8e0c%2Ffb21%2Fa19cf6ebcc7f33b3d4107cdfcc6a6a1a.flac",
-          "lrc": "",
-          "duration": 143.17425
         }
       }
     ],
