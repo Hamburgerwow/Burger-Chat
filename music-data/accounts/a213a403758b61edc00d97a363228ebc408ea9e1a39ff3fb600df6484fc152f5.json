@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797841869361,
+  "updatedAt": 1797842265151,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3355,
+      "plays": 3358,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1819,
+        "kugou": 1822,
         "kuwo": 11,
         "migu": 5
       },
@@ -30267,6 +30267,51 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:A62D34BB0E2439F50B707CCFC8EC26CD",
+        "at": 1797842248746,
+        "track": {
+          "id": "A62D34BB0E2439F50B707CCFC8EC26CD",
+          "source": "kugou",
+          "name": "Differences",
+          "artist": "Rain",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251010/20251010181151572176.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612211637%2Fda4aedbd46ca01be1e5309fa1d09d53c%2Fv3%2Fa62d34bb0e2439f50b707ccfc8ec26cd%2Fyp%2Ffull%2Fap1005_pi1_s2826219469.mp3",
+          "lrc": "",
+          "duration": 147.260952
+        }
+      },
+      {
+        "key": "kugou:9C4FD81784448782786935A9BD5E651A",
+        "at": 1797842046244,
+        "track": {
+          "id": "9C4FD81784448782786935A9BD5E651A",
+          "source": "kugou",
+          "name": "Louder Now",
+          "artist": "Tobu",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210826/20210826120231980531.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612211633%2F96b6109becb608fa0a23574eb59a669f%2Fv3%2F9c4fd81784448782786935a9bd5e651a%2Fyp%2Ffull%2Fap1005_pi1_s1178527342.mp3",
+          "lrc": "",
+          "duration": 201.967777
+        }
+      },
+      {
+        "key": "kugou:A3FB8E6C57A7E5519A8512B0BD1DA4CA",
+        "at": 1797841868077,
+        "track": {
+          "id": "A3FB8E6C57A7E5519A8512B0BD1DA4CA",
+          "source": "kugou",
+          "name": "Hands in the Fire (Explicit)",
+          "artist": "Nevve / James Carter",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20180914/20180914152146493156.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612211631%2F8e2745db5e20631b03bf04a807f0d616%2Fv3%2Fa3fb8e6c57a7e5519a8512b0bd1da4ca%2Fyp%2Ffull%2Fap1005_pi1_s1213568668.mp3",
+          "lrc": "",
+          "duration": 176.842108
+        }
+      },
       {
         "key": "kugou:F4A4761F9F538BAABDE1C08A390148CB",
         "at": 1797841862515,
@@ -30670,51 +30715,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221010933%2F531b9b8fe4e808fc9bee3639e2e9bb7e%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F33415436059%2F0a25%2F595c%2F4e37%2F65b310f44565bf3b92121cb436c99004.mp3",
           "lrc": "",
           "duration": 196.774195
-        }
-      },
-      {
-        "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
-        "at": 1797785038206,
-        "track": {
-          "id": "2886DB04C5D3684F108F04F22A5C0D16",
-          "source": "kugou",
-          "name": "Lunisolar",
-          "artist": "SHAUN",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20170621/20170621081010458930.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221005903%2F10df0287a249301978d8a2ee1a4b27f6%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28482054945%2Fc8d7%2F4969%2Fe396%2Fda2981a71040acc7b80d7579c4a6126c.flac",
-          "lrc": "",
-          "duration": 222.571428
-        }
-      },
-      {
-        "key": "kugou:E0BC063819937ADCC195158777FD9A85",
-        "at": 1797784379256,
-        "track": {
-          "id": "E0BC063819937ADCC195158777FD9A85",
-          "source": "kugou",
-          "name": "แฟนใครปะคะ (Final Call)",
-          "artist": "PP KRIT / Girly Berry",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260930/20260930101032942102.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221005153%2F216579056b1efea89a30b79b6a8271a7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F83297849269%2F3462%2Ff56b%2F3232%2F3bbedadec6eba6b410f6d9aa29cd4e1e.flac",
-          "lrc": "",
-          "duration": 171.262145
-        }
-      },
-      {
-        "key": "kugou:EDE0686FBA82BD90943F7EF67E62ADE8",
-        "at": 1797784245665,
-        "track": {
-          "id": "EDE0686FBA82BD90943F7EF67E62ADE8",
-          "source": "kugou",
-          "name": "城里的月光",
-          "artist": "许美静",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241206/20241206175539633971.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221005157%2Fcdc0651014eba8b777589fb6ff46d883%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F18639584816%2Fd2d4%2F8ce6%2F6fb3%2Fd0ea240c63bc4cfc15496ad05fda95be.flac",
-          "lrc": "",
-          "duration": 316.4
         }
       }
     ],
