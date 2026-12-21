@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797845021460,
+  "updatedAt": 1797845033486,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3373,
+      "plays": 3374,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1837,
+        "kugou": 1838,
         "kuwo": 11,
         "migu": 5
       },
@@ -30267,6 +30267,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:08692E6367988ABE69E91931BEDFD9B3",
+        "at": 1797845021474,
+        "track": {
+          "id": "08692E6367988ABE69E91931BEDFD9B3",
+          "source": "kugou",
+          "name": "青春如流星",
+          "artist": "陈老师lilc / Nicole尼克猫",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260130/20260130222104349294.jpg",
+          "url": "https://m801.music.126.net/20261221174840/744d2cfcfeed02c32bf02ac9a3c5ea89/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/78153010684/e364/e3dd/6f3f/fa0251804d64354e5ba0b09628c569bc.mp3?vuutv=570jfR3DF7XzAKcp7sMQpVd8TZOVycw2T/PsX4sqI22P8qp0RjqypxSjSUwkCTllQVmXJVETrCosnKnkezsFZhctmS5im45rzdqK7ifYJSU=&cdntag=bWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 171.9375
+        }
+      },
       {
         "key": "kugou:71EEC0E9EF143E9730D7BB536724FD3C",
         "at": 1797845007647,
@@ -30535,21 +30550,6 @@
           "url": "https://m701.music.126.net/20261221164235/59580063c8c52bce07f0292399b7f7cc/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/19639801712/0df0/811a/c81f/40a55a7fb803b69b07b60c1d13ffc6ea.mp3",
           "lrc": "",
           "duration": 160.997868
-        }
-      },
-      {
-        "key": "kugou:08692E6367988ABE69E91931BEDFD9B3",
-        "at": 1797795359235,
-        "track": {
-          "id": "08692E6367988ABE69E91931BEDFD9B3",
-          "source": "kugou",
-          "name": "青春如流星",
-          "artist": "陈老师lilc / Nicole尼克猫",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260130/20260130222104349294.jpg",
-          "url": "https://m701.music.126.net/20261221035722/6804e7c5918818cdf6cd545760fffe91/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/78153011029/ae5b/1bfa/a58b/304f3c2c34ebe81837b4bdd5a01feba9.flac",
-          "lrc": "",
-          "duration": 171.9375
         }
       },
       {
