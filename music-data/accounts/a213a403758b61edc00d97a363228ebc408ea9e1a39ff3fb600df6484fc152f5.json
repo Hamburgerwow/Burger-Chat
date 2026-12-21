@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797856322007,
+  "updatedAt": 1797856841324,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3388,
+      "plays": 3389,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1852,
+        "kugou": 1853,
         "kuwo": 11,
         "migu": 5
       },
@@ -30267,6 +30267,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:01B0989AE7F4B36172C0DD4B1E0CE148",
+        "at": 1797856819072,
+        "track": {
+          "id": "01B0989AE7F4B36172C0DD4B1E0CE148",
+          "source": "kugou",
+          "name": "Ngỏ Lời (告白)",
+          "artist": "Suni",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260729/20260729225711313300.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612212040%2F259bee2a5642b707c4def4f1c61bb2b6%2Fv3%2F01b0989ae7f4b36172c0dd4b1e0ce148%2Fyp%2Ffull%2Fap1005_pi1_s1870185400.mp3",
+          "lrc": "",
+          "duration": 235.744693
+        }
+      },
       {
         "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
         "at": 1797856259544,
@@ -30325,21 +30340,6 @@
           "url": "https://m701.music.126.net/20261221174503/7aa2dbfac803c62ba598e134b402ea2b/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/78153021401/d3a3/92e6/38f7/42eddd880a3745a145e56f6a199a32ce.mp3?vuutv=5Z4J+NbEGjjnjMt/A1cSxHc5QpsbYKhpzohFcskrbQPEQDnNhd+tp1qh5HzzEZB4IPYNcATHsnVF+9f8mX55Y+BP9Dzb2/7Xd99aeX7yMg34A/Ik3xfHXdjXhtWFEJiA&cdntag=bWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
           "lrc": "",
           "duration": 255.896575
-        }
-      },
-      {
-        "key": "kugou:01B0989AE7F4B36172C0DD4B1E0CE148",
-        "at": 1797844539669,
-        "track": {
-          "id": "01B0989AE7F4B36172C0DD4B1E0CE148",
-          "source": "kugou",
-          "name": "Ngỏ Lời (告白)",
-          "artist": "Suni",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260729/20260729225711313300.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612211715%2F269957979e9bb7b88b5cf44deb778a39%2Fv3%2F01b0989ae7f4b36172c0dd4b1e0ce148%2Fyp%2Ffull%2Fap1005_pi1_s1870185400.mp3",
-          "lrc": "",
-          "duration": 235.744693
         }
       },
       {
