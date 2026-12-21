@@ -3,7 +3,141 @@
   "name": "知泠",
   "avatar": "",
   "createdAt": "2026-12-21T20:29:09.027Z",
-  "updatedAt": 1797884949027,
+  "updatedAt": 1797884955326,
   "firebaseUid": "13b449da-09a9-4c42-a071-866c5d7d571b",
-  "data": {}
+  "data": {
+    "bm:lx-sources": {
+      "gh-binary-netease": {
+        "id": "gh-binary-netease",
+        "name": "网易云音乐 API",
+        "repo": "Binaryify/NeteaseCloudMusicApi",
+        "home": "https://github.com/Binaryify/NeteaseCloudMusicApi",
+        "download": "https://github.com/Binaryify/NeteaseCloudMusicApi/archive/refs/heads/master.zip",
+        "ver": "4.27",
+        "update": "",
+        "updated": 988300800000,
+        "at": 1797772869031,
+        "dirName": "下载",
+        "file": "Binaryify_NeteaseCloudMusicApi.zip",
+        "size": 513,
+        "mode": "folder"
+      },
+      "gh-qq-music-api": {
+        "id": "gh-qq-music-api",
+        "name": "QQ 音乐 API",
+        "repo": "Rain120/qq-music-api",
+        "home": "https://github.com/Rain120/qq-music-api",
+        "download": "https://github.com/Rain120/qq-music-api/archive/refs/heads/next.zip",
+        "ver": "2026.12",
+        "update": "",
+        "updated": 1796054400000,
+        "at": 1797772989951,
+        "dirName": "下载",
+        "file": "Rain120_qq-music-api.zip",
+        "size": 13241386,
+        "mode": "folder"
+      }
+    },
+    "bm:stats": {
+      "plays": 6,
+      "sources": {
+        "netease": 6
+      },
+      "days": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22"
+      ],
+      "searches": 0,
+      "imports": 0,
+      "quality": 0,
+      "lyrics": 0,
+      "nights": 4,
+      "mornings": 0
+    },
+    "bm:ach": {
+      "first": 1797773082008,
+      "night": 1797787843723,
+      "days3": 1797884577499
+    },
+    "bm:history": [
+      {
+        "key": "netease:2526625",
+        "at": 1797884717774,
+        "track": {
+          "id": "2526625",
+          "source": "netease",
+          "name": "Booty Music",
+          "artist": "Deep Side",
+          "album": "",
+          "cover": "https://p2.music.126.net/dUSiZ5ASRpWgaq9OTMtoDw==/860917604602698.jpg?param=240y240",
+          "url": "https://m701.music.126.net/20261222044753/bafe609538dd06066febebc972558485/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/33206707136/0bd4/0b91/2b54/84ca0ee66ff2876ec332b1b43e514253.flac",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2526625",
+          "duration": 182
+        }
+      },
+      {
+        "key": "netease:1361832292",
+        "at": 1797788223583,
+        "track": {
+          "id": "1361832292",
+          "source": "netease",
+          "name": "围城",
+          "artist": "姜云升 / 张雪飞 / Lil.Fred",
+          "album": "",
+          "cover": "https://p2.music.126.net/oTlbkk835Jpk2985UKNj-A==/109951164032402018.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261221020144%2F64055fca97d28cecf314f3c86cbae2d4%2Fymusic%2F045f%2F525d%2F070f%2F35a1278703e7827fc1bb0e5bbc16334b.flac",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1361832292",
+          "duration": 164.021
+        }
+      },
+      {
+        "key": "netease:3879500",
+        "at": 1797787843723,
+        "track": {
+          "id": "3879500",
+          "source": "netease",
+          "name": "Shoot to Thrill",
+          "artist": "AC/DC",
+          "album": "",
+          "cover": "https://p1.music.126.net/D-pVo_KTx09XVuAE8Xom0A==/109951165971497596.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221015541%2F382774137e8329f7e4dfd9c86037478b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F22259929552%2F7ace%2Fe0d1%2F29b6%2Fea52e4cd9d5ece96fa57982f0252c51e.flac",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3879500",
+          "duration": 317
+        }
+      },
+      {
+        "key": "netease:3675086852",
+        "at": 1797773351129,
+        "track": {
+          "id": "3675086852",
+          "source": "netease",
+          "name": "至少",
+          "artist": "颜树528",
+          "album": "",
+          "cover": "https://p2.music.126.net/IhkI_OZ9oGe1fRkxt7JeIw==/109951174484227029.jpg?param=240y240",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.injahow.cn%2Fmeting%2F%3Fserver%3Dnetease%26type%3Durl%26id%3D3675086852",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3675086852",
+          "duration": 188.571
+        }
+      },
+      {
+        "key": "netease:2698455023",
+        "at": 1797773082008,
+        "track": {
+          "id": "2698455023",
+          "source": "netease",
+          "name": "Living Death",
+          "artist": "PUN",
+          "album": "",
+          "cover": "https://p1.music.126.net/yeg6gJqyhW_h0K_do7raWA==/109951170859984886.jpg?param=240y240",
+          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=2698455023",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2698455023",
+          "duration": 259
+        }
+      }
+    ],
+    "bm:lyric-trans": 1
+  },
+  "mood": ""
 }
