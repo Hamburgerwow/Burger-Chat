@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797851647728,
+  "updatedAt": 1797851674997,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3379,
+      "plays": 3381,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1843,
+        "kugou": 1845,
         "kuwo": 11,
         "migu": 5
       },
@@ -30267,6 +30267,36 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
+        "at": 1797851666162,
+        "track": {
+          "id": "17E5E84C1A210528A998A4C1C5DAFBD3",
+          "source": "kugou",
+          "name": "Always Been You",
+          "artist": "StarlingEDM / 9ethes",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20241002/20241002010106894480.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612211914%2F3099e75e33638ece97507cb0eed91380%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
+          "lrc": "",
+          "duration": 137.142879
+        }
+      },
+      {
+        "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
+        "at": 1797851655982,
+        "track": {
+          "id": "1CA8E8934C5404BC8639F488B365947F",
+          "source": "kugou",
+          "name": "空白",
+          "artist": "Pank / 罗凯元（SUPER KY）",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251219/20251219110351733733.jpg",
+          "url": "https://m701.music.126.net/20261221193915/25455abac5f7235fad74ef8ebe518adb/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/61849418606/9931/7aba/7b3d/ded3a8598efe13d6f96f8960b3680386.mp3",
+          "lrc": "",
+          "duration": 174.805291
+        }
+      },
       {
         "key": "kugou:08692E6367988ABE69E91931BEDFD9B3",
         "at": 1797851641063,
@@ -30685,36 +30715,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221014126%2Fff73102fd785f4fba9f81b64e03126c9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F32097800670%2Facb9%2F47b8%2F199f%2F3a20ae1c8da7a544ece026c658db5b19.flac",
           "lrc": "",
           "duration": 200.443562
-        }
-      },
-      {
-        "key": "kugou:C29F4BFF11AA7D0D24837FC6C81D22D0",
-        "at": 1797786978731,
-        "track": {
-          "id": "C29F4BFF11AA7D0D24837FC6C81D22D0",
-          "source": "kugou",
-          "name": "半斤八两",
-          "artist": "许冠杰",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20160907/20160907192520435931.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221014117%2Fa30d54b9a76a5214a955bc226947ae06%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F62807769019%2F80c6%2F9401%2F15d8%2F59650af14c0a4422523add5ca531bc4c.flac",
-          "lrc": "",
-          "duration": 141.866666
-        }
-      },
-      {
-        "key": "kugou:30361FC86F06A847CBD689862C558EF1",
-        "at": 1797786959707,
-        "track": {
-          "id": "30361FC86F06A847CBD689862C558EF1",
-          "source": "kugou",
-          "name": "This is Real",
-          "artist": "Aria Flux",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250711/20250711074221962006.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221014042%2Fadef32343cc51a88359ab930e0a4a9d6%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F30075599292%2F61af%2F5b77%2Fd8e6%2F3d7fd9fe5b8b02076e6d04207413ce8d.mp3",
-          "lrc": "",
-          "duration": 199.16
         }
       }
     ],
