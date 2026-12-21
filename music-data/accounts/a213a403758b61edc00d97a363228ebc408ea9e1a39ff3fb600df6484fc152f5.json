@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797843358352,
+  "updatedAt": 1797843550282,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3365,
+      "plays": 3366,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1829,
+        "kugou": 1830,
         "kuwo": 11,
         "migu": 5
       },
@@ -30267,6 +30267,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:08B0D9C7605D3D61477D25CBE68B3C80",
+        "at": 1797843358352,
+        "track": {
+          "id": "08B0D9C7605D3D61477D25CBE68B3C80",
+          "source": "kugou",
+          "name": "花间笑",
+          "artist": "礼越",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260731/20260731204701957844.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612211655%2Fbcc22391e8e82f2af3b138741de37276%2Fv3%2F08b0d9c7605d3d61477d25cbe68b3c80%2Fyp%2Ffull%2Fap1005_pi1_s1583358739.mp3",
+          "lrc": "",
+          "duration": 193.177188
+        }
+      },
       {
         "key": "kugou:658F4A18AFB82B7E5A4773802AFE4F24",
         "at": 1797843350007,
@@ -30520,21 +30535,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612210332%2F4d8cfbe3447a2507c1bdbd0553e8afa1%2Fv3%2F01b0989ae7f4b36172c0dd4b1e0ce148%2Fyp%2Ffull%2Fap1005_pi1_s1870185400.mp3",
           "lrc": "",
           "duration": 235.744693
-        }
-      },
-      {
-        "key": "kugou:08B0D9C7605D3D61477D25CBE68B3C80",
-        "at": 1797793989365,
-        "track": {
-          "id": "08B0D9C7605D3D61477D25CBE68B3C80",
-          "source": "kugou",
-          "name": "花间笑",
-          "artist": "礼越",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260731/20260731204701957844.jpg",
-          "url": "https://m701.music.126.net/20261221032801/cdeb78cde167cbee5f88bb218b30f432/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/81915301330/2f6b/f4cd/e277/aaed8ff61f18a0f86c099b03af42d80e.flac",
-          "lrc": "",
-          "duration": 193.177188
         }
       },
       {
