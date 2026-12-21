@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797841651692,
+  "updatedAt": 1797841869361,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3353,
+      "plays": 3355,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1817,
+        "kugou": 1819,
         "kuwo": 11,
         "migu": 5
       },
@@ -30267,6 +30267,36 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:F4A4761F9F538BAABDE1C08A390148CB",
+        "at": 1797841862515,
+        "track": {
+          "id": "F4A4761F9F538BAABDE1C08A390148CB",
+          "source": "kugou",
+          "name": "Met you and smells guud",
+          "artist": "KBShinya",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20230130/20230130164241694270.jpg",
+          "url": "https://m701.music.126.net/20261221165601/cf26d4e4e8a9e5914e4d32c361f96c7c/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/14084497967/d9c5/8889/6942/160453206307b0f2d2f87d1de952dbad.mp3?vuutv=AyGeJgWCqL3UcTgB74Te1Jz9gPiIvW9tjWdLphsGTt4Pmn9jIgC2jlrJHDiYD/C7MkTNFh7kjP6mLcDHb99gN468MMXvNP5a+85T9UDX05DhLCO1GcVFZ3MHMlV5djlw&cdntag=bWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 218.823537
+        }
+      },
+      {
+        "key": "kugou:4477E30030D7A2A861810B22FB09E8B6",
+        "at": 1797841841447,
+        "track": {
+          "id": "4477E30030D7A2A861810B22FB09E8B6",
+          "source": "kugou",
+          "name": "Moon Halo",
+          "artist": "茶理理理子 / TetraCalyx / hanser",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250311/20250311105029702212.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612211630%2Fa54fea92247f4fa37f9c92651391d89b%2Fv3%2F4477e30030d7a2a861810b22fb09e8b6%2Fyp%2Ffull%2Fap1005_pi1_s1876841178.mp3",
+          "lrc": "",
+          "duration": 204.05399
+        }
+      },
       {
         "key": "kugou:F199FD4D6EDA91177BB227EB64C850F0",
         "at": 1797841640816,
@@ -30685,36 +30715,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221005157%2Fcdc0651014eba8b777589fb6ff46d883%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F18639584816%2Fd2d4%2F8ce6%2F6fb3%2Fd0ea240c63bc4cfc15496ad05fda95be.flac",
           "lrc": "",
           "duration": 316.4
-        }
-      },
-      {
-        "key": "kugou:39D1941C2AE042BD4C0E84460EC8DB5E",
-        "at": 1797783984096,
-        "track": {
-          "id": "39D1941C2AE042BD4C0E84460EC8DB5E",
-          "source": "kugou",
-          "name": "Out Of Time with Tomoko Aran",
-          "artist": "The Weeknd / 亜蘭知子",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260829/20260829042711412684.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221004547%2F9f2c5c5d2460b97d5a48609afd54e5cc%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F82551032558%2F92e7%2F87d7%2F90a6%2Fa4873568ff287bae64ef83413640d314.mp3",
-          "lrc": "",
-          "duration": 224.272312
-        }
-      },
-      {
-        "key": "kugou:8FBFB66C704BAEAC8A9B66828B5488DC",
-        "at": 1797783648461,
-        "track": {
-          "id": "8FBFB66C704BAEAC8A9B66828B5488DC",
-          "source": "kugou",
-          "name": "Come With Me",
-          "artist": "anders",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220621/20220621171303326591.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221004545%2Fbeaec236f3d20045294054846a6c998d%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F16515174085%2Fa717%2F5ff5%2Fe0fb%2F8857652d4d48c3a71348c2353caad60a.mp3",
-          "lrc": "",
-          "duration": 213.940702
         }
       }
     ],
