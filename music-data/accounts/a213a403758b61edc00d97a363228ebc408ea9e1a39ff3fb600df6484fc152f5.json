@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797856058043,
+  "updatedAt": 1797856069673,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3385,
+      "plays": 3386,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1849,
+        "kugou": 1850,
         "kuwo": 11,
         "migu": 5
       },
@@ -30268,6 +30268,21 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
+        "at": 1797856065117,
+        "track": {
+          "id": "1CA8E8934C5404BC8639F488B365947F",
+          "source": "kugou",
+          "name": "空白",
+          "artist": "Pank / 罗凯元（SUPER KY）",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251219/20251219110351733733.jpg",
+          "url": "https://m801.music.126.net/20261221205239/5f3dfb58cfd44612b18c2aeddcee842c/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/61849418606/9931/7aba/7b3d/ded3a8598efe13d6f96f8960b3680386.mp3",
+          "lrc": "",
+          "duration": 174.805291
+        }
+      },
+      {
         "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
         "at": 1797856050643,
         "track": {
@@ -30280,21 +30295,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612211914%2F3099e75e33638ece97507cb0eed91380%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
           "lrc": "",
           "duration": 137.142879
-        }
-      },
-      {
-        "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
-        "at": 1797851655982,
-        "track": {
-          "id": "1CA8E8934C5404BC8639F488B365947F",
-          "source": "kugou",
-          "name": "空白",
-          "artist": "Pank / 罗凯元（SUPER KY）",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251219/20251219110351733733.jpg",
-          "url": "https://m701.music.126.net/20261221193915/25455abac5f7235fad74ef8ebe518adb/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/61849418606/9931/7aba/7b3d/ded3a8598efe13d6f96f8960b3680386.mp3",
-          "lrc": "",
-          "duration": 174.805291
         }
       },
       {
