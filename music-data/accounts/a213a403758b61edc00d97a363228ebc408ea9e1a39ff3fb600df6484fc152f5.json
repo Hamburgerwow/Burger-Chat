@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797841026168,
+  "updatedAt": 1797841062178,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3349,
+      "plays": 3350,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1813,
+        "kugou": 1814,
         "kuwo": 11,
         "migu": 5
       },
@@ -30267,6 +30267,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:6D14620B7E33F2E0BCAF65FB10738651",
+        "at": 1797841056190,
+        "track": {
+          "id": "6D14620B7E33F2E0BCAF65FB10738651",
+          "source": "kugou",
+          "name": "Wanted",
+          "artist": "NOTD / Daya",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210826/20210826174634478308.jpg",
+          "url": "https://m701.music.126.net/20261221164235/59580063c8c52bce07f0292399b7f7cc/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/19639801712/0df0/811a/c81f/40a55a7fb803b69b07b60c1d13ffc6ea.mp3",
+          "lrc": "",
+          "duration": 160.997868
+        }
+      },
       {
         "key": "kugou:08692E6367988ABE69E91931BEDFD9B3",
         "at": 1797795359235,
@@ -30700,21 +30715,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612202325%2F6e4d5254421e3d5c7cb54577c292a198%2Fv3%2F49da62d5a0c893894e24ca1595bfc9d4%2Fyp%2Ffull%2Fap1005_pi1_s2391165395.mp3",
           "lrc": "",
           "duration": 240.014126
-        }
-      },
-      {
-        "key": "kugou:FED09EFC454D2BDE0BE4434D4B1B7B4A",
-        "at": 1797778735086,
-        "track": {
-          "id": "FED09EFC454D2BDE0BE4434D4B1B7B4A",
-          "source": "kugou",
-          "name": "小星星",
-          "artist": "汪苏泷",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250228/20250228160339633270.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm7.music.126.net%2F20261220232353%2F90f8c7affed5d272d7bbcee1a0e4ea39%2Fymusic%2F0608%2F5452%2F560e%2F1bfb998965c8dc88315badd23987f0f3.mp3",
-          "lrc": "",
-          "duration": 196.885963
         }
       }
     ],
