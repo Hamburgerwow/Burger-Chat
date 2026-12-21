@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797867354425,
+  "updatedAt": 1797867378497,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3395,
+      "plays": 3396,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1859,
+        "kugou": 1860,
         "kuwo": 11,
         "migu": 5
       },
@@ -30267,6 +30267,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:0EE14C2FBF2831D8D218577CB54A6899",
+        "at": 1797867366303,
+        "track": {
+          "id": "0EE14C2FBF2831D8D218577CB54A6899",
+          "source": "kugou",
+          "name": "Dreams",
+          "artist": "Alex Ross / Dakota / T-Pain",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260113/20260113162711742432.jpg",
+          "url": "https://m701.music.126.net/20261222000105/b02fbef6a7d3558807f1a7d967012b39/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/32091779974/344c/8d68/01b6/dc2827f7968124cfe81ffdd9372fed30.mp3",
+          "lrc": "",
+          "duration": 198.437732
+        }
+      },
       {
         "key": "kugou:EB54E6AF213D451F173CBFA1CCEFBDE4",
         "at": 1797867315873,
@@ -30700,21 +30715,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221015159%2Fd5ecb3420026213f3b578d0daba20a88%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F28481790756%2Fec40%2F1c11%2F887f%2F656aca95fcec9f6b8bb97cedbacae0db.flac",
           "lrc": "",
           "duration": 249.330702
-        }
-      },
-      {
-        "key": "netease:E3C609D57FEF050D7799FBA89B8ABEC1",
-        "at": 1797787602369,
-        "track": {
-          "id": "E3C609D57FEF050D7799FBA89B8ABEC1",
-          "source": "netease",
-          "name": "失眠的夜 (DJ版)",
-          "artist": "宋孟君",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210727/20210727005624744586.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221014800%2F7d38bd07a952a2968d649d7ea226146a%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F76421351029%2F05a7%2F8973%2Fd085%2F771ef5cb3dd4515c1a2ac78d14bc8ce9.mp3%3Fvuutv%3DzbI73EIfF%2BEGEoxbRKqClDWwi%2FjCv2tlLjf65eadqzdmjEy2XWE2N%2BwSlv07Nbdd1ty72RKZxwQ415AiOr8xTgMfHeAr38K1RgOPjjw7HLM7H96QxBc67%2FBXU2dq4gXb%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "",
-          "duration": 226.7
         }
       }
     ],
