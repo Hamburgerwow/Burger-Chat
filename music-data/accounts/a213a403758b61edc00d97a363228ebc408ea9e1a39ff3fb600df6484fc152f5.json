@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797841062178,
+  "updatedAt": 1797841146466,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3350,
+      "plays": 3351,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1814,
+        "kugou": 1815,
         "kuwo": 11,
         "migu": 5
       },
@@ -30267,6 +30267,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:44EA5EF6973BD5B5F8D6172262806EA1",
+        "at": 1797841132711,
+        "track": {
+          "id": "44EA5EF6973BD5B5F8D6172262806EA1",
+          "source": "kugou",
+          "name": "Moon",
+          "artist": "Kirara Magic / Mylk",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220806/20220806144710918364.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612211618%2F91009c1d426cdeb2f5159b9ed677e1c0%2Fv3%2F44ea5ef6973bd5b5f8d6172262806ea1%2Fyp%2Ffull%2Fap1005_pi1_s1468733990.mp3",
+          "lrc": "",
+          "duration": 215.624988
+        }
+      },
       {
         "key": "kugou:6D14620B7E33F2E0BCAF65FB10738651",
         "at": 1797841056190,
@@ -30700,21 +30715,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221003953%2F73909968e23e7de3646d14ec18fbbefa%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F59578194010%2F875b%2Ff9b1%2F8e42%2Fe0fd7e58c755fa5f61074277aded30bb.flac",
           "lrc": "",
           "duration": 258.82356
-        }
-      },
-      {
-        "key": "kugou:49DA62D5A0C893894E24CA1595BFC9D4",
-        "at": 1797783287431,
-        "track": {
-          "id": "49DA62D5A0C893894E24CA1595BFC9D4",
-          "source": "kugou",
-          "name": "Bloom",
-          "artist": "Dabin / Dia Frampton",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20231009/20231009181704181928.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612202325%2F6e4d5254421e3d5c7cb54577c292a198%2Fv3%2F49da62d5a0c893894e24ca1595bfc9d4%2Fyp%2Ffull%2Fap1005_pi1_s2391165395.mp3",
-          "lrc": "",
-          "duration": 240.014126
         }
       }
     ],
