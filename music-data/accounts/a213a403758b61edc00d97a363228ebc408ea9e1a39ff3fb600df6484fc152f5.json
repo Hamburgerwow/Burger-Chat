@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797843239860,
+  "updatedAt": 1797843358352,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3363,
+      "plays": 3365,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1827,
+        "kugou": 1829,
         "kuwo": 11,
         "migu": 5
       },
@@ -30267,6 +30267,36 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:658F4A18AFB82B7E5A4773802AFE4F24",
+        "at": 1797843350007,
+        "track": {
+          "id": "658F4A18AFB82B7E5A4773802AFE4F24",
+          "source": "kugou",
+          "name": "桃花笑",
+          "artist": "汪睿",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20210113/20210113052845827202.jpg",
+          "url": "https://m701.music.126.net/20261221172049/162c52ed59660a92cc74ca9fdb35282b/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/19076955547/fe0f/f5fa/91a4/350612d8f1ef741259b2d8d0d012f9c0.mp3?vuutv=IujiV0n/v/iEDIdPLuoflUqEr6AHL/RT+HYP9G0+iBnOjL+guppokpe7I0KRu/KSfYLl2zRQu/OpCvn0IUb9DVvqVgO89qsXGuQzU4kH5sKrQrPJ4Vyz/lghte286hgb&cdntag=bWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 168.974791
+        }
+      },
+      {
+        "key": "kugou:31D9993AD950A88439E25BD7E84D5984",
+        "at": 1797843306090,
+        "track": {
+          "id": "31D9993AD950A88439E25BD7E84D5984",
+          "source": "kugou",
+          "name": "Infinity",
+          "artist": "Jaymes Young",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250809/20250809005543171160.jpg",
+          "url": "https://m701.music.126.net/20261221171947/e738319524e2a239bebc88553052c1d2/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/17110073433/737e/0873/78e6/f14a2f92700ad741750e91fef4f72438.mp3",
+          "lrc": "",
+          "duration": 237.72
+        }
+      },
       {
         "key": "kugou:4F5939F5BCA8367A4AFA36EFB1261FD4",
         "at": 1797843087535,
@@ -30685,36 +30715,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221013843%2F5656e396efaf17486c5e83e633f73576%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F13207309643%2Fa342%2F9875%2Fca45%2F6786de946ce0122bed1cbfdca7ca8683.flac",
           "lrc": "",
           "duration": 132.931043
-        }
-      },
-      {
-        "key": "kugou:CFBDC7C9CDB89DE0A1216D4F5073C8E9",
-        "at": 1797786813186,
-        "track": {
-          "id": "CFBDC7C9CDB89DE0A1216D4F5073C8E9",
-          "source": "kugou",
-          "name": "ลูกคุณหนู (富家千金)",
-          "artist": "MEYOU / Pun",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20240303/20240303071303333532.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612210113%2F98673fa032465c7cd5ee455bacd3cfcc%2Fv3%2Fcfbdc7c9cdb89de0a1216d4f5073c8e9%2Fyp%2Ffull%2Fap1005_pi1_s939050572.mp3",
-          "lrc": "",
-          "duration": 228.520839
-        }
-      },
-      {
-        "key": "kugou:CB9C00CEDB4787C5DA460155DB584823",
-        "at": 1797786590410,
-        "track": {
-          "id": "CB9C00CEDB4787C5DA460155DB584823",
-          "source": "kugou",
-          "name": "我要你走的，又要你回来",
-          "artist": "XMASwu吴骜",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260827/20260827213518776284.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612210109%2F6b69f7c530a72076120ba28a9cda5967%2Fv3%2Fcb9c00cedb4787c5da460155db584823%2Fyp%2Ffull%2Fap1005_pi1_s2245718818.mp3",
-          "lrc": "",
-          "duration": 215.806281
         }
       }
     ],
