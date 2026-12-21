@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797844745089,
+  "updatedAt": 1797844829725,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3370,
+      "plays": 3371,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1834,
+        "kugou": 1835,
         "kuwo": 11,
         "migu": 5
       },
@@ -30267,6 +30267,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:71EEC0E9EF143E9730D7BB536724FD3C",
+        "at": 1797844824428,
+        "track": {
+          "id": "71EEC0E9EF143E9730D7BB536724FD3C",
+          "source": "kugou",
+          "name": "如果最后走了",
+          "artist": "陈老师lilc",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260130/20260130222104349294.jpg",
+          "url": "https://m701.music.126.net/20261221174503/7aa2dbfac803c62ba598e134b402ea2b/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/78153021401/d3a3/92e6/38f7/42eddd880a3745a145e56f6a199a32ce.mp3?vuutv=5Z4J+NbEGjjnjMt/A1cSxHc5QpsbYKhpzohFcskrbQPEQDnNhd+tp1qh5HzzEZB4IPYNcATHsnVF+9f8mX55Y+BP9Dzb2/7Xd99aeX7yMg34A/Ik3xfHXdjXhtWFEJiA&cdntag=bWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
+          "lrc": "",
+          "duration": 255.896575
+        }
+      },
       {
         "key": "kugou:01B0989AE7F4B36172C0DD4B1E0CE148",
         "at": 1797844539669,
@@ -30700,21 +30715,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221014042%2Fadef32343cc51a88359ab930e0a4a9d6%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F30075599292%2F61af%2F5b77%2Fd8e6%2F3d7fd9fe5b8b02076e6d04207413ce8d.mp3",
           "lrc": "",
           "duration": 199.16
-        }
-      },
-      {
-        "key": "kugou:82B7C4FF83C21D4C0D843EAAD9C4D0A1",
-        "at": 1797786825357,
-        "track": {
-          "id": "82B7C4FF83C21D4C0D843EAAD9C4D0A1",
-          "source": "kugou",
-          "name": "roundabout",
-          "artist": "fcj / Ivoris / RYCE",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220224/20220224092401686209.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221013843%2F5656e396efaf17486c5e83e633f73576%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F13207309643%2Fa342%2F9875%2Fca45%2F6786de946ce0122bed1cbfdca7ca8683.flac",
-          "lrc": "",
-          "duration": 132.931043
         }
       }
     ],
