@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797938419797,
+  "updatedAt": 1797938431637,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30106,12 +30106,12 @@
       "6": 1
     },
     "bm:stats": {
-      "plays": 3446,
+      "plays": 3447,
       "sources": {
         "netease": 1373,
         "tencent": 16,
         "local": 8,
-        "kugou": 1907,
+        "kugou": 1908,
         "kuwo": 11,
         "migu": 5
       },
@@ -30168,6 +30168,21 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:864F341946ED30F5F27AFF91CACA265C",
+        "at": 1797938426306,
+        "track": {
+          "id": "864F341946ED30F5F27AFF91CACA265C",
+          "source": "kugou",
+          "name": "燕回巷",
+          "artist": "兔裹煎蛋卷",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220120/20220120201814998335.jpg",
+          "url": "https://m701.music.126.net/20261222194521/b869a357fa5bda928607266682b000c7/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/22054025152/1a83/a1cf/e000/fec81d77aa0fee5c259ed435180c042c.flac",
+          "lrc": "",
+          "duration": 238.151145
+        }
+      },
+      {
         "key": "netease:864F341946ED30F5F27AFF91CACA265C",
         "at": 1797938412072,
         "track": {
@@ -30178,21 +30193,6 @@
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20220120/20220120201814998335.jpg",
           "url": "https://m701.music.126.net/20261222193739/47195422bc3d6009b64ec6c643e42dcf/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/22054025152/1a83/a1cf/e000/fec81d77aa0fee5c259ed435180c042c.flac",
-          "lrc": "",
-          "duration": 238.151145
-        }
-      },
-      {
-        "key": "kugou:864F341946ED30F5F27AFF91CACA265C",
-        "at": 1797936759820,
-        "track": {
-          "id": "864F341946ED30F5F27AFF91CACA265C",
-          "source": "kugou",
-          "name": "燕回巷",
-          "artist": "兔裹煎蛋卷",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220120/20220120201814998335.jpg",
-          "url": "https://m801.music.126.net/20261222191521/f7d9d85ab4ddc731fff317e04fffd574/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/22054025152/1a83/a1cf/e000/fec81d77aa0fee5c259ed435180c042c.flac",
           "lrc": "",
           "duration": 238.151145
         }
