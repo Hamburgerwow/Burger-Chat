@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797931742641,
+  "updatedAt": 1797931762927,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3429,
+      "plays": 3430,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1893,
+        "kugou": 1894,
         "kuwo": 11,
         "migu": 5
       },
@@ -30269,6 +30269,21 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:82B7C4FF83C21D4C0D843EAAD9C4D0A1",
+        "at": 1797931734914,
+        "track": {
+          "id": "82B7C4FF83C21D4C0D843EAAD9C4D0A1",
+          "source": "kugou",
+          "name": "roundabout",
+          "artist": "fcj / Ivoris / RYCE",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220224/20220224092401686209.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612221728%2Fc9cf52becbf0273ddaa89b1e13746b63%2Fv3%2F82b7c4ff83c21d4c0d843eaad9c4d0a1%2Fyp%2Ffull%2Fap1005_pi1_s676946036.mp3",
+          "lrc": "",
+          "duration": 132.931043
+        }
+      },
+      {
         "key": "kugou:1E93D3D628B2AD72E31A794E68909708",
         "at": 1797931727351,
         "track": {
@@ -30281,21 +30296,6 @@
           "url": "https://m701.music.126.net/20261222170819/48be04130de3163111810692726cf22d/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/84985876962/bee6/0413/92cc/7e3abc5aba60d6627d841b5c11318752.flac",
           "lrc": "",
           "duration": 155.202176
-        }
-      },
-      {
-        "key": "kugou:82B7C4FF83C21D4C0D843EAAD9C4D0A1",
-        "at": 1797928946328,
-        "track": {
-          "id": "82B7C4FF83C21D4C0D843EAAD9C4D0A1",
-          "source": "kugou",
-          "name": "roundabout",
-          "artist": "fcj / Ivoris / RYCE",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220224/20220224092401686209.jpg",
-          "url": "https://m801.music.126.net/20261222170157/0c6353eaa2aef4152492430ecba92ea4/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/13207309643/a342/9875/ca45/6786de946ce0122bed1cbfdca7ca8683.flac",
-          "lrc": "",
-          "duration": 132.931043
         }
       },
       {
