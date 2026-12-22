@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797933422225,
+  "updatedAt": 1797933561442,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -18508,7 +18508,7 @@
         "id": "16",
         "cover": "https://c1.kgimg.com/custom/{size}/20261111/20261111210504846986.jpg",
         "count": 1053,
-        "updatedAt": 1797932562052,
+        "updatedAt": 1797933461953,
         "demo": 0,
         "tracks": [
           {
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3438,
+      "plays": 3439,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1902,
+        "kugou": 1903,
         "kuwo": 11,
         "migu": 5
       },
@@ -30268,6 +30268,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:08B0D9C7605D3D61477D25CBE68B3C80",
+        "at": 1797933546324,
+        "track": {
+          "id": "08B0D9C7605D3D61477D25CBE68B3C80",
+          "source": "kugou",
+          "name": "花间笑",
+          "artist": "礼越",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260731/20260731204701957844.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612221759%2Fbb97aa439ee316a9340fc6c37a96e794%2Fv3%2F08b0d9c7605d3d61477d25cbe68b3c80%2Fyp%2Ffull%2Fap1005_pi1_s1583358739.mp3",
+          "lrc": "",
+          "duration": 193.177188
+        }
+      },
       {
         "key": "kugou:864F341946ED30F5F27AFF91CACA265C",
         "at": 1797933401271,
@@ -30446,21 +30461,6 @@
           "url": "https://m701.music.126.net/20261222163546/43963982b778dc44c8bc40cb7cc1dd43/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/84985989308/53d6/fb12/5c93/365e39c6cbd6eb7407e657ed3faa0320.flac",
           "lrc": "",
           "duration": 121.904761
-        }
-      },
-      {
-        "key": "kugou:08B0D9C7605D3D61477D25CBE68B3C80",
-        "at": 1797927022061,
-        "track": {
-          "id": "08B0D9C7605D3D61477D25CBE68B3C80",
-          "source": "kugou",
-          "name": "花间笑",
-          "artist": "礼越",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260731/20260731204701957844.jpg",
-          "url": "https://m701.music.126.net/20261222162950/233d323684a01b2779734420265cc140/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/81915301330/2f6b/f4cd/e277/aaed8ff61f18a0f86c099b03af42d80e.flac",
-          "lrc": "",
-          "duration": 193.177188
         }
       },
       {
