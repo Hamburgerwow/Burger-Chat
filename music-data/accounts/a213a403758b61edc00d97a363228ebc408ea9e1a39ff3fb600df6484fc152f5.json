@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797928492235,
+  "updatedAt": 1797928504137,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3421,
+      "plays": 3422,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1885,
+        "kugou": 1886,
         "kuwo": 11,
         "migu": 5
       },
@@ -30268,6 +30268,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:C29F4BFF11AA7D0D24837FC6C81D22D0",
+        "at": 1797928491731,
+        "track": {
+          "id": "C29F4BFF11AA7D0D24837FC6C81D22D0",
+          "source": "kugou",
+          "name": "半斤八两",
+          "artist": "许冠杰",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20160907/20160907192520435931.jpg",
+          "url": "https://m701.music.126.net/20261222165948/cdba4f99063e64db89b8122075b5199e/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/62807769019/80c6/9401/15d8/59650af14c0a4422523add5ca531bc4c.flac",
+          "lrc": "",
+          "duration": 141.866666
+        }
+      },
       {
         "key": "kugou:AD8EB669DE709BFBBF640EE282860A6F",
         "at": 1797928481186,
@@ -30701,21 +30716,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612211618%2F91009c1d426cdeb2f5159b9ed677e1c0%2Fv3%2F44ea5ef6973bd5b5f8d6172262806ea1%2Fyp%2Ffull%2Fap1005_pi1_s1468733990.mp3",
           "lrc": "",
           "duration": 215.624988
-        }
-      },
-      {
-        "key": "kugou:6D14620B7E33F2E0BCAF65FB10738651",
-        "at": 1797841056190,
-        "track": {
-          "id": "6D14620B7E33F2E0BCAF65FB10738651",
-          "source": "kugou",
-          "name": "Wanted",
-          "artist": "NOTD / Daya",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210826/20210826174634478308.jpg",
-          "url": "https://m701.music.126.net/20261221164235/59580063c8c52bce07f0292399b7f7cc/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/19639801712/0df0/811a/c81f/40a55a7fb803b69b07b60c1d13ffc6ea.mp3",
-          "lrc": "",
-          "duration": 160.997868
         }
       }
     ],
