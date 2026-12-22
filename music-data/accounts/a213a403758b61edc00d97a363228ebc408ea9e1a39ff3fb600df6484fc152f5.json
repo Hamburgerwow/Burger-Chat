@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797945392796,
+  "updatedAt": 1797945428305,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30106,12 +30106,12 @@
       "6": 1
     },
     "bm:stats": {
-      "plays": 3463,
+      "plays": 3464,
       "sources": {
         "netease": 1386,
         "tencent": 16,
         "local": 8,
-        "kugou": 1911,
+        "kugou": 1912,
         "kuwo": 11,
         "migu": 5
       },
@@ -30168,8 +30168,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:1CDA977A7FC0BCCC23BC7DF4D0194389",
+        "at": 1797945417492,
+        "track": {
+          "id": "1CDA977A7FC0BCCC23BC7DF4D0194389",
+          "source": "kugou",
+          "name": "Copines",
+          "artist": "Aya Nakamura",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20200906/20200906143705334672.jpg",
+          "url": "https://m801.music.126.net/20261222214152/34d3fead7334a7af22e72a73c6f2b67b/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/17120714072/afd3/6088/9291/c5fdfbd2e2eb72b345e4425132d315ac.mp3",
+          "lrc": "",
+          "duration": 171.72
+        }
+      },
+      {
         "key": "kugou:420AEDB423B097AF0B73267134667F7D",
-        "at": 1797945387212,
+        "at": 1797945408803,
         "track": {
           "id": "420AEDB423B097AF0B73267134667F7D",
           "source": "kugou",
@@ -30600,21 +30615,6 @@
           "url": "https://m801.music.126.net/20261221170700/3cbc82501aae4dc25953101210a06c5e/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/12600256801/54f2/e185/63ef/ca2390e28d292a5b304a556b27eb3d9b.mp3",
           "lrc": "",
           "duration": 372.27102
-        }
-      },
-      {
-        "key": "kugou:BAA1D4830B9D772E4EEB49E753162FAC",
-        "at": 1797842463991,
-        "track": {
-          "id": "BAA1D4830B9D772E4EEB49E753162FAC",
-          "source": "kugou",
-          "name": "One More Last Time",
-          "artist": "Henry Young / Ashley Alisha",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220429/20220429034801857822.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612211640%2F698108d0def95edafd51f44a34647e43%2Fv3%2Fbaa1d4830b9d772e4eeb49e753162fac%2Fyp%2Ffull%2Fap1005_pi1_s2976883826.mp3",
-          "lrc": "",
-          "duration": 129.23077
         }
       }
     ],
