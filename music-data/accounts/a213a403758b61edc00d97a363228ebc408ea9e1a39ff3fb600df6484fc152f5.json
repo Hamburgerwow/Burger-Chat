@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797927819530,
+  "updatedAt": 1797927831470,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3414,
+      "plays": 3415,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1878,
+        "kugou": 1879,
         "kuwo": 11,
         "migu": 5
       },
@@ -30268,6 +30268,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
+        "at": 1797927825350,
+        "track": {
+          "id": "D67AA91AB9CA87594FA824B44997C717",
+          "source": "kugou",
+          "name": "Eh!",
+          "artist": "林景云NuNew (Chawarin Perdpiriyawong) / Tan Lipta",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20231213/20231213190509476582.jpg",
+          "url": "https://m801.music.126.net/20261222164839/fe71e5349bfa5ad216f401cb556e0232/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/32097800670/acb9/47b8/199f/3a20ae1c8da7a544ece026c658db5b19.flac",
+          "lrc": "",
+          "duration": 200.443562
+        }
+      },
       {
         "key": "kugou:E4D1E1BD810BFC964E95C7371B6584F3",
         "at": 1797927703183,
@@ -30701,21 +30716,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221020408%2F415a047e6412d685135d6d10ed47bdf7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81936981441%2F83d0%2F0962%2F7620%2Fc79ed358309cd59d7140deffad303475.mp3",
           "lrc": "",
           "duration": 434.0778
-        }
-      },
-      {
-        "key": "kugou:29F9302AF82EB1B09A285DDCF3593CE1",
-        "at": 1797788336660,
-        "track": {
-          "id": "29F9302AF82EB1B09A285DDCF3593CE1",
-          "source": "kugou",
-          "name": "The Carol of the Old Ones",
-          "artist": "H. P. Lovecraft Historical Society",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20200909/20200909111039657959.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221020354%2F0ac92a368cefa69271c361540ffe3d37%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58662472146%2Fe3f7%2F3f95%2Fe267%2Fe01e181300da57d6381910b940cdb24e.flac",
-          "lrc": "",
-          "duration": 78.62964
         }
       }
     ],
