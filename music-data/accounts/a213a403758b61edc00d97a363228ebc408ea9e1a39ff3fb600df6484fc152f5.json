@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797931762927,
+  "updatedAt": 1797932059165,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -18508,7 +18508,7 @@
         "id": "16",
         "cover": "https://c1.kgimg.com/custom/{size}/20261111/20261111210504846986.jpg",
         "count": 1053,
-        "updatedAt": 1797926703397,
+        "updatedAt": 1797931950276,
         "demo": 0,
         "tracks": [
           {
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3430,
+      "plays": 3431,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1894,
+        "kugou": 1895,
         "kuwo": 11,
         "migu": 5
       },
@@ -30268,6 +30268,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
+        "at": 1797932047797,
+        "track": {
+          "id": "2886DB04C5D3684F108F04F22A5C0D16",
+          "source": "kugou",
+          "name": "Lunisolar",
+          "artist": "SHAUN",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20170621/20170621081010458930.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612221734%2F07a5e76f33f5df87972021eea51674e5%2Fv3%2F2886db04c5d3684f108f04f22a5c0d16%2Fyp%2Ffull%2Fap1005_pi1_s744959996.mp3",
+          "lrc": "",
+          "duration": 222.571428
+        }
+      },
       {
         "key": "kugou:82B7C4FF83C21D4C0D843EAAD9C4D0A1",
         "at": 1797931734914,
@@ -30701,21 +30716,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612211631%2F8e2745db5e20631b03bf04a807f0d616%2Fv3%2Fa3fb8e6c57a7e5519a8512b0bd1da4ca%2Fyp%2Ffull%2Fap1005_pi1_s1213568668.mp3",
           "lrc": "",
           "duration": 176.842108
-        }
-      },
-      {
-        "key": "kugou:F4A4761F9F538BAABDE1C08A390148CB",
-        "at": 1797841862515,
-        "track": {
-          "id": "F4A4761F9F538BAABDE1C08A390148CB",
-          "source": "kugou",
-          "name": "Met you and smells guud",
-          "artist": "KBShinya",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20230130/20230130164241694270.jpg",
-          "url": "https://m701.music.126.net/20261221165601/cf26d4e4e8a9e5914e4d32c361f96c7c/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/14084497967/d9c5/8889/6942/160453206307b0f2d2f87d1de952dbad.mp3?vuutv=AyGeJgWCqL3UcTgB74Te1Jz9gPiIvW9tjWdLphsGTt4Pmn9jIgC2jlrJHDiYD/C7MkTNFh7kjP6mLcDHb99gN468MMXvNP5a+85T9UDX05DhLCO1GcVFZ3MHMlV5djlw&cdntag=bWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "",
-          "duration": 218.823537
         }
       }
     ],
