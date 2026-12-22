@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797928095775,
+  "updatedAt": 1797928167868,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3417,
+      "plays": 3418,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1881,
+        "kugou": 1882,
         "kuwo": 11,
         "migu": 5
       },
@@ -30268,6 +30268,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:9859AD4620F09D35D1F1C1A2E4DD1CBD",
+        "at": 1797928156859,
+        "track": {
+          "id": "9859AD4620F09D35D1F1C1A2E4DD1CBD",
+          "source": "kugou",
+          "name": "find my way",
+          "artist": "fcj / Moon Jelly / shirovw",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260717/20260717005922328975.jpg",
+          "url": "https://m701.music.126.net/20261222165414/e15c0a4081bfe1b3d604c9c1793bd4c3/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/81581133281/96ac/e7ae/e681/f0646159aa6b19de00d802e232dacdd0.flac",
+          "lrc": "",
+          "duration": 270.344829
+        }
+      },
       {
         "key": "kugou:D67AA91AB9CA87594FA824B44997C717",
         "at": 1797928091082,
@@ -30699,21 +30714,6 @@
           "album": "",
           "cover": "https://imge.kugou.com/stdmusic/400/20260727/20260727170526388270.jpg",
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221020421%2Fbee317b206cf61e7075ffa0b51fe9be1%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58662472146%2Fe3f7%2F3f95%2Fe267%2Fe01e181300da57d6381910b940cdb24e.flac",
-          "lrc": "",
-          "duration": 434.0778
-        }
-      },
-      {
-        "key": "kugou:AC28F0C68FB09ABCBCD170A857357AD8",
-        "at": 1797788356423,
-        "track": {
-          "id": "AC28F0C68FB09ABCBCD170A857357AD8",
-          "source": "kugou",
-          "name": "海屿你 (疯狂对你执着)",
-          "artist": "王村长",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260727/20260727170526388270.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221020408%2F415a047e6412d685135d6d10ed47bdf7%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F81936981441%2F83d0%2F0962%2F7620%2Fc79ed358309cd59d7140deffad303475.mp3",
           "lrc": "",
           "duration": 434.0778
         }
