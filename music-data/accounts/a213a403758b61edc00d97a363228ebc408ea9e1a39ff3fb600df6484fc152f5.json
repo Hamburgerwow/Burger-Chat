@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797950770855,
+  "updatedAt": 1797951105455,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -18505,7 +18505,7 @@
         "id": "16",
         "cover": "https://c1.kgimg.com/custom/{size}/20261111/20261111210504846986.jpg",
         "count": 1053,
-        "updatedAt": 1797949481420,
+        "updatedAt": 1797950777792,
         "demo": 0,
         "tracks": [
           {
@@ -30106,12 +30106,12 @@
       "6": 1
     },
     "bm:stats": {
-      "plays": 3484,
+      "plays": 3487,
       "sources": {
         "netease": 1386,
         "tencent": 16,
         "local": 8,
-        "kugou": 1932,
+        "kugou": 1935,
         "kuwo": 11,
         "migu": 5
       },
@@ -30168,8 +30168,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:98E61B00669BBF4ED1994083BDFA2B3F",
+        "at": 1797951072556,
+        "track": {
+          "id": "98E61B00669BBF4ED1994083BDFA2B3F",
+          "source": "kugou",
+          "name": "多巴胺女孩",
+          "artist": "庄东茹",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20251221/20251221162111207150.jpg",
+          "url": "https://m701.music.126.net/20261222231345/69b047cea6dd26a54c40cb87328996b8/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/28736935593/0efa/d685/0b5a/888edc60c0670c1d8e839fcc9f3997b2.mp3",
+          "lrc": "",
+          "duration": 164
+        }
+      },
+      {
         "key": "kugou:93F260998A10F4AD6B46606AF5C8EC72",
-        "at": 1797950524004,
+        "at": 1797950865299,
         "track": {
           "id": "93F260998A10F4AD6B46606AF5C8EC72",
           "source": "kugou",
@@ -30600,21 +30615,6 @@
           "url": "https://m701.music.126.net/20261221172049/162c52ed59660a92cc74ca9fdb35282b/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/19076955547/fe0f/f5fa/91a4/350612d8f1ef741259b2d8d0d012f9c0.mp3?vuutv=IujiV0n/v/iEDIdPLuoflUqEr6AHL/RT+HYP9G0+iBnOjL+guppokpe7I0KRu/KSfYLl2zRQu/OpCvn0IUb9DVvqVgO89qsXGuQzU4kH5sKrQrPJ4Vyz/lghte286hgb&cdntag=bWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
           "lrc": "",
           "duration": 168.974791
-        }
-      },
-      {
-        "key": "kugou:31D9993AD950A88439E25BD7E84D5984",
-        "at": 1797843306090,
-        "track": {
-          "id": "31D9993AD950A88439E25BD7E84D5984",
-          "source": "kugou",
-          "name": "Infinity",
-          "artist": "Jaymes Young",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250809/20250809005543171160.jpg",
-          "url": "https://m701.music.126.net/20261221171947/e738319524e2a239bebc88553052c1d2/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/17110073433/737e/0873/78e6/f14a2f92700ad741750e91fef4f72438.mp3",
-          "lrc": "",
-          "duration": 237.72
         }
       }
     ],
