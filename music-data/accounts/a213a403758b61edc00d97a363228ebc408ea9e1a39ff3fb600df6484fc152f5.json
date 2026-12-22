@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797955264600,
+  "updatedAt": 1797955596119,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -17544,7 +17544,8 @@
             "album": "",
             "pub": 0
           }
-        ]
+        ],
+        "trackCoverAt": 1797955585618
       },
       {
         "key": "imp-kugou-user-27",
@@ -18505,7 +18506,7 @@
         "id": "16",
         "cover": "https://c1.kgimg.com/custom/{size}/20261111/20261111210504846986.jpg",
         "count": 1053,
-        "updatedAt": 1797955259371,
+        "updatedAt": 1797955585648,
         "demo": 0,
         "tracks": [
           {
