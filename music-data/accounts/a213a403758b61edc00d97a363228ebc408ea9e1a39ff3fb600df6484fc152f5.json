@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797936996746,
+  "updatedAt": 1797937149544,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30096,113 +30096,7 @@
         "coverSrc": "platform"
       }
     ],
-    "bm:lx-sources": [
-      {
-        "id": "0",
-        "name": "lx-玉宁熙-Pro",
-        "repo": "",
-        "home": "",
-        "download": "",
-        "ver": "",
-        "update": "",
-        "updated": 0,
-        "at": 1797443968935,
-        "dirName": "浏览器下载目录",
-        "file": "",
-        "size": 0,
-        "mode": "browser"
-      },
-      {
-        "id": "1",
-        "name": "全豆要[聚合音源]",
-        "repo": "",
-        "home": "",
-        "download": "",
-        "ver": "",
-        "update": "",
-        "updated": 0,
-        "at": 1797328423945,
-        "dirName": "浏览器下载目录",
-        "file": "",
-        "size": 0,
-        "mode": "browser"
-      },
-      {
-        "id": "2",
-        "name": "星海音乐源",
-        "repo": "",
-        "home": "",
-        "download": "",
-        "ver": "",
-        "update": "",
-        "updated": 0,
-        "at": 1797328424401,
-        "dirName": "浏览器下载目录",
-        "file": "",
-        "size": 0,
-        "mode": "browser"
-      },
-      {
-        "id": "3",
-        "name": "星澜聚合音源 (StellarWave)",
-        "repo": "",
-        "home": "",
-        "download": "",
-        "ver": "",
-        "update": "",
-        "updated": 0,
-        "at": 1797328425726,
-        "dirName": "浏览器下载目录",
-        "file": "",
-        "size": 0,
-        "mode": "browser"
-      },
-      {
-        "id": "4",
-        "name": "lx-玉宁熙-Pro",
-        "repo": "",
-        "home": "",
-        "download": "",
-        "ver": "",
-        "update": "",
-        "updated": 0,
-        "at": 1797328421178,
-        "dirName": "浏览器下载目录",
-        "file": "",
-        "size": 0,
-        "mode": "browser"
-      },
-      {
-        "id": "5",
-        "name": "溯音音源",
-        "repo": "",
-        "home": "",
-        "download": "",
-        "ver": "",
-        "update": "",
-        "updated": 0,
-        "at": 1797508166109,
-        "dirName": "浏览器下载目录",
-        "file": "",
-        "size": 0,
-        "mode": "browser"
-      },
-      {
-        "id": "6",
-        "name": "青听音源",
-        "repo": "",
-        "home": "",
-        "download": "",
-        "ver": "",
-        "update": "",
-        "updated": 0,
-        "at": 1797328420004,
-        "dirName": "浏览器下载目录",
-        "file": "",
-        "size": 0,
-        "mode": "browser"
-      }
-    ],
+    "bm:lx-sources": "{\"0\":1,\"1\":1,\"2\":1,\"3\":1,\"4\":1,\"5\":1,\"6\":1}",
     "bm:stats": {
       "plays": 3443,
       "sources": {
