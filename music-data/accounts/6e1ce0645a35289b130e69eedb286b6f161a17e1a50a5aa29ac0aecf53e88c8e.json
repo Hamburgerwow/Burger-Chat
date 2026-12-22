@@ -3,7 +3,7 @@
   "name": "知泠",
   "avatar": "",
   "createdAt": "2026-12-21T20:29:09.027Z",
-  "updatedAt": 1797950392464,
+  "updatedAt": 1797950404817,
   "firebaseUid": "13b449da-09a9-4c42-a071-866c5d7d571b",
   "data": {
     "bm:lx-sources": {
@@ -39,9 +39,9 @@
       }
     },
     "bm:stats": {
-      "plays": 7,
+      "plays": 8,
       "sources": {
-        "netease": 7
+        "netease": 8
       },
       "days": [
         "2026-12-20",
@@ -61,6 +61,21 @@
       "days3": 1797884577499
     },
     "bm:history": [
+      {
+        "key": "netease:3470428157",
+        "at": 1797950403773,
+        "track": {
+          "id": "3470428157",
+          "source": "netease",
+          "name": "落单恋人",
+          "artist": "冰城之子Moyu",
+          "album": "",
+          "cover": "https://p1.music.126.net/klpDDsnVbZxWw00hrmSCbQ==/109951174419025104.jpg?param=240y240",
+          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=3470428157&br=999",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3470428157",
+          "duration": 130.487
+        }
+      },
       {
         "key": "netease:2526625",
         "at": 1797950207760,
