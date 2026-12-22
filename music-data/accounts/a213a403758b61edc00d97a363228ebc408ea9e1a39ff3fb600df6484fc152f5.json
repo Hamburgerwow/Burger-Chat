@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797927061224,
+  "updatedAt": 1797927172613,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3410,
+      "plays": 3411,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1874,
+        "kugou": 1875,
         "kuwo": 11,
         "migu": 5
       },
@@ -30268,6 +30268,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:BA874B5EC02D8FB8EA5642A1DCA46BFC",
+        "at": 1797927162387,
+        "track": {
+          "id": "BA874B5EC02D8FB8EA5642A1DCA46BFC",
+          "source": "kugou",
+          "name": "Écoute Chérie (聆听爱人)",
+          "artist": "Vendredi sur mer",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260702/20260702143302559234.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612221612%2Fa6c0d644a7854f7a420006a3eccc4efd%2Fv3%2Fba874b5ec02d8fb8ea5642a1dca46bfc%2Fyp%2Ffull%2Fap1005_pi1_s750704610.mp3",
+          "lrc": "",
+          "duration": 224.929705
+        }
+      },
       {
         "key": "kugou:25B95BA37019E12ACB3C246DF1214C66",
         "at": 1797927049963,
@@ -30701,21 +30716,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221015922%2Ff53e6245dc00521e3c29bee13ebe6ff5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F25131920408%2F298b%2F894b%2Ff2cd%2F2f255bd8d72a72d6fd20caf5a0c4664a.flac",
           "lrc": "",
           "duration": 194.181836
-        }
-      },
-      {
-        "key": "kugou:E3C609D57FEF050D7799FBA89B8ABEC1",
-        "at": 1797787873458,
-        "track": {
-          "id": "E3C609D57FEF050D7799FBA89B8ABEC1",
-          "source": "kugou",
-          "name": "失眠的夜 (DJ版)",
-          "artist": "宋孟君",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20210727/20210727005624744586.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221015554%2Fdf43bfdd44da30b833ddda50d9ecb7c9%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F76421351029%2F05a7%2F8973%2Fd085%2F771ef5cb3dd4515c1a2ac78d14bc8ce9.mp3%3Fvuutv%3D%2BYDXg8aMNfId3eTWg27v5Lg3TYpO3hTM7slzEdqy7UskkyTuzfRSMkhU%2Fuy5xmOgmA7%2FoOreIIK1FhvOEmwfSVpDKI8hQzYmQM9cwwHJoCODg1tEwwtZqKs3yOpjF4P%2B%26cdntag%3DbWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
-          "lrc": "",
-          "duration": 226.7
         }
       }
     ],
