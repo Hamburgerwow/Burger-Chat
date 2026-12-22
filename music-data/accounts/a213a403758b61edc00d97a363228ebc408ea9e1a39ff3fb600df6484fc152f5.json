@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797945428305,
+  "updatedAt": 1797945476414,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30106,12 +30106,12 @@
       "6": 1
     },
     "bm:stats": {
-      "plays": 3464,
+      "plays": 3465,
       "sources": {
         "netease": 1386,
         "tencent": 16,
         "local": 8,
-        "kugou": 1912,
+        "kugou": 1913,
         "kuwo": 11,
         "migu": 5
       },
@@ -30168,6 +30168,21 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:420AEDB423B097AF0B73267134667F7D",
+        "at": 1797945472298,
+        "track": {
+          "id": "420AEDB423B097AF0B73267134667F7D",
+          "source": "kugou",
+          "name": "Like That (Clean)",
+          "artist": "Doja Cat / Gucci Mane",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20191106/20191106153004600725.jpg",
+          "url": "https://m701.music.126.net/20261222214122/340b58bb9b2b483ae48bfa3d5c870482/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/10963787260/acd1/6cbc/4e40/f48b313c47f6d85c64e81b21639cc774.mp3",
+          "lrc": "",
+          "duration": 280.826666
+        }
+      },
+      {
         "key": "kugou:1CDA977A7FC0BCCC23BC7DF4D0194389",
         "at": 1797945417492,
         "track": {
@@ -30180,21 +30195,6 @@
           "url": "https://m801.music.126.net/20261222214152/34d3fead7334a7af22e72a73c6f2b67b/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/17120714072/afd3/6088/9291/c5fdfbd2e2eb72b345e4425132d315ac.mp3",
           "lrc": "",
           "duration": 171.72
-        }
-      },
-      {
-        "key": "kugou:420AEDB423B097AF0B73267134667F7D",
-        "at": 1797945408803,
-        "track": {
-          "id": "420AEDB423B097AF0B73267134667F7D",
-          "source": "kugou",
-          "name": "Like That (Clean)",
-          "artist": "Doja Cat / Gucci Mane",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20191106/20191106153004600725.jpg",
-          "url": "https://m701.music.126.net/20261222214122/340b58bb9b2b483ae48bfa3d5c870482/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/10963787260/acd1/6cbc/4e40/f48b313c47f6d85c64e81b21639cc774.mp3",
-          "lrc": "",
-          "duration": 280.826666
         }
       },
       {
