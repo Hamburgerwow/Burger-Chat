@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797958439595,
+  "updatedAt": 1797958480585,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30106,7 +30106,22 @@
       "3": 1,
       "4": 1,
       "5": 1,
-      "6": 1
+      "6": 1,
+      "gh-lyswhut-lx-music-source": {
+        "id": "gh-lyswhut-lx-music-source",
+        "name": "lx music source",
+        "repo": "lyswhut/lx-music-source",
+        "home": "https://github.com/lyswhut/lx-music-source",
+        "download": "https://github.com/lyswhut/lx-music-source/archive/refs/heads/master.zip",
+        "ver": "2024-06-12",
+        "update": "2024-06-12T13:51:47Z",
+        "updated": 1718200307000,
+        "at": 1797958476491,
+        "dirName": "浏览器下载目录",
+        "file": "",
+        "size": 0,
+        "mode": "browser"
+      }
     },
     "bm:stats": {
       "plays": 3495,
