@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797950162254,
+  "updatedAt": 1797950577451,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -18505,7 +18505,7 @@
         "id": "16",
         "cover": "https://c1.kgimg.com/custom/{size}/20261111/20261111210504846986.jpg",
         "count": 1053,
-        "updatedAt": 1797948132081,
+        "updatedAt": 1797949481420,
         "demo": 0,
         "tracks": [
           {
@@ -30096,14 +30096,22 @@
         "coverSrc": "platform"
       }
     ],
-    "bm:lx-sources": "{\"0\":1,\"1\":1,\"2\":1,\"3\":1,\"4\":1,\"5\":1,\"6\":1,\"local-cts7ha\":1}",
+    "bm:lx-sources": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1
+    },
     "bm:stats": {
-      "plays": 3477,
+      "plays": 3484,
       "sources": {
         "netease": 1386,
         "tencent": 16,
         "local": 8,
-        "kugou": 1925,
+        "kugou": 1932,
         "kuwo": 11,
         "migu": 5
       },
@@ -30160,8 +30168,53 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:93F260998A10F4AD6B46606AF5C8EC72",
+        "at": 1797950524004,
+        "track": {
+          "id": "93F260998A10F4AD6B46606AF5C8EC72",
+          "source": "kugou",
+          "name": "开始懂了",
+          "artist": "孙燕姿",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20211009/20211009184301486005.jpg",
+          "url": "https://m801.music.126.net/20261222230639/33500664312723e5290fb572a82a9871/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/18740334546/be11/ba2b/ca2f/9b83535ce26d13390cf630df1fb56fb9.mp3",
+          "lrc": "",
+          "duration": 271.493333
+        }
+      },
+      {
+        "key": "kugou:F3DB3EB9D1E842B1CBD3686ECD657148",
+        "at": 1797950472977,
+        "track": {
+          "id": "F3DB3EB9D1E842B1CBD3686ECD657148",
+          "source": "kugou",
+          "name": "Six Feet Under (Explicit)",
+          "artist": "DEVILS DINNER",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20261123/20261123033401492918.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612222241%2F9217edf121aa9a1f806f1c976168439b%2Fv3%2Ff3db3eb9d1e842b1cbd3686ecd657148%2Fyp%2Ffull%2Fap1005_pi1_s3232929677.mp3",
+          "lrc": "",
+          "duration": 258.653151
+        }
+      },
+      {
+        "key": "kugou:5CFAFC5A9A16DC371FAF7325FEA92EA9",
+        "at": 1797950416554,
+        "track": {
+          "id": "5CFAFC5A9A16DC371FAF7325FEA92EA9",
+          "source": "kugou",
+          "name": "Garden Of Eden",
+          "artist": "Lady Gaga",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20250308/20250308101302103204.jpg",
+          "url": "https://m701.music.126.net/20261222230332/c304d975c57f86f52bf2fa58f7d54420/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/58583079191/a4dd/633f/4df7/97422316bc0959eba651f9a78418fe7e.mp3",
+          "lrc": "",
+          "duration": 239.720521
+        }
+      },
+      {
         "key": "kugou:1CDA977A7FC0BCCC23BC7DF4D0194389",
-        "at": 1797949465843,
+        "at": 1797950303886,
         "track": {
           "id": "1CDA977A7FC0BCCC23BC7DF4D0194389",
           "source": "kugou",
@@ -30562,51 +30615,6 @@
           "url": "https://m701.music.126.net/20261221171947/e738319524e2a239bebc88553052c1d2/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/17110073433/737e/0873/78e6/f14a2f92700ad741750e91fef4f72438.mp3",
           "lrc": "",
           "duration": 237.72
-        }
-      },
-      {
-        "key": "kugou:4F5939F5BCA8367A4AFA36EFB1261FD4",
-        "at": 1797843087535,
-        "track": {
-          "id": "4F5939F5BCA8367A4AFA36EFB1261FD4",
-          "source": "kugou",
-          "name": "The Other Guy",
-          "artist": "Stevie Hoang",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250217/20250217145217750148.jpg",
-          "url": "https://m801.music.126.net/20261221171614/a92defc7339e7b72c051b3d324ae8f25/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/4201920851/d895/2e03/8c46/ee4d0e897d7d4a4c164293351c06d5e0.mp3",
-          "lrc": "",
-          "duration": 215.96
-        }
-      },
-      {
-        "key": "kugou:5BA911EC31096F91D9099B31F2F7D1A8",
-        "at": 1797842895256,
-        "track": {
-          "id": "5BA911EC31096F91D9099B31F2F7D1A8",
-          "source": "kugou",
-          "name": "Shed A Light",
-          "artist": "Robin Schulz / David Guetta / Cheat Codes",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250809/20250809005022417307.jpg",
-          "url": "https://m701.music.126.net/20261221171259/18a6f082bc4a10e7c6c21b0165cefaca/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/17244703384/5196/3ddb/bbe8/bde359576505e60ddf14575f31393c39.mp3",
-          "lrc": "",
-          "duration": 191.379138
-        }
-      },
-      {
-        "key": "kugou:C7671B54799F62E0D51F67FA4EADAE55",
-        "at": 1797842520837,
-        "track": {
-          "id": "C7671B54799F62E0D51F67FA4EADAE55",
-          "source": "kugou",
-          "name": "Star Unkind (Lanfranchi & Farina Remix)",
-          "artist": "2Someone",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20260804/20260804103402777098.jpg",
-          "url": "https://m801.music.126.net/20261221170700/3cbc82501aae4dc25953101210a06c5e/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/12600256801/54f2/e185/63ef/ca2390e28d292a5b304a556b27eb3d9b.mp3",
-          "lrc": "",
-          "duration": 372.27102
         }
       }
     ],
