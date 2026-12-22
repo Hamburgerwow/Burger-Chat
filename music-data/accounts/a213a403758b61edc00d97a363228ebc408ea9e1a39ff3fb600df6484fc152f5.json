@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797928962878,
+  "updatedAt": 1797929011519,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3426,
+      "plays": 3427,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1890,
+        "kugou": 1891,
         "kuwo": 11,
         "migu": 5
       },
@@ -30268,6 +30268,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:1E93D3D628B2AD72E31A794E68909708",
+        "at": 1797929001980,
+        "track": {
+          "id": "1E93D3D628B2AD72E31A794E68909708",
+          "source": "kugou",
+          "name": "MILLION DOLLAR BABY (VHS)",
+          "artist": "Tommy Richman",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20240504/20240504035801880684.jpg",
+          "url": "https://m701.music.126.net/20261222170819/48be04130de3163111810692726cf22d/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/84985876962/bee6/0413/92cc/7e3abc5aba60d6627d841b5c11318752.flac",
+          "lrc": "",
+          "duration": 155.202176
+        }
+      },
       {
         "key": "kugou:82B7C4FF83C21D4C0D843EAAD9C4D0A1",
         "at": 1797928946328,
@@ -30701,21 +30716,6 @@
           "url": "https://m701.music.126.net/20261221165601/cf26d4e4e8a9e5914e4d32c361f96c7c/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/14084497967/d9c5/8889/6942/160453206307b0f2d2f87d1de952dbad.mp3?vuutv=AyGeJgWCqL3UcTgB74Te1Jz9gPiIvW9tjWdLphsGTt4Pmn9jIgC2jlrJHDiYD/C7MkTNFh7kjP6mLcDHb99gN468MMXvNP5a+85T9UDX05DhLCO1GcVFZ3MHMlV5djlw&cdntag=bWFyaz1vc193ZWIscXVhbGl0eV9zdGFuZGFyZA",
           "lrc": "",
           "duration": 218.823537
-        }
-      },
-      {
-        "key": "kugou:4477E30030D7A2A861810B22FB09E8B6",
-        "at": 1797841841447,
-        "track": {
-          "id": "4477E30030D7A2A861810B22FB09E8B6",
-          "source": "kugou",
-          "name": "Moon Halo",
-          "artist": "茶理理理子 / TetraCalyx / hanser",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250311/20250311105029702212.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612211630%2Fa54fea92247f4fa37f9c92651391d89b%2Fv3%2F4477e30030d7a2a861810b22fb09e8b6%2Fyp%2Ffull%2Fap1005_pi1_s1876841178.mp3",
-          "lrc": "",
-          "duration": 204.05399
         }
       }
     ],
