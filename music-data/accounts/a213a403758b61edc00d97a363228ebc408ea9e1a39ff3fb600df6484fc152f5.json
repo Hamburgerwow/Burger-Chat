@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797940111948,
+  "updatedAt": 1797943371285,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -32200,11 +32200,19 @@
         ]
       }
     ],
-    "bm:lx-sources": "{\"0\":1,\"1\":1,\"2\":1,\"3\":1,\"4\":1,\"5\":1,\"6\":1,\"gh-maotou-mf\":1}",
+    "bm:lx-sources": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1
+    },
     "bm:stats": {
-      "plays": 3449,
+      "plays": 3450,
       "sources": {
-        "netease": 1373,
+        "netease": 1374,
         "tencent": 16,
         "local": 8,
         "kugou": 1910,
@@ -32263,6 +32271,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "netease:1968907338",
+        "at": 1797943356384,
+        "track": {
+          "id": "1968907338",
+          "source": "netease",
+          "name": "Gieo Quẻ",
+          "artist": "Hoàng Thùy Linh / Đen",
+          "album": "",
+          "cover": "https://p2.music.126.net/t9SPgdZacnRwKPwTD1YONg==/109951167738633245.jpg?param=240y240",
+          "url": "https://m801.music.126.net/20261222210731/ccb71ca5e4baf398cf699605fe489a74/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/76780208883/d7bc/5176/8eb0/7663b2065e6c60794291264ae3dad0d2.mp3",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1968907338",
+          "duration": 199.018231
+        }
+      },
       {
         "key": "kugou:864F341946ED30F5F27AFF91CACA265C",
         "at": 1797938996331,
@@ -32696,21 +32719,6 @@
           "url": "https://m7.music.126.net/20261221170241/d40ed90d08be9259491c81a952f666f8/ymusic/obj/w5zDlMODwrDDiGjCn8Ky/13398491364/aa83/58a2/8f09/81249e2c3cdf473adccdeb413d68c3fd.mp3",
           "lrc": "",
           "duration": 200.773333
-        }
-      },
-      {
-        "key": "kugou:A62D34BB0E2439F50B707CCFC8EC26CD",
-        "at": 1797842248746,
-        "track": {
-          "id": "A62D34BB0E2439F50B707CCFC8EC26CD",
-          "source": "kugou",
-          "name": "Differences",
-          "artist": "Rain",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251010/20251010181151572176.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612211637%2Fda4aedbd46ca01be1e5309fa1d09d53c%2Fv3%2Fa62d34bb0e2439f50b707ccfc8ec26cd%2Fyp%2Ffull%2Fap1005_pi1_s2826219469.mp3",
-          "lrc": "",
-          "duration": 147.260952
         }
       }
     ],
