@@ -1,0 +1,9 @@
+{
+  "email": "bmtest1797957141@example.com",
+  "localId": "fd99e341-248e-4262-8cd5-d56670662d6f",
+  "kind": "verify",
+  "provider": "supabase",
+  "exp": 1798043554555,
+  "used": false,
+  "createdAt": 1797957154555
+}
