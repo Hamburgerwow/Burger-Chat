@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797927385656,
+  "updatedAt": 1797927607271,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3412,
+      "plays": 3413,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1876,
+        "kugou": 1877,
         "kuwo": 11,
         "migu": 5
       },
@@ -30268,6 +30268,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:E4D1E1BD810BFC964E95C7371B6584F3",
+        "at": 1797927596993,
+        "track": {
+          "id": "E4D1E1BD810BFC964E95C7371B6584F3",
+          "source": "kugou",
+          "name": "全速向光",
+          "artist": "蔚蓝档案 / 橘光 (江雨轩) / 橘望 (名前桑)",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260727/20260727150302559603.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612221619%2F232d9906374af03eddb3c281f3a2e0d9%2Fv3%2Fe4d1e1bd810bfc964e95c7371b6584f3%2Fyp%2Ffull%2Fap1005_pi1_s2503423259.mp3",
+          "lrc": "",
+          "duration": 183.233877
+        }
+      },
       {
         "key": "kugou:BA874B5EC02D8FB8EA5642A1DCA46BFC",
         "at": 1797927349106,
@@ -30701,21 +30716,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm801.music.126.net%2F20261221020354%2F0ac92a368cefa69271c361540ffe3d37%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F58662472146%2Fe3f7%2F3f95%2Fe267%2Fe01e181300da57d6381910b940cdb24e.flac",
           "lrc": "",
           "duration": 78.62964
-        }
-      },
-      {
-        "key": "kugou:20E1605DF02D21D88E7D11F3FBDC0BE9",
-        "at": 1797788116339,
-        "track": {
-          "id": "20E1605DF02D21D88E7D11F3FBDC0BE9",
-          "source": "kugou",
-          "name": "If I Ever",
-          "artist": "Conor Maynard",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20250311/20250311105028622666.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221015922%2Ff53e6245dc00521e3c29bee13ebe6ff5%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F25131920408%2F298b%2F894b%2Ff2cd%2F2f255bd8d72a72d6fd20caf5a0c4664a.flac",
-          "lrc": "",
-          "duration": 194.181836
         }
       }
     ],
