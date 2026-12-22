@@ -3,7 +3,7 @@
   "name": "知泠",
   "avatar": "",
   "createdAt": "2026-12-21T20:29:09.027Z",
-  "updatedAt": 1797950404817,
+  "updatedAt": 1797950537222,
   "firebaseUid": "13b449da-09a9-4c42-a071-866c5d7d571b",
   "data": {
     "bm:lx-sources": {
@@ -39,9 +39,9 @@
       }
     },
     "bm:stats": {
-      "plays": 8,
+      "plays": 9,
       "sources": {
-        "netease": 8
+        "netease": 9
       },
       "days": [
         "2026-12-20",
@@ -61,6 +61,21 @@
       "days3": 1797884577499
     },
     "bm:history": [
+      {
+        "key": "netease:66285",
+        "at": 1797950534246,
+        "track": {
+          "id": "66285",
+          "source": "netease",
+          "name": "葡萄成熟时",
+          "artist": "陈奕迅",
+          "album": "",
+          "cover": "https://p2.music.126.net/UukiNR8lg1HCRfRWWX9yLw==/109951174436590218.jpg?param=240y240",
+          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=66285&br=999",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=66285",
+          "duration": 277.04
+        }
+      },
       {
         "key": "netease:3470428157",
         "at": 1797950403773,
