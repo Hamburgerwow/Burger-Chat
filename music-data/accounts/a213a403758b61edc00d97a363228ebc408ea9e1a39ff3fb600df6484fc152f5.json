@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797932236163,
+  "updatedAt": 1797932248133,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3432,
+      "plays": 3433,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1896,
+        "kugou": 1897,
         "kuwo": 11,
         "migu": 5
       },
@@ -30268,6 +30268,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:864F341946ED30F5F27AFF91CACA265C",
+        "at": 1797932243302,
+        "track": {
+          "id": "864F341946ED30F5F27AFF91CACA265C",
+          "source": "kugou",
+          "name": "燕回巷",
+          "artist": "兔裹煎蛋卷",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220120/20220120201814998335.jpg",
+          "url": "https://m801.music.126.net/20261222180222/a2e037606163fadf07ba76c93b20baac/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/22054022325/d300/ff82/75ef/e0995f645e5437837422c94f404bd62d.mp3",
+          "lrc": "",
+          "duration": 238.151145
+        }
+      },
       {
         "key": "kugou:2886DB04C5D3684F108F04F22A5C0D16",
         "at": 1797932230179,
@@ -30701,21 +30716,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612211633%2F96b6109becb608fa0a23574eb59a669f%2Fv3%2F9c4fd81784448782786935a9bd5e651a%2Fyp%2Ffull%2Fap1005_pi1_s1178527342.mp3",
           "lrc": "",
           "duration": 201.967777
-        }
-      },
-      {
-        "key": "kugou:A3FB8E6C57A7E5519A8512B0BD1DA4CA",
-        "at": 1797841868077,
-        "track": {
-          "id": "A3FB8E6C57A7E5519A8512B0BD1DA4CA",
-          "source": "kugou",
-          "name": "Hands in the Fire (Explicit)",
-          "artist": "Nevve / James Carter",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20180914/20180914152146493156.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612211631%2F8e2745db5e20631b03bf04a807f0d616%2Fv3%2Fa3fb8e6c57a7e5519a8512b0bd1da4ca%2Fyp%2Ffull%2Fap1005_pi1_s1213568668.mp3",
-          "lrc": "",
-          "duration": 176.842108
         }
       }
     ],
