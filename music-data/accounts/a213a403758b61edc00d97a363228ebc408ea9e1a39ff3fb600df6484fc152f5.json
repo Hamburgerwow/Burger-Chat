@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797945296109,
+  "updatedAt": 1797945392796,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30106,12 +30106,12 @@
       "6": 1
     },
     "bm:stats": {
-      "plays": 3462,
+      "plays": 3463,
       "sources": {
         "netease": 1386,
         "tencent": 16,
         "local": 8,
-        "kugou": 1910,
+        "kugou": 1911,
         "kuwo": 11,
         "migu": 5
       },
@@ -30167,6 +30167,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:420AEDB423B097AF0B73267134667F7D",
+        "at": 1797945387212,
+        "track": {
+          "id": "420AEDB423B097AF0B73267134667F7D",
+          "source": "kugou",
+          "name": "Like That (Clean)",
+          "artist": "Doja Cat / Gucci Mane",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20191106/20191106153004600725.jpg",
+          "url": "https://m701.music.126.net/20261222214122/340b58bb9b2b483ae48bfa3d5c870482/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/10963787260/acd1/6cbc/4e40/f48b313c47f6d85c64e81b21639cc774.mp3",
+          "lrc": "",
+          "duration": 280.826666
+        }
+      },
       {
         "key": "netease:1968907338",
         "at": 1797945288795,
@@ -30600,21 +30615,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612211640%2F698108d0def95edafd51f44a34647e43%2Fv3%2Fbaa1d4830b9d772e4eeb49e753162fac%2Fyp%2Ffull%2Fap1005_pi1_s2976883826.mp3",
           "lrc": "",
           "duration": 129.23077
-        }
-      },
-      {
-        "key": "kugou:8FB72F13C62F0F5FFC2B3673A78AE8AC",
-        "at": 1797842261857,
-        "track": {
-          "id": "8FB72F13C62F0F5FFC2B3673A78AE8AC",
-          "source": "kugou",
-          "name": "Come Around Me",
-          "artist": "Justin Bieber",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241221/20241221080703571999.jpg",
-          "url": "https://m7.music.126.net/20261221170241/d40ed90d08be9259491c81a952f666f8/ymusic/obj/w5zDlMODwrDDiGjCn8Ky/13398491364/aa83/58a2/8f09/81249e2c3cdf473adccdeb413d68c3fd.mp3",
-          "lrc": "",
-          "duration": 200.773333
         }
       }
     ],
