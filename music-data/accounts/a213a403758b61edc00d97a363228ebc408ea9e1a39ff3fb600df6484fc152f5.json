@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1797928612216,
+  "updatedAt": 1797928639459,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30207,12 +30207,12 @@
       }
     ],
     "bm:stats": {
-      "plays": 3422,
+      "plays": 3423,
       "sources": {
         "netease": 1370,
         "tencent": 16,
         "local": 8,
-        "kugou": 1886,
+        "kugou": 1887,
         "kuwo": 11,
         "migu": 5
       },
@@ -30268,6 +30268,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:82B7C4FF83C21D4C0D843EAAD9C4D0A1",
+        "at": 1797928621297,
+        "track": {
+          "id": "82B7C4FF83C21D4C0D843EAAD9C4D0A1",
+          "source": "kugou",
+          "name": "roundabout",
+          "artist": "fcj / Ivoris / RYCE",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220224/20220224092401686209.jpg",
+          "url": "https://m801.music.126.net/20261222170157/0c6353eaa2aef4152492430ecba92ea4/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/13207309643/a342/9875/ca45/6786de946ce0122bed1cbfdca7ca8683.flac",
+          "lrc": "",
+          "duration": 132.931043
+        }
+      },
       {
         "key": "kugou:C29F4BFF11AA7D0D24837FC6C81D22D0",
         "at": 1797928534448,
@@ -30701,21 +30716,6 @@
           "url": "https://m801.music.126.net/20261221165219/793416b91c3742fcb05384402cd457c9/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/11851243817/ed02/c54c/fca6/ec3e4322ddda36b006bf1351bd16e951.mp3",
           "lrc": "",
           "duration": 198.444875
-        }
-      },
-      {
-        "key": "kugou:44EA5EF6973BD5B5F8D6172262806EA1",
-        "at": 1797841607727,
-        "track": {
-          "id": "44EA5EF6973BD5B5F8D6172262806EA1",
-          "source": "kugou",
-          "name": "Moon",
-          "artist": "Kirara Magic / Mylk",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20220806/20220806144710918364.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612211618%2F91009c1d426cdeb2f5159b9ed677e1c0%2Fv3%2F44ea5ef6973bd5b5f8d6172262806ea1%2Fyp%2Ffull%2Fap1005_pi1_s1468733990.mp3",
-          "lrc": "",
-          "duration": 215.624988
         }
       }
     ],
