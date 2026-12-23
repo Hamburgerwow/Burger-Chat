@@ -3,7 +3,7 @@
   "name": "知泠",
   "avatar": "",
   "createdAt": "2026-12-21T20:29:09.027Z",
-  "updatedAt": 1798005939886,
+  "updatedAt": 1798006056676,
   "firebaseUid": "13b449da-09a9-4c42-a071-866c5d7d571b",
   "data": {
     "bm:lx-sources": {
@@ -39,14 +39,15 @@
       }
     },
     "bm:stats": {
-      "plays": 16,
+      "plays": 17,
       "sources": {
-        "netease": 16
+        "netease": 17
       },
       "days": [
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "searches": 0,
       "imports": 0,
@@ -62,6 +63,21 @@
       "ten": 1797950930558
     },
     "bm:history": [
+      {
+        "key": "netease:722928",
+        "at": 1798006051213,
+        "track": {
+          "id": "722928",
+          "source": "netease",
+          "name": "Departures〜あなたにおくるアイの歌〜",
+          "artist": "EGOIST",
+          "album": "",
+          "cover": "https://p1.music.126.net/RU7zCEyeZMH7ZYk6xcm19w==/109951165946393227.jpg?param=240y240",
+          "url": "https://m801.music.126.net/20261223143228/18a086bba5bca45749c74142afdecbf9/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/28482176958/3a20/b60a/88a5/4cdf48c0cb963cb785c5d2f3be2fd095.flac",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=722928",
+          "duration": 255
+        }
+      },
       {
         "key": "netease:2608712871",
         "at": 1797952086992,
