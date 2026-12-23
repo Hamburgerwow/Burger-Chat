@@ -3,7 +3,7 @@
   "name": "知泠",
   "avatar": "",
   "createdAt": "2026-12-21T20:29:09.027Z",
-  "updatedAt": 1798043930915,
+  "updatedAt": 1798043946346,
   "firebaseUid": "13b449da-09a9-4c42-a071-866c5d7d571b",
   "data": {
     "bm:lx-sources": {
@@ -39,21 +39,22 @@
       }
     },
     "bm:stats": {
-      "plays": 21,
+      "plays": 24,
       "sources": {
-        "netease": 21
+        "netease": 24
       },
       "days": [
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "searches": 0,
       "imports": 0,
       "quality": 0,
       "lyrics": 0,
-      "nights": 4,
+      "nights": 7,
       "mornings": 0
     },
     "bm:ach": {
@@ -65,8 +66,23 @@
     },
     "bm:history": [
       {
+        "key": "netease:3676250469",
+        "at": 1798043938703,
+        "track": {
+          "id": "3676250469",
+          "source": "netease",
+          "name": "农民与土地",
+          "artist": "薛之谦",
+          "album": "",
+          "cover": "https://p1.music.126.net/VNr4r1RCgx2AKoZBiXZXww==/109951174502780992.jpg?param=240y240",
+          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=3676250469",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3676250469",
+          "duration": 292.661
+        }
+      },
+      {
         "key": "netease:66285",
-        "at": 1798026788300,
+        "at": 1798043936920,
         "track": {
           "id": "66285",
           "source": "netease",
@@ -77,6 +93,21 @@
           "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=66285&br=999",
           "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=66285",
           "duration": 277.04
+        }
+      },
+      {
+        "key": "netease:3360383886",
+        "at": 1798043932017,
+        "track": {
+          "id": "3360383886",
+          "source": "netease",
+          "name": "2240",
+          "artist": "Ai Ninomiya",
+          "album": "",
+          "cover": "https://p1.music.126.net/KLM107R3Derc0l_tT2qqYg==/109951172903380182.jpg",
+          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=3360383886",
+          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3360383886",
+          "duration": 179.512
         }
       },
       {
