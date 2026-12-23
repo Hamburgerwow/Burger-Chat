@@ -3,7 +3,7 @@
   "name": "知泠",
   "avatar": "",
   "createdAt": "2026-12-21T20:29:09.027Z",
-  "updatedAt": 1798026227562,
+  "updatedAt": 1798026252667,
   "firebaseUid": "13b449da-09a9-4c42-a071-866c5d7d571b",
   "data": {
     "bm:lx-sources": {
@@ -259,7 +259,101 @@
         }
       }
     ],
-    "bm:lyric-trans": 1
+    "bm:lyric-trans": 1,
+    "bm:playlists": [
+      {
+        "key": "imp-netease-link-2500182043",
+        "platform": "netease",
+        "id": "2500182043",
+        "title": "Shishou_喜欢的音乐",
+        "count": 6,
+        "cover": "https://p1.music.126.net/xrz9waykFSGeJnVJh45etQ==/109951169527860791.jpg",
+        "demo": 0,
+        "updatedAt": 1798026250988,
+        "tracks": [
+          {
+            "name": "Every Summertime",
+            "artist": "NIKI",
+            "dur": "3:35",
+            "cover": "https://p1.music.126.net/pnxyZHscvnvycqaDcTz9SA==/109951169527798285.jpg",
+            "url": "",
+            "lrc": "",
+            "id": "2149062755",
+            "src": "netease",
+            "rawDur": 215000,
+            "pub": 1630598400000,
+            "coverSrc": "platform"
+          },
+          {
+            "name": "For What It's Worth",
+            "artist": "Downswing, Colorblind, Travis Moseley",
+            "dur": "3:35",
+            "cover": "https://p1.music.126.net/fqqtUlYWXoEjxfuiwlq2hw==/109951171764686657.jpg",
+            "url": "",
+            "lrc": "",
+            "id": "2733515064",
+            "src": "netease",
+            "rawDur": 215000,
+            "pub": 1756137600000,
+            "coverSrc": "platform"
+          },
+          {
+            "name": "Gravity",
+            "artist": "Novelists",
+            "dur": "4:52",
+            "cover": "https://p1.music.126.net/jjSB1o5foxCS6SWBS7HM8w==/109951165093306607.jpg",
+            "url": "",
+            "lrc": "",
+            "id": "1458474926",
+            "src": "netease",
+            "rawDur": 292000,
+            "pub": 1446739200000,
+            "coverSrc": "platform"
+          },
+          {
+            "name": "Into The Great Beyond (Rerecorded)",
+            "artist": "CRYSTAL LAKE",
+            "dur": "5:34",
+            "cover": "https://p1.music.126.net/EjuFCciIj3nm2jKWIbdcYg==/109951168468318437.jpg",
+            "url": "",
+            "lrc": "",
+            "id": "2030110610",
+            "src": "netease",
+            "rawDur": 334000,
+            "pub": 1596643200000,
+            "coverSrc": "platform"
+          },
+          {
+            "name": "Back In Black",
+            "artist": "AC/DC",
+            "dur": "4:15",
+            "cover": "https://p1.music.126.net/D-pVo_KTx09XVuAE8Xom0A==/109951165971497596.jpg",
+            "url": "",
+            "lrc": "",
+            "id": "3879508",
+            "src": "netease",
+            "rawDur": 255000,
+            "pub": 1271606400000,
+            "coverSrc": "platform"
+          },
+          {
+            "name": "2240",
+            "artist": "Ai Ninomiya",
+            "dur": "2:59",
+            "cover": "https://p1.music.126.net/KLM107R3Derc0l_tT2qqYg==/109951172903380182.jpg",
+            "url": "",
+            "lrc": "",
+            "id": "3360383886",
+            "src": "netease",
+            "rawDur": 179000,
+            "pub": 1724947200000,
+            "coverSrc": "platform"
+          }
+        ],
+        "datesAt": 1798026251585,
+        "coverCheckedAt": 1798026251585
+      }
+    ]
   },
   "mood": ""
 }
