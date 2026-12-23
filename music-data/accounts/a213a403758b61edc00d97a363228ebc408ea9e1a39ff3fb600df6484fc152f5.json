@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1798016196825,
+  "updatedAt": 1798016268774,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30123,12 +30123,12 @@
       }
     },
     "bm:stats": {
-      "plays": 3508,
+      "plays": 3509,
       "sources": {
         "netease": 1386,
         "tencent": 16,
         "local": 8,
-        "kugou": 1956,
+        "kugou": 1957,
         "kuwo": 11,
         "migu": 5
       },
@@ -30186,8 +30186,23 @@
     "bm:favorites": [],
     "bm:history": [
       {
+        "key": "kugou:F904810DFBBE966C071A4D6A1B485000",
+        "at": 1798016255053,
+        "track": {
+          "id": "F904810DFBBE966C071A4D6A1B485000",
+          "source": "kugou",
+          "name": "double take",
+          "artist": "Dhruv",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20220122/20220122074605917882.jpg",
+          "url": "https://m801.music.126.net/20261223172234/061efc1c848a6c2b733d27245e1350b0/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/14096477242/397e/2127/2994/99d7846bb8227807473ba018cf9ebf4d.mp3",
+          "lrc": "",
+          "duration": 171.743129
+        }
+      },
+      {
         "key": "kugou:08B0D9C7605D3D61477D25CBE68B3C80",
-        "at": 1798016186845,
+        "at": 1798016233574,
         "track": {
           "id": "08B0D9C7605D3D61477D25CBE68B3C80",
           "source": "kugou",
@@ -30618,21 +30633,6 @@
           "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612212030%2F8af709c8667f3017ecc2ae1e14c98a22%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
           "lrc": "",
           "duration": 137.142879
-        }
-      },
-      {
-        "key": "kugou:1CA8E8934C5404BC8639F488B365947F",
-        "at": 1797856245668,
-        "track": {
-          "id": "1CA8E8934C5404BC8639F488B365947F",
-          "source": "kugou",
-          "name": "空白",
-          "artist": "Pank / 罗凯元（SUPER KY）",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20251219/20251219110351733733.jpg",
-          "url": "https://m801.music.126.net/20261221205239/5f3dfb58cfd44612b18c2aeddcee842c/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/61849418606/9931/7aba/7b3d/ded3a8598efe13d6f96f8960b3680386.mp3",
-          "lrc": "",
-          "duration": 174.805291
         }
       }
     ],
