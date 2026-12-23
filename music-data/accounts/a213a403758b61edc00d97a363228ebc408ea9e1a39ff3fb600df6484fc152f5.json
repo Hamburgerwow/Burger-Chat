@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1798016268774,
+  "updatedAt": 1798016331055,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -30123,12 +30123,12 @@
       }
     },
     "bm:stats": {
-      "plays": 3509,
+      "plays": 3510,
       "sources": {
         "netease": 1386,
         "tencent": 16,
         "local": 8,
-        "kugou": 1957,
+        "kugou": 1958,
         "kuwo": 11,
         "migu": 5
       },
@@ -30185,6 +30185,21 @@
     },
     "bm:favorites": [],
     "bm:history": [
+      {
+        "key": "kugou:0F6F31B53F19BB6668C8D2CFE9E815BB",
+        "at": 1798016313696,
+        "track": {
+          "id": "0F6F31B53F19BB6668C8D2CFE9E815BB",
+          "source": "kugou",
+          "name": "星降る海 (Starry Sea)",
+          "artist": "aqu3ra / 早見沙織",
+          "album": "",
+          "cover": "https://imge.kugou.com/stdmusic/400/20260118/20260118025901925128.jpg",
+          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612231658%2Faa7975118191d053a84c950051976b43%2Fv3%2F0f6f31b53f19bb6668c8d2cfe9e815bb%2Fyp%2Ffull%2Fap1005_pi1_s3863666011.mp3",
+          "lrc": "",
+          "duration": 253.441383
+        }
+      },
       {
         "key": "kugou:F904810DFBBE966C071A4D6A1B485000",
         "at": 1798016255053,
@@ -30618,21 +30633,6 @@
           "url": "https://m801.music.126.net/20261221210556/3fe488a949ec720fc72a149cde5d0f42/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/59578182929/e011/acee/e0ed/42d20cfde706819087bb63c87abc4644.mp3",
           "lrc": "",
           "duration": 258.82356
-        }
-      },
-      {
-        "key": "kugou:17E5E84C1A210528A998A4C1C5DAFBD3",
-        "at": 1797856259544,
-        "track": {
-          "id": "17E5E84C1A210528A998A4C1C5DAFBD3",
-          "source": "kugou",
-          "name": "Always Been You",
-          "artist": "StarlingEDM / 9ethes",
-          "album": "",
-          "cover": "https://imge.kugou.com/stdmusic/400/20241002/20241002010106894480.jpg",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Ffspc.kugou.com%2F202612212030%2F8af709c8667f3017ecc2ae1e14c98a22%2Fv3%2F17e5e84c1a210528a998a4c1c5dafbd3%2Fyp%2Ffull%2Fap1005_pi1_s2924699100.mp3",
-          "lrc": "",
-          "duration": 137.142879
         }
       }
     ],
