@@ -3,7 +3,7 @@
   "name": "Hamburger",
   "avatar": "",
   "createdAt": "2026-11-26T00:17:15.777Z",
-  "updatedAt": 1798013762539,
+  "updatedAt": 1798014538114,
   "firebaseUid": "PwfQKTrWr1WIovXvWVRvTbIAxH73",
   "data": {
     "bm:playlists": [
@@ -27807,12 +27807,13 @@
             "name": "Differences",
             "artist": "AixRich",
             "dur": "2:07",
-            "cover": "",
+            "cover": "https://imge.kugou.com/stdmusic/400/20240708/20240708213201137002.jpg",
             "url": "",
             "lrc": "",
             "id": "27C957A3203322F2CD24A588D0453322",
             "src": "kugou",
-            "rawDur": 127
+            "rawDur": 127,
+            "coverSrc": "platform"
           },
           {
             "name": "有点甜",
@@ -30093,7 +30094,8 @@
           }
         ],
         "gcid": "collection_3_983785654_16_0",
-        "coverSrc": "platform"
+        "coverSrc": "platform",
+        "trackCoverAt": 1798014529584
       }
     ],
     "bm:lx-sources": {
