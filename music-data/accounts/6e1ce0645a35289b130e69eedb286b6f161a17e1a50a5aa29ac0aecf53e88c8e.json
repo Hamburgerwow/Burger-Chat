@@ -3,7 +3,7 @@
   "name": "知泠",
   "avatar": "",
   "createdAt": "2026-12-21T20:29:09.027Z",
-  "updatedAt": 1798026252667,
+  "updatedAt": 1798026277643,
   "firebaseUid": "13b449da-09a9-4c42-a071-866c5d7d571b",
   "data": {
     "bm:lx-sources": {
@@ -39,9 +39,9 @@
       }
     },
     "bm:stats": {
-      "plays": 17,
+      "plays": 18,
       "sources": {
-        "netease": 17
+        "netease": 18
       },
       "days": [
         "2026-12-20",
@@ -60,9 +60,25 @@
       "first": 1797773082008,
       "night": 1797787843723,
       "days3": 1797884577499,
-      "ten": 1797950930558
+      "ten": 1797950930558,
+      "importer": 1798026273295
     },
     "bm:history": [
+      {
+        "key": "netease:3879508",
+        "at": 1798026273295,
+        "track": {
+          "id": "3879508",
+          "source": "netease",
+          "name": "Back In Black",
+          "artist": "AC/DC",
+          "album": "",
+          "cover": "https://p1.music.126.net/D-pVo_KTx09XVuAE8Xom0A==/109951165971497596.jpg",
+          "url": "https://m701.music.126.net/20261223200930/ef1d8824ea0d555b8f961039c4fc6750/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/22259901724/8b17/cbb1/6646/186ea707687ac0f8ac465285112baba6.flac",
+          "lrc": "",
+          "duration": 255000
+        }
+      },
       {
         "key": "netease:722928",
         "at": 1798006051213,
