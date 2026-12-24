@@ -3,7 +3,7 @@
   "name": "知泠",
   "avatar": "",
   "createdAt": "2026-12-21T20:29:09.027Z",
-  "updatedAt": 1798131391682,
+  "updatedAt": 1798131609859,
   "firebaseUid": "13b449da-09a9-4c42-a071-866c5d7d571b",
   "data": {
     "bm:lx-sources": {
@@ -39,9 +39,9 @@
       }
     },
     "bm:stats": {
-      "plays": 26,
+      "plays": 27,
       "sources": {
-        "netease": 26
+        "netease": 27
       },
       "days": [
         "2026-12-20",
@@ -55,7 +55,7 @@
       "imports": 0,
       "quality": 0,
       "lyrics": 0,
-      "nights": 9,
+      "nights": 10,
       "mornings": 0
     },
     "bm:ach": {
@@ -66,6 +66,19 @@
       "importer": 1798026273295
     },
     "bm:history": [
+      {
+        "key": "netease:2149062755",
+        "at": 1798131610442,
+        "track": {
+          "id": "2149062755",
+          "source": "netease",
+          "name": "Every Summertime",
+          "artist": "NIKI",
+          "album": "",
+          "cover": "https://p1.music.126.net/pnxyZHscvnvycqaDcTz9SA==/109951169527798285.jpg",
+          "duration": 216
+        }
+      },
       {
         "key": "netease:3469464927",
         "at": 1798131296231,
@@ -129,19 +142,6 @@
           "album": "",
           "cover": "https://p1.music.126.net/KLM107R3Derc0l_tT2qqYg==/109951172903380182.jpg",
           "duration": 179.512
-        }
-      },
-      {
-        "key": "netease:2149062755",
-        "at": 1798026572199,
-        "track": {
-          "id": "2149062755",
-          "source": "netease",
-          "name": "Every Summertime",
-          "artist": "NIKI",
-          "album": "",
-          "cover": "https://p1.music.126.net/pnxyZHscvnvycqaDcTz9SA==/109951169527798285.jpg",
-          "duration": 215000
         }
       },
       {
