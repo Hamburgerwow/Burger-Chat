@@ -3,7 +3,7 @@
   "name": "知泠",
   "avatar": "",
   "createdAt": "2026-12-21T20:29:09.027Z",
-  "updatedAt": 1798043946346,
+  "updatedAt": 1798131230638,
   "firebaseUid": "13b449da-09a9-4c42-a071-866c5d7d571b",
   "data": {
     "bm:lx-sources": {
@@ -39,9 +39,9 @@
       }
     },
     "bm:stats": {
-      "plays": 24,
+      "plays": 25,
       "sources": {
-        "netease": 24
+        "netease": 25
       },
       "days": [
         "2026-12-20",
@@ -54,7 +54,7 @@
       "imports": 0,
       "quality": 0,
       "lyrics": 0,
-      "nights": 7,
+      "nights": 8,
       "mornings": 0
     },
     "bm:ach": {
@@ -66,6 +66,19 @@
     },
     "bm:history": [
       {
+        "key": "netease:2733515064",
+        "at": 1798043953236,
+        "track": {
+          "id": "2733515064",
+          "source": "netease",
+          "name": "For What It's Worth",
+          "artist": "Downswing / Colorblind / Travis Moseley",
+          "album": "",
+          "cover": "https://p1.music.126.net/fqqtUlYWXoEjxfuiwlq2hw==/109951171764686657.jpg",
+          "duration": 215.219
+        }
+      },
+      {
         "key": "netease:3676250469",
         "at": 1798043938703,
         "track": {
@@ -75,8 +88,6 @@
           "artist": "薛之谦",
           "album": "",
           "cover": "https://p1.music.126.net/VNr4r1RCgx2AKoZBiXZXww==/109951174502780992.jpg?param=240y240",
-          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=3676250469",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3676250469",
           "duration": 292.661
         }
       },
@@ -90,8 +101,6 @@
           "artist": "陈奕迅",
           "album": "",
           "cover": "https://p2.music.126.net/UukiNR8lg1HCRfRWWX9yLw==/109951174436590218.jpg?param=240y240",
-          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=66285&br=999",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=66285",
           "duration": 277.04
         }
       },
@@ -105,8 +114,6 @@
           "artist": "Ai Ninomiya",
           "album": "",
           "cover": "https://p1.music.126.net/KLM107R3Derc0l_tT2qqYg==/109951172903380182.jpg",
-          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=3360383886",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3360383886",
           "duration": 179.512
         }
       },
@@ -120,8 +127,6 @@
           "artist": "NIKI",
           "album": "",
           "cover": "https://p1.music.126.net/pnxyZHscvnvycqaDcTz9SA==/109951169527798285.jpg",
-          "url": "https://m701.music.126.net/20261223201428/e0c62434dc3c8c4a45ba44532a93b91d/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/76600940195/a066/09ea/45bb/f5e3ad405fcd9d720085265617135a68.flac",
-          "lrc": "",
           "duration": 215000
         }
       },
@@ -135,8 +140,6 @@
           "artist": "AC/DC",
           "album": "",
           "cover": "https://p1.music.126.net/D-pVo_KTx09XVuAE8Xom0A==/109951165971497596.jpg",
-          "url": "https://m701.music.126.net/20261223200930/ef1d8824ea0d555b8f961039c4fc6750/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/22259901724/8b17/cbb1/6646/186ea707687ac0f8ac465285112baba6.flac",
-          "lrc": "",
           "duration": 255000
         }
       },
@@ -150,8 +153,6 @@
           "artist": "EGOIST",
           "album": "",
           "cover": "https://p1.music.126.net/RU7zCEyeZMH7ZYk6xcm19w==/109951165946393227.jpg?param=240y240",
-          "url": "https://m801.music.126.net/20261223143228/18a086bba5bca45749c74142afdecbf9/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/28482176958/3a20/b60a/88a5/4cdf48c0cb963cb785c5d2f3be2fd095.flac",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=722928",
           "duration": 255
         }
       },
@@ -165,8 +166,6 @@
           "artist": "极品贵公子 / 1CEKary艾斯凯瑞",
           "album": "",
           "cover": "https://p1.music.126.net/fQXCtFBnVw0Vqx9QBA52-w==/109951169789599291.jpg?param=240y240",
-          "url": "https://m801.music.126.net/20261222233247/119acecc8441688bd8a8d96fb6818a12/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/78080266674/33dc/7817/877f/e92904aeaaafe8b6321a399dcdbcbd63.flac",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2608712871",
           "duration": 153.893
         }
       },
@@ -180,8 +179,6 @@
           "artist": "单依纯",
           "album": "",
           "cover": "https://p1.music.126.net/jTLjykNmGO4NqVUaC-i-Eg==/109951174498623279.jpg?param=240y240",
-          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=3675919281&br=999",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3675919281",
           "duration": 293.992
         }
       },
@@ -195,8 +192,6 @@
           "artist": "PPF",
           "album": "",
           "cover": "https://p1.music.126.net/5xDKHjQ97t3k5dtB7IbJ-Q==/109951173924565349.jpg?param=240y240",
-          "url": "https://m801.music.126.net/20261222232536/d349e6959bc10980f275f598b374c7a4/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/82877401800/a8e7/c0d2/6a48/e71c7c2f1b4248f09eac582f70222d52.flac",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3435097015",
           "duration": 140.086
         }
       },
@@ -210,8 +205,6 @@
           "artist": "单依纯",
           "album": "",
           "cover": "https://p1.music.126.net/jTLjykNmGO4NqVUaC-i-Eg==/109951174498623279.jpg?param=240y240",
-          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=3675918129",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3675918129",
           "duration": 294.951
         }
       },
@@ -225,8 +218,6 @@
           "artist": "张方钊 / KenRobb",
           "album": "",
           "cover": "https://p1.music.126.net/NNM3fa9IYdVEUX-eCjxZHw==/109951169927701708.jpg?param=240y240",
-          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=2036226011&br=999",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2036226011",
           "duration": 134.545
         }
       },
@@ -240,8 +231,6 @@
           "artist": "冰城之子Moyu",
           "album": "",
           "cover": "https://p1.music.126.net/klpDDsnVbZxWw00hrmSCbQ==/109951174419025104.jpg?param=240y240",
-          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=3470428157&br=999",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3470428157",
           "duration": 130.487
         }
       },
@@ -255,8 +244,6 @@
           "artist": "Deep Side",
           "album": "",
           "cover": "https://p2.music.126.net/dUSiZ5ASRpWgaq9OTMtoDw==/860917604602698.jpg?param=240y240",
-          "url": "https://m701.music.126.net/20261222044753/bafe609538dd06066febebc972558485/jdymusic/obj/wo3DlMOGwrbDjj7DisKw/33206707136/0bd4/0b91/2b54/84ca0ee66ff2876ec332b1b43e514253.flac",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2526625",
           "duration": 182
         }
       },
@@ -270,8 +257,6 @@
           "artist": "姜云升 / 张雪飞 / Lil.Fred",
           "album": "",
           "cover": "https://p2.music.126.net/oTlbkk835Jpk2985UKNj-A==/109951164032402018.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm8.music.126.net%2F20261221020144%2F64055fca97d28cecf314f3c86cbae2d4%2Fymusic%2F045f%2F525d%2F070f%2F35a1278703e7827fc1bb0e5bbc16334b.flac",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1361832292",
           "duration": 164.021
         }
       },
@@ -285,8 +270,6 @@
           "artist": "AC/DC",
           "album": "",
           "cover": "https://p1.music.126.net/D-pVo_KTx09XVuAE8Xom0A==/109951165971497596.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fm701.music.126.net%2F20261221015541%2F382774137e8329f7e4dfd9c86037478b%2Fjdymusic%2Fobj%2Fwo3DlMOGwrbDjj7DisKw%2F22259929552%2F7ace%2Fe0d1%2F29b6%2Fea52e4cd9d5ece96fa57982f0252c51e.flac",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3879500",
           "duration": 317
         }
       },
@@ -300,8 +283,6 @@
           "artist": "颜树528",
           "album": "",
           "cover": "https://p2.music.126.net/IhkI_OZ9oGe1fRkxt7JeIw==/109951174484227029.jpg?param=240y240",
-          "url": "https://hamburgerwow.top/api/bm/stream?url=https%3A%2F%2Fapi.injahow.cn%2Fmeting%2F%3Fserver%3Dnetease%26type%3Durl%26id%3D3675086852",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3675086852",
           "duration": 188.571
         }
       },
@@ -315,8 +296,6 @@
           "artist": "PUN",
           "album": "",
           "cover": "https://p1.music.126.net/yeg6gJqyhW_h0K_do7raWA==/109951170859984886.jpg?param=240y240",
-          "url": "https://api.qijieya.cn/meting/?server=netease&type=url&id=2698455023",
-          "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2698455023",
           "duration": 259
         }
       }
@@ -331,102 +310,89 @@
         "count": 6,
         "cover": "https://p1.music.126.net/xrz9waykFSGeJnVJh45etQ==/109951169527860791.jpg",
         "demo": 0,
-        "updatedAt": 1798043923752,
+        "updatedAt": 1798044057694,
         "tracks": [
           {
             "name": "Every Summertime",
             "artist": "NIKI",
-            "dur": "3:36",
-            "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2149062755",
+            "dur": "3:35",
             "cover": "https://p1.music.126.net/pnxyZHscvnvycqaDcTz9SA==/109951169527798285.jpg",
-            "coverSrc": "platform",
-            "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2149062755",
+            "url": "",
+            "lrc": "",
             "id": "2149062755",
             "src": "netease",
-            "album": "Shang-Chi and the Legend of the Ten Rings: The Album",
-            "rawDur": 215.686,
-            "at": 0,
-            "pub": 1630598400000
+            "rawDur": 215000,
+            "pub": 1630598400000,
+            "coverSrc": "platform"
           },
           {
             "name": "For What It's Worth",
-            "artist": "Downswing / Colorblind / Travis Moseley",
+            "artist": "Downswing, Colorblind, Travis Moseley",
             "dur": "3:35",
-            "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2733515064",
             "cover": "https://p1.music.126.net/fqqtUlYWXoEjxfuiwlq2hw==/109951171764686657.jpg",
-            "coverSrc": "platform",
-            "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2733515064",
+            "url": "",
+            "lrc": "",
             "id": "2733515064",
             "src": "netease",
-            "album": "For What It's Worth",
-            "rawDur": 215.219,
-            "at": 0,
-            "pub": 1756137600000
+            "rawDur": 215000,
+            "pub": 1756137600000,
+            "coverSrc": "platform"
           },
           {
             "name": "Gravity",
             "artist": "Novelists",
-            "dur": "4:53",
-            "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=1458474926",
+            "dur": "4:52",
             "cover": "https://p1.music.126.net/jjSB1o5foxCS6SWBS7HM8w==/109951165093306607.jpg",
-            "coverSrc": "platform",
-            "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=1458474926",
+            "url": "",
+            "lrc": "",
             "id": "1458474926",
             "src": "netease",
-            "album": "Souvenirs",
-            "rawDur": 292.9,
-            "at": 0,
-            "pub": 1446739200000
+            "rawDur": 292000,
+            "pub": 1446739200000,
+            "coverSrc": "platform"
           },
           {
             "name": "Into The Great Beyond (Rerecorded)",
             "artist": "CRYSTAL LAKE",
             "dur": "5:34",
-            "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=2030110610",
             "cover": "https://p1.music.126.net/EjuFCciIj3nm2jKWIbdcYg==/109951168468318437.jpg",
-            "coverSrc": "platform",
-            "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=2030110610",
+            "url": "",
+            "lrc": "",
             "id": "2030110610",
             "src": "netease",
-            "album": "The Voyages (Rerecorded Version)",
-            "rawDur": 334.285,
-            "at": 0,
-            "pub": 1596643200000
+            "rawDur": 334000,
+            "pub": 1596643200000,
+            "coverSrc": "platform"
           },
           {
             "name": "Back In Black",
             "artist": "AC/DC",
-            "dur": "4:16",
-            "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3879508",
+            "dur": "4:15",
             "cover": "https://p1.music.126.net/D-pVo_KTx09XVuAE8Xom0A==/109951165971497596.jpg",
-            "coverSrc": "platform",
-            "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3879508",
+            "url": "",
+            "lrc": "",
             "id": "3879508",
             "src": "netease",
-            "album": "Iron Man 2",
-            "rawDur": 255.626,
-            "at": 0,
-            "pub": 1271606400000
+            "rawDur": 255000,
+            "pub": 1271606400000,
+            "coverSrc": "platform"
           },
           {
             "name": "2240",
             "artist": "Ai Ninomiya",
-            "dur": "3:00",
-            "url": "https://api.injahow.cn/meting/?server=netease&type=url&id=3360383886",
+            "dur": "2:59",
             "cover": "https://p1.music.126.net/KLM107R3Derc0l_tT2qqYg==/109951172903380182.jpg",
-            "coverSrc": "platform",
-            "lrc": "https://api.injahow.cn/meting/?server=netease&type=lrc&id=3360383886",
+            "url": "",
+            "lrc": "",
             "id": "3360383886",
             "src": "netease",
-            "album": "2240",
-            "rawDur": 179.512,
-            "at": 0,
-            "pub": 1724947200000
+            "rawDur": 179000,
+            "pub": 1724947200000,
+            "coverSrc": "platform"
           }
         ],
-        "datesAt": 1798043923936,
-        "coverCheckedAt": 1798043923936,
-        "coverSrc": "platform"
+        "datesAt": 1798044057985,
+        "coverCheckedAt": 1798044057985
       }
     ]
   },
