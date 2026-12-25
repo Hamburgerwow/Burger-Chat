@@ -3,7 +3,7 @@
   "name": "知泠",
   "avatar": "",
   "createdAt": "2026-12-21T20:29:09.027Z",
-  "updatedAt": 1798216322394,
+  "updatedAt": 1798216335513,
   "firebaseUid": "13b449da-09a9-4c42-a071-866c5d7d571b",
   "data": {
     "bm:lx-sources": {
@@ -39,9 +39,9 @@
       }
     },
     "bm:stats": {
-      "plays": 28,
+      "plays": 29,
       "sources": {
-        "netease": 28
+        "netease": 29
       },
       "days": [
         "2026-12-20",
@@ -49,13 +49,14 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "searches": 0,
       "imports": 0,
       "quality": 0,
       "lyrics": 0,
-      "nights": 10,
+      "nights": 11,
       "mornings": 0
     },
     "bm:ach": {
@@ -66,6 +67,19 @@
       "importer": 1798026273295
     },
     "bm:history": [
+      {
+        "key": "netease:3458260703",
+        "at": 1798216316885,
+        "track": {
+          "id": "3458260703",
+          "source": "netease",
+          "name": "Lily Grace",
+          "artist": "鸣潮先约电台 / Aurora Sky / Lucien X",
+          "album": "",
+          "cover": "https://p1.music.126.net/qNQ_xO3nn7p2tkue2UxRWA==/109951174236778870.jpg?param=240y240",
+          "duration": 291.428563
+        }
+      },
       {
         "key": "netease:3469464927",
         "at": 1798199978443,
