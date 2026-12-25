@@ -3,7 +3,7 @@
   "name": "知泠",
   "avatar": "",
   "createdAt": "2026-12-21T20:29:09.027Z",
-  "updatedAt": 1798218742633,
+  "updatedAt": 1798218752914,
   "firebaseUid": "13b449da-09a9-4c42-a071-866c5d7d571b",
   "data": {
     "bm:lx-sources": {
@@ -39,9 +39,9 @@
       }
     },
     "bm:stats": {
-      "plays": 30,
+      "plays": 31,
       "sources": {
-        "netease": 30
+        "netease": 31
       },
       "days": [
         "2026-12-20",
@@ -56,7 +56,7 @@
       "imports": 0,
       "quality": 0,
       "lyrics": 0,
-      "nights": 12,
+      "nights": 13,
       "mornings": 0
     },
     "bm:ach": {
@@ -67,6 +67,19 @@
       "importer": 1798026273295
     },
     "bm:history": [
+      {
+        "key": "netease:1988564487",
+        "at": 1798218738531,
+        "track": {
+          "id": "1988564487",
+          "source": "netease",
+          "name": "会魔法的老人",
+          "artist": "法老 / KKECHO",
+          "album": "",
+          "cover": "https://p2.music.126.net/WEOaWIg8WAG_kBhmAx7zbA==/109951168688783089.jpg?param=240y240",
+          "duration": 171
+        }
+      },
       {
         "key": "netease:21233912",
         "at": 1798216632028,
