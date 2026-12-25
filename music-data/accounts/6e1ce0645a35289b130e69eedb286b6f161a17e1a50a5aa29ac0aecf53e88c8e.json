@@ -3,7 +3,7 @@
   "name": "知泠",
   "avatar": "",
   "createdAt": "2026-12-21T20:29:09.027Z",
-  "updatedAt": 1798216637894,
+  "updatedAt": 1798216648298,
   "firebaseUid": "13b449da-09a9-4c42-a071-866c5d7d571b",
   "data": {
     "bm:lx-sources": {
@@ -39,9 +39,9 @@
       }
     },
     "bm:stats": {
-      "plays": 29,
+      "plays": 30,
       "sources": {
-        "netease": 29
+        "netease": 30
       },
       "days": [
         "2026-12-20",
@@ -56,7 +56,7 @@
       "imports": 0,
       "quality": 0,
       "lyrics": 0,
-      "nights": 11,
+      "nights": 12,
       "mornings": 0
     },
     "bm:ach": {
@@ -67,6 +67,19 @@
       "importer": 1798026273295
     },
     "bm:history": [
+      {
+        "key": "netease:21233912",
+        "at": 1798216632028,
+        "track": {
+          "id": "21233912",
+          "source": "netease",
+          "name": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey",
+          "album": "",
+          "cover": "https://p2.music.126.net/SreLAQJFAWQEYJ9punGJgg==/109951167487739676.jpg?param=240y240",
+          "duration": 241.562
+        }
+      },
       {
         "key": "netease:3458260703",
         "at": 1798216316885,
