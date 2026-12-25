@@ -3,7 +3,7 @@
   "name": "知泠",
   "avatar": "",
   "createdAt": "2026-12-21T20:29:09.027Z",
-  "updatedAt": 1798216335513,
+  "updatedAt": 1798216345648,
   "firebaseUid": "13b449da-09a9-4c42-a071-866c5d7d571b",
   "data": {
     "bm:lx-sources": {
@@ -39,9 +39,9 @@
       }
     },
     "bm:stats": {
-      "plays": 29,
+      "plays": 28,
       "sources": {
-        "netease": 29
+        "netease": 28
       },
       "days": [
         "2026-12-20",
@@ -49,14 +49,13 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25",
-        "2026-12-26"
+        "2026-12-25"
       ],
       "searches": 0,
       "imports": 0,
       "quality": 0,
       "lyrics": 0,
-      "nights": 11,
+      "nights": 10,
       "mornings": 0
     },
     "bm:ach": {
